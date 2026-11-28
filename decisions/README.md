@@ -117,3 +117,19 @@ Consequences:
 - Keep artifact-specific values in separate historical records.
 - Generate explicit comparison reports rather than silently harmonizing fields.
 - Keep unresolved discrepancies visible until evidence supports a current canonical value.
+
+
+### D-012 — Do not invent original site codes where a source has none (2026-11-29T01:57:53+02:00)
+
+**Status:** Accepted.
+
+**Decision:** Historical source records must preserve the absence of an original site code. Use `original_site_code: null` and a project-generated `source_locator`/record ID for traceability. Never insert a synthetic project ID into a field intended to preserve the source's own code.
+
+**Context:** The TN2A preliminary survey table lists sites without assigning the later TN2A-## codes used by subsequent source artifacts.
+
+**Rationale:** Original identifiers and project capture identifiers have different meanings and must not be conflated.
+
+**Consequences:**
+- Historical-source schema permits a null original site code.
+- Each no-code record must still have a stable historical record ID and source locator.
+- Any later TN2A code assignment belongs to a separately documented relationship or later source record.
