@@ -66,3 +66,21 @@ Consequences:
 - Record source publication dates separately from capture, verification and commit timestamps.
 - At each substantial session closeout, commit and verify the log and decision updates.
 - For cross-session handoff, read the latest log and decision register before proceeding.
+
+
+### D-009 — Preserve each source index row as an artifact-specific historical record (2026-11-29T01:52:18+02:00)
+
+**Status:** Accepted.
+
+**Decision:** Import each row from a historical WTSP index as a separate HistoricalSourceRecord linked to the exact source artifact. Preserve the source section (A/C), original row order, site code, raw field values, historical evaluation, description-availability notation and cross-references. Represent blank source cells as null. Keep the paired site-description file as a separate artifact and separate set of historical records.
+
+**Context:** The Japan index contains 26 rows across A and C, and the companion Sites file contains separate descriptions/forms. The index includes source-ordering, blank search-count cells, varying description flags, close-introduction references and cross-case notes.
+
+**Rationale:** One artifact-specific record per source row protects historical evidence and makes later comparison with other teams/cases reproducible. Premature normalization would erase source wording, ordering and inconsistencies.
+
+**Consequences:**
+- Retain source row order and section in historical records.
+- Preserve original spellings and historical classification/evaluation strings.
+- Do not interpret blank counts as zero or source description flags as completeness.
+- Compare index and Sites records explicitly; do not overwrite either source.
+- Keep current canonical-site identity reconciliation as a separate operation.
