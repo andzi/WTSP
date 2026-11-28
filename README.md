@@ -1,0 +1,33 @@
+# WTSP — World TRIZ & Around-TRIZ Sites Catalog
+
+This repository is the working knowledge base for studying, documenting, reconstructing, and extending the World TRIZ-related Sites Project (WTSP) established by Toru Nakagawa.
+
+## Primary authority
+
+- [World WTSP Catalogs — Top Page](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html)
+- [WTSP Policies and Mission & Philosophy](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A1-Policies.html)
+- [WTSP Guidelines for Building World Catalogs](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A4-Guidelines.html)
+- [World TRIZ Sites Catalogs (A)](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A-TRIZSites-Catalogs.html)
+- [World Around-TRIZ Sites Catalogs (C)](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C-AroundTRIZSites-Catalogs.html)
+
+## Repository purpose
+
+Preserve the original WTSP methodology and source provenance; document the catalog's architecture, classification and evaluation systems; maintain research records and normalized data; and support a usable, searchable modern catalog.
+
+## Important distinction
+
+This repository is an independent working project informed by the original WTSP. It must not imply that it is the official WTSP website, that Toru Nakagawa endorses it, or that historical WTSP evaluations are current evaluations.
+
+## Documentation
+
+- [WTSP foundation and principles](docs/wtsp-foundation.md)
+- [Original catalog architecture](docs/catalog-architecture.md)
+- [Research, records and quality standard](docs/research-and-data-standard.md)
+- [Source register](sources/source-register.md)
+- [Project decisions and open questions](decisions/README.md)
+
+## Status and historical baseline
+
+The official World Catalogs Top Page identifies the active catalog version as updated **17 August 2022**. The top page itself records an update on **2 April 2023**. Treat these as historical publication dates, not evidence that every listed website remains active or that the catalog has been maintained through the present.
+
+All new research must record its own verification date and distinguish current observations from historical source data.
