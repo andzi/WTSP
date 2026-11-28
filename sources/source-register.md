@@ -16,6 +16,9 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 | S10 | A1 World TRIZ Sites Top Index | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A1-TRIZTop-Index.html | Historical A-family top index; page reports 22 Aug 2021 update |
 | S11 | A2 World TRIZ Sites Basic Index | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A2-TRIZBasic-Index.html | Historical A-family basic index; page reports 1 Dec 2020 update |
 | S12 | C3 World Around-TRIZ Sites Extended Index | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C3-AroundTRIZExtended-Index.html | Historical C-family extended index; 244 entries, updated 17 Aug 2022 |
+| S13 | World Source Documents of the WTSP Catalogs | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-SourceDocuments.html | Source artifact register; country, TN2, TN3, SIG and owner-introduction materials; latest update 2 Apr 2023 |
+| S14 | WTSP Project Index Page | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html | Project activity index; latest update 15 May 2024; includes 2023–2024 updates after the catalog's 2022 active version |
+| S15 | Current Working Manuscripts of WTSP Catalogs (A7) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A7-WorkingManuscripts.html | Historical working-manuscript register; latest update 30 Jun 2020; bottom-up and top-down survey approaches |
 
 ## Source handling rules
 
