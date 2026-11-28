@@ -60,7 +60,8 @@
       "type": [
         "string",
         "null"
-      ]
+      ],
+      "description": "Exact source site code, if the source assigned one. Null where the source has no code; use source_locator for the project capture location."
     },
     "raw_record": {
       "type": "object",
