@@ -8,6 +8,14 @@ This directory contains pilot data illustrating the project's two-layer architec
 - `historical-records/` — source-faithful historical observations, grouped by source team/case.
 - `current/sites/` — normalized canonical website records, each with a stable project ID.
 
+## Japan source pair — first full index transcription
+
+- `historical-records/jp/index-jp.jsonl` — all 26 rows from the historical Japan index: 12 A/TRIZ and 14 C/Around-TRIZ, in source order.
+- `historical-records/jp/sites-jp.jsonl` — site-description records; currently only JP-01 is transcribed, so this is not yet a complete companion import.
+- `current/sites/site_000001.json` — the candidate canonical site for JP-01 only.
+
+The index transcription preserves source codes, source order, historical grades, roles, descriptions, URL strings, notes, search-page counts, description flags and attribution/date strings. Blank cells are null. It is not a current website verification.
+
 ## Pilot: Japan (JP-01)
 
 The pilot uses the historical Japan team index and site-description pages:
