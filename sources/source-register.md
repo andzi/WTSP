@@ -10,6 +10,9 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 | S04 | World TRIZ Sites Catalogs (A) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A-TRIZSites-Catalogs.html | A-family instructions and catalog structure |
 | S05 | World Around-TRIZ Sites Catalogs (C) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C-AroundTRIZSites-Catalogs.html | C-family instructions and 2022 extended index |
 | S06 | Introduction to World WTSP Catalogs | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eWTSP-WorldCatalogsIntroduction-220123.html | User-oriented explanation of catalog use |
+| S07 | Multiple Sets of Indexing Schemes for the WTSP Catalog System | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-CatalogSystem-IndexSchemes.html | Full A/B/C/D/E/F/X classification taxonomy; latest update 29 Aug 2023 |
+| S08 | Proposal of the WTSP Database System | https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-DBSystem-Proposal-190522.html | Historical technical proposal; database implementation not adopted, but indexing schemes retained |
+| S09 | WTSP Site Registration Form (PDF) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-DBSystem-SiteRegForm-190522.pdf | Early one-page registration form, revised 22 May 2019; distinguish from later A4 standard site-description form |
 
 ## Source handling rules
 
