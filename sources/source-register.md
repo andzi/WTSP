@@ -1,0 +1,21 @@
+# Primary source register
+
+All sources below are original WTSP materials published on Toru Nakagawa's TRIZ Home Page in Japan. Record access dates when research extracts or copies are added to this repository.
+
+| ID | Source | URL | Historical date / significance |
+|---|---|---|---|
+| S01 | World WTSP Catalogs — Top Page | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html | Active catalog version dated 17 Aug 2022; page updated 2 Apr 2023 |
+| S02 | WTSP Policies and Mission & Philosophy | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A1-Policies.html | Policy page latest update 16 Aug 2021; includes Mission and Philosophy |
+| S03 | WTSP Guidelines for Building World WTSP Catalogs | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A4-Guidelines.html | Practical research, description, evaluation, coding and document workflow |
+| S04 | World TRIZ Sites Catalogs (A) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A-TRIZSites-Catalogs.html | A-family instructions and catalog structure |
+| S05 | World Around-TRIZ Sites Catalogs (C) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C-AroundTRIZSites-Catalogs.html | C-family instructions and 2022 extended index |
+| S06 | Introduction to World WTSP Catalogs | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eWTSP-WorldCatalogsIntroduction-220123.html | User-oriented explanation of catalog use |
+
+## Source handling rules
+
+1. Preserve exact URLs and historical dates.
+2. Cite the original WTSP source when reproducing its policy, code or historical record.
+3. Mark summaries as summaries, not verbatim original text.
+4. Keep any local copy, transcription or extracted dataset linked to its source and capture date.
+5. Respect copyright. Prefer links, bibliographic metadata, short quotations and original summaries over wholesale republication of source documents.
+6. If a source changes or disappears, retain the recorded historical reference and note the access failure.
