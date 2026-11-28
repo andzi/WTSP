@@ -143,13 +143,23 @@ Inspect the separate unfinished-source index and preserve all five-stage statuse
 ### Priority 6 — Print catalogs and historical archives
 Capture PDFs and prior editions to understand changes between publication versions. Do not use a print catalog as a substitute for the original source index and descriptions where the source pair is available.
 
-## 7. Access and capture limitations
+## 7. Verified pilot source pair: Japan (JP)
+
+The Japan team source pages are directly discoverable and their URLs have been verified:
+- Index: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Index-JP.html
+- Site descriptions: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Sites-JP.html
+
+The index page identifies its original companion files as Index-JP.xlsx and Sites-JP.docx. The HTML pages expose the historical row structure and description content. The first pilot record, JP-01, is transcribed into the repository under `data/historical-records/jp/`. The matching current canonical record is deliberately marked `candidate` with operational status `unknown` and no current verification date.
+
+This pilot demonstrates the separation of historical values from current facts. It is not a claim that the full Japan source pair or original XLSX/DOCX binaries have been archived. Those binaries still need verified retrieval and checksum capture.
+
+## 8. Access and capture limitations
 
 The source-document page itself is accessible and lists many source filenames, but some visual link controls are rendered as image buttons and were not retrievable through the current web extraction interface. Directly guessing file paths is not acceptable. Each artifact must be opened through a verified link or otherwise verified from the original page before capture.
 
 The page lists file formats and names; that listing is not proof that every linked file has been successfully downloaded or parsed.
 
-## 8. Sources
+## 9. Sources
 
 1. Toru Nakagawa, *Source Documents of the World WTSP Catalogs*, latest update 2 Apr 2023: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-SourceDocuments.html
 2. Toru Nakagawa, *WTSP Project Index Page*, latest update 15 May 2024: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html
