@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/andzi/WTSP/blob/main/schemas/current-site.schema.json",
+  "title": "WTSP Current Canonical Site",
+  "description": "Normalized, currently maintained representation of a website. Historical source values belong in linked historical records.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "site_id",
+    "preferred_name",
+    "record_status",
+    "created_at",
+    "updated_at",
+    "historical_record_ids"
+  ],
+  "properties": {
+    "site_id": {
+      "type": "string",
+      "pattern": "^site_[0-9]{6,}$"
+    },
+    "preferred_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "record_status": {
+      "type": "string",
+      "enum": [
+        "candidate",
+        "researching",
+        "review",
+        "published",
+        "needs_reverification",
+        "retired",
+        "rejected"
+      ]
+    },
+    "operational_status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "partially_active",
+        "redirected",
+        "parked",
+        "inaccessible",
+        "retired",
+        "unknown"
+      ]
+    },
+    "canonical_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "catalog_memberships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "family",
+          "status"
+        ],
+        "properties": {
+          "family": {
+            "type": "string",
+            "enum": [
+              "A",
+              "C"
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "proposed",
+              "accepted",
+              "rejected",
+              "historical_only"
+            ]
+          },
+          "rationale": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reviewed_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          }
+        }
+      }
+    },
+    "historical_record_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "url_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "organization_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "description_version_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "classification_assignment_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evaluation_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "observation_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "last_verified_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "editorial_notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}
