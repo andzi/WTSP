@@ -29,6 +29,7 @@ This repository is an independent working project informed by the original WTSP.
 - [Two-layer data model](docs/two-layer-data-model.md)
 - [Original WTSP source corpus inventory and acquisition plan](docs/source-corpus-inventory.md)
 - [JSON Schemas](schemas/)
+- [Pilot historical and current data](data/README.md)
 - [Source register](sources/source-register.md)
 - [Project decisions and open questions](decisions/README.md)
 
