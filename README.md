@@ -32,6 +32,8 @@ This repository is an independent working project informed by the original WTSP.
 - [Pilot historical and current data](data/README.md)
 - [Source register](sources/source-register.md)
 - [Project decisions and open questions](decisions/README.md)
+- [Project logging and versioning policy](docs/project-logging-and-versioning.md)
+- [Activity logs](logs/README.md)
 
 ## Status and historical baseline
 
