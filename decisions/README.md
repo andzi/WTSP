@@ -30,3 +30,20 @@ A database, structured data, search, filters and generated views may be adopted,
 - What contribution and review process is appropriate if the project is not formally affiliated with the original WTSP volunteer organization?
 
 New decisions should include date, rationale, consequences and status.
+
+
+### D-007 — Preserve historical and current catalog layers separately (2026-11-29)
+
+Maintain two linked but non-interchangeable layers:
+- Historical source artifacts and source-faithful historical records.
+- Current canonical website records with normalized, dated, evidence-backed information.
+
+Deduplication must preserve every original source observation, site code, grade, description and source relationship. Historical values are never silently overwritten by current values. This is a foundational architecture decision, not a temporary import convenience.
+
+Rationale: actual WTSP source materials include multiple country-team and survey-case observations, repeated sites across approaches, and separately maintained index/description files. A destructive one-row-per-domain import would erase source lineage and historical context.
+
+Consequences:
+- Introduce SourceArtifact, HistoricalSourceRecord and canonical Site as separate entities.
+- Use explicit HistoricalLink relationships.
+- Keep taxonomy assignments, descriptions and evaluations versioned.
+- Delay database-engine selection until corpus inventory and import scale are measured.
