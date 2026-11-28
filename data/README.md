@@ -12,7 +12,8 @@ This directory contains pilot data illustrating the project's two-layer architec
 
 - `historical-records/jp/index-jp.jsonl` — all 26 rows from the historical Japan index: 12 A/TRIZ and 14 C/Around-TRIZ, in source order.
 - [Japan index import quality report](../docs/research-reports/jp-index-import-quality-2026-11-29.md).
-- `historical-records/jp/sites-jp.jsonl` — site-description records; currently only JP-01 is transcribed, so this is not yet a complete companion import.
+- `historical-records/jp/sites-jp.jsonl` — metadata records for all 26 site anchors (12 A/TRIZ; 14 C/Around-TRIZ); JP-01 and JP-10 Site Description Forms are transcribed. Full narrative descriptions are not yet captured verbatim.
+- `research-notes/jp/site-description-summaries.jsonl` — separate editorial summaries of the historical descriptions; these are explicitly not verbatim WTSP text.
 - `current/sites/site_000001.json` — the candidate canonical site for JP-01 only.
 
 The index transcription preserves source codes, source order, historical grades, roles, descriptions, URL strings, notes, search-page counts, description flags and attribution/date strings. Blank cells are null. It is not a current website verification.
