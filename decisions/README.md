@@ -84,3 +84,20 @@ Consequences:
 - Do not interpret blank counts as zero or source description flags as completeness.
 - Compare index and Sites records explicitly; do not overwrite either source.
 - Keep current canonical-site identity reconciliation as a separate operation.
+
+
+### D-010 — Keep editorial summaries separate from raw historical descriptions (2026-11-29T01:54:04+02:00)
+
+**Status:** Accepted.
+
+**Decision:** A paraphrase or editorial summary of a historical WTSP description must never be stored in `raw_description` or represented as a verbatim source transcription. Keep summaries in a separate research-notes dataset with an explicit summary type, source artifact, source locator and summary date. Historical source records retain `raw_description: null` until exact source wording has been captured.
+
+**Context:** During the Japan Sites-JP import, readable summaries were prepared from the rendered page, but they were not exact transcriptions. Treating them as raw historical content would falsely imply source fidelity and could corrupt the archival layer.
+
+**Rationale:** Provenance and fidelity must be explicit. A useful summary is not the same thing as a primary source record.
+
+**Consequences:**
+- Keep non-verbatim summaries in `data/research-notes/`.
+- Mark incomplete historical site-description records as `partial`.
+- Capture exact original prose separately when available.
+- Keep original language, author/date and translation status explicit when extracting detailed owner introductions.
