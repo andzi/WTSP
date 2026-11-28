@@ -71,13 +71,21 @@ A partial metadata capture has now been created for all 26 anchors in Sites-JP.h
 
 The narrative prose is **not yet stored as raw historical description text**. To avoid presenting paraphrases as source quotations, 26 editorial summaries are stored separately in `data/research-notes/jp/site-description-summaries.jsonl`, explicitly labeled non-verbatim. In `sites-jp.jsonl`, `raw_description` remains null until exact source wording is transcribed. The historical records are marked partial.
 
-## 7. Original companion files — unresolved
+## 7. Separately linked owner introductions
+
+The Sites-JP page explicitly links two close introductions, now registered as separate source artifacts:
+- JP-01: Toru Nakagawa, dated 12 Feb 2020 and posted 13 Feb 2020. The English page contains a detailed introduction and selected articles.
+- JP-10: Kazuya Yamaguchi, dated 31 Aug 2020 and posted 29 Sep 2020. The Japanese page includes the third-party introduction, the owner standard form, and an owner-authored detailed introduction described in Nakagawa's editor note as 16 A4 pages.
+
+Both pages were reached through the explicit links on Sites-JP.html. Their raw HTML files are not yet archived; an attempted download of the JP-01 page failed. These artifact registrations preserve discovery and attribution but do not claim a file capture or checksum.
+
+## 8. Original companion files — unresolved
 
 The source page explicitly names `Index-JP.xlsx` and `Sites-JP.docx`, but those filenames appear as companion-file references rather than retrievable direct links in the accessible page representation. A search for the exact filenames surfaced the HTML index, not verified binary downloads.
 
 **Do not guess a directory path or claim the binary files are archived.** The XLSX/DOCX files remain unacquired and without checksums. The next acquisition attempt must use a verifiable link or another independently verifiable source location.
 
-## 8. Next work
+## 9. Next work
 
 1. Complete the matching `Sites-JP.html` historical record set for all 26 codes, retaining description text, form fields, authorship/date and anchor locators.
 2. Compare each site-description entry against its index row and report discrepancies without overwriting either source.
