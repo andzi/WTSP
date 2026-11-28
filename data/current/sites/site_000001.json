@@ -1,0 +1,33 @@
+{
+  "site_id": "site_000001",
+  "preferred_name": "TRIZ Home Page in Japan",
+  "record_status": "candidate",
+  "operational_status": "unknown",
+  "canonical_url": null,
+  "catalog_memberships": [
+    {
+      "family": "A",
+      "status": "historical_only",
+      "rationale": "Listed as a TRIZ site in the historical Japan team index; current membership not yet re-evaluated."
+    },
+    {
+      "family": "C",
+      "status": "historical_only",
+      "rationale": "The Japan team index contains a separate Around-TRIZ section, but this specific record is in its TRIZ section."
+    }
+  ],
+  "historical_record_ids": [
+    "src-jp-index-html-2021:row:JP-01",
+    "src-jp-sites-html-2021:site:JP-01"
+  ],
+  "url_ids": [],
+  "organization_ids": [],
+  "description_version_ids": [],
+  "classification_assignment_ids": [],
+  "evaluation_ids": [],
+  "observation_ids": [],
+  "last_verified_at": null,
+  "created_at": "2026-11-29T00:00:00Z",
+  "updated_at": "2026-11-29T00:00:00Z",
+  "editorial_notes": "Pilot canonical identity record only. No present-day website verification has been performed; historical URLs and ◎ grade must not be presented as current facts."
+}
