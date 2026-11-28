@@ -29,6 +29,7 @@ This repository is an independent working project informed by the original WTSP.
 - [Two-layer data model](docs/two-layer-data-model.md)
 - [Original WTSP source corpus inventory and acquisition plan](docs/source-corpus-inventory.md)
 - [Japan index import quality report](docs/research-reports/jp-index-import-quality-2026-11-29.md)
+- [TN2A preliminary import quality report](docs/research-reports/tn2a-preliminary-import-quality-2026-11-29.md)
 - [JSON Schemas](schemas/)
 - [Pilot historical and current data](data/README.md)
 - [Source register](sources/source-register.md)
