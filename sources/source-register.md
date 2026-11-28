@@ -19,6 +19,8 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 | S13 | World Source Documents of the WTSP Catalogs | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-SourceDocuments.html | Source artifact register; country, TN2, TN3, SIG and owner-introduction materials; latest update 2 Apr 2023 |
 | S14 | WTSP Project Index Page | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html | Project activity index; latest update 15 May 2024; includes 2023–2024 updates after the catalog's 2022 active version |
 | S15 | Current Working Manuscripts of WTSP Catalogs (A7) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A7-WorkingManuscripts.html | Historical working-manuscript register; latest update 30 Jun 2020; bottom-up and top-down survey approaches |
+| S16 | Japan Team Index (Index-JP.html) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Index-JP.html | Historical country/team index; posted 26 Jul 2019, updated 22 Aug 2021; identifies XLSX companion |
+| S17 | Japan Team Site Descriptions (Sites-JP.html) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Sites-JP.html | Historical site descriptions; posted 26 Jul 2019, updated 22 Aug 2021; identifies DOCX companion |
 
 ## Source handling rules
 
