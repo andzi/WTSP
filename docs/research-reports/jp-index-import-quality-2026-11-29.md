@@ -65,13 +65,29 @@ These are retained as source strings, not normalized into a single yes/no value.
 - Dataset fields are aligned with the historical-record schema, including the added capture timestamp and source row-order fields.
 - URL strings are historical source values; they have not been checked for current availability or canonical redirects.
 
-## 6. Companion site-description capture status
 
-A partial metadata capture has now been created for all 26 anchors in Sites-JP.html (12 A/TRIZ and 14 C/Around-TRIZ). Location, language, roles and available page-level metadata have been recorded; the two detailed Site Description Forms for JP-01 and JP-10 have also been captured. The JP-10 source discrepancy remains visible: the page header/index uses `jp`, while its Site Description Form says `ja` for Japanese.
 
-The narrative prose is **not yet stored as raw historical description text**. To avoid presenting paraphrases as source quotations, 26 editorial summaries are stored separately in `data/research-notes/jp/site-description-summaries.jsonl`, explicitly labeled non-verbatim. In `sites-jp.jsonl`, `raw_description` remains null until exact source wording is transcribed. The historical records are marked partial.
+## 7. Index-to-description cross-file comparison
 
-## 7. Separately linked owner introductions
+All 26 site codes in Index-JP.html have a matching Sites-JP.html anchor record: 12 A/TRIZ and 14 C/Around-TRIZ. The comparison found source-level differences on 18 records; these are preserved, not silently harmonized.
+
+### Observed differences
+
+- **URL lists differ on 16 records.** The Sites page often lists both Japanese and English entry URLs, or additional related/alternate URLs, while the index may list only one URL. JP-01 also lists the same two language URLs in the reverse order. These differences are not automatically errors: retain each artifact's exact URL set and order.
+- **Name strings differ on four records:** JP-01 (the index appends Toru Nakagawa in parentheses; Sites-JP shows the editor separately), JP-03 (Sites-JP adds the acronym JTS), JP-02 (the index contains an extra opening parenthesis in the name), and JP-58 (Sites-JP adds key person Susumu Kunifuji).
+- **JP-19 roles differ:** Index-JP lists '(f3) Repository'; Sites-JP lists '(f3) Repository' and '(c2) National organizations'.
+- **JP-07 language values differ:** Index-JP lists 'jp, en'; the Sites-JP header lists 'jp' (its English site is described as only partial elsewhere on the page).
+- **JP-10 form language differs:** Index-JP and the Sites-JP page header use 'jp'; the JP-10 Site Description Form says 'ja' (Japanese).
+
+These are source discrepancies/level-of-detail differences, not grounds to rewrite either record. The original source values remain independently available in their respective JSONL files. A later normalized current record may choose a preferred name, URL set or taxonomy value only with an explicit evidence-backed reconciliation event.
+
+## 8. Companion site-description capture status
+
+All 26 Sites-JP narrative descriptions have now been transcribed from the rendered HTML page and stored in data/historical-records/jp/sites-jp.jsonl with fidelity_status transcribed_unverified. The two detailed Site Description Forms for JP-01 and JP-10 are also captured. The JP-10 language-code discrepancy remains visible.
+
+The 26 non-verbatim editorial summaries remain separately stored in data/research-notes/jp/site-description-summaries.jsonl; they are not substituted for the source descriptions. The Sites-JP HTML transcription has not been compared against the original DOCX binary.
+
+## 9. Separately linked owner introductions
 
 The Sites-JP page explicitly links two close introductions, now registered as separate source artifacts:
 - JP-01: Toru Nakagawa, dated 12 Feb 2020 and posted 13 Feb 2020. The English page contains a detailed introduction and selected articles.
@@ -79,16 +95,14 @@ The Sites-JP page explicitly links two close introductions, now registered as se
 
 Both pages were reached through the explicit links on Sites-JP.html. Their raw HTML files are not yet archived; an attempted download of the JP-01 page failed. These artifact registrations preserve discovery and attribution but do not claim a file capture or checksum.
 
-## 8. Original companion files — unresolved
+## 10. Original companion files — unresolved
 
-The source page explicitly names `Index-JP.xlsx` and `Sites-JP.docx`, but those filenames appear as companion-file references rather than retrievable direct links in the accessible page representation. A search for the exact filenames surfaced the HTML index, not verified binary downloads.
+The source page explicitly names Index-JP.xlsx and Sites-JP.docx, but those filenames appear as companion-file references rather than retrievable direct links in the accessible page representation. A search for the exact filenames surfaced the HTML index, not verified binary downloads.
 
-**Do not guess a directory path or claim the binary files are archived.** The XLSX/DOCX files remain unacquired and without checksums. The next acquisition attempt must use a verifiable link or another independently verifiable source location.
+Do not guess a directory path or claim the binary files are archived. The XLSX/DOCX files remain unacquired and without checksums. The next acquisition attempt must use a verifiable link or another independently verifiable source location.
 
-## 9. Next work
+## 11. Next work
 
-1. Complete the matching `Sites-JP.html` historical record set for all 26 codes, retaining description text, form fields, authorship/date and anchor locators.
-2. Compare each site-description entry against its index row and report discrepancies without overwriting either source.
-3. Capture the two close introductions as separate artifacts if their explicit links resolve.
-4. Continue verified retrieval attempts for the original XLSX/DOCX; do not guess paths.
-5. Validate the full Japan pair before treating Japan as the first complete source-pair import.
+1. Inspect and capture the JP-01 English detailed introduction and JP-10 Japanese detailed introduction as separate artifacts, retaining language and authorship.
+2. Continue verified acquisition attempts for Index-JP.xlsx and Sites-JP.docx; no direct binary link or checksum is currently available.
+3. Validate the full Japan pair before treating Japan as the first complete source-pair import.
