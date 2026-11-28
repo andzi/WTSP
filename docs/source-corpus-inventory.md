@@ -149,7 +149,7 @@ The Japan team source pages are directly discoverable and their URLs have been v
 - Index: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Index-JP.html
 - Site descriptions: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Sites-JP.html
 
-The index page identifies its original companion files as Index-JP.xlsx and Sites-JP.docx. The HTML pages expose the historical row structure and description content. The first pilot record, JP-01, is transcribed into the repository under `data/historical-records/jp/`. The matching current canonical record is deliberately marked `candidate` with operational status `unknown` and no current verification date.
+The index page identifies its original companion files as Index-JP.xlsx and Sites-JP.docx. The HTML pages expose the historical row structure and description content. The first pilot record, JP-01, was expanded on 29 Nov 2026 into a complete 26-row transcription of Index-JP.html (12 A/TRIZ and 14 C/Around-TRIZ). See the [Japan index import quality report](research-reports/jp-index-import-quality-2026-11-29.md). The matching Sites-JP.html import remains incomplete: only JP-01 is currently transcribed. The matching current canonical record is deliberately marked `candidate` with operational status `unknown` and no current verification date.
 
 This pilot demonstrates the separation of historical values from current facts. It is not a claim that the full Japan source pair or original XLSX/DOCX binaries have been archived. Those binaries still need verified retrieval and checksum capture.
 
