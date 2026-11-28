@@ -101,3 +101,19 @@ Consequences:
 - Mark incomplete historical site-description records as `partial`.
 - Capture exact original prose separately when available.
 - Keep original language, author/date and translation status explicit when extracting detailed owner introductions.
+
+
+### D-011 — Preserve cross-artifact discrepancies instead of harmonizing historical records (2026-11-29T01:56:11+02:00)
+
+**Status:** Accepted.
+
+**Decision:** When paired WTSP artifacts (such as an Index file and a Sites description file) disagree or provide different levels of detail, preserve each artifact's value independently and record the discrepancy. Do not select, normalize, correct or merge source values inside either historical record. Reconciliation may occur only in a separate current canonical record with evidence, rationale and a dated change event.
+
+**Context:** The Japan Index-JP and Sites-JP pair has differences in names, URL lists, roles and language codes. Some differences reflect extra alternate URLs or key-person metadata; others are genuine source inconsistencies.
+
+**Rationale:** Historical source fidelity is more important than presenting a superficially tidy unified row. Source differences may reveal editorial history, field-specific conventions or coding ambiguity.
+
+**Consequences:**
+- Keep artifact-specific values in separate historical records.
+- Generate explicit comparison reports rather than silently harmonizing fields.
+- Keep unresolved discrepancies visible until evidence supports a current canonical value.
