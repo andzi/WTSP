@@ -22,6 +22,10 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 | S16 | Japan Team Index (Index-JP.html) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Index-JP.html | Historical country/team index; posted 26 Jul 2019, updated 22 Aug 2021; identifies XLSX companion |
 | S17 | Japan Team Site Descriptions (Sites-JP.html) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Sites-JP.html | Historical site descriptions; posted 26 Jul 2019, updated 22 Aug 2021; identifies DOCX companion |
 
+
+| S18 | Preliminary Internet Searches of TRIZ-related Sites (2A), English/worldwide | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html | Preliminary survey by Toru Nakagawa, Mar. 2019; updated through 7 Apr 2019; 106 sites reported, 81 top-ranked claimed, 62 rows visible in accessible HTML extraction |
+| S19 | Preliminary Search for TRIZ sites in English worldwide — DOCX source | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inEnglish-190315A.docx | Explicitly linked from S18; verified URL but download failed; no local copy/checksum |
+
 ## Source handling rules
 
 1. Preserve exact URLs and historical dates.
