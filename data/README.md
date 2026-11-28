@@ -18,6 +18,13 @@ This directory contains pilot data illustrating the project's two-layer architec
 
 The index transcription preserves source codes, source order, historical grades, roles, descriptions, URL strings, notes, search-page counts, description flags and attribution/date strings. Blank cells are null. It is not a current website verification.
 
+## TN2A preliminary survey (2A)
+
+- `historical-records/tn2a-preliminary/index-2a-english-world.jsonl` — 62 visible rows from the 2019 preliminary English-language, worldwide TRIZ search. This is not the final TN2A source pair.
+- [TN2A preliminary import quality report](../docs/research-reports/tn2a-preliminary-import-quality-2026-11-29.md).
+
+The preliminary page declares 81 top-ranked sites but only 62 rows are visible in the accessible HTML extraction. The 19-row difference is unresolved. The linked DOCX is registered but was not retrievable; no binary or checksum is archived.
+
 ## Pilot: Japan (JP-01)
 
 The pilot uses the historical Japan team index and site-description pages:
