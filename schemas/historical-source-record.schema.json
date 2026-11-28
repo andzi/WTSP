@@ -144,6 +144,23 @@
           }
         }
       }
+    },
+    "capture_timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Exact local time at which this transcription/capture was performed, with timezone offset."
+    },
+    "source_row_order": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Position of the row in the captured source section/order; not a site identifier."
+    },
+    "source_publication_writer": {
+      "type": "string"
+    },
+    "source_publication_date": {
+      "type": "string",
+      "format": "date"
     }
   }
 }
