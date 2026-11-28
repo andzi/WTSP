@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/andzi/WTSP/blob/main/schemas/historical-source-record.schema.json",
+  "title": "WTSP Historical Source Record",
+  "description": "A source-faithful record captured from a specific historical WTSP artifact. Do not overwrite with current normalized values.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "historical_record_id",
+    "source_artifact_id",
+    "catalog_family",
+    "source_locator",
+    "capture_date",
+    "fidelity_status",
+    "raw_record"
+  ],
+  "properties": {
+    "historical_record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_artifact_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "catalog_family": {
+      "type": "string",
+      "enum": [
+        "A",
+        "C",
+        "other",
+        "unknown"
+      ]
+    },
+    "catalog_component": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_version_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "source_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "source_locator": {
+      "type": "string",
+      "minLength": 1
+    },
+    "original_site_code": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "raw_record": {
+      "type": "object",
+      "description": "Exact source values; preserve original spelling, labels, codes and evaluation strings."
+    },
+    "raw_description": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "capture_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "capture_method": {
+      "type": "string",
+      "enum": [
+        "html_extraction",
+        "manual_transcription",
+        "spreadsheet_import",
+        "pdf_extraction",
+        "ocr",
+        "reconstructed",
+        "other"
+      ]
+    },
+    "fidelity_status": {
+      "type": "string",
+      "enum": [
+        "exact",
+        "transcribed_unverified",
+        "partial",
+        "ocr_unverified",
+        "reconstructed",
+        "unknown"
+      ]
+    },
+    "source_file_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-fA-F0-9]{64}$"
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "correction_events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "date",
+          "field",
+          "original_value",
+          "corrected_value",
+          "reason"
+        ],
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "field": {
+            "type": "string"
+          },
+          "original_value": {},
+          "corrected_value": {},
+          "reason": {
+            "type": "string"
+          },
+          "reviewer": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
