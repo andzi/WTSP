@@ -47,3 +47,22 @@ Consequences:
 - Use explicit HistoricalLink relationships.
 - Keep taxonomy assignments, descriptions and evaluations versioned.
 - Delay database-engine selection until corpus inventory and import scale are measured.
+
+
+### D-008 — Mandatory project activity logging and versioning (2026-11-29T01:49:01+02:00)
+
+**Status:** Accepted.
+
+**Decision:** Every substantive project session must maintain a dated activity log, a decision register and Git version history. Logs use ISO 8601 timestamps with explicit timezone offsets. Session closeout includes commit SHA recording and fetch-back verification.
+
+**Context:** Work spans multiple sessions and includes research, source extraction, data modeling, repository changes and unresolved tasks. Chat-only progress makes it difficult to distinguish intended work from completed work and to resume accurately.
+
+**Rationale:** A reproducible research catalog needs an auditable record of what was done, when, why, using which source versions, and with what result.
+
+**Consequences:**
+- Add `logs/YYYY-MM-DD.md` activity records.
+- Keep `decisions/README.md` as the decision register with stable IDs.
+- Use Git commit history as authoritative file-version history.
+- Record source publication dates separately from capture, verification and commit timestamps.
+- At each substantial session closeout, commit and verify the log and decision updates.
+- For cross-session handoff, read the latest log and decision register before proceeding.
