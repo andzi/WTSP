@@ -13,6 +13,9 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 | S07 | Multiple Sets of Indexing Schemes for the WTSP Catalog System | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-CatalogSystem-IndexSchemes.html | Full A/B/C/D/E/F/X classification taxonomy; latest update 29 Aug 2023 |
 | S08 | Proposal of the WTSP Database System | https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-DBSystem-Proposal-190522.html | Historical technical proposal; database implementation not adopted, but indexing schemes retained |
 | S09 | WTSP Site Registration Form (PDF) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-DBSystem-SiteRegForm-190522.pdf | Early one-page registration form, revised 22 May 2019; distinguish from later A4 standard site-description form |
+| S10 | A1 World TRIZ Sites Top Index | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A1-TRIZTop-Index.html | Historical A-family top index; page reports 22 Aug 2021 update |
+| S11 | A2 World TRIZ Sites Basic Index | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A2-TRIZBasic-Index.html | Historical A-family basic index; page reports 1 Dec 2020 update |
+| S12 | C3 World Around-TRIZ Sites Extended Index | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C3-AroundTRIZExtended-Index.html | Historical C-family extended index; 244 entries, updated 17 Aug 2022 |
 
 ## Source handling rules
 
