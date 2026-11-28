@@ -1,0 +1,157 @@
+# Original WTSP source corpus: inventory and acquisition plan
+
+## 1. Why the source corpus matters
+
+The published World Indexes are not the only historical data. Toru Nakagawa's source-document register describes the underlying country-team and survey-case manuscripts from which the World Catalogs were assembled. These are essential for reconstructing provenance, descriptions, duplicates and the history of editorial decisions.
+
+The source-document page was last updated 2 April 2023. It groups source material into:
+1. Contributions from country teams.
+2. Top-down survey cases for TRIZ sites (TN2 series).
+3. Top-down survey cases for Around-TRIZ sites (TN3 series).
+4. Special Interest Group (SIG) contributions, mostly Around-TRIZ.
+5. Optional full site introductions submitted by site owners.
+
+The main WTSP Project Index page was updated 15 May 2024 and contains 2023–2024 activity/news. This is later than the World Catalogs Top Page's 2022 active catalog version. Do not confuse a later project news update with a later full World Catalog edition.
+
+## 2. Original source-document workflow
+
+Nakagawa describes source manuscripts as two paired deliverables from each team/case:
+
+### A. Site descriptions
+- Submitted in DOCX and HTML.
+- Start with a description of the team/case: scope, discovery method, information collected, classification/arrangement and evaluation approach.
+- Then provide individual site descriptions.
+- Each site description has an anchor point.
+- The header corresponds to the Index Table and may contain more information.
+- Brief introduction typically 3–10 lines.
+- The one-page WTSP Standard Form may be converted from DOCX to HTML and included.
+- A closer owner-written description (c) may be a separate HTML or PDF file linked from the site-description file.
+
+### B. Index table
+- Submitted in XLSX and HTML.
+- Acts as the key for categorizing/rearranging sites across multiple teams/cases.
+- Must follow the prescribed field order and simple cell structure (no merged cells).
+- Each site code should link to its corresponding site-description anchor.
+- Hyperlinks should be tested before submission.
+
+The 2020 print-catalog format copies the descriptions behind the index in a combined document. The original source documents remain a distinct layer from the generated World Indexes and Print Catalogs.
+
+## 3. Five publication stages
+
+A June 2023 editor's note on the source-document page defines five stages for source data:
+1. Initial survey.
+2. Preliminary manuscript.
+3. Completed manuscript.
+4. Published source data.
+5. Published World Catalog.
+
+The project also provides a separate index page for unfinished manuscripts so that early-stage material is not lost. The exact current inventory of unfinished records must be captured separately; do not assume the published source-document register contains every in-progress survey.
+
+This five-stage process maps naturally to our workflow, but our internal status names must remain explicitly identified as project terminology unless they exactly reproduce the original labels.
+
+## 4. Published source-document groups identified on the 2023 register
+
+### Country teams
+
+| Team code | Country/region | Editor shown | Source set / date |
+|---|---|---|---|
+| JP | Japan | Toru Nakagawa | Index-JP.html, Sites-JP.html; Jul 2019 |
+| CN | China P.R. | Runhua Tan | Index-CN.html, Sites-CN.html; Aug 2019 |
+| MY | Malaysia | Eng Hoo Tan | Revised Index-MY.html, Sites-MY.html; May 2023 |
+| RUL | Russian region | Michael Orloff | Index-RUL.html, Sites-RUL.html; Aug/Sep 2019 |
+| UK | United Kingdom | Toru Nakagawa | Index-UK.html, Sites-UK.html; Mar 2022 |
+| DE | Germany | Toru Nakagawa | Index-DE.html, Sites-DE.html; Dec 2022 |
+
+This is the set shown in the visible country section of the register, not a claim that only six country contributions ever existed.
+
+### TRIZ survey cases (TN2)
+
+| Case code | Survey scope | Listed source set | Date |
+|---|---|---|---|
+| TN2A | TRIZ, English, worldwide | Index-TN2A.html, Sites-TN2A.html | Jul–Sep 2019 |
+| TN2F | TRIZ, English, USA | Index-TN2F.html, Sites-TN2F.html | Jul 2019 |
+
+### Around-TRIZ survey cases (TN3)
+
+| Case code | Survey scope | Listed source set | Date |
+|---|---|---|---|
+| TN3A | Creative thinking methods, English, worldwide | Index-TN3A.html, Sites-TN3A.html | Jul–Aug 2019 |
+| TN3A2 | Creative thinking methods, English, worldwide | Index-TN3A2.html, Sites-TN3A2.html | Jul–Sep 2019 |
+| TN3B | Creative/innovative/systematic problem-solving methods, English, worldwide | Index-TN3B.html, Sites-TN3B.html | Jul–Sep 2019 |
+| TN3C | Innovation process/strategy/method/management/technology, English, worldwide | Index-TN3C.html, Sites-TN3C.html | Jul–Sep 2019 |
+| TN3D | Quality/value/cost/productivity methods and applications, English, worldwide | Index-TN3D.html, Sites-TN3D.html | Sep 2019 |
+| TN3E | Patent/IP analysis/protection/circumvention/mapping/strategy, English, worldwide | Index-TN3E.html, Sites-TN3E.html | Sep 2019 |
+
+### SIG contributions
+
+| Case code | Scope | Contributor | Date |
+|---|---|---|---|
+| X1BZ | Business-oriented sites | Carol Augustin | Mar 2020 |
+| X2TL | Tools | Bill Fowlkes | May 2020 |
+
+### Optional full site introductions
+
+The register lists individual site-level introductions with original site codes, grades, roles, names, URLs, source catalogs, writers and dates. Examples include JP-01, RUL-01, MY-01, JP-10, TN2F-06, TN2F-07 and DE-03. These are separate artifacts linked to a source observation and may be owner-authored or contributed by another named writer. Preserve the author and date exactly.
+
+## 5. Critical implication for the two-layer model
+
+The source corpus requires at least three connected levels:
+
+1. **Source artifact** — a specific Index, Sites description file, form, PDF, spreadsheet, or owner introduction, including team/case and version.
+2. **Historical source record** — one site row/description within that artifact, preserving source code and exact historical values.
+3. **Current canonical site** — a normalized, currently verified website entity, potentially linked to multiple historical source records.
+
+A Team/Case is not itself a website and must not be used as a canonical site ID. A site code such as TN3B-64 is a source-record identifier within a survey case, not a global website identity.
+
+The source artifact manifest should capture:
+- artifact ID and title;
+- source team/case code;
+- country/region or survey scope;
+- contributor/editor;
+- artifact type (index, descriptions, standard form, close introduction, PDF, etc.);
+- original file name and format;
+- source URL;
+- submission/revision date;
+- publication stage;
+- capture date and checksum;
+- access status and capture fidelity.
+
+## 6. Acquisition priorities
+
+Acquire and validate source materials in this order:
+
+### Priority 1 — World catalog source-document register
+Capture the full source-document register and all its linked artifact metadata. It is the map of the corpus.
+
+### Priority 2 — Representative complete pairs
+Acquire at least one full Index + Sites description pair from:
+- a country team (JP or MY);
+- a TRIZ survey case (TN2A or TN2F);
+- an Around-TRIZ survey case (TN3B or TN3D).
+
+This tests whether fields, anchors, codes, descriptions and role classifications are consistent across source types.
+
+### Priority 3 — Remaining published pairs
+Inventory every listed Index and Sites file, preserving source case and version. Do not deduplicate at file-capture stage.
+
+### Priority 4 — Owner close introductions
+Capture optional full introductions as independent linked artifacts, retaining language, writer, date and source site code.
+
+### Priority 5 — Unfinished source manuscripts
+Inspect the separate unfinished-source index and preserve all five-stage statuses. These may represent valuable candidates not present in the published World Catalog.
+
+### Priority 6 — Print catalogs and historical archives
+Capture PDFs and prior editions to understand changes between publication versions. Do not use a print catalog as a substitute for the original source index and descriptions where the source pair is available.
+
+## 7. Access and capture limitations
+
+The source-document page itself is accessible and lists many source filenames, but some visual link controls are rendered as image buttons and were not retrievable through the current web extraction interface. Directly guessing file paths is not acceptable. Each artifact must be opened through a verified link or otherwise verified from the original page before capture.
+
+The page lists file formats and names; that listing is not proof that every linked file has been successfully downloaded or parsed.
+
+## 8. Sources
+
+1. Toru Nakagawa, *Source Documents of the World WTSP Catalogs*, latest update 2 Apr 2023: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-SourceDocuments.html
+2. Toru Nakagawa, *WTSP Project Index Page*, latest update 15 May 2024: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html
+3. Toru Nakagawa, *Current Working Manuscripts of WTSP Catalogs*, latest update 30 Jun 2020: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A7-WorkingManuscripts.html
+4. Toru Nakagawa, *World WTSP Catalogs: Top Page*, active catalog version updated 17 Aug 2022: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html
