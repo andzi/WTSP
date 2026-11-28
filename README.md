@@ -24,6 +24,7 @@ This repository is an independent working project informed by the original WTSP.
 - [Original catalog architecture](docs/catalog-architecture.md)
 - [Research, records and quality standard](docs/research-and-data-standard.md)
 - [Original WTSP indexing schemes and classification codes](docs/original-indexing-schemes.md)
+- [Original WTSP forms and documentation workflow](docs/original-forms-and-workflow.md)
 - [Source register](sources/source-register.md)
 - [Project decisions and open questions](decisions/README.md)
 
