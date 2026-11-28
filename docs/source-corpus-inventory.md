@@ -116,6 +116,10 @@ The source artifact manifest should capture:
 - capture date and checksum;
 - access status and capture fidelity.
 
+## TN2A preliminary survey artifact
+
+The Source Documents register lists the later final pair `Index-TN2A.html` / `Sites-TN2A.html`. Separately, it lists the preliminary survey page `eWTSP-News2019-Pre2A-English-190315.html` as the submitted TN2A working material. The preliminary page is now captured as its own artifact with 62 visible rows. Its page-level counts state 81 top-ranked sites (6 ◎, 13 ○, 29 □, 33 △), but only 62 rows are visible in the accessible table extraction (6 ◎, 13 ○, 28 □, 15 △); the 19-row difference remains unresolved. Its linked DOCX was verified but could not be downloaded. See [TN2A preliminary import quality report](research-reports/tn2a-preliminary-import-quality-2026-11-29.md).
+
 ## 6. Acquisition priorities
 
 Acquire and validate source materials in this order:
