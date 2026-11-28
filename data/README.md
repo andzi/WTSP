@@ -11,6 +11,7 @@ This directory contains pilot data illustrating the project's two-layer architec
 ## Japan source pair — first full index transcription
 
 - `historical-records/jp/index-jp.jsonl` — all 26 rows from the historical Japan index: 12 A/TRIZ and 14 C/Around-TRIZ, in source order.
+- [Japan index import quality report](../docs/research-reports/jp-index-import-quality-2026-11-29.md).
 - `historical-records/jp/sites-jp.jsonl` — site-description records; currently only JP-01 is transcribed, so this is not yet a complete companion import.
 - `current/sites/site_000001.json` — the candidate canonical site for JP-01 only.
 
