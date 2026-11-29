@@ -19,3 +19,13 @@ Therefore TN3A-04 remains unresolved in the exact-code resolution dataset. The p
 Machine-readable records:
 - `data/historical-records/tn3a/preliminary-cross-reference-records.jsonl`
 - `data/relationships/tn3a-preliminary-mindtools-to-tn3a-04-candidate.jsonl`
+
+## Preliminary DOCX content extraction — 29 November 2026
+
+The linked detailed DOCX was subsequently acquired and preserved byte-for-byte. A structural extraction found 577 paragraphs, no tables and one embedded image. A second pass segmented 68 visible site-candidate headings and their following paragraph sequences into `data/extracted-source-records/tn3a/preliminary-site-candidates.jsonl`, preserving raw OOXML for every source paragraph.
+
+The DOCX states that 117 sites were listed, 68 were evaluated (1 ◎, 4 ○, 15 □, 3 △, 45 －), and 40 quick-evaluated irrelevant/neglected sites were not shown. 68+40=108, leaving a 9-site gap against 117. The 68 extracted headings match the stated evaluated-candidate subtotal; no missing records were inferred.
+
+The DOCX extraction does not reveal an original TN3A-04 code for the MindTools candidate. The later UK Index cross-reference remains supporting evidence for a candidate relationship only. No canonical identity merge or synthetic code was created. This preliminary TN3A working document is distinct from the finalized TN3A2 Index/Sites pair.
+
+See also `data/extracted-source-records/tn3a/preliminary-docx-report.md` and `candidate-extraction-report.md`.
