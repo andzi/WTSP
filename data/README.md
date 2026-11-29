@@ -451,3 +451,12 @@ All 99 Index codes match Sites anchors. The Index's Yahoo search-result total (1
 - `historical-records/tn3d/extraction-manifest.json` and `extraction-report.md` — code-level comparison and source count statements.
 
 139 codes match; TN3D-132 appears only in Sites. The Index's Yahoo search-result total (223) and displayed evaluation subtotal (217) differ by six. The source's stated World Catalog subset of 140 corresponds to the 140 visible Sites anchors, while the Index exposes 139 rows. Raw HTML row/block fragments are retained alongside extracted text. This is a historical transcription, not current website verification.
+
+
+## TN3E source-visible raw HTML extraction
+
+- `historical-records/tn3e/source-visible/index-tn3e.jsonl` — 62 rows visible in the captured primary-host Index HTML.
+- `historical-records/tn3e/source-visible/sites-tn3e.jsonl` — 63 Sites anchors/description blocks.
+- `historical-records/tn3e/source-visible/extraction-manifest.json` and `extraction-report.md` — exact code comparison and count statements.
+
+62 codes match; TN3E-20 is visible only in Sites. The pre-existing 63-row Index dataset also contains TN3E-20, but that code is not visible in the captured Index HTML. The earlier structured dataset is preserved separately and not overwritten. The Index declares 186 search results, says the top 96 are used, and displays evaluation subtotals of 92 (four-count gap against top-96). Raw row/block HTML is preserved in the source-visible extraction.
