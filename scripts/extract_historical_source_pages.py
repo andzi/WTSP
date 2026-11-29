@@ -210,3 +210,5 @@ if __name__ == "__main__":
 # Index parser also detects unlinked plain-text code cells.
 
 # Additive named-field mapping; raw row HTML and cell arrays remain preserved.
+
+# Re-extraction trigger for named Index field mappings.
