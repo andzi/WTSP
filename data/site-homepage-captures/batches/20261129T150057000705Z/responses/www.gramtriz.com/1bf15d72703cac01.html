@@ -1,0 +1,884 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<meta http-equiv="MsThemeCompatible" content="yes" />
+	<!--meta http-equiv="X-UA-Compatible" content="IE=EmulateIE8" /-->
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta http-equiv="imagetoolbar" content="no" />
+	<meta name="language" content="en" />
+
+	<!-- blueprint CSS framework -->
+	<link rel="stylesheet" type="text/css" href="/css/screen.css" media="screen, projection" />
+	<link rel="stylesheet" type="text/css" href="/css/print.css" media="print" />
+	<!--[if lt IE 8]>
+	<link rel="stylesheet" type="text/css" href="/css/ie.css" media="screen, projection" />
+	<![endif]-->
+
+	<link rel="stylesheet" type="text/css" href="/css/main.css" />
+	<link rel="stylesheet" type="text/css" href="/css/form.css" />
+	<link rel="stylesheet" type="text/css" href="/js/jquery/css/theme/jquery-ui.css" media="screen" />
+	
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.7/jquery.min.js"></script>	
+	<script type="text/javascript" src="/js/fancybox/jquery.mousewheel-3.0.4.pack.js"></script>
+	<script type="text/javascript" src="/js/fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+	<script type="text/javascript" src="/js/cycle/jquery.cycle.all.js"></script>
+	<link rel="stylesheet" type="text/css" href="/js/fancybox/jquery.fancybox-1.3.4.css" media="screen" />
+	<script type="text/javascript" src="/js/galleriffic/galleriffic.js"></script>
+	<script type="text/javascript" src="/js/galleriffic/opacityrollover.js"></script>
+	<script type="text/javascript" src="/js/capty/capty.js"></script>
+	
+	<!--link rel="stylesheet" type="text/css" href="/js/galleriffic/css/galleriffic-2.css" media="screen" /-->
+	<link rel="stylesheet" type="text/css" href="/css/books.css" media="screen" />
+
+	<link rel="stylesheet" type="text/css" href="/js/menu/css/megamenu.css" />
+<link rel="stylesheet" type="text/css" href="/js/menu/css/main.css" />
+<link rel="stylesheet" type="text/css" href="/js/capty/capty.css" />
+<script type="text/javascript" src="/js/menu/javascripts/jquery.megamenu.js"></script>
+<title>GRAM TRIZ</title>
+
+	<script>
+	  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+	  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+	  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+	  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+	  ga('create', 'UA-44369807-1', 'gramtriz.com');
+	  ga('send', 'pageview');
+	</script>
+
+</head>
+
+<script type="text/javascript">
+	function slideSwitch() 
+	{
+		var $active = $('#logo_slide img.logo_animation');
+
+		if ( $active.length == 0 ) $active = $('#logo_slide ing:last');
+
+		// use this to pull the images in the order they appear in the markup
+		var $next =  $active.next().length ? $active.next()
+			: $('#logo_slide img:first');
+
+		$active.addClass('last-logo_animation');
+
+		$next.css({opacity: 0.0})
+			.addClass('logo_animation')
+			.animate({opacity: 1.0}, 1000, function() {
+				$active.removeClass('logo_animation last-logo_animation');
+			});
+			
+		$('#capt').animate({'opacity': 0}, 500, function () {
+			old_html= $(this).html();
+			$(this).html($(this).attr('eng'));
+			$(this).attr('eng', old_html);
+		}).animate({'opacity': 1}, 500);
+
+		$('#slogan1').animate({'opacity': 0}, 500, function () {
+			old_text= $(this).text();
+			$(this).text($(this).attr('eng'));
+			$(this).attr('eng', old_text);
+			$(this).css('padding-right', old_text != 'Per Aspera Ad Astra' ? '8px' : '0px');
+		}).animate({'opacity': 1}, 500);
+
+		$('#slogan2').animate({'opacity': 0}, 500, function () {
+			old_text= $(this).text();
+			$(this).text($(this).attr('eng'));
+			$(this).attr('eng', old_text);
+			$(this).css('padding-left', old_text != 'Thinking together' ? '34px' : '6px');
+		}).animate({'opacity': 1}, 500);
+	}
+
+	$(document).ready(function() {
+	
+		$(".megamenu").megamenu({
+			'enable_js_shadow' : false,
+			'shadow_size' : 0,
+			'mm_timeout' : 150			
+		});
+		
+		var $next_link= $('#next_link');
+		var $prev_link= $('#prev_link');
+		
+		var $curr_a=  $('a[href$="/"][n="menu"]');
+		
+		if ($prev_link)
+		{
+			$prev_link.hide();
+			
+			if ($curr_a)
+			{				
+				var $prev_a= $('a[id="' + $curr_a.attr('prev_id') + '"]');
+				if ($prev_a && $curr_a.attr('prev_id') != '-')
+				{
+					$prev_link.attr('href', $prev_a.attr('href'));
+					$prev_link.show();
+				}
+			}
+		}
+		
+		if ($next_link)
+		{
+			$next_link.hide();
+			
+			if ($curr_a)
+			{
+				var $next_a= $('a[id="' + $curr_a.attr('next_id') + '"]');
+				if ($next_a && $curr_a.attr('next_id') != '-')
+				{
+					$next_link.attr('href', $next_a.attr('href'));
+					$next_link.show();
+				}
+			}
+		}
+		
+		setInterval( "slideSwitch()", 5000 ); // 5 sec
+		
+		/*$(window).scroll(function() {
+			if($(this).scrollTop() != 0) {
+				$('#toTop').fadeIn();	
+			} else {
+				$('#toTop').fadeOut();
+			}
+		});
+		*/
+
+		$('#toTopLink').click(function() {
+			$('body,html').animate({scrollTop:0}, 200);
+		});		
+		
+		$("#caption_capty").capty({ animation: 'fixed', opacity: 0.7 });
+		$("div.capty-caption").on('click', function () { $('a', $(this).parent()).trigger('click'); }).css({ 'cursor' : 'pointer' });
+	});
+</script>
+
+<style>
+
+div#fancybox-wrap {
+	position: fixed;
+	top:10px !important;
+}
+
+div.ttt {
+	background-image: url(/images/bg_curr_menu.png) !important;
+}
+
+ul.megamenu > li.li_current_main .mm-item-link {
+	color:red !important;
+}
+
+ul.megamenu > li.li_current_main .mm-item-link-hover {
+	background-color: lightgray !important;
+}
+
+.mm-item-link-hover {
+	background-color: lightgray !important;
+}
+
+#fancybox-left-ico {
+	top: 50%;
+	left: 20px;
+}
+
+#fancybox-right-ico {
+	top: 50%;
+	right: 20px;
+	left: auto;
+} 
+
+.fancybox-title-inside {
+	text-align: left;
+}
+
+#capt {
+	color: red;
+	font-family: Arial;
+	font-size: 23.5pt;
+	font-weight: bold;
+	padding: 0px;
+	margin-top:10px;
+	margin-bottom:10px;
+}
+
+#slogan1, #slogan2 {
+	color: #3C5A64;
+	font-weight:bold;
+	font-size:9pt;
+	font-family: Verdana;
+	font-style:italic;
+}
+
+#slogan1 { margin:2px 8px 2px 0px; padding-right:0px; }
+#slogan2 { margin:2px 0px 2px 0px; padding-left:6px; }
+
+b.r {
+	color: #3C5A64;
+	font-weight:bold;
+}
+
+.capty-caption {
+	text-align:right;
+	padding-right:1em;
+	/*color:red !important;*/
+}
+
+#navigator {
+	width:80px;
+	border:1px solid #ccc;
+	background:#f7f7f7;
+	text-align:center;
+	padding:5px;
+	position:fixed; /* this is the magic */
+	bottom:64px; /* together with this to put the div at the bottom */
+	right:6px;
+	cursor:pointer;
+	color:#333;
+	/*padding:0em 1em 0em 1em;*/
+	height:24px;
+}
+
+#navigator_bottom {
+	padding:0em 1em 0em 1em;
+	height:16px;
+}
+
+#prev_link, #next_link {
+	margin-top:3px;
+}
+
+#toTop {
+	width:88px;
+	height:18px;
+	border:1px solid #ccc;
+	background:#f7f7f7;
+	text-align:center;
+	padding:4px;
+	position:fixed; /* this is the magic */
+	bottom:32px; /* together with this to put the div at the bottom */
+	right:4px;
+	cursor:pointer;
+	/*display:none;*/
+	color:#333;
+	font-family:verdana;
+	font-size:11px;
+}
+</style>
+
+<body>
+
+<div class="container" id="page" style="width:1048px">
+	<div style="height:154px; text-align:center; padding-bottom:2px;">
+		<div style="width:1024px; padding-left:12px;">
+			<div id="logo_slide" style="float:left;">
+				<img src="images/main/emblem_animation_step_1a.png" style="padding-top:8px;" class="logo_animation"/>
+				<img src="images/main/emblem_animation_step_21a.png" style="padding-top:8px;" />
+			</div>
+			<div style="width:732px;float:left;">
+				<div style="width:732px; text-align:center; vertical-align:bottom;">
+					<div style="padding:18px 6px 24px 6px;">
+						<div id="slogan1" style="text-align:right;" eng="Per Aspera Ad Astra">Через тернии - к звездам!</div>
+						<h1 id="capt" 
+						eng="&nbsp;&nbsp;G<b class='r'>lobal</b>&nbsp;&nbsp;R<b class='r'>ussian</b>&nbsp;&nbsp;A<b class='r'>cademy&nbsp;&nbsp;of</b>&nbsp;&nbsp;M<b class='r'>odern</b>&nbsp;&nbsp;TRIZ">Г<b class='r'>лобальная</b> Р<b class='r'>усская</b> А<b class='r'>кадемия</b> M<b class='r'>одерн</b> ТРИЗ</h1>
+						<div id="slogan2" style="text-align:center;" eng="Department of the Modern TRIZ Academy for Russian-speaking trainees">Отделение  Академии Модерн ТРИЗ для русско-говорящей аудитории</div>
+					</div>					
+<!--MegaMenu Starts-->
+					<div style="text-align:center;">
+						<div style="width:868px; border-bottom:4px solid #3C5A64; text-align:left;">
+    <ul class="megamenu">
+		<li class="li_current_main">
+			<a id="n1" prev_id="-" next_id="n2" n="menu" href="/index.php?r=site/index">Главная</a>		</li>
+		<li class="li_current_triz"><a href="javascript:void(0)">ТРИЗ</a>
+			<div style="width:370px; z-index:21;">
+				<b><a id="n2" prev_id="n1" next_id="n3" n="menu" href="/index.php?r=triz/page&amp;view=triz">ТРИЗ</a></b><br/><br/>
+				<b><a id="n3" prev_id="n2" next_id="n4" n="menu" href="/index.php?r=triz/page&amp;view=altschuller">Основатель ТРИЗ</a></b>
+				<ul>
+					<li><b><a href="/index.php?r=triz/page&amp;view=altschuller#a1">Из биографии Г.Альтшуллера</a></b></li>
+					<li><b><a href="/index.php?r=triz/page&amp;view=altschuller#a2">Основные работы Г.Альтшуллера</a></b></li>
+					<li><b><a href="/index.php?r=triz/page&amp;view=altschuller#a2">Видеоархив Г.Альтшуллера</a></b></li>					
+				</ul><br/>
+				<b><a id="n4" prev_id="n3" next_id="n5" n="menu" href="/index.php?r=triz/page&amp;view=triz-etude1">Этюды о ТРИЗ</a></b><br/>
+				<ul>
+					<li><b><a href="/index.php?r=triz/page&amp;view=triz-etude1">Очерк "Генрих Альтшуллер"</a></b> из книги М.Орлова "Истоки ТРИЗ"</li>
+					<li><b><a id="n5" prev_id="n4" next_id="n6" n="menu" href="/index.php?r=triz/page&amp;view=triz-etude2">Фрагмент "Как научиться изобретать"</a></b> из книги М.Орлова "Истоки ТРИЗ"</li>
+					<li><b><a id="n6" prev_id="n5" next_id="n7" n="menu" href="/index.php?r=triz/page&amp;view=triz-etude3">Фрагмент "Большое – через малое"</a></b> (из книги М.Орлова "Нетрудная ТРИЗ")</li>
+				</ul>
+			</div>
+		</li>
+		<li class="li_current_mtriz"><a href="javascript:void(0)">МТРИЗ</a>
+			<div style="width:470px; z-index:21;">			
+				<b><a id="n7" prev_id="n6" next_id="n8" n="menu" href="/index.php?r=mtriz/page&amp;view=mtriz">Модерн ТРИЗ: Cтандартизация знаний и дисциплина творчества</a></b><br/><br/>
+				<b><a id="n8" prev_id="n7" next_id="n9" n="menu" href="/index.php?r=mtriz/page&amp;view=mtriz_effectivity">Эффективность Модерн ТРИЗ</a></b><br/><br/>
+				<b><a id="n9" prev_id="n8" next_id="n10" n="menu" href="/index.php?r=mtriz/page&amp;view=mtriz_3e">Концепция 3E-5E</a></b><br/><br/>
+				<b><a id="n10" prev_id="n9" next_id="n11" n="menu" href="/index.php?r=mtriz/page&amp;view=mtriz_mai">Мета-Алгоритм Изобретения (МАИ) Т-Р-И-З</a></b><br/><br/>
+				
+				<b><a id="n11" prev_id="n10" next_id="n12" n="menu" href="/index.php?r=mtriz/page&amp;view=mtriz_methodology">Ключевые методы Модерн ТРИЗ</a>:</b><br/>
+				<ul>
+					<li><b><a id="n12" prev_id="n11" next_id="n13" n="menu" href="/index.php?r=mtriz/page&amp;view=mtriz_extract">Метод "Экстрагирование"</a></b>
+						<ul>
+							<li><b><i><a href="/index.php?r=mtriz/page&amp;view=mtriz_extract#a1">Пример экстрагирования</a></i></b> специализированных навигаторов в задаче "Звезды Московского Кремля" из книги М.Орлова "Истоки ТРИЗ"</li>
+						</ul>
+					</li>
+					<li><b><a id="n13" prev_id="n12" next_id="n14" n="menu" href="/index.php?r=mtriz/page&amp;view=mtriz_reinvent">Метод "Реинвентинг"</a></b>
+						<ul>
+							<li><b><a id="n14" prev_id="n13" next_id="n15" n="menu" href="/index.php?r=mtriz/page&amp;view=mtriz_examples_1">Пример "Звезды Московского Кремля"</a></b> цикл 1</li>
+							<li><b><a href="/index.php?r=mtriz/page&amp;view=mtriz_examples_1#a2">Пример "Звезды Московского Кремля"</a></b> цикл 2</li>
+							<li><b><a href="/index.php?r=mtriz/page&amp;view=mtriz_examples_1#a3">Пример реинвентинга</a></b> (одноциклового) "Звезды Московского Кремля" из книги М.Орлова "Истоки ТРИЗ"</li>
+							<li><b><a id="n15" prev_id="n14" next_id="n16" n="menu" href="/index.php?r=mtriz/page&amp;view=mtriz_examples_4">Пример полного реинвентинга</a></b> "Шлюз да Винчи" из книги М.Орлова "Истоки ТРИЗ"</li>
+							<li><b><a id="n16" prev_id="n15" next_id="n17" n="menu" href="/index.php?r=mtriz/page&amp;view=mtriz_examples_5">Дополнительные иллюстрации</a></b> к примерам "Звезды Московского Кремля"</li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+		</li>
+		<li class="li_current_easytriz"><a href="javascript:void(0)">EASyTRIZ</a>
+			<div style="width:400px; z-index:21;">
+				<b><a id="n17" prev_id="n16" next_id="n18" n="menu" href="/index.php?r=easytriz/page&amp;view=edu_system">EASyTRIZ &trade;</a></b><br/><br/>
+				
+				<b><a id="n18" prev_id="n17" next_id="n19" n="menu" href="/index.php?r=easytriz/page&amp;view=effectivity">Мастера создает практика!</a></b>
+				<ul>
+					<a href="/index.php?r=easytriz/page&amp;view=effectivity">Об эффективности наших навыков ...</a><br/>
+					<a id="n19" prev_id="n18" next_id="n20" n="menu" href="/index.php?r=easytriz/page&amp;view=3z_concept">3Z-концепция</a><br/>
+					<a id="n20" prev_id="n19" next_id="n21" n="menu" href="/index.php?r=easytriz/page&amp;view=mtriz_herbie">МТРИЗ-герби</a>				</ul><br/>
+
+				<b><a id="n21" prev_id="n20" next_id="n22" n="menu" href="/index.php?r=easytriz/page&amp;view=books">Учебники системы EASyTRIZ</a></b>
+				<ul>
+					<li><a href="/index.php?r=easytriz/page&amp;view=books">Обзор учебных изданий</a></li>
+					<li><a href="/index.php?r=easytriz/page&amp;view=books">Актуальные книги на русском языке</a>:
+						<ul>
+							<li><a id="n22" prev_id="n21" next_id="n23" n="menu" href="/index.php?r=easytriz/page&amp;view=book1">Азбука ТРИЗ</a></li>
+							<li><a id="n23" prev_id="n22" next_id="n24" n="menu" href="/index.php?r=easytriz/page&amp;view=book2">Первичные инструменты ТРИЗ</a></li>
+							<li><a id="n24" prev_id="n23" next_id="n25" n="menu" href="/index.php?r=easytriz/page&amp;view=book3">Истоки ТРИЗ. Через тернии – к звездам!</a></li>
+							<li><a id="n25" prev_id="n24" next_id="n26" n="menu" href="/index.php?r=easytriz/page&amp;view=book4">Нетрудная ТРИЗ</a></li>
+							<li><a id="n26" prev_id="n25" next_id="n27" n="menu" href="/index.php?r=easytriz/page&amp;view=book5">Основы классической ТРИЗ</a></li>
+                            <li><a id="n27" prev_id="n26" next_id="n28" n="menu" href="/index.php?r=easytriz/page&amp;view=book6">Через тернии – к звездам. Истоки ТРИЗ и ТРТЛ</a></li>
+						</ul>
+					</li>
+				</ul><br/>
+
+				<b><a id="n28" prev_id="n27" next_id="n29" n="menu" href="/index.php?r=easytriz/page&amp;view=software">Софтвер EASyTRIZ&trade;</a></b><br/>
+				<!--ul>
+					<li><a href="/index.php?r=easytriz/page&amp;view=software">EASyTRIZ&trade; Assistant&trade;</a></li>
+					<li><a href="/index.php?r=easytriz/page&amp;view=software">EASyTRIZ&trade; Practitioner&trade;</a></li>
+					<li><a href="/index.php?r=easytriz/page&amp;view=software">Educational server</a></li>
+				</ul-->				
+			</div>
+		</li>
+		<li class="li_current_etriz"><a href="javascript:void(0)">e-TRIZ</a>
+			<div style="width:320px; z-index:21;">
+				<div class="mbb"><a id="n29" prev_id="n28" next_id="n30" n="menu" href="/index.php?r=etriz/page&amp;view=e_triz">е-TRIZ: система дистанционного обучения</a></b><br/>
+				<ul>
+					<!--li><a id="n30" prev_id="n29" next_id="n31" n="menu" href="/index.php?r=etriz/page&amp;view=e_triz_assistant">MTRIZ Assistant</a></li-->
+					<li><a id="n30" prev_id="n29" next_id="n31" n="menu" href="/index.php?r=etriz/page&amp;view=e_triz_junior">MTRIZ Junior</a></li>
+					<li><a id="n31" prev_id="n30" next_id="n32" n="menu" href="/index.php?r=etriz/page&amp;view=e_triz_practitioner">MTRIZ Practitioner</a></li>
+					<li><a id="n32" prev_id="n31" next_id="n33" n="menu" href="/index.php?r=etriz/page&amp;view=education">Обучение и сертификация</a></li>
+				</ul></div>
+				<div class="mbb"><a id="n33" prev_id="n32" next_id="n34" n="menu" href="/index.php?r=etriz/page&amp;view=seminars">s-TRIZ: система вводных семинаров</a></div>
+				<div class="mbb"><a id="n34" prev_id="n33" next_id="n35" n="menu" href="/index.php?r=etriz/orderCourse">Заказать курс</a></div>
+				<div class="mb"><a id="n35" prev_id="n34" next_id="n36" n="menu" href="/index.php?r=etriz/page&amp;view=invest_to_future">Инвестируйте в свое будущее!</a></div>
+			</div>
+		</li>
+		<li class="li_current_gramtriz"><a href="javascript:void(0)">ГРАМТРИЗ</a>
+			<div class="b_margin_bottom" style="width:220px; z-index:21;">
+				<div class="mbb"><a id="n36" prev_id="n35" next_id="n37" n="menu" href="/index.php?r=gramtriz/page&amp;view=gramtriz">Основатели Академии</a></div>
+				<div class="mbb"><a href="/index.php?r=gramtriz/page&amp;view=gramtriz#a1">История</a></div>
+				<div class="mb"><a id="n37" prev_id="n36" next_id="n38" n="menu" href="/index.php?r=gramtriz/page&amp;view=partners">Партнеры</a></div>
+			</div>
+		</li>
+		<li class="li_current_projects"><a href="javascript:void(0)">Проекты</a>
+			<div style="width: 560px; z-index:21;">
+				<table style="margin:0;">
+					<tr>
+						<td style="vertical-align:top; text-align:right;"><b>ОБУЧЕНИЕ:</b></td>
+						<td>
+							<b><a id="n38" prev_id="n37" next_id="n39" n="menu" href="/index.php?r=projects/page&amp;view=projects">Проект PROMENG</a></b><br/><br/>
+							<b><a href="/index.php?r=projects/page&amp;view=projects#mgtu_bauman">Вручение сертификатов в МГТУ им. Н.Э.Баумана</a></b><br/><br/>
+							<b><a href="/index.php?r=projects/page&amp;view=projects#promeng_2">PROMENG-тренинг в Институте Аэронавтики и</br>Астронавтики Технического Университета Берлина</a></b><br/><br/>
+							<b><a id="n39" prev_id="n38" next_id="n40" n="menu" href="/index.php?r=projects/page&amp;view=maneca">Проект MANECA</a></b><br/><br/>
+							<b><a href="/index.php?r=projects/page&amp;view=maneca#maneca">MANECA-тренинг в Институте Аэронавтики и</br>Астронавтики Технического Университета Берлина</a></b><br/><br/>
+							<b><a href="/index.php?r=projects/page&amp;view=maneca#kazakhstan-mtriz">Институт МТРИЗ в Казахстане</a></b><br/><br/>
+						</td>
+					</tr>
+					<tr>
+						<td style="vertical-align:top; text-align:right;"><b>КОНСАЛТИНГ:</b></td>
+						<td>
+							<b><a id="n40" prev_id="n39" next_id="n41" n="menu" href="/index.php?r=projects/page&amp;view=unitsky">ЮНИТРАН - СТРУННЫЕ ТРАНСПОРТНЫЕ СИСТЕМЫ ЮНИЦКОГО</a></b><br/>(на основе книги М.Орлова "Истоки ТРИЗ")<br/><br/>
+
+							<li><b><a href="/index.php?r=projects/page&amp;view=unitsky#a1">"Железная" дорога Юницкого</a></b>
+								<ul>
+									<li><a href="/index.php?r=projects/page&amp;view=unitsky#a2">Два исторических прототипа и один модерн-претендент</a></li>
+									<li><a href="/index.php?r=projects/page&amp;view=unitsky#a3">Джордж Бенни: "рельсо-самолет" – интеграция "железной дороги" и "авиации"</a></li>
+									<li><a href="/index.php?r=projects/page&amp;view=unitsky#a4">Константин Циолковский: поезд на воздушной подушке – через пропасти и реки!</a></li>
+									<li><a href="/index.php?r=projects/page&amp;view=unitsky#a5">Идеализация: результат (поезд) – есть, а дороги – нет!</a></li>
+								</ul>
+							</li>
+							<br/>
+							<li><b><a href="/index.php?r=projects/page&amp;view=unitsky#a6&amp;urlSuffix=a6">Несущие конструкции Юницкого</a></b></li>
+							<li><b><a href="/index.php?r=projects/page&amp;view=unitsky#a7">Экономика систем Юницкого</a></b></li>					
+							<li><b><a href="/index.php?r=projects/page&amp;view=unitsky#a8">Космический транспорт Юницкого</a></b></li>
+							<li><b><a href="/index.php?r=projects/page&amp;view=unitsky#a9">Вместо заключения</a></b></li>
+						</td>
+					</tr>
+				</table>
+			</div>
+		</li>
+		<li class="li_current_contacts"><a href="javascript:void(0)">Контакты</a>
+			<div style="width:250px; z-index:21;">
+				<div class="mbb"><a id="n41" prev_id="n40" next_id="n42" n="menu" href="/index.php?r=etriz/orderCourse">Заказать курс</a></div>
+				<div class="mbb"><a id="n42" prev_id="n41" next_id="n43" n="menu" href="/index.php?r=site/authorize">Соглашение об авторских правах</a></div>
+				<div class="mb"><a id="n43" prev_id="n42" next_id="-" n="menu" href="/index.php?r=contacts/page&amp;view=contacts">Контакты</a></div>
+			</div>
+		</li>
+    </ul>
+						</div>
+					</div>
+<!--MegaMenu Ends-->						
+				</div>
+			</div>
+			<div style="width: 136px; float:right;">
+				<img src="images/main/pentacore_logo2.png"  style="padding-top:22px;" />
+			</div>
+
+		</div>
+	</div>
+	
+	<div align="center">
+		<div id="content" align="left" style="width:1024px;">			 
+			
+<style>
+  .big_cit h1 {
+  padding: 0px;
+  margin: 10px;
+  }
+
+  table.fgallery {
+  margin:0px;
+  }
+
+  table.fgallery td {
+  vertical-align:top;
+  margin:0px;
+  padding:0px;
+  }
+
+  .capty-caption {
+  text-align:left;
+  }
+
+  .float_link {
+  position:absolute;
+  width:184px;
+  height:81px;
+  z-index:20;
+  text-align:right;
+  vertical-align:bottom;
+  margin-top:338px;
+  margin-left:577px;
+  }
+</style>
+
+<script type="text/javascript">
+  $(document).ready(function() {
+
+  $("a.img_gallery1").on('click', function() {
+  $.fancybox([
+  {
+  'href'	: 'images/gallery/g1/p2_b.jpg',
+  'title'	: 'Пётр Ушанов',
+  'alt'	: ''
+  },
+  {
+  'href'	: 'images/gallery/g1/p1_b.jpg',
+  'title'	: 'Артём Монахов, 26.02.2012, 23:06',
+  'alt'	: ''
+  },
+  {
+  'href'	: 'images/gallery/g1/p3_b.jpg',
+  'title'	: 'Пётр Ушанов, февраль 2012',
+  'alt'	: ''
+  },
+  {
+  'href'	: 'images/gallery/g1/p4_b.jpg',
+  'title'	: 'Пётр Ушанов, февраль 2012',
+  'alt'	: ''
+  },
+  {
+  'href'	: 'images/gallery/g1/p5_b.jpg',
+  'title'	: 'Дмитрий Чистопрудов, февраль 2012',
+  'alt'	: ''
+  },
+  {
+  'href'	: 'images/gallery/g1/p6_b.jpg',
+  'title'	: 'Пётр Ушанов, февраль 2012',
+  'alt'	: ''
+  }
+  ], {
+  'transitionIn'		: 'fade',
+  'transitionOut'		: 'fade',
+  'titlePosition' 	: 'inside',
+  'overlayColor' 		: '#000',
+  'autoScale' 		: false,
+  'titleFormat'       : function(title, currentArray, currentIndex, currentOpts) {
+
+  return	'<span>' + 'ЭТЮДЫ. КРЕМЛЬ. Фото: ' + title + '</span>' +
+  '<div style="float:right; font-weight:bold;">' + (currentIndex + 1) + ' / ' + currentArray.length + '</div>';
+  }
+  });
+
+  return false;
+  });
+
+
+  });
+</script>
+
+<table class="fgallery">
+  <tr>
+    <td>
+      <a href="index.php?r=easytriz/page&view=books">
+        <img src="images/books_left.png" />
+      </a>
+    </td>
+    <td>
+      <div class="float_link">
+        <a href="index.php?r=mtriz/page&view=mtriz_examples_1#a1">
+          <img src="images/books_right_link2.png"/>
+        </a>
+      </div>
+      <div align="center" style="width:628px">
+        <a class="img_gallery1" href="#">
+          <img id="caption_capty" alt="Фотогалерея" src="images/gallery/g1/p1.jpg" style="width:628px; height:420px;" />
+        </a>
+      </div>
+    </td>
+    <td>
+      <a href="index.php?r=easytriz/page&view=books">
+        <img src="images/books_right.png" style="margin-bottom:4px;" />
+      </a>
+    </td>
+  </tr>
+</table>
+<br/><br/><br/>
+<div class="art-layout-wrapper clearfix">
+  <div class="art-content-layout">
+    <div class="art-content-layout-row">
+      <div class="art-layout-cell art-content clearfix">
+        <article class="art-post art-article">
+          <div style="border-bottom:3px groove #333399; width: 100%; overflow: hidden;">
+            <p style="text-align:center;">
+              <span style="font-size:20pt;font-family:Arial;color:#C00000;font-weight:bold;">К 100-летней годовщине со дня рождения</span>
+            </p>
+            <p style="text-align:center;">
+              <span style="font-size:20pt;font-family:Arial;color:#C00000;font-weight:bold;">Генриха Сауловича Альтшуллера – </span>
+            </p>
+            <p style="text-align:center;">
+              <span style="font-size:20pt;font-family:Arial;color:#C00000;font-weight:bold;">основателя ТРИЗ</span>
+            </p>
+            <p style="text-align:center;">
+              <span style="font-size:20pt;font-family:Arial;color:#C00000;font-weight:bold;"></span>
+            </p>
+            <table style="border: none; border-spacing: 0; border-collapse: collapse; width: 90%; margin: 0 auto;">
+              <tbody>
+                <tr>
+                  <td style="width: 30%;border: none; padding: 10px;">
+                    <p style="text-align:center;">
+                      <span style="font-size:20pt;font-family:Arial;color:#C00000;font-weight:bold;">Пилотный проект</span>
+                    </p>
+                    <p style="text-align:center;">
+                      <span style="font-size:20pt;font-family:Arial;color:#C00000;font-weight:bold;">"Мастер Модерн ТРИЗ"</span>
+                    </p>
+                    <p style="text-align:center;">
+                      <span style="font-size:20pt;font-family:Arial;color:#C00000;font-weight:bold;">
+                        <img src="images/home-arrow.png" alt="" style="width: 324px; height: 57px;">
+                      </span>
+                    </p>
+                  </td>
+                  <td style="width: 70%; border: none; background-color: rgba(240, 240, 240); padding: 10px;">
+                    <p style="text-align:center;">
+                      <span style="font-size:16pt;font-family:Arial;color:#222268;font-weight:bold;">С апреля 2025 года по октябрь 2026 года</span>
+                    </p>
+                    <p style="text-align:center;">
+                      <span style="font-size:16pt;font-family:Arial;color:#222268;font-weight:bold;">в течение 18 месяцев до 100-летнего юбилея</span>
+                    </p>
+                    <p style="text-align:center;">
+                      <span style="font-size:16pt;font-family:Arial;color:#222268;font-weight:bold;">со дня рождения основателя ТРИЗ</span>
+                    </p>
+                    <p style="text-align:center;">
+                      <span style="font-size:16pt;font-family:Arial;color:#C00000;font-weight:bold;">Генриха Сауловича Альтшуллера</span>
+                    </p>
+                    <p style="text-align:center;">
+                      <span style="font-size:16pt;font-family:Arial;color:#222268;font-weight:bold;">приглашаем на программу "Мастер МТРИЗ"</span>
+                    </p>
+                    <p style="text-align:center;">
+                      <span style="font-size:16pt;font-family:Arial;color:#222268;font-weight:bold;">с исключительными условиями обучения.</span>
+                    </p>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <br>
+            <p style="text-align:center;">
+              <span style="font-size:14pt;font-family:Arial;color:#222268;font-weight:bold;">Условия согласовываются индивидуально по запросу на</span>
+              <span style="font-size:14pt;font-family:Arial;color:#C00000;font-weight:bold;">welcome@mtriz.com</span>
+            </p>
+            <p style="text-align:center;margin-top:3pt;">
+              <span style="font-size:14pt;font-family:Arial;color:#222268;font-weight:bold;">Другие проекты (см. на сайте дальше) реализуются с 30% снижением стоимости.</span>
+            </p>
+            <br>
+          </div>
+          <div style="width: 100%; margin: 0; text-align: center;"> <br>
+            <img style="width:100%; display: block; margin: 0 auto;" src="images/home-altshuler-book.png">
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="splitter"></div>
+<div style="padding: 40px 0px 0px 20px;height:470px;border-bottom:3px groove #333399">
+  <div style="float:left;color:red;font-size:38px;text-align:center;line-height:200%;width:665px">
+    <strong>
+      Большое видится на расстояньи:<br/>
+      истоки <span style="font-size:60px">АРИЗ</span> и <span style="font-size:60px">ТРИЗ</span> –<br/>
+      к <span style="font-size:60px">60</span>-летию первой статьи и<br/>
+      <span style="font-size:60px">55</span>-летию первой книги<br/>
+      <span style="font-size:60px">
+        Генриха Альтшуллера
+      </span>
+      <br/>
+    </strong>
+  </div>
+  <div style="float:left;width:335px;padding-top:10px;">
+    <div style="font-size:22px;font-style:italic;text-align:right">
+      <strong>
+        Находить новое в  <br/>
+        старом – удел гения.
+      </strong>
+    </div>
+    <div style="font-size:17px;font-style:italic;text-align:right">
+      <strong>Яков Перельман</strong>
+      <br/>&nbsp;<br/>
+    </div>
+    <div style="padding-top:20px;width:335px">
+      <div style="float:left;width:160px;font-size:20px;text-align:right;padding-right:10px;">
+        <div>
+          <strong>
+            Статья<br/>
+            Михаила<br/>
+            Орлова <br/>
+            к юбилею:
+          </strong>
+        </div>
+        <div style="height:100px"></div>
+        <div>
+          <a href="pdf/Anniversary-TRIZ-article-rus.pdf" target="_blank">
+            <img src="images/arrow.png" style="height:auto;width:auto;max-width:25px"/>
+          </a>
+        </div>
+      </div>
+      <div style="float:left;width:165px;text-align:right">
+        <a href="pdf/Anniversary-TRIZ-article-rus.pdf" target="_blank">
+          <img src="images/60-anniversary-article-thumb.png" style="height:auto;width:auto;max-width:165px"/>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</div>
+<div style="border-bottom:3px groove #333399">
+	<br/>
+	<h1 style="color:red; font-weight:bold; text-align:center;">НОВЫЕ КНИГИ</h1>
+	<div style="padding:1em; float:center; text-align:center;">
+		<img style="width:100%" id="modern-triz-abc" alt="Modern TRIZ ABC" src="images/books/ModernTRIZ-ABC.jpg">
+	</div>
+	<div style="padding:1em; float:center; text-align:center;">
+		<img style="width:100%" id="blitz-triz" alt="Blitz TRIZ" src="images/books/BlitzTRIZ.jpg">
+	</div>
+	<div style="padding:1em; float:center; text-align:center;">
+		<img style="width:100%" id="TeachProjectMindsetInSchool" alt="Teach Project Mindset In School" src="images/books/TeachProjectMindsetInSchool.jpg">
+	</div>
+</div>
+<div style="width:100%;">
+  <table>
+    <tr>
+      <td align="center">
+        <!--a class="nu" href="index.php?r=site/index#learn-think"><div style="white-space: nowrap; padding:1em; background-color: #3C5A64; color:white; text-align:center;">Кто и как учил нас<br/>думать?</div></a-->
+
+        <a class="nu" href="index.php?r=etriz/page&view=e_triz_junior">
+          <div style="white-space: nowrap; margin-top:3.5em; padding:1em; background-color: #009900; color:white; text-align:center;">
+            <b style="font-size:120%">
+              ДИСТАНЦИОННОЕ</br>ОБУЧЕНИЕ
+            </b></br>
+            (e-learning)</br>
+            и сертификация</br>
+            на уровень</br>
+            <b style="font-size:120%">
+              Modern</br>TRIZ Junior
+            </b>
+          </div>
+        </a>
+      </td>
+      <td>
+        <div align="center" class="big_cit">
+          <h1 style="color:red; font-weight:bold;">Мы развиваем ТРИЗ.</h1>
+          <h1 style="color:red; font-weight:bold;">Мы создали фундамент Модерн ТРИЗ.</h1>
+          <h1 style="color:red;">Для глобального массового обучения.</h1>
+          <h1 style="color:red;">
+            Для Вашего успеха в создании<br/>эффективных решений.
+          </h1>
+        </div>
+      </td>
+      <td align="center">
+        <!--a class="nu" href="index.php?r=site/index#about-triz"><div style="white-space: nowrap; padding:1em; background-color: #3C5A64; color:white; text-align:center;">Немного о ТРИЗ и<br/>о Модерн ТРИЗ</div></a-->
+        <a class="nu" href="index.php?r=etriz/page&view=e_triz_practitioner">
+          <div style="white-space: nowrap; margin-top:3.5em; padding:1em; background-color: #009900; color:white; text-align:center;">
+            <b style="font-size:120%">
+              ДИСТАНЦИОННОЕ</br>ОБУЧЕНИЕ
+            </b></br>
+            (e-learning)</br>
+            и сертификация</br>
+            на уровень</br>
+            <b style="font-size:120%">
+              Modern</br>TRIZ Practitioner
+            </b>
+          </div>
+        </a>
+      </td>
+    </tr>
+  </table>
+  <p>
+    <b>Глобальная Русская Академия МТРИЗ (ГРАМТРИЗ)</b> – отделение независимой, частной, исследовательской и образовательной компании <b>Академия Модерн ТРИЗ (AMTRIZ)</b>, осуществляющее глобальное <b>массовое дистанционное обучение</b> основам <b>Модерн ТРИЗ (МТРИЗ)</b> на русском языке.
+  </p>
+
+  <p>
+    <b>ГРАМТРИЗ</b> готовит также <b>элитных специалистов МТРИЗ</b> по индивидуальным профессионально-ориентированным программам.
+  </p>
+  <p>
+    Методология и технологии ГРАМТРИЗ представлены под брэндами <b>Модерн ТРИЗ и EASyTRIZ</b> и включают:
+    <ul>
+      <li>
+        <b>
+          <a href="/index.php?r=easytriz/page&amp;view=books">комплекс базовых учебников</a>        </b>,
+      </li>
+      <li>
+        простой и эффективный <b>
+          <a href="/index.php?r=easytriz/page&amp;view=software">софтвер</a>        </b> – для обучения и последующего практического применения в той же версии,
+      </li>
+      <li>увлекательную технологию дистанционного обучения,</li>
+      <li>
+        стандартное представление ключевых моделей и примеров в формате <b>
+          <a href="/index.php?r=mtriz/page&amp;view=mtriz_mai">"Мета-Алгоритм Изобретения"</a>        </b>,
+      </li>
+      <li>
+        уникальная <b>развивающаяся система обучения</b>.
+      </li>
+    </ul>
+  </p>
+  <div align="center">
+    <h2 style="color:red; font-weight:bold;">ГРАМТРИЗ – глобальный лидер обучения основам Модерн ТРИЗ.</h2>
+  </div>
+</div>
+
+<a name="learn-think"></a>
+<div class="header">
+  Кто и как учил нас думать?<br/>
+  <cite class="small">
+    – из книги М.Орлова "<a class="white_link" href="/index.php?r=easytriz/page&amp;view=book4">Нетрудная ТРИЗ</a>"
+  </cite>
+</div>
+
+<!--div class="invert">
+<h4 align="center">Кто и как учил нас думать?</h4>
+<div align="center"><cite>– из книги М.Орлова "<a class="white_link" href="/index.php?r=easytriz/page&amp;view=book4">Нетрудная ТРИЗ</a>"</cite></div>
+<br/-->
+<table>
+  <tr>
+    <td rowspan="2" style="text-align:right;">
+      <img src="images/learn-think.png" style="border:2px solid gray;" />
+    </td>
+    <td style="text-align:center;">
+      <div>
+        <i>
+          <b>
+            Мудрость и знания должны быть<br/>стабильностью твоей эпохи
+          </b>
+        </i>
+      </div>
+      <br/>
+      <div>
+        – прямой перевод с английского для цитаты<br/>(из Библейской Книги Исайи, Стих 33-6):
+      </div>
+      <br/>
+      <div>
+        <i>
+          <b>
+            Wisdom and knowledge shall be the<br/>stability of thy times
+          </b>
+        </i>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="vertical-align:bottom;">
+      <cite>
+        Фото-эпиграф автора:<br/>
+        General Electric Building,<br/>
+        Rockfeller Center, New York, <br/>
+        (fist edition – 29.10.2006, <br/>
+        last edition – 06.05.2012)
+      </cite>
+    </td>
+  </tr>
+</table>
+<br/>
+<!--/div-->
+
+<p>
+  ... Я далек от идиллического представления моих детских впечатлений, потому что все чаще возвращаюсь к осознанию странного, неправдоподобного и пугающего факта: <i>
+    <b>никто не учил нас думать
+  </i></b>.
+</p>
+<p>
+  Действительно, разве учит нас думать запоминание правил арифметики или даже методика доказательства теоремы? И кто помнит эти методики, где и как применяет их в своей жизни? Мало кто, и только в рамках подходящей профессии, скорее математической, чем даже инженерной. В нашем обучении не хватает чего-то очень важного, самого важного, что я назвал бы обучением "думанию". Не было в нашем обучении специальной <i>методики "думания"</i>, методики <i>целенаправленной генерации идей, разрешения сложных, запутанных ситуаций, конфликтов и противоречий.</i>
+</p>
+<p>
+  Как мне видится, мы просто постигали жизнь <i>"by doing"</i>, то есть делая что-то, к чему пристраивала нас повседневность, дом, двор, школа, работа. А <i>при определенных условиях воспитания</i> наш мозг, очевидно, обладает способностью к формированию более или менее <i>эффективного, целенаправленного и изобретательного мышления</i>.
+</p>
+<p>
+  ... И я только путем своего опыта в педагогике и психологии могу выделить в том, как мы росли, предпосылки и косвенные "приемы", чтобы успокоить себя и указать, <i>кто и как учил нас думать</i>. И что таких людей было немало. О некоторых из них я написал в этой книге. Но безраздельно правящий подсознанием "кодекс исследователя" немедленно и автоматически отрезвляет меня и требует ответа, например, на вопрос: кто и как учил нас разрешать конфликты и противоречия?
+</p>
+<p>Кто и как учил нас понимать красоту? Кто и как учил нас состраданию и стремлению помочь? Кто и как учил нас взаимному пониманию и совместному творчеству? И наконец, как среди людей выживают Люди, делами которых только и жив еще этот мир? Где гарантии позитивного развития и эволюции цивилизации? </p>
+<div style="text-align:right;">
+  <blockquote>
+    <a href="docs/A01_learn-think.pdf" target="_blank">Читать полностью</a>
+  </blockquote>
+</div>
+
+<a name="about-triz"></a>
+<div class="header">
+  Немного о ТРИЗ и о Модерн ТРИЗ. Пример "Это – KOH-I-NOOR" <br/><cite class="small">
+    из раздела "Конструктивная технология обучения" книги М.Орлова "<a class="white_link" href="/index.php?r=easytriz/page&amp;view=book4">Нетрудная ТРИЗ</a>"
+  </cite>
+</div>
+<p>ТРИЗ в версии Модерн ТРИЗ имеет неограниченные перспективы дальнейшего функционального развития. Она имеет надежную теоретическую платформу, которая также готовится к опубликованию и предопределяет будущую эффективную реализацию (индивидуальный инструментальный софтвер, банки ТРИЗ-знаний и сетевые системы). При этом будущая технология в свою очередь приведет к развитию ТРИЗ. На это указывает и этого требует разрабатываемая теоретическая платформа Модерн ТРИЗ.</p>
+<p>Задача ТРИЗ состояла и состоит в том, чтобы научиться применять такие модели сознательно (по воле авторов!), целенаправленно и эффективно. Задача Модерн ТРИЗ состоит в том, чтобы обеспечить массовое изучение основ ТРИЗ, стандартное и эффективное применение моделей ТРИЗ, непрерывно совершенствовать сами модели ТРИЗ и развить общесистемную и математическую платформы для представления теории ТРИЗ.</p>
+<p>А в результате будет создано продвинутое информационное и технологическое обеспечение Модерн ТРИЗ, обеспечивающее дальнейшее "саморазвитие" теории и технологии, а главное – массовое практическое применение.</p>
+<div style="text-align:right;">
+  <blockquote>
+    <a href="docs/A04_KOHINOOR.pdf" target="_blank">Читать полностью</a>
+  </blockquote>
+</div>
+		</div><!-- content -->
+	<!--div id="navigator_bottom">
+		<a id="prev_link" style="float:left" href="/index.php?r=site/index"><img src="images/prev.gif" alt="" /></a>		<a id="next_link" style="float:right" href="/index.php?r=site/index"><img src="images/next.gif" alt="" /></a>	</div-->
+		
+	</div>
+	
+	<div id="toTop">
+		<a id="prev_link" style="float:left; vertical-align:middle;" href="/index.php?r=site/index"><img src="images/prev.gif" alt="" /></a>		<span id="toTopLink">Наверх</span>
+		<a id="next_link" style="float:right; vertical-align:middle;" href="/index.php?r=site/index"><img src="images/next.gif" alt="" /></a>	</div>
+
+	<div id="footer">
+		 Copyright &copy; 2026 ГРАМ ТРИЗ.&nbsp;All Rights Reserved.
+	</div><!-- footer -->
+</div><!-- page -->
+</body>
+</html>

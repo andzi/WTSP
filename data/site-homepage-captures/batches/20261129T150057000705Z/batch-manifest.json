@@ -1,0 +1,299 @@
+{
+  "batch_id": "20261129T150057000705Z",
+  "created_utc": "2026-11-29T15:02:01.392821+00:00",
+  "cursor_start": 720,
+  "cursor_end": 730,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "http://www.gramtriz.com/",
+      "final_url": "http://www.gramtriz.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 46614,
+      "sha256": "04dac589e233b651b35705079f10b6b386f021deced36ce63575507767877731",
+      "attempts": 1,
+      "batch_id": "20261129T150057000705Z",
+      "target_index": 720,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-07",
+          "source_code": "RUL-07",
+          "site_name_raw": "GRAMTRIZ (Global Russian Academy of Modern TRIZ) by Prof. Michael Orloff",
+          "site_url_raw": "http://www.gramtriz.com",
+          "capture_url_candidate": "http://www.gramtriz.com",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 46614,
+      "response_sha256": "04dac589e233b651b35705079f10b6b386f021deced36ce63575507767877731",
+      "secret_redactions": [],
+      "archive_byte_count": 46614,
+      "archive_sha256": "04dac589e233b651b35705079f10b6b386f021deced36ce63575507767877731",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150057000705Z/responses/www.gramtriz.com/1bf15d72703cac01.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.hbtriz.cn/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T150057000705Z",
+      "target_index": 721,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+          "historical_record_id": "src-cn-index-html-2019:row:CN-07",
+          "source_code": "CN-07",
+          "site_name_raw": "Innovation Method Website of Hubei Province",
+          "site_url_raw": "http://www.hbtriz.cn/",
+          "capture_url_candidate": "http://www.hbtriz.cn/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.jltriz.com/",
+      "final_url": "http://www.jltriz.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=gbk",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 0,
+      "error_body_sha256": null,
+      "attempts": 1,
+      "batch_id": "20261129T150057000705Z",
+      "target_index": 722,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+          "historical_record_id": "src-cn-index-html-2019:row:CN-08",
+          "source_code": "CN-08",
+          "site_name_raw": "Innovation Method Website of Jilin Province",
+          "site_url_raw": "http://www.jltriz.com",
+          "capture_url_candidate": "http://www.jltriz.com",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.jstriz.cn/",
+      "status": "network_error",
+      "error": "<urlopen error timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T150057000705Z",
+      "target_index": 723,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+          "historical_record_id": "src-cn-index-html-2019:row:CN-09",
+          "source_code": "CN-09",
+          "site_name_raw": "Innovation Method Website of Jiangsu Province",
+          "site_url_raw": "http://www.jstriz.cn/",
+          "capture_url_candidate": "http://www.jstriz.cn/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.nxtriz.org.cn/",
+      "final_url": "https://www.nxtriz.org.cn/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 5731,
+      "sha256": "67634f60c066798c66a1337d19b78402741a4b55c5c6f22088e3d3a9cc2182fd",
+      "attempts": 1,
+      "batch_id": "20261129T150057000705Z",
+      "target_index": 724,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+          "historical_record_id": "src-cn-index-html-2019:row:CN-10",
+          "source_code": "CN-10",
+          "site_name_raw": "Innovation Method Website of Ningxia Province",
+          "site_url_raw": "http://www.nxtriz.org.cn/",
+          "capture_url_candidate": "http://www.nxtriz.org.cn/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html"
+        }
+      ],
+      "response_byte_count": 5731,
+      "response_sha256": "67634f60c066798c66a1337d19b78402741a4b55c5c6f22088e3d3a9cc2182fd",
+      "secret_redactions": [],
+      "archive_byte_count": 5731,
+      "archive_sha256": "67634f60c066798c66a1337d19b78402741a4b55c5c6f22088e3d3a9cc2182fd",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150057000705Z/responses/www.nxtriz.org.cn/df3f27f0f92c1f64.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.sntriz.cn/",
+      "status": "network_error",
+      "error": "Remote end closed connection without response",
+      "attempts": 2,
+      "batch_id": "20261129T150057000705Z",
+      "target_index": 725,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+          "historical_record_id": "src-cn-index-html-2019:row:CN-12",
+          "source_code": "CN-12",
+          "site_name_raw": "Innovation Method Website of Shaanxi Province",
+          "site_url_raw": "http://www.sntriz.cn/",
+          "capture_url_candidate": "http://www.sntriz.cn/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.target-invention.ru/",
+      "final_url": "https://target-invention.ru/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 140130,
+      "sha256": "9446cf5eaf00a2434b95533579c2a22ee1216255351bbdc3399e145fcddf6ed3",
+      "attempts": 1,
+      "batch_id": "20261129T150057000705Z",
+      "target_index": 726,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-16",
+          "source_code": "RUL-16",
+          "site_name_raw": "Master TRIZ Nikolai Shpa-kovsky and Elena Novit-skaya",
+          "site_url_raw": "http://www.target-invention.ru",
+          "capture_url_candidate": "http://www.target-invention.ru",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 140130,
+      "response_sha256": "9446cf5eaf00a2434b95533579c2a22ee1216255351bbdc3399e145fcddf6ed3",
+      "secret_redactions": [],
+      "archive_byte_count": 140130,
+      "archive_sha256": "9446cf5eaf00a2434b95533579c2a22ee1216255351bbdc3399e145fcddf6ed3",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150057000705Z/responses/target-invention.ru/096df02dc18553e3.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://www.temm.ru/",
+      "final_url": "https://temm.ru/ru/",
+      "http_status": 200,
+      "content_type": "text/html; charset=windows-1251",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 16268,
+      "sha256": "cc74e3a58341731c51a06cd3bf4c9b5f3df9e2d00ef8a6da0d6ceed52f1c2b0f",
+      "attempts": 1,
+      "batch_id": "20261129T150057000705Z",
+      "target_index": 727,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-35",
+          "source_code": "RUL-35",
+          "site_name_raw": "The Theory of Evolution of Matter and Models",
+          "site_url_raw": "http://www.temm.ru",
+          "capture_url_candidate": "http://www.temm.ru",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 16268,
+      "response_sha256": "cc74e3a58341731c51a06cd3bf4c9b5f3df9e2d00ef8a6da0d6ceed52f1c2b0f",
+      "secret_redactions": [],
+      "archive_byte_count": 16268,
+      "archive_sha256": "cc74e3a58341731c51a06cd3bf4c9b5f3df9e2d00ef8a6da0d6ceed52f1c2b0f",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150057000705Z/responses/temm.ru/2a190bcc28db955a.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://www.triz-chance.ru/",
+      "final_url": "http://www.triz-chance.ru/",
+      "http_status": 200,
+      "content_type": "text/html; charset=windows-1251",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 27262,
+      "sha256": "a0b5bbb7ddf8905fb6663da092c1eb1b397d81f3f15a327e715a8e1f7213b302",
+      "attempts": 1,
+      "batch_id": "20261129T150057000705Z",
+      "target_index": 728,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-26",
+          "source_code": "RUL-26",
+          "site_name_raw": "System of consulting firms \"TRIZ-CHANCE\"",
+          "site_url_raw": "http://www.triz-chance.ru",
+          "capture_url_candidate": "http://www.triz-chance.ru",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 27262,
+      "response_sha256": "a0b5bbb7ddf8905fb6663da092c1eb1b397d81f3f15a327e715a8e1f7213b302",
+      "secret_redactions": [],
+      "archive_byte_count": 27262,
+      "archive_sha256": "a0b5bbb7ddf8905fb6663da092c1eb1b397d81f3f15a327e715a8e1f7213b302",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150057000705Z/responses/www.triz-chance.ru/c27ba7390b0b74e5.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.triz-expert.ru/",
+      "final_url": "https://www.triz-expert.ru/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 15:02:01 GMT",
+      "etag": null,
+      "byte_count": 35857,
+      "sha256": "bb820e5e9da17ffa53fd76914d77e47d27204ec4b92a3eb51dac13548771ac2d",
+      "attempts": 1,
+      "batch_id": "20261129T150057000705Z",
+      "target_index": 729,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-31",
+          "source_code": "RUL-31",
+          "site_name_raw": "Group of TRIZ experts",
+          "site_url_raw": "http://www.triz-expert.ru",
+          "capture_url_candidate": "http://www.triz-expert.ru",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 35857,
+      "response_sha256": "bb820e5e9da17ffa53fd76914d77e47d27204ec4b92a3eb51dac13548771ac2d",
+      "secret_redactions": [],
+      "archive_byte_count": 35857,
+      "archive_sha256": "bb820e5e9da17ffa53fd76914d77e47d27204ec4b92a3eb51dac13548771ac2d",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150057000705Z/responses/www.triz-expert.ru/3a306372da9f4e19.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}

@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="ru-ru" dir="ltr">
+<head>
+<link href="https://fonts.googleapis.com/css?family=Ubuntu:300,400,500,700&amp;subset=cyrillic-ext" rel="stylesheet">
+<meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, height=device-height" />
+	<base href="https://www.triz-expert.ru/" />
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	<title>Главная</title>
+	<link href="/?format=feed&amp;type=rss" rel="alternate" type="application/rss+xml" title="RSS 2.0" />
+	<link href="/?format=feed&amp;type=atom" rel="alternate" type="application/atom+xml" title="Atom 1.0" />
+	<link href="/templates/Triz/favicon.ico" rel="shortcut icon" type="image/vnd.microsoft.icon" />
+	<link href="/components/com_rsform/assets/calendar/calendar.css" rel="stylesheet" type="text/css" />
+	<link href="/components/com_rsform/assets/css/front.css" rel="stylesheet" type="text/css" />
+	<link href="/media/system/css/modal.css" rel="stylesheet" type="text/css" />
+	<link href="https://www.triz-expert.ru/modules/mod_djimageslider/assets/style.css" rel="stylesheet" type="text/css" />
+	<style type="text/css">
+
+		/* Styles for DJ Image Slider with module id 101 */
+		#djslider-loader101 {
+			margin: 0 auto;
+			position: relative;
+		}
+		#djslider101 {
+			margin: 0 auto;
+			position: relative;
+			height: 230px; 
+			width: 965px;
+			max-width: 965px;
+		}
+		#slider-container101 {
+			position: absolute;
+			overflow:hidden;
+			left: 0; 
+			top: 0;
+			height: 100%;
+			width: 100%;
+		}
+		#djslider101 ul#slider101 {
+			margin: 0 !important;
+			padding: 0 !important;
+			border: 0 !important;
+		}
+		#djslider101 ul#slider101 li {
+			list-style: none outside !important;
+			float: left;
+			margin: 0 !important;
+			border: 0 !important;
+			padding: 0 15px 0px 0 !important;
+			position: relative;
+			height: 230px;
+			width: 230px;
+			background: none;
+			overflow: hidden;
+		}
+		#slider101 li img {
+			width: 100%;
+			height: auto;
+			border: 0 !important;
+			margin: 0 !important;
+		}
+		#slider101 li a img, #slider101 li a:hover img {
+			border: 0 !important;
+		}
+		
+		/* Slide description area */
+		#slider101 .slide-desc {
+			position: absolute;
+			bottom: 0%;
+			left: 0%;
+			width: 100%;
+		}
+		#slider101 .slide-desc-in {
+			position: relative;
+			margin: 0 15px 0px 0 !important;
+		}
+		#slider101 .slide-desc-bg {
+			position:absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+		}
+		#slider101 .slide-desc-text {
+			position: relative;
+		}
+		#slider101 .slide-desc-text h3 {
+			display: block !important;
+		}
+		
+		/* Navigation buttons */
+		#navigation101 {
+			position: relative;
+			top: 36.95652173913%; 
+			margin: 0 5px;
+			text-align: center !important;
+		}
+		
+		#prev101 {
+			cursor: pointer;
+			display: block;
+			position: absolute;
+			left: 0;
+		}
+		#next101 {
+			cursor: pointer;
+			display: block;
+			position: absolute;
+			right: 0;
+		}
+		
+	</style>
+	<script src="/media/jui/js/jquery.min.js" type="text/javascript"></script>
+	<script src="/media/jui/js/jquery-noconflict.js" type="text/javascript"></script>
+	<script src="/media/jui/js/jquery-migrate.min.js" type="text/javascript"></script>
+	<script src="/media/system/js/caption.js" type="text/javascript"></script>
+	<script src="/components/com_rsform/assets/js/script.js" type="text/javascript"></script>
+	<script src="/templates/Triz/js/jquery.colorbox-min.js" type="text/javascript"></script>
+	<script src="/templates/Triz/js/engine.js" type="text/javascript"></script>
+	<script src="/media/system/js/mootools-core.js" type="text/javascript"></script>
+	<script src="/media/system/js/core.js" type="text/javascript"></script>
+	<script src="/media/system/js/mootools-more.js" type="text/javascript"></script>
+	<script src="/media/system/js/modal.js" type="text/javascript"></script>
+	<script src="/modules/mod_djimageslider/assets/powertools-1.2.0.js" type="text/javascript"></script>
+	<script src="/modules/mod_djimageslider/assets/slider.js" type="text/javascript"></script>
+	<script type="text/javascript">
+jQuery(window).on('load',  function() {
+				new JCaption('img.caption');
+			});
+		jQuery(function($) {
+			SqueezeBox.initialize({});
+			SqueezeBox.assign($('a.slider-modal').get(), {
+				parse: 'rel'
+			});
+		});
+
+		window.jModalClose = function () {
+			SqueezeBox.close();
+		};
+		
+		// Add extra modal close functionality for tinyMCE-based editors
+		document.onreadystatechange = function () {
+			if (document.readyState == 'interactive' && typeof tinyMCE != 'undefined' && tinyMCE)
+			{
+				if (typeof window.jModalClose_no_tinyMCE === 'undefined')
+				{	
+					window.jModalClose_no_tinyMCE = typeof(jModalClose) == 'function'  ?  jModalClose  :  false;
+					
+					jModalClose = function () {
+						if (window.jModalClose_no_tinyMCE) window.jModalClose_no_tinyMCE.apply(this, arguments);
+						tinyMCE.activeEditor.windowManager.close();
+					};
+				}
+		
+				if (typeof window.SqueezeBoxClose_no_tinyMCE === 'undefined')
+				{
+					if (typeof(SqueezeBox) == 'undefined')  SqueezeBox = {};
+					window.SqueezeBoxClose_no_tinyMCE = typeof(SqueezeBox.close) == 'function'  ?  SqueezeBox.close  :  false;
+		
+					SqueezeBox.close = function () {
+						if (window.SqueezeBoxClose_no_tinyMCE)  window.SqueezeBoxClose_no_tinyMCE.apply(this, arguments);
+						tinyMCE.activeEditor.windowManager.close();
+					};
+				}
+			}
+		};
+		(function($){ window.addEvent('domready',function(){this.Slider101 = new DJImageSliderModule({id: '101', slider_type: 0, slide_size: 245, visible_slides: 4, show_buttons: 0, show_arrows: 2, preload: 800},{auto: 0, transition: Fx.Transitions.Expo.easeInOut, duration: 1000, delay: 4000})}); })(document.id);
+	</script>
+
+
+<link href="/templates/Triz/favicon.ico" rel="shortcut icon" />
+<link rel="stylesheet" type="text/css" href="/templates/Triz/css/template.css" />
+
+
+    <!--[if lt IE 9]>
+        <script src="http://css3-mediaqueries-js.googlecode.com/svn/trunk/css3-mediaqueries.js"></script>
+    <![endif]-->
+    <script src='https://www.google.com/recaptcha/api.js'></script>    
+</head>
+<body>
+  <div id="page">          
+      <div class="menu-top">
+      <div class="buttom-menu"></div>    
+          		<div class="moduletable_menu">
+						<ul class="nav menu">
+<li class="item-101 current active divider"><span class="separator ">
+	<span>Главная</span></span>
+</li><li class="item-111 deeper parent"><a href="/uslugi" ><span>Услуги</span></a><ul class="nav-child unstyled small"><li class="item-153"><a href="/uslugi/konsultirovanie-kouching" ><span>Решение проблем</span></a></li><li class="item-154"><a href="/uslugi/seminar-praktikum" ><span>Семинар-практикум</span></a></li><li class="item-156"><a href="/uslugi/online-konsultatsiya" ><span>Online консультация</span></a></li><li class="item-157"><a href="/uslugi/40-priemov-praktikum" ><span>40 приемов. Практикум.</span></a></li></ul></li><li class="item-112"><a href="/kak-eto-rabotaet-osnovy-triz" ><span>Как это работает: основы ТРИЗ</span></a></li><li class="item-113"><a href="/kejsy" ><span>Кейсы</span></a></li><li class="item-114 deeper parent"><a href="/o-kompanii" ><span>О компании</span></a><ul class="nav-child unstyled small"><li class="item-137"><a href="/o-kompanii/novosti" ><span>Новости</span></a></li><li class="item-138"><a href="/o-kompanii/o-kompanii-triz-ekspert" ><span>О компании</span></a></li><li class="item-139"><a href="/o-kompanii/smi-o-nas" ><span>СМИ о нас</span></a></li><li class="item-140"><a href="/o-kompanii/foto-i-video" ><span>Фото и видео</span></a></li><li class="item-141"><a href="/o-kompanii/otzyvy-klientov" ><span>Отзывы клиентов</span></a></li></ul></li><li class="item-115"><a href="/kontakty" ><span>Контакты</span></a></li></ul>
+		</div>
+	
+      </div>
+
+      <div class="head">
+        <div class="wrap">
+          <div id="logo">            
+            	
+		<div class="moduletable">
+					
+
+<div class="custom"  >
+	<p><a href="/"><img src="/images/logo.png" alt="logo" style="vertical-align: bottom;" /></a></p>
+<p><span style="font-family: verdana, geneva; font-size: 14pt;">Инструменты ТРИЗ для производственных компаний</span></p>
+<p><span style="font-size: 14pt; font-family: verdana, geneva;">20 лет успешного опыта</span></p></div>
+            <div class="clr"></div>
+		</div>
+	            
+          </div>
+          <div class="phone-but">
+            	
+		<div class="moduletable">
+					
+
+<div class="custom"  >
+	<p><i>7 (964) 364 67 24</i> <span>info@triz-expert.ru</span></p></div>
+            <div class="clr"></div>
+		</div>
+	
+          </div>
+        </div>                             
+      </div>
+      <div class="clr"></div>
+
+      <div>                     
+                                                   
+      </div>
+      <div class="clr"></div>
+
+      <div class="crumbs">                     
+                                                   
+      </div>
+      <div class="clr"></div>
+
+      <div class="line-2">          
+        	
+		<div class="moduletable ">
+					
+
+<div class="custom"  >
+	<div class="wr-2">
+<div><span>Эффективно решаем инженерные и <br />технические проблемы на производстве</span> <i>Окупаемость - от 200% до 30 000% за счет годового экономического эффекта.</i>
+<div><s class="werty"></s> <s class="wrty"></s>
+<ul>
+<li>Работаем с 1995 года.</li>
+<li>Проводим консультации и семинары по всей России и СНГ.</li>
+<li>Используем инструменты ТРИЗ</li>
+<li>Экономический эффект от решенной задачи может исчисляться сотнями тысяч и миллионами долларов.</li>
+<li>Более 300 успешно решенных производственных задач, которые ранее считались нерешаемыми.</li>
+</ul>
+</div>
+</div>
+</div></div>
+            <div class="clr"></div>
+		</div>
+	        
+      </div>
+
+      <div class="line-3">
+        <div class="">
+          <div class="wrap">
+            	
+		<div class="moduletable wr-3">
+					
+
+<div class="custom"  >
+	<div class="title">Экономический эффект от решенных производственных задач</div>
+<div class="titlep">Несколько примеров из нашей практики</div>
+<div>
+<div class="brand-img"><img src="/images/sumsung.png" alt="" /></div>
+<div class="brend-text"><span>3 производственные задачи = экономический эффект <i>$10 млн.</i></span> <a href="/images/IMG_3866.JPG">Официальная благодарность от компании Samsung</a></div>
+<img src="/images/sumsung-img.png" alt="" /></div>
+<div>
+<div class="brand-img cent"><img src="/images/evraz.png" alt="" /></div>
+<div class="brend-text"><span>2 месяца = 7 семинаров-практикумов = экономический эффект <i>от 700 млн до 1 млрд руб.</i> (в зависимости от методики расчета)</span></div>
+<img src="/images/evraz-img.png" alt="" /></div>
+<div>
+<div class="brand-img"><img src="/images/atom.png" alt="" /></div>
+<div class="brend-text"><span>1 семинар = 4 дня = 9 решенных "нерешаемых" задач<br /> 1 задача = экономия <i>300 млн рублей в год</i></span> <a href="/images/0005.jpg">Официальная новость компании ТВЭЛ, Росатом</a></div>
+<img src="/images/atom-img.png" alt="" /></div></div>
+            <div class="clr"></div>
+		</div>
+	
+            <div class="clr"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="line-4">            
+          
+          <div class="clr"></div>        
+      </div>
+
+      <div class="line-5">        
+          <div class="">        
+            	
+		<div class="moduletable wr-5">
+					
+
+<div class="custom"  >
+	<div class="wrap">
+<div class="title">Как это работает?</div>
+<div class="title-second">Самый быстрый проект или Как сэкономить $ 1 600 000 за 20 минут</div>
+<div class="title-block"><img src="/images/samsung.png" />
+<div>Samsung SDI - часть группы компаний Samsung Group. Специализация - дисплеи и химические источники тока.</div>
+</div>
+<div class="title-desc">2007 год, ТРИЗ-консультант нашей компанией Олег Хомяков работает в подразделении Samsung SDI, которое занимается производством и усовершенствованием плазменных телевизоров.</div>
+<div class="task">
+<div>Задача:</div>
+<div>Удешевить алюминиевую деталь корпуса плазменного телевизора на $2 (модель PDP, 40 дюймов).</div>
+</div>
+<div class="problem"><img src="/images/task-problem.png" /> <span>Процесс решения:</span>
+<div>
+<div>Олег Хомяков: «Что делает эта деталь?»</div>
+<div class="answer"><span>Инженер Samsung SDI:</span>«Удерживает и охлаждает электронную начинку телевизора».</div>
+<div>Олег Хомяков: «На чем держится эта деталь?»</div>
+<div class="answer"><span>Инженер Samsung SDI:</span>«На шасси телевизора».</div>
+<div>Олег Хомяков: «Что такое шасси?»</div>
+<div class="answer"><span>Инженер Samsung SDI:</span>«Это лист металла, полученный штамповкой, на котором держится вся конструкция».</div>
+<div>Олег Хомяков: «Можно ли в шасси просверлить отверстия?»</div>
+<div class="answer"><span>Инженер Samsung SDI:</span>«Да, можно».</div>
+<div>Олег Хомяков: «<i>Тогда просто уберите эту деталь</i>. Сделайте в шасси подштамповку в нужном месте, а в углах просверлите отверстия для снятия концентраторов напряжений».</div>
+</div>
+</div>
+<div class="economic-effect-wrap">
+<div class="economic-effect">Экономический эффект:</div>
+<div class="economic-effect-link"><span>1 700 000 000</span> корейских вон = около $ 1 600 000 (по курсу 2007 г.).</div>
+</div>
+<div class="problem-info">Почему ТРИЗ консультант за 20 минут нашел решение задачи, которую квалифицированные инженеры Samsung планировали решать в течение 1 месяца?</div>
+<div class="problem-info-link">О том, как работают технологии ТРИЗ <a href="#">читайте здесь &gt;&gt;</a></div>
+<div class="tyu">К сожалению, более свежие проекты наших специалистов не могут быть опубликованы на сайте, т.к. относятся к коммерческой тайне наших Заказчиков и являются конфиденциальными.</div>
+</div></div>
+            <div class="clr"></div>
+		</div>
+	
+            <div class="clr"></div>
+          </div>        
+      </div>
+
+      <div class="line-6">
+        <div class="wr-6">
+          <div class="wrap">        
+            	
+		<div class="moduletable">
+					
+
+<div class="custom"  >
+	<div class="expert-wrap"><img src="/images/homiyakov-photo.png" alt="" />
+<div class="expert-text-wrap">
+<div class="expert-name">Олег Хомяков, ТРИЗ-эксперт:</div>
+<div class="expert-text">За 20 лет работы с крупнейшими российскими и мировыми компаниями минимальная окупаемость нашей работы составила 200%, а максимальная - 30 000% годового эффекта.</div>
+</div>
+</div>
+<div class="unique-format-wrap">
+<div class="unique-format">Уникальный формат:</div>
+<div class="unique-format-text">Гарантированное решение ваших производственных задач + обучение сотрудников</div>
+</div>
+<div class="globe-text">В рамках семинара-практикума мы одновременно решаем конкретные задачи производства и обучаем сотрудников компании Алгоритму Решения Инженерных Проблем (АРИП пт).
+<p>Обучение сотрудников проходит на реальных задачах собственного производства.</p>
+</div></div>
+            <div class="clr"></div>
+		</div>
+	
+            <div class="clr"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="line-7">
+        <div class="">
+          <div class="">        
+            	
+		<div class="moduletable wr-7">
+					
+
+<div class="custom"  >
+	<div class="pract-wrap">
+<div class="title-pract">Результат 1 практического семинара:
+<div>Длительность: 4-5 дней</div>
+</div>
+<div class="pract-list">
+<div class="res task">5-10 решенных задач</div>
+<div class="res employees">20-40 обученных сотрудников компании, которые владеют инструментами ТРИЗ и могут самостоятельно решать возникающие на производстве проблемы.</div>
+<div class="res effect">Экономический эффект - в зависимости от "веса" решаемых задач.</div>
+</div>
+</div>
+<div class="quote">
+<div class="quote-one">
+<div><img src="/images/atom2.png" /></div>
+<div class="triy">Антон Листвин, инженер АО "ПО "ЭХЗ", корпорация "Росатом"</div>
+</div>
+<div class="quote-to">Это не просто мозговой штурм задач, но колоссальный выход из повседневных рамок в иную плоскость эффективности</div>
+</div></div>
+            <div class="clr"></div>
+		</div>
+	
+            <div class="clr"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="line-8">
+        <div class="wr-8">
+          <div class="wrap">        
+            	
+		<div class="moduletable">
+					
+
+<div class="custom"  >
+	<div class="clients">
+  <div class="title">
+    Наши клиенты:
+  </div>
+  <div>
+    <img src="/images/sumsung.png" alt="">
+  </div>
+  <div>
+    <img src="/images/evraz.png" alt="">
+  </div>
+  <div>
+    <img src="/images/atom.png" alt="">
+  </div>
+  <div>
+    <img src="/images/pg.png" alt="">
+  </div>
+  <div>
+    <img src="/images/motorola.png" alt="">
+  </div>
+  <div>
+    <img src="/images/ford.png" alt="">
+  </div>
+</div>
+<div class="list-industries">
+  Мы работаем с производственными компаниями из различных отраслей:
+</div>
+<div class="list-items">
+  <div>
+    <ul>
+    	<li>Машиностроение</li>
+        <li>Металлургия</li>
+        <li>Энергетика</li>
+  	</ul>
+  </div>
+  
+  <div>
+    <ul>
+    	<li>Горнодобывающая промышленность</li>
+        <li>Пищевая промышленность</li>
+        <li>Химическая промышленность</li>
+  	</ul>
+  </div>  
+</div>
+<div class="industries-info">
+  Размер компании <span>не имеет значения:</span> мы работаем как с малым бизнесом, так и с крупнейшими российскими и международными холдингами.
+</div>
+</div>
+            <div class="clr"></div>
+		</div>
+	
+            <div class="clr"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="line-9">
+        <div class="">
+          <div class="">        
+            	
+		<div class="moduletable wr-9">
+					
+
+<div class="custom"  >
+	<div class="engineering-problems-wrap">
+<div class="engineering-problems">
+<div>Мы решаем <span>технические и инженерные задачи высокой стоимости.</span></div>
+<div>Если у вас на производстве есть проблема, которая обходится вам в миллионы рублей ежегодно, и при этом <span>вы не можете найти решение в течение</span> <span>нескольких лет</span> - это задача для нас.</div>
+<div>Мы можем решить вашу задачу и повысить эффективность производства.</div>
+</div>
+<div class="practical-example"><span>Пример из практики:</span><div>улучшение формы факела печи парогенератора - экономический эффект 30 млн. руб. в год.</div></div>
+</div></div>
+            <div class="clr"></div>
+		</div>
+	
+            <div class="clr"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="line-10">
+        <div class="">
+          <div class="">        
+            	
+		<div class="moduletable wr-10">
+					
+
+<div class="custom"  >
+	<div class="title">
+  Мы решаем следующие виды задач:
+</div>
+<div>
+  <ul>
+    <li>Улучшение продукции</li>
+    <li>Удешевление производства, снижение себестоимости продукции</li>
+    <li>Решение проблем модернизации производства</li>
+    <li>Ликвидация брака и потерь</li>
+    <li>Импортозамещение (обход патентов)</li>
+    <li>Повышение производительности производственных, технологических процессов</li>
+    <li>Разработка новых продуктов</li>
+    <li>Повышение квалификации ИТР</li>    
+  </ul>
+</div>
+</div>
+            <div class="clr"></div>
+		</div>
+	
+            <div class="clr"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="line-11">
+        <div class="wr-11">
+          <div class="wrap">        
+            	
+		<div class="moduletable">
+					
+
+<div class="custom"  >
+	<div class="international-recognition-wrap">
+  <div class="international-recognition">
+    Мировое признание
+  </div>
+  <div class="recognition-text">
+    Алгоритмы и инструменты ТРИЗ, которые мы применяем и которым обучаем ваших сотрудников, широко используются во всем мире:
+  </div>
+</div>
+<div class="brands-wrap">
+  <div>
+  <img src="/images/lg.png" alt="">
+</div>
+<div>
+  <img src="/images/intel.png" alt="">
+</div>
+<div>
+  <img src="/images/xerox.png" alt="">
+</div>
+<div>
+  <img src="/images/toyota.png" alt="">
+</div>
+<div>
+  <img src="/images/gillette.png" alt="">
+</div>
+<div>
+  <img src="/images/nasa.png" alt="">
+</div><div>
+  <img src="/images/ford.png" alt="">
+</div>
+<div>
+  <img src="/images/kodak.png" alt="">
+</div>
+<div>
+  <img src="/images/hp.png" alt="">
+</div>
+<div>
+  <img src="/images/boeing.png" alt="">
+</div>
+<div>
+  <img src="/images/gm.png" alt="">
+</div>
+<div>
+  <img src="/images/rolls.png" alt="">
+</div>
+</div>
+</div>
+            <div class="clr"></div>
+		</div>
+	
+            <div class="clr"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="line-12">
+        <div class="">
+          <div class="">        
+            	
+		<div class="moduletable wr-12">
+					
+
+<div class="custom"  >
+	<div class="cart-link">
+  География: работаем по всей России и СНГ
+  <div>
+    Мы провели десятки обучающих мероприятий, консультаций, коучингов по всей России и СНГ.
+  </div>
+</div>
+</div>
+            <div class="clr"></div>
+		</div>
+	
+            <div class="clr"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="line-13">
+        <div class="wr-13">
+          <div class="wrap">        
+            	
+		<div class="moduletable title-gall">
+					
+
+<div class="custom"  >
+	<div class="title">Фото-факты: семинары, коучинги, фотографии объектов задач</div></div>
+            <div class="clr"></div>
+		</div>
+		
+		<div class="moduletable gallery">
+					<div style="border: 0px !important;">
+<div id="djslider-loader101" class="djslider-loader">
+    <div id="djslider101" class="djslider">
+        <div id="slider-container101" class="slider-container">
+        	<ul id="slider101">
+          		          			<li>
+          					            											<a class="slider-modal" href="/images/gl1.jpg" target="_self">
+															<img src="/images/gl1.jpg" alt="Фото 1" />
+															</a>
+																									<!-- Slide description area: START -->
+						<div class="slide-desc">
+						  <div class="slide-desc-in">	
+							<div class="slide-desc-bg"></div>
+							<div class="slide-desc-text">
+														
+															<div class="slide-text">
+																			<p>Команда ТРИЗ-экспертов за работой</p>																	</div>
+														
+														<div style="clear: both"></div>
+							</div>
+						  </div>
+						</div>
+						<!-- Slide description area: END -->
+												
+						
+					</li>
+                          			<li>
+          					            											<a class="slider-modal" href="/images/gl2.jpg" target="_self">
+															<img src="/images/gl2.jpg" alt="Фото 2" />
+															</a>
+																									<!-- Slide description area: START -->
+						<div class="slide-desc">
+						  <div class="slide-desc-in">	
+							<div class="slide-desc-bg"></div>
+							<div class="slide-desc-text">
+														
+															<div class="slide-text">
+																			<p>Наши эксперты с командой производственников</p>																	</div>
+														
+														<div style="clear: both"></div>
+							</div>
+						  </div>
+						</div>
+						<!-- Slide description area: END -->
+												
+						
+					</li>
+                          			<li>
+          					            											<a class="slider-modal" href="/images/gl3.jpg" target="_self">
+															<img src="/images/gl3.jpg" alt="Фото 3" />
+															</a>
+																									<!-- Slide description area: START -->
+						<div class="slide-desc">
+						  <div class="slide-desc-in">	
+							<div class="slide-desc-bg"></div>
+							<div class="slide-desc-text">
+														
+															<div class="slide-text">
+																			<p>Посещение предприятия для детального ознакомления с производством</p>																	</div>
+														
+														<div style="clear: both"></div>
+							</div>
+						  </div>
+						</div>
+						<!-- Slide description area: END -->
+												
+						
+					</li>
+                          			<li>
+          					            											<a class="slider-modal" href="/images/gl4.jpg" target="_self">
+															<img src="/images/gl4.jpg" alt="Фото 4" />
+															</a>
+																									<!-- Slide description area: START -->
+						<div class="slide-desc">
+						  <div class="slide-desc-in">	
+							<div class="slide-desc-bg"></div>
+							<div class="slide-desc-text">
+														
+															<div class="slide-text">
+																			<p>Обсуждение и нахождение решений инженерных проблем&nbsp;</p>																	</div>
+														
+														<div style="clear: both"></div>
+							</div>
+						  </div>
+						</div>
+						<!-- Slide description area: END -->
+												
+						
+					</li>
+                          			<li>
+          					            											<a class="slider-modal" href="/images/gl5.jpg" target="_self">
+															<img src="/images/gl5.jpg" alt="Фото 5" />
+															</a>
+																									<!-- Slide description area: START -->
+						<div class="slide-desc">
+						  <div class="slide-desc-in">	
+							<div class="slide-desc-bg"></div>
+							<div class="slide-desc-text">
+														
+															<div class="slide-text">
+																			<p>Детальное ознакомление с производтвенным процессом</p>																	</div>
+														
+														<div style="clear: both"></div>
+							</div>
+						  </div>
+						</div>
+						<!-- Slide description area: END -->
+												
+						
+					</li>
+                        	</ul>
+        </div>
+                <div id="navigation101" class="navigation-container">
+        	        	<img id="prev101" class="prev-button" src="https://www.triz-expert.ru//modules/mod_djimageslider/assets/prev.png" alt="Previous" />
+			<img id="next101" class="next-button" src="https://www.triz-expert.ru//modules/mod_djimageslider/assets/next.png" alt="Next" />
+						        </div>
+                    </div>
+</div>
+</div>
+<div style="clear: both"></div>            <div class="clr"></div>
+		</div>
+		
+		<div class="moduletable">
+					
+
+<div class="custom"  >
+	<div class="about-company-wrap">
+	<div class="title2">О компании</div>
+  <div class="text">
+	<p>Мы предлагаем услуги по решению технических производственных задач и повышению квалификации инженеров в нахождении нестандартных решений для производства.</p>
+		<p>Наша высокая квалификация для ваших доходов.</p>
+		<p>Познакомиться с нашими ТРИЗ-консультантами <a href="/o-kompanii/o-kompanii-triz-ekspert">вы сможете здесь &gt;&gt;</a></p>
+		<p>С информацией о прошедших и будущих мероприятиях, организованных нашими ТРИЗ-экспертами, <a href="/o-kompanii/novosti">вы можете ознакомиться в разделе Новости &gt;&gt;</a></p>
+		<p>Публикации в газетах и журналах, репортажи, статьи и новости с официальных сайтов компаний о проводимых нашими специалистами мероприятиях <a href="/o-kompanii/smi-o-nas">вы найдете здесь &gt;&gt;</a></p>
+	</div>
+</div></div>
+            <div class="clr"></div>
+		</div>
+	
+            <div class="clr"></div>
+          </div>
+        </div>
+      </div>
+      
+      <div id="content">     
+        <div class="wrap">      
+              <div id="left">
+                 
+                 <div class="clr"></div>
+              </div>                     
+                   
+              <div id="component">                
+                <div id="system-message-container">
+	</div>
+
+                <div class="blog-featured" itemscope itemtype="https://schema.org/Blog">
+
+
+
+
+</div>
+
+              </div>
+
+              <div id="right">
+                 
+                 <div class="clr"></div>
+              </div>
+
+                         <body class="all-hidden">
+         </div>
+      </div>   
+
+      <div id="footer">
+        <div class="wrap">        
+            <div class="foot-left">
+                		<div class="moduletable">
+						<ul class="nav menu">
+<li class="item-120 active divider"><span class="separator ">
+	<span>Главная</span></span>
+</li><li class="item-121 deeper parent"><a href="/uslugi" ><span>Услуги</span></a><ul class="nav-child unstyled small"><li class="item-122"><a href="/uslugi/konsultirovanie-kouching" ><span>Консультирование-коучинг</span></a></li><li class="item-123"><a href="/uslugi/seminar-praktikum" ><span>Семинар-практикум</span></a></li></ul></li><li class="item-124"><a href="/kak-eto-rabotaet-osnovy-triz" ><span>Как это работает: основы ТРИЗ</span></a></li><li class="item-125"><a href="/kejsy" ><span>Кейсы</span></a></li></ul>
+		</div>
+			<div class="moduletable cop">
+						
+
+<div class="custom"  >
+	<div>© 2009-2016, ТРИЗ&nbsp;<a href="http://webcu.ru" target="_blank">Разработка сайта: <img src="/images/logo2.png" alt="logo2" /></a></div></div>
+		</div>
+	
+            </div>
+            <div class="foot-right">
+                		<div class="moduletable">
+						<ul class="nav menu">
+<li class="item-126 deeper parent"><a href="/o-kompanii" ><span>О компании</span></a><ul class="nav-child unstyled small"><li class="item-127"><a href="/o-kompanii/novosti" ><span>Новости</span></a></li><li class="item-128"><a href="/o-kompanii/o-kompanii-triz-ekspert" ><span>О компании</span></a></li><li class="item-129"><a href="/o-kompanii/smi-o-nas" ><span>СМИ о нас</span></a></li><li class="item-130"><a href="/o-kompanii/foto-i-video" ><span>Фото и видео</span></a></li><li class="item-131"><a href="/o-kompanii/otzyvy-klientov" ><span>Отзывы клиентов</span></a></li></ul></li><li class="item-132"><a href="/kontakty" ><span>Контакты</span></a></li></ul>
+		</div>
+			<div class="moduletable cont">
+						
+
+<div class="custom"  >
+	<div>Санкт-Петербург <a href="tel:79643646724">+7 (964) 364 67 24</a> <a href="mailto:info@triz-expert.ru">info@triz-expert.ru</a></div></div>
+		</div>
+	
+            </div>
+            <div class="foot-media-bottom">
+                		<div class="moduletable">
+						
+
+<div class="custom"  >
+	<div>Санкт-Петербург <a href="tel:+79643646724">+7 (964) 364 67 24</a> <a href="mailto:info@triz-expert.ru">info@triz-expert.ru</a></div>
+<div>© 2009-2016, ТРИЗ <a href="http://webcu.ru" target="_blank">Разработка сайта: <img src="/images/logo2.png" alt="logo2" /></a></div></div>
+		</div>
+	
+            </div>
+        </div>       
+      </div>
+
+  </div><!--end page-->
+
+  <link rel="stylesheet" type="text/css" href="/templates/Triz/css/colorbox.css" property="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="/templates/Triz/css/tooltip.css" property="stylesheet" />
+  </body>
+</html>
+
+
+

@@ -1,0 +1,1609 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/x-icon" href="https://target-invention.ru/favicon.ico">
+    <title>Панда Казино — Panda Casino — регистрация и вход | быстрые выплаты, мобильная версия</title>
+    <meta name="description" content="Панда Казино — Panda Casino: регистрация, официальный сайт, 125% бонус, быстрые выплаты. Регистрируйся и начни игру в лицензионные автоматы!">
+    <link rel="canonical" href="https://target-invention.ru/panda-kaz/">
+    <link rel="alternate" hreflang="ru" href="https://target-invention.ru/">
+    <link rel="alternate" hreflang="ru-RU" href="https://target-invention.ru/panda-kaz/">
+    <link rel="amphtml" href="https://target-invention.ru/panda-kaz/amp/">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&family=Russo+One&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg:#03040c; --bg2:#0a0c1f;
+            --panel:#0f1224; --panel2:#171a30;
+            --line:rgba(0,255,170,.18);
+            --primary:#00ffaa; --primary2:#33ffbb;
+            --gold:#ff00aa; --neon:#ff00aa;
+            --danger:#ff3860; --win:#00ffaa;
+            --text:#e6fff5; --muted:rgba(184,255,224,.55);
+        }
+        *{box-sizing:border-box;margin:0;padding:0}
+        html,body{background:var(--bg);color:var(--text);font-family:'Manrope',system-ui,sans-serif;line-height:1.45;overflow-x:hidden}
+        a{color:inherit;text-decoration:none}
+        img{max-width:100%;display:block}
+        .wrap{max-width:1280px;margin:0 auto;padding:0 16px}
+        h1,h2,h3{font-family:'Russo One','Manrope',system-ui,sans-serif;font-weight:400;letter-spacing:.5px;line-height:1.05}
+
+        /* ─── Background atmosphere ─── */
+        .bg-grid{position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse 60% 50% at 50% 0%,color-mix(in srgb,var(--primary) 18%,transparent),transparent 60%),linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);contain:strict}
+        .bg-grid::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.02) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.02) 1px,transparent 1px);background-size:48px 48px;opacity:.4;mask:radial-gradient(ellipse 70% 80% at 50% 30%,#000 30%,transparent 80%)}
+        .stars{position:fixed;inset:0;z-index:-1;pointer-events:none}
+        .star{position:absolute;width:2px;height:2px;background:var(--gold);border-radius:50%;box-shadow:0 0 8px var(--gold);opacity:0;animation:starTwinkle 4s ease-in-out infinite}
+        @keyframes starTwinkle{0%,100%{opacity:0}50%{opacity:.9}}
+
+        /* Brand watermark on background */
+        .brand-watermark{position:fixed;font-family:'Russo One',sans-serif;font-size:clamp(280px,38vw,560px);line-height:.85;font-weight:900;letter-spacing:6px;color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--primary) 18%,transparent);top:50%;left:50%;transform:translate(-50%,-50%);z-index:-1;pointer-events:none;user-select:none;white-space:nowrap;opacity:.55;mix-blend-mode:screen;animation:wmFloat 18s ease-in-out infinite}
+        @keyframes wmFloat{0%,100%{transform:translate(-50%,-50%) rotate(-3deg)}50%{transform:translate(-50%,-52%) rotate(-2deg)}}
+
+        /* Floating casino chips — sides only, never overlap main content */
+        .chips{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;contain:strict}
+        .chip{position:absolute;width:64px;height:64px;border-radius:50%;animation:chipFall var(--d,40s) linear infinite;animation-delay:var(--de,0s);
+            background:
+                radial-gradient(circle at center,var(--core,#1a0a14) 0 32%,transparent 33%),
+                conic-gradient(from 0deg,#fff 0 22.5deg,currentColor 22.5deg 45deg,#fff 45deg 67.5deg,currentColor 67.5deg 90deg,#fff 90deg 112.5deg,currentColor 112.5deg 135deg,#fff 135deg 157.5deg,currentColor 157.5deg 180deg,#fff 180deg 202.5deg,currentColor 202.5deg 225deg,#fff 225deg 247.5deg,currentColor 247.5deg 270deg,#fff 270deg 292.5deg,currentColor 292.5deg 315deg,#fff 315deg 337.5deg,currentColor 337.5deg 360deg);
+            box-shadow:inset 0 0 0 6px rgba(0,0,0,.35);
+            opacity:.55}
+        .chip::after{content:attr(data-v);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Russo One';font-size:18px;color:#fff;font-weight:900;text-shadow:0 1px 3px rgba(0,0,0,.8);z-index:2}
+        @keyframes chipFall{0%{transform:translate3d(0,-180px,0) rotate(0deg)}100%{transform:translate3d(0,108vh,0) rotate(540deg)}}
+
+        /* Hide chips on narrow screens — not enough margin */
+        @media (max-width:1100px){.chips{display:none}}
+
+        /* Diagonal beams in corners */
+        .beam{position:fixed;width:1px;height:140%;top:-20%;background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--primary) 70%,transparent),transparent);box-shadow:0 0 18px color-mix(in srgb,var(--primary) 60%,transparent);z-index:-1;pointer-events:none;transform-origin:top center}
+        .beam-1{left:18%;transform:rotate(8deg);opacity:.4;animation:beamFade 7s ease-in-out infinite}
+        .beam-2{right:22%;transform:rotate(-12deg);opacity:.3;animation:beamFade 9s ease-in-out infinite reverse}
+        .beam-3{left:62%;transform:rotate(15deg);opacity:.25;animation:beamFade 11s ease-in-out infinite}
+        @keyframes beamFade{0%,100%{opacity:0}50%{opacity:.4}}
+
+        @media (max-width:760px){.brand-watermark{font-size:240px;opacity:.35}.chip{width:48px;height:48px}}
+
+        /* ─── Header ─── */
+        .hdr{position:sticky;top:0;z-index:50;backdrop-filter:blur(8px);background:color-mix(in srgb,var(--bg) 88%,transparent);border-bottom:1px solid var(--line);contain:layout style}
+        .hdr .row{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:16px}
+        .logo{display:flex;flex-direction:column;line-height:1}
+        .logo .l1{font-family:'Russo One',sans-serif;font-size:22px;letter-spacing:1.5px;background:linear-gradient(135deg,var(--gold),var(--primary));-webkit-background-clip:text;background-clip:text;color:transparent;text-transform:uppercase}
+        .logo .l2{font-size:9px;font-weight:700;color:var(--muted);letter-spacing:3px;margin-top:3px}
+        .top-cta{display:flex;align-items:center;gap:10px}
+        .online{display:none;align-items:center;gap:8px;color:var(--muted);font-size:13px}
+        @media (min-width:760px){.online{display:inline-flex}}
+        .live-dot{position:relative;display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--win)}
+        .live-dot::before{content:'';position:absolute;inset:0;border-radius:50%;background:var(--win);animation:livePing 1.6s cubic-bezier(0,0,.2,1) infinite}
+        @keyframes livePing{0%{transform:scale(1);opacity:1}80%,100%{transform:scale(2.6);opacity:0}}
+        .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 20px;border-radius:12px;font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.5px;border:none;cursor:pointer;transition:transform .15s,box-shadow .25s}
+        .btn:hover{transform:translateY(-1px)}
+        .btn-ghost{background:transparent;color:var(--text);border:1.5px solid var(--line)}
+        .btn-ghost:hover{border-color:var(--primary);color:var(--primary)}
+        .btn-primary{color:#fff;background:linear-gradient(135deg,var(--primary) 0%,var(--primary2) 100%);box-shadow:0 6px 22px color-mix(in srgb,var(--primary) 45%,transparent)}
+        .btn-primary:hover{box-shadow:0 10px 32px color-mix(in srgb,var(--primary) 60%,transparent)}
+        .btn-gold{color:#1a0a00;background:linear-gradient(135deg,var(--gold),#fff7c0);box-shadow:0 6px 22px color-mix(in srgb,var(--gold) 50%,transparent)}
+        .btn-xl{padding:18px 36px;font-size:16px;border-radius:16px}
+
+        /* ─── Hero ─── */
+        .hero{position:relative;padding:32px 0 24px}
+        .hero-grid{display:grid;grid-template-columns:1fr;gap:20px}
+        @media (min-width:1024px){.hero-grid{grid-template-columns:1.1fr .9fr;gap:28px;padding:24px 0}}
+        .bonus-card{position:relative;border-radius:24px;padding:28px;overflow:hidden;background:linear-gradient(135deg,var(--panel) 0%,var(--panel2) 100%);border:1px solid var(--line)}
+        .bonus-card::before{content:'';position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:linear-gradient(135deg,var(--primary),var(--gold),var(--neon));-webkit-mask:linear-gradient(#000,#000) content-box,linear-gradient(#000,#000);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+        .bonus-rays{position:absolute;inset:0;background:conic-gradient(from 0deg at 30% 70%,transparent 0deg,color-mix(in srgb,var(--primary) 35%,transparent) 30deg,transparent 60deg,transparent 360deg);opacity:.5;animation:rotateRays 20s linear infinite;pointer-events:none}
+        @keyframes rotateRays{to{transform:rotate(360deg)}}
+        .badge{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:8px;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;background:color-mix(in srgb,var(--primary) 20%,transparent);color:var(--primary);border:1px solid color-mix(in srgb,var(--primary) 35%,transparent)}
+        .bonus-h1{font-family:'Manrope',sans-serif;font-size:clamp(15px,2vw,18px);font-weight:600;color:var(--text);letter-spacing:.2px;line-height:1.35;margin:0 0 4px;opacity:.92}
+        .bonus-brand{font-size:13px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);margin-top:14px}
+        .bonus-brand span{background:linear-gradient(135deg,var(--gold),var(--primary));-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800}
+        .bonus-num{font-family:'Russo One',sans-serif;font-size:clamp(48px,9vw,96px);line-height:.9;background:linear-gradient(180deg,#fff 0%,var(--gold) 60%,var(--primary) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 24px color-mix(in srgb,var(--gold) 35%,transparent));margin:8px 0 6px;letter-spacing:1px}
+        .bonus-sub{font-size:18px;font-weight:600;color:var(--text);margin-bottom:8px}
+        .bonus-sub b{color:var(--gold)}
+        .bonus-meta{font-size:13px;color:var(--muted);margin-bottom:14px}
+        .bonus-about{font-size:14px;line-height:1.65;color:color-mix(in srgb,var(--text) 80%,transparent);margin:0 0 18px;padding:14px 16px;background:rgba(0,0,0,.25);border-radius:12px;border-left:3px solid var(--gold)}
+        .bonus-about b{color:var(--gold);font-weight:800}
+        .timer{display:flex;gap:8px;margin:18px 0 22px;flex-wrap:wrap}
+        .timer-cell{min-width:62px;text-align:center;padding:8px 12px;background:rgba(0,0,0,.4);border:1px solid var(--line);border-radius:10px}
+        .timer-cell b{font-family:'Russo One',sans-serif;font-size:24px;color:var(--gold);display:block;line-height:1}
+        .timer-cell span{font-size:9px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);margin-top:4px;display:block}
+        .bonus-actions{display:flex;flex-wrap:wrap;gap:10px}
+        .bonus-trust{margin-top:18px;display:flex;flex-wrap:wrap;gap:14px;font-size:11px;color:var(--muted)}
+        .bonus-trust span{display:inline-flex;align-items:center;gap:5px}
+        .bonus-trust svg{width:14px;height:14px;color:var(--win)}
+
+        /* Slot reels box */
+        .reels-box{position:relative;border-radius:24px;padding:18px;overflow:hidden;background:linear-gradient(135deg,var(--panel),var(--bg));border:1px solid var(--line);min-height:280px;display:flex;flex-direction:column;justify-content:space-between}
+        .reels-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+        .reels-head-title{font-family:'Russo One',sans-serif;font-size:16px;color:var(--gold);text-transform:uppercase;letter-spacing:1px;line-height:1}
+        .reels{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;height:240px;padding:12px;background:linear-gradient(180deg,#000,#0a0014);border-radius:18px;border:2px solid var(--gold);box-shadow:inset 0 0 30px rgba(0,0,0,.8),0 0 24px color-mix(in srgb,var(--gold) 30%,transparent)}
+        .reel{position:relative;background:#000;border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,.08);box-shadow:inset 0 0 18px rgba(0,0,0,.9);contain:strict}
+        .reel-track{display:flex;flex-direction:column;animation:spinReel 14s linear infinite;transform:translateZ(0);backface-visibility:hidden}
+        .reel:nth-child(2) .reel-track{animation-duration:18s;animation-direction:reverse}
+        .reel:nth-child(3) .reel-track{animation-duration:22s}
+        @keyframes spinReel{0%{transform:translateY(0)}100%{transform:translateY(-50%)}}
+        .reel-symbol{flex:0 0 105px;display:flex;align-items:center;justify-content:center;padding:8px}
+        .reel-symbol img{max-width:100%;max-height:100%;width:auto;height:auto;border-radius:8px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.6))}
+        .reel::before,.reel::after{content:'';position:absolute;left:0;right:0;height:50px;z-index:2;pointer-events:none}
+        .reel::before{top:0;background:linear-gradient(180deg,#000 0%,rgba(0,0,0,.6) 60%,transparent 100%)}
+        .reel::after{bottom:0;background:linear-gradient(0deg,#000 0%,rgba(0,0,0,.6) 60%,transparent 100%)}
+        .reels-payline{position:absolute;left:18px;right:18px;top:50%;height:3px;background:linear-gradient(90deg,transparent,var(--primary) 20%,var(--gold) 50%,var(--primary) 80%,transparent);box-shadow:0 0 18px var(--primary),0 0 6px var(--gold);z-index:3;transform:translateY(8px)}
+        .reels-glow{position:absolute;inset:0;border-radius:18px;pointer-events:none;background:radial-gradient(ellipse 80% 30% at 50% 50%,color-mix(in srgb,var(--gold) 18%,transparent),transparent 60%);z-index:2;animation:glowPulse 3s ease-in-out infinite}
+        @keyframes glowPulse{0%,100%{opacity:.5}50%{opacity:1}}
+        .reels-cta{margin-top:14px;text-align:center;font-size:13px;color:var(--muted)}
+        .reels-cta b{color:var(--gold)}
+
+        /* ─── Live winners ticker ─── */
+        .ticker-wrap{margin:24px 0 0;border-radius:18px;background:var(--panel);border:1px solid var(--line);overflow:hidden}
+        .ticker-bar{display:flex;align-items:center;gap:14px;padding:12px 18px;border-bottom:1px solid var(--line);background:linear-gradient(90deg,var(--panel2),transparent)}
+        .ticker-bar .live-dot{width:10px;height:10px}
+        .ticker-bar .ticker-title{font-family:'Russo One';font-size:14px;letter-spacing:2px;color:var(--gold);text-transform:uppercase}
+        .ticker-bar .ticker-count{margin-left:auto;font-size:13px;color:var(--muted)}
+        .ticker-line{overflow:hidden;padding:14px 0}
+        .ticker-track{display:flex;gap:24px;animation:tickerMarq 50s linear infinite;width:max-content}
+        @keyframes tickerMarq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+        .ticker-item{display:flex;align-items:center;gap:10px;white-space:nowrap;padding:6px 14px;border-radius:10px;background:rgba(0,0,0,.3);border:1px solid var(--line)}
+        .ticker-avatar{width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:12px;color:#fff;flex-shrink:0}
+        .ticker-item .nick{font-weight:700;color:var(--text);font-size:13px}
+        .ticker-item .sum{font-weight:800;color:var(--win);font-size:14px}
+        .ticker-item .game{font-size:12px;color:var(--muted)}
+
+        /* ─── Section headers ─── */
+        .sec{padding:48px 0}
+        .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+        .sec-head h2{font-size:clamp(24px,4vw,38px);text-transform:uppercase;letter-spacing:1px}
+        .sec-head h2 span{color:var(--gold)}
+        .sec-head .more{font-size:13px;font-weight:700;color:var(--primary);text-transform:uppercase;letter-spacing:1.5px;display:inline-flex;align-items:center;gap:6px}
+
+        /* ─── Slot tiles grid ─── */
+        .slots-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+        @media (min-width:560px){.slots-grid{grid-template-columns:repeat(3,1fr)}}
+        @media (min-width:920px){.slots-grid{grid-template-columns:repeat(6,1fr)}}
+        .slot{position:relative;border-radius:18px;overflow:hidden;background:var(--panel);border:1px solid var(--line);aspect-ratio:1/1.18;transition:transform .25s,box-shadow .25s}
+        .slot:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 18px 40px -10px color-mix(in srgb,var(--primary) 50%,transparent);z-index:2}
+        .slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+        .slot-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(0,0,0,.85) 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:10px;z-index:2}
+        .slot-name{font-weight:800;font-size:13px;color:#fff;text-shadow:0 2px 8px #000;line-height:1.2}
+        .slot-prov{font-size:9px;font-weight:700;letter-spacing:1.2px;color:var(--gold);text-transform:uppercase;margin-top:3px;text-shadow:0 1px 4px #000}
+        .slot-tag{position:absolute;top:8px;left:8px;font-size:9px;font-weight:900;letter-spacing:1.5px;padding:3px 7px;border-radius:6px;text-transform:uppercase;color:#1a0a00;background:linear-gradient(135deg,var(--gold),#fff7c0);z-index:3}
+        .slot-tag.new{color:#fff;background:linear-gradient(135deg,var(--neon),var(--primary))}
+        .slot-tag.hot{color:#fff;background:linear-gradient(135deg,var(--danger),var(--primary))}
+        .slot-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(10,0,20,.7);opacity:0;transition:opacity .25s;z-index:3}
+        .slot:hover .slot-play{opacity:1}
+        .slot-play-btn{padding:9px 22px;border-radius:10px;font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:1px;color:#fff;background:linear-gradient(135deg,var(--primary),var(--primary2));box-shadow:0 6px 22px color-mix(in srgb,var(--primary) 60%,transparent)}
+
+        /* ─── Live games tiles (slightly larger) ─── */
+        .live-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+        @media (min-width:560px){.live-grid{grid-template-columns:repeat(3,1fr)}}
+        @media (min-width:920px){.live-grid{grid-template-columns:repeat(6,1fr)}}
+        .live-cell{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);aspect-ratio:1/1.2;background:#000;transition:transform .25s,box-shadow .25s}
+        .live-cell:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 16px 36px -8px color-mix(in srgb,var(--neon) 45%,transparent)}
+        .live-cell img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+        .live-cell:hover img{transform:scale(1.06)}
+        .live-cell::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.88) 100%)}
+        .live-meta{position:absolute;left:12px;right:12px;bottom:12px;z-index:2}
+        .live-name{font-weight:800;font-size:14px;color:#fff}
+        .live-prov{font-size:9px;font-weight:800;letter-spacing:1.5px;color:var(--gold);text-transform:uppercase;margin-top:2px}
+        .live-badge{position:absolute;top:10px;left:10px;display:inline-flex;align-items:center;gap:5px;padding:4px 9px;border-radius:7px;font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:1.5px;background:var(--danger);color:#fff;z-index:2}
+        .live-badge .live-dot{width:6px;height:6px;background:#fff}
+        .live-badge .live-dot::before{background:#fff}
+
+        /* ─── CTA cards ─── */
+        .cta-grid{display:grid;grid-template-columns:1fr;gap:14px}
+        @media (min-width:640px){.cta-grid{grid-template-columns:repeat(2,1fr)}}
+        @media (min-width:960px){.cta-grid{grid-template-columns:repeat(3,1fr)}}
+        .cta-card{position:relative;display:flex;flex-direction:column;padding:22px;border-radius:18px;background:linear-gradient(135deg,var(--panel),var(--panel2));border:1px solid var(--line);overflow:hidden;transition:transform .3s,border-color .3s,box-shadow .3s}
+        .cta-card::after{content:'';position:absolute;right:-30px;bottom:-30px;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--primary) 35%,transparent) 0%,transparent 70%);opacity:0;transition:opacity .3s}
+        .cta-card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--primary) 65%,transparent);box-shadow:0 18px 36px -10px color-mix(in srgb,var(--primary) 35%,transparent)}
+        .cta-card:hover::after{opacity:1}
+        .cta-icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,color-mix(in srgb,var(--primary) 18%,transparent),color-mix(in srgb,var(--gold) 12%,transparent));border:1px solid var(--line);margin-bottom:16px;color:var(--gold)}
+        .cta-icon svg{width:26px;height:26px}
+        .cta-title{font-family:'Russo One';font-size:18px;letter-spacing:.5px;text-transform:uppercase;margin-bottom:4px}
+        .cta-sub{font-size:13px;color:var(--muted);margin-bottom:16px}
+        .cta-go{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:var(--primary);text-transform:uppercase;letter-spacing:1.5px;margin-top:auto}
+        .cta-go svg{width:14px;height:14px;transition:transform .25s}
+        .cta-card:hover .cta-go svg{transform:translateX(4px)}
+        .cta-pill{position:absolute;top:14px;right:14px;font-size:9px;font-weight:900;letter-spacing:1.5px;padding:4px 9px;border-radius:7px;text-transform:uppercase;color:#1a0a00;background:linear-gradient(135deg,var(--gold),#fff7c0)}
+
+        /* ─── Bonus calculator ─── */
+        .calc{display:grid;grid-template-columns:1fr;gap:18px;padding:22px;border-radius:20px;background:linear-gradient(135deg,var(--panel),var(--panel2));border:1px solid var(--line)}
+        @media (min-width:760px){.calc{grid-template-columns:1.2fr 1fr;align-items:center}}
+        .calc-title{font-family:'Russo One';font-size:18px;text-transform:uppercase;letter-spacing:1px;color:var(--gold);margin-bottom:6px}
+        .calc-help{font-size:13px;color:var(--muted);margin-bottom:18px}
+        .calc-current{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin-bottom:14px;padding:14px 18px;border-radius:12px;background:rgba(0,0,0,.35);border:1px solid var(--line)}
+        .calc-current-l{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--muted)}
+        .calc-current-v{font-family:'Russo One';font-size:30px;color:#fff;background:linear-gradient(180deg,#fff,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+        .calc-slider{width:100%;-webkit-appearance:none;appearance:none;height:6px;border-radius:6px;background:linear-gradient(90deg,var(--primary) 0%,var(--primary) var(--p,30%),rgba(255,255,255,.08) var(--p,30%),rgba(255,255,255,.08) 100%);outline:none}
+        .calc-slider::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,var(--gold),#fff);box-shadow:0 4px 16px color-mix(in srgb,var(--gold) 60%,transparent);cursor:pointer}
+        .calc-slider::-moz-range-thumb{width:24px;height:24px;border:none;border-radius:50%;background:linear-gradient(135deg,var(--gold),#fff);cursor:pointer}
+        .calc-marks{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:8px}
+        .calc-result{padding:18px;border-radius:14px;background:rgba(0,0,0,.4);border:1px solid var(--line);text-align:center}
+        .calc-result-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--muted)}
+        .calc-result-value{font-family:'Russo One';font-size:36px;color:var(--gold);margin:6px 0 4px;line-height:1}
+        .calc-result-meta{font-size:12px;color:var(--muted)}
+        .calc-result-meta b{color:var(--win)}
+
+        /* ─── Trust strip ─── */
+        .trust-strip{margin:36px 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
+        .trust-track{display:flex;gap:48px;animation:trustMarq 40s linear infinite;width:max-content}
+        @keyframes trustMarq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+        .trust-item{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px;font-weight:600;white-space:nowrap}
+        .trust-item svg{width:22px;height:22px;color:var(--gold);flex-shrink:0}
+
+        /* ─── FAQ ─── */
+        .faq-list{display:flex;flex-direction:column;gap:10px}
+        .faq-item{padding:16px 20px;border-radius:14px;background:var(--panel);border:1px solid var(--line);transition:border-color .25s}
+        .faq-item[open]{border-color:color-mix(in srgb,var(--primary) 50%,transparent)}
+        .faq-summary{display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;list-style:none;font-weight:700;font-size:15px}
+        .faq-q{font-family:inherit;font-size:inherit;font-weight:inherit;color:inherit;line-height:inherit;margin:0;padding:0;letter-spacing:0;text-transform:none;display:inline}
+        .faq-summary::-webkit-details-marker{display:none}
+        .faq-summary svg{width:18px;height:18px;color:var(--gold);transition:transform .25s;flex-shrink:0}
+        .faq-item[open] .faq-summary svg{transform:rotate(180deg)}
+        .faq-body{margin-top:10px;color:var(--muted);font-size:14px;line-height:1.6}
+
+        /* ─── Footer ─── */
+        .ftr{padding:36px 0 110px;border-top:1px solid var(--line);background:var(--bg2)}
+        .ftr-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+        .ftr-payments{display:flex;flex-wrap:wrap;gap:8px}
+        .pay-pill{padding:6px 12px;border-radius:8px;background:var(--panel);border:1px solid var(--line);font-size:12px;font-weight:700;color:var(--muted)}
+        .ftr-disc{font-size:12px;color:var(--muted);margin-top:18px;line-height:1.6}
+        .age-badge{display:inline-flex;width:32px;height:32px;border-radius:50%;border:2px solid var(--muted);align-items:center;justify-content:center;font-weight:900;font-size:11px;color:var(--muted);margin-right:10px;flex-shrink:0}
+
+        /* ─── Mobile sticky CTA ─── */
+        .stick{position:fixed;bottom:14px;left:14px;right:14px;z-index:60;padding:14px;border-radius:14px;font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.5px;text-align:center;color:#fff;background:linear-gradient(135deg,var(--primary),var(--primary2));box-shadow:0 14px 40px color-mix(in srgb,var(--primary) 50%,transparent);display:flex;align-items:center;justify-content:center;gap:8px}
+        @media (min-width:760px){.stick{display:none}}
+
+        /* ─── Reveal ─── */
+        [data-reveal]{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+        [data-reveal].visible{opacity:1;transform:translateY(0)}
+
+        /* Mouse-follow spotlight */
+        .spotlight{position:fixed;top:0;left:0;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--primary) 18%,transparent) 0%,transparent 65%);pointer-events:none;z-index:0;mix-blend-mode:screen;transform:translate3d(-50%,-50%,0);transition:opacity .3s;opacity:0;will-change:transform}
+        body:hover .spotlight{opacity:1}
+        @media (max-width:760px),(prefers-reduced-motion:reduce){.spotlight{display:none}}
+
+        /* 3D tilt cards */
+        .tilt3d{transform-style:preserve-3d;transition:transform .3s cubic-bezier(.2,.8,.2,1);will-change:transform}
+        .tilt3d > *{transform:translateZ(0)}
+
+        /* Cursor sparkle particle */
+        .cursor-spark{position:fixed;width:8px;height:8px;border-radius:50%;pointer-events:none;z-index:9999;mix-blend-mode:screen;animation:sparkFly .8s ease-out forwards}
+        @keyframes sparkFly{0%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(calc(-50% + var(--dx,0)),calc(-50% + var(--dy,0))) scale(.3)}}
+
+        @media (prefers-reduced-motion:reduce){
+            .reel-track,.ticker-track,.trust-track,.bonus-rays,.live-dot::before,.star,.spotlight,.cursor-spark{animation:none!important;display:none}
+        }
+
+        /* ─── MOBILE TUNING (priority) ─────────────────────────────────────── */
+        @media (max-width:768px){
+            .wrap{padding:0 12px;max-width:100vw}
+            h1,h2,h3{overflow-wrap:break-word;word-break:break-word;hyphens:auto}
+            .bonus-num{word-break:break-word}
+            .about-body{overflow-wrap:break-word;word-break:break-word;hyphens:auto}
+            .about-body p, .about-body li{overflow-wrap:break-word}
+            .about-body table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+            .sec-head{align-items:flex-start;flex-direction:column}
+            .sec-head .more{font-size:11px}
+
+            /* Tighter section paddings */
+            .sec{padding:28px 12px}
+            .sec-head{margin-bottom:16px;gap:10px}
+            .sec-head h2{font-size:22px;letter-spacing:.5px}
+            .sec-head .more{font-size:11px;letter-spacing:1px}
+
+            /* Header */
+            .hdr .row{padding:10px 12px;gap:8px}
+            .logo .l1{font-size:18px;letter-spacing:1px}
+            .logo .l2{font-size:8px;letter-spacing:2px}
+            .btn{padding:9px 14px;font-size:12px;letter-spacing:.3px}
+
+            /* Hero / bonus card */
+            .hero{padding:18px 12px 12px}
+            .bonus-card{padding:18px 16px;border-radius:18px}
+            .bonus-num{font-size:clamp(40px,12vw,72px);margin:6px 0 4px}
+            .bonus-brand{font-size:11px;letter-spacing:1.5px;margin-top:8px}
+            .bonus-sub{font-size:15px;line-height:1.35}
+            .bonus-meta{font-size:12px;margin-bottom:10px}
+            .bonus-about{font-size:13px;padding:12px 14px;line-height:1.55;margin-bottom:14px}
+            .timer{margin:12px 0 16px;gap:6px}
+            .timer-cell{min-width:54px;padding:6px 8px}
+            .timer-cell b{font-size:20px}
+            .timer-cell span{font-size:8px;letter-spacing:1px}
+            .btn-xl{padding:14px 20px;font-size:14px;border-radius:12px}
+            .badge{font-size:10px;padding:4px 10px;letter-spacing:.5px}
+            .bonus-trust{gap:8px;font-size:10px;margin-top:12px}
+
+            /* Reels box */
+            .reels-box{padding:14px;min-height:0}
+            .reels-head-title{font-size:14px}
+            .reels{height:200px;padding:8px}
+            .reel-symbol{flex:0 0 88px}
+            .reels-cta{font-size:12px;margin-top:10px}
+
+            /* Brand intro */
+            .brand-intro{padding:20px 16px;gap:18px}
+            .brand-intro-title{font-size:24px;margin:10px 0 12px}
+            .brand-intro-text p{font-size:13px;line-height:1.55;margin-bottom:10px}
+            .bi-stat{padding:14px 10px}
+            .bi-stat-v{font-size:22px}
+            .bi-stat-l{font-size:9px}
+
+            /* About / article */
+            .about-grid{gap:16px}
+            .about-toc{display:none}            /* TOC hides on mobile */
+            .about-body{padding:18px 16px;font-size:14px;line-height:1.65}
+            .about-body h2{font-size:18px;margin:18px 0 10px;padding-top:8px}
+            .about-body h3{font-size:16px}
+            .about-body p{font-size:14px}
+            .about-body table{font-size:12px}
+            .about-body table th,.about-body table td{padding:8px 10px}
+
+            /* Slots / live grids */
+            .slot{aspect-ratio:1/1.1}
+            .slot-name{font-size:11px}
+            .slot-prov{font-size:8px}
+            .live-cell{aspect-ratio:1/1.1}
+            .live-name{font-size:12px}
+            .live-prov{font-size:8px}
+
+            /* Demo promo */
+            .demo-promo{padding:18px 16px;gap:18px}
+            .demo-title{font-size:24px;margin:10px 0 8px}
+            .demo-lead{font-size:13px;line-height:1.55}
+            .demo-perks li{font-size:12px;padding:4px 0 4px 24px}
+            .demo-right{grid-template-columns:repeat(3,1fr);gap:6px}
+
+            /* Bonus calculator */
+            .calc{padding:18px 16px;gap:14px}
+            .calc-title{font-size:16px}
+            .calc-help{font-size:12px;margin-bottom:14px}
+            .calc-current{padding:12px 14px;margin-bottom:12px}
+            .calc-current-l{font-size:10px;letter-spacing:1.5px}
+            .calc-current-v{font-size:24px}
+            .calc-result{padding:14px}
+            .calc-result-value{font-size:28px}
+
+            /* CTA cards */
+            .cta-card{padding:18px 16px}
+            .cta-icon{width:44px;height:44px;margin-bottom:12px}
+            .cta-icon svg{width:22px;height:22px}
+            .cta-title{font-size:15px}
+            .cta-sub{font-size:12px;margin-bottom:12px}
+            .cta-go{font-size:11px}
+
+            /* Reviews */
+            .review-card{padding:16px 14px}
+            .review-head{gap:10px;margin-bottom:10px}
+            .review-avatar{width:38px;height:38px;font-size:15px}
+            .review-name{font-size:13px}
+            .review-stars{font-size:12px}
+            .review-body{font-size:13px;line-height:1.55}
+
+            /* FAQ */
+            .faq-item{padding:14px 16px}
+            .faq-summary{font-size:13px}
+            .faq-body{font-size:13px}
+
+            /* Trust strip */
+            .trust-strip{margin:24px 0;padding:14px 0}
+            .trust-track{gap:32px}
+            .trust-item{font-size:12px}
+
+            /* Live ticker */
+            .ticker-bar{padding:10px 14px;gap:10px}
+            .ticker-bar .ticker-title{font-size:12px;letter-spacing:1.5px}
+            .ticker-bar .ticker-count{font-size:11px}
+            .ticker-line{padding:10px 0}
+            .ticker-item{padding:5px 10px;gap:8px}
+            .ticker-avatar{width:24px;height:24px;font-size:11px}
+
+            /* Footer */
+            .ftr{padding:24px 0 100px}
+            .ftr-payments{gap:6px}
+            .pay-pill{padding:5px 10px;font-size:11px}
+
+            /* Sticky bottom CTA — slimmer */
+            .stick{padding:12px 14px;font-size:13px;border-radius:12px;bottom:10px;left:10px;right:10px}
+
+            /* TOASTS — flip to TOP on mobile so they don't cover content + sticky */
+            .toast-stack{top:auto;bottom:auto;top:64px;left:8px;right:8px;flex-direction:column}
+            .toast{min-width:0;width:100%;max-width:100%;padding:10px 12px;font-size:12px;border-radius:12px}
+            .toast-avatar{width:32px;height:32px;font-size:13px}
+            .toast-body{font-size:12px}
+            .toast-body .toast-meta{font-size:10px}
+            .toast-action{font-size:10px;padding:5px 8px}
+        }
+    </style>
+</head>
+<body>
+<div class="bg-grid"></div>
+<div class="brand-watermark" aria-hidden="true">PANDA</div>
+<div class="beam beam-1"></div>
+<div class="beam beam-2"></div>
+<div class="beam beam-3"></div>
+<div class="chips" aria-hidden="true">
+            <span class="chip" data-v="$5" style="left:2%;width:64px;height:64px;color:#dc2626;--core:#7f1d1d;--d:71s;--de:-10s"></span>
+            <span class="chip" data-v="$10" style="left:91%;width:54px;height:54px;color:#1e40af;--core:#0c1e4f;--d:67s;--de:-45s"></span>
+            <span class="chip" data-v="$25" style="left:5%;width:55px;height:55px;color:#16a34a;--core:#14532d;--d:75s;--de:-28s"></span>
+            <span class="chip" data-v="$100" style="left:94%;width:55px;height:55px;color:#0a0a0a;--core:#000000;--d:64s;--de:-36s"></span>
+            <span class="chip" data-v="$500" style="left:5%;width:66px;height:66px;color:#9333ea;--core:#3b0764;--d:77s;--de:-30s"></span>
+            <span class="chip" data-v="$1K" style="left:93%;width:68px;height:68px;color:#eab308;--core:#713f12;--d:71s;--de:-20s"></span>
+    </div>
+<div class="spotlight" id="spotlight"></div>
+<div class="stars" aria-hidden="true">
+            <span class="star" style="top:36%;left:39%;animation-delay:3.9s;animation-duration:3.5s"></span>
+            <span class="star" style="top:86%;left:28%;animation-delay:0.8s;animation-duration:5.2s"></span>
+            <span class="star" style="top:91%;left:76%;animation-delay:3.1s;animation-duration:6.1s"></span>
+            <span class="star" style="top:48%;left:49%;animation-delay:0.4s;animation-duration:7.4s"></span>
+            <span class="star" style="top:89%;left:40%;animation-delay:1.7s;animation-duration:3.1s"></span>
+            <span class="star" style="top:5%;left:25%;animation-delay:3.5s;animation-duration:4.3s"></span>
+            <span class="star" style="top:26%;left:21%;animation-delay:1s;animation-duration:5.8s"></span>
+            <span class="star" style="top:6%;left:77%;animation-delay:3.6s;animation-duration:6.7s"></span>
+    </div>
+
+<header class="hdr">
+    <div class="wrap row">
+        <a href="/go/" rel="nofollow noindex" class="logo">
+            <span class="l1">Panda</span>
+            <span class="l2">CASINO · 2026</span>
+        </a>
+        <div class="top-cta">
+            <span class="online"><span class="live-dot"></span><span><b id="onlineCount">2 184</b> играют сейчас</span></span>
+            <a href="/go/" rel="nofollow noindex" class="btn btn-ghost">Войти</a>
+            <a href="/go/" rel="nofollow noindex" class="btn btn-primary">Регистрация</a>
+        </div>
+    </div>
+</header>
+
+<section class="hero wrap">
+    <div class="hero-grid">
+        <div class="bonus-card tilt3d" data-tilt data-reveal>
+            <div class="bonus-rays"></div>
+            <span class="badge">Только для новичков · Лимит 24:00:00</span>
+            <h1 class="bonus-h1">Панда (Panda) Казино — регистрация и вход на официальный сайт</h1>            <div class="bonus-brand">Приветственный бонус <span>Панда Casino</span></div>
+            <div class="bonus-num">100% + 250FS</div>
+            <div class="bonus-sub">До <b>100 000 ₽</b> на первый депозит в <b>Panda</b></div>
+            <div class="bonus-meta">Минимальный депозит — 500 ₽ · Бонус начисляется автоматически</div>
+            <p class="bonus-about"><b>Panda Casino</b> — лицензионная игровая платформа с международной лицензией Curaçao. 2 000+ слотов от ведущих провайдеров, мгновенные выплаты в крипту и на карты, поддержка 24/7. Более 1 200 000 игроков уже выбрали Панда.</p>
+            <div class="timer" id="timer">
+                <div class="timer-cell"><b id="t-h">23</b><span>часов</span></div>
+                <div class="timer-cell"><b id="t-m">11</b><span>минут</span></div>
+                <div class="timer-cell"><b id="t-s">42</b><span>секунд</span></div>
+            </div>
+            <div class="bonus-actions">
+                <a href="/go/" rel="nofollow noindex" class="btn btn-primary btn-xl">Забрать бонус
+                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7-7 7M3 12h18"/></svg>
+                </a>
+                <a href="/go/" rel="nofollow noindex" class="btn btn-ghost btn-xl">Все бонусы</a>
+            </div>
+            <div class="bonus-trust">
+                <span><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Без верификации до 50 000 ₽</span>
+                <span><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Вывод за 15 минут</span>
+                <span><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Crypto + карты</span>
+            </div>
+        </div>
+
+        <div class="reels-box" data-reveal>
+            <div class="reels-head">
+                <div class="reels-head-title">Удача дня</div>
+                <span class="badge" style="font-size:9px">JACKPOT 7 458 200 ₽</span>
+            </div>
+            <div class="reels">
+                                    <div class="reel">
+                        <div class="reel-track">
+                                                                <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/gatesofolympus1000.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/big-bass-bonanza.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/diamond-of-jungle.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/aztec-clusters.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/divine-divas.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/dreamshock.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/hot-fruit.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/phoenix-rising.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/fruit-machine.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/capymania-yellow.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/big-win-x25.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/fab-farm.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/gatesofolympus1000.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/big-bass-bonanza.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/diamond-of-jungle.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/aztec-clusters.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/divine-divas.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/dreamshock.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/hot-fruit.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/phoenix-rising.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/fruit-machine.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/capymania-yellow.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/big-win-x25.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/fab-farm.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                        </div>
+                    </div>
+                                    <div class="reel">
+                        <div class="reel-track">
+                                                                <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/aztec-clusters.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/divine-divas.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/dreamshock.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/hot-fruit.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/phoenix-rising.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/fruit-machine.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/capymania-yellow.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/big-win-x25.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/fab-farm.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/gatesofolympus1000.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/big-bass-bonanza.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/diamond-of-jungle.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/aztec-clusters.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/divine-divas.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/dreamshock.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/hot-fruit.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/phoenix-rising.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/fruit-machine.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/capymania-yellow.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/big-win-x25.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/fab-farm.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/gatesofolympus1000.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/big-bass-bonanza.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/diamond-of-jungle.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                        </div>
+                    </div>
+                                    <div class="reel">
+                        <div class="reel-track">
+                                                                <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/hot-fruit.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/phoenix-rising.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/fruit-machine.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/capymania-yellow.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/big-win-x25.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/fab-farm.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/gatesofolympus1000.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/big-bass-bonanza.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/diamond-of-jungle.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/aztec-clusters.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/divine-divas.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/dreamshock.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/hot-fruit.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/phoenix-rising.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/fruit-machine.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/capymania-yellow.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/big-win-x25.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/fab-farm.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/gatesofolympus1000.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/big-bass-bonanza.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/diamond-of-jungle.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/aztec-clusters.webp" alt="Панда casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/divine-divas.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                                    <div class="reel-symbol"><img src="https://target-invention.ru/assets/images/games/dreamshock.webp" alt="Panda casino slot" loading="lazy"></div>
+                                                        </div>
+                    </div>
+                                <div class="reels-payline"></div>
+                <div class="reels-glow"></div>
+            </div>
+            <div class="reels-cta"><b>250 фриспинов</b> на топовые слоты — забери в первом депозите</div>
+        </div>
+    </div>
+
+    <div class="ticker-wrap">
+        <div class="ticker-bar">
+            <span class="live-dot"></span>
+            <span class="ticker-title">LIVE выигрыши</span>
+            <span class="ticker-count">за последний час · <b style="color:var(--win)">14 218 540 ₽</b></span>
+        </div>
+        <div class="ticker-line">
+            <div class="ticker-track">
+                                    <span class="ticker-item">
+                    <span class="ticker-avatar" style="background:linear-gradient(135deg,#ff5722,#ff5722aa)">А</span>
+                    <span class="nick">Анна З.</span>
+                    <span class="game">·</span>
+                    <span class="game">Gates of Olympus</span>
+                    <span class="sum">+47 800 ₽</span>
+                </span>
+                                    <span class="ticker-item">
+                    <span class="ticker-avatar" style="background:linear-gradient(135deg,#7c5bff,#7c5bffaa)">М</span>
+                    <span class="nick">Михаил К.</span>
+                    <span class="game">·</span>
+                    <span class="game">Big Bass Bonanza</span>
+                    <span class="sum">+183 220 ₽</span>
+                </span>
+                                    <span class="ticker-item">
+                    <span class="ticker-avatar" style="background:linear-gradient(135deg,#ffb700,#ffb700aa)">M</span>
+                    <span class="nick">Marina***</span>
+                    <span class="game">·</span>
+                    <span class="game">Sweet Bonanza</span>
+                    <span class="sum">+12 450 ₽</span>
+                </span>
+                                    <span class="ticker-item">
+                    <span class="ticker-avatar" style="background:linear-gradient(135deg,#21ff8e,#21ff8eaa)">В</span>
+                    <span class="nick">Валерий</span>
+                    <span class="game">·</span>
+                    <span class="game">Crazy Time</span>
+                    <span class="sum">+240 015 ₽</span>
+                </span>
+                                    <span class="ticker-item">
+                    <span class="ticker-avatar" style="background:linear-gradient(135deg,#00ffd5,#00ffd5aa)">L</span>
+                    <span class="nick">Lucky77</span>
+                    <span class="game">·</span>
+                    <span class="game">Slot</span>
+                    <span class="sum">+9 500 ₽</span>
+                </span>
+                                    <span class="ticker-item">
+                    <span class="ticker-avatar" style="background:linear-gradient(135deg,#ff0078,#ff0078aa)">Д</span>
+                    <span class="nick">Дмитрий П.</span>
+                    <span class="game">·</span>
+                    <span class="game">Plinko</span>
+                    <span class="sum">+67 320 ₽</span>
+                </span>
+                                    <span class="ticker-item">
+                    <span class="ticker-avatar" style="background:linear-gradient(135deg,#3b82f6,#3b82f6aa)">И</span>
+                    <span class="nick">Игорь</span>
+                    <span class="game">·</span>
+                    <span class="game">Aviator</span>
+                    <span class="sum">+15 800 ₽</span>
+                </span>
+                                    <span class="ticker-item">
+                    <span class="ticker-avatar" style="background:linear-gradient(135deg,#22c55e,#22c55eaa)">S</span>
+                    <span class="nick">Sasha**</span>
+                    <span class="game">·</span>
+                    <span class="game">Mines</span>
+                    <span class="sum">+42 000 ₽</span>
+                </span>
+                                    <span class="ticker-item">
+                    <span class="ticker-avatar" style="background:linear-gradient(135deg,#ff5722,#ff5722aa)">А</span>
+                    <span class="nick">Анна З.</span>
+                    <span class="game">·</span>
+                    <span class="game">Gates of Olympus</span>
+                    <span class="sum">+47 800 ₽</span>
+                </span>
+                                    <span class="ticker-item">
+                    <span class="ticker-avatar" style="background:linear-gradient(135deg,#7c5bff,#7c5bffaa)">М</span>
+                    <span class="nick">Михаил К.</span>
+                    <span class="game">·</span>
+                    <span class="game">Big Bass Bonanza</span>
+                    <span class="sum">+183 220 ₽</span>
+                </span>
+                                    <span class="ticker-item">
+                    <span class="ticker-avatar" style="background:linear-gradient(135deg,#ffb700,#ffb700aa)">M</span>
+                    <span class="nick">Marina***</span>
+                    <span class="game">·</span>
+                    <span class="game">Sweet Bonanza</span>
+                    <span class="sum">+12 450 ₽</span>
+                </span>
+                                    <span class="ticker-item">
+                    <span class="ticker-avatar" style="background:linear-gradient(135deg,#21ff8e,#21ff8eaa)">В</span>
+                    <span class="nick">Валерий</span>
+                    <span class="game">·</span>
+                    <span class="game">Crazy Time</span>
+                    <span class="sum">+240 015 ₽</span>
+                </span>
+                                    <span class="ticker-item">
+                    <span class="ticker-avatar" style="background:linear-gradient(135deg,#00ffd5,#00ffd5aa)">L</span>
+                    <span class="nick">Lucky77</span>
+                    <span class="game">·</span>
+                    <span class="game">Slot</span>
+                    <span class="sum">+9 500 ₽</span>
+                </span>
+                                    <span class="ticker-item">
+                    <span class="ticker-avatar" style="background:linear-gradient(135deg,#ff0078,#ff0078aa)">Д</span>
+                    <span class="nick">Дмитрий П.</span>
+                    <span class="game">·</span>
+                    <span class="game">Plinko</span>
+                    <span class="sum">+67 320 ₽</span>
+                </span>
+                                    <span class="ticker-item">
+                    <span class="ticker-avatar" style="background:linear-gradient(135deg,#3b82f6,#3b82f6aa)">И</span>
+                    <span class="nick">Игорь</span>
+                    <span class="game">·</span>
+                    <span class="game">Aviator</span>
+                    <span class="sum">+15 800 ₽</span>
+                </span>
+                                    <span class="ticker-item">
+                    <span class="ticker-avatar" style="background:linear-gradient(135deg,#22c55e,#22c55eaa)">S</span>
+                    <span class="nick">Sasha**</span>
+                    <span class="game">·</span>
+                    <span class="game">Mines</span>
+                    <span class="sum">+42 000 ₽</span>
+                </span>
+                            </div>
+        </div>
+    </div>
+</section>
+
+<section class="sec wrap">
+    <div class="brand-intro" data-reveal>
+        <div class="brand-intro-text">
+            <span class="badge brand-intro-badge">О бренде</span>
+            <div class="brand-intro-title">Что такое <span>Panda Casino</span></div>
+                            <p>Панда Казино — современная платформа для онлайн-игры на деньги от международного оператора. Здесь доступна быстрая регистрация, официальный вход и обширный выбор лицензированных слотов. Платформа Panda Casino сочетает широкую бонусную систему и надежную защиту данных. Целевой запрос — регистрация на сайте — раскрыт в отдельном разделе ниже.</p>
+                        <div class="brand-intro-tags">
+                <span>#лицензия_curaçao</span>
+                <span>#быстрые_выплаты</span>
+                <span>#поддержка_24/7</span>
+                <span>#crypto_friendly</span>
+                <span>#mobile_first</span>
+            </div>
+        </div>
+        <div class="brand-intro-stats">
+            <div class="bi-stat">
+                <div class="bi-stat-v">2018</div>
+                <div class="bi-stat-l">Год запуска</div>
+            </div>
+            <div class="bi-stat">
+                <div class="bi-stat-v">2 000+</div>
+                <div class="bi-stat-l">Игр в каталоге</div>
+            </div>
+            <div class="bi-stat">
+                <div class="bi-stat-v">15 мин</div>
+                <div class="bi-stat-l">До выплаты</div>
+            </div>
+            <div class="bi-stat">
+                <div class="bi-stat-v">96.8%</div>
+                <div class="bi-stat-l">Средний RTP</div>
+            </div>
+            <div class="bi-stat">
+                <div class="bi-stat-v">1.2M</div>
+                <div class="bi-stat-l">Игроков</div>
+            </div>
+            <div class="bi-stat">
+                <div class="bi-stat-v">4.9★</div>
+                <div class="bi-stat-l">Рейтинг</div>
+            </div>
+        </div>
+    </div>
+    <style>
+        .brand-intro{display:grid;grid-template-columns:1fr;gap:28px;padding:32px;border-radius:24px;background:linear-gradient(135deg,var(--panel) 0%,var(--panel2) 100%);border:1px solid var(--line);position:relative;overflow:hidden}
+        .brand-intro::before{content:'';position:absolute;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--gold) 22%,transparent),transparent 70%);top:-200px;right:-180px;pointer-events:none}
+        .brand-intro::after{content:'';position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--primary) 22%,transparent),transparent 70%);bottom:-180px;left:-130px;pointer-events:none}
+        @media (min-width:1024px){.brand-intro{grid-template-columns:1.3fr 1fr;gap:40px;padding:42px}}
+        .brand-intro-text{position:relative;z-index:1}
+        .brand-intro-badge{background:color-mix(in srgb,var(--gold) 20%,transparent);color:var(--gold);border-color:color-mix(in srgb,var(--gold) 35%,transparent)}
+        .brand-intro-title{font-family:'Russo One','Manrope',sans-serif;font-weight:400;font-size:clamp(28px,4vw,40px);text-transform:uppercase;letter-spacing:.5px;margin:14px 0 16px;line-height:1.05}
+        .brand-intro-title span{background:linear-gradient(135deg,var(--gold),var(--primary));-webkit-background-clip:text;background-clip:text;color:transparent}
+        .brand-intro-text p{font-size:15px;line-height:1.7;color:var(--muted);margin-bottom:14px}
+        .brand-intro-text p b{color:var(--text);font-weight:700}
+        .brand-intro-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+        .brand-intro-tags span{display:inline-flex;align-items:center;padding:6px 12px;border-radius:8px;font-size:12px;font-weight:600;color:var(--muted);background:rgba(255,255,255,.04);border:1px solid var(--line)}
+        .brand-intro-stats{position:relative;z-index:1;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;align-content:start}
+        @media (min-width:520px){.brand-intro-stats{grid-template-columns:repeat(3,1fr)}}
+        .bi-stat{padding:18px 14px;border-radius:14px;background:rgba(0,0,0,.35);border:1px solid var(--line);text-align:center;transition:transform .2s,border-color .2s,box-shadow .2s}
+        .bi-stat:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--gold) 60%,transparent);box-shadow:0 12px 28px -10px color-mix(in srgb,var(--gold) 30%,transparent)}
+        .bi-stat-v{font-family:'Russo One';font-size:clamp(22px,3vw,32px);background:linear-gradient(180deg,#fff,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1;margin-bottom:6px}
+        .bi-stat-l{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted)}
+    </style>
+</section>
+
+<section class="sec wrap">
+    <div class="sec-head" data-reveal>
+        <h2>Топ <span>слотов</span></h2>
+        <a href="/go/" class="more" rel="nofollow noindex">Все игры
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </a>
+    </div>
+    <div class="slots-grid" data-reveal>
+                    <a href="/go/" rel="nofollow noindex" class="slot">
+                <img src="https://target-invention.ru/assets/images/games/gatesofolympus1000.webp" alt="Gates of Olympus 1000 Panda" loading="lazy">
+                <span class="slot-tag hot">HOT</span>                <div class="slot-overlay">
+                    <div class="slot-name">Gates of Olympus 1000</div>
+                    <div class="slot-prov">Pragmatic Play</div>                </div>
+                <div class="slot-play"><span class="slot-play-btn">Играть</span></div>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="slot">
+                <img src="https://target-invention.ru/assets/images/games/big-bass-bonanza.webp" alt="Big Bass Bonanza Panda" loading="lazy">
+                                <div class="slot-overlay">
+                    <div class="slot-name">Big Bass Bonanza</div>
+                    <div class="slot-prov">Pragmatic Play</div>                </div>
+                <div class="slot-play"><span class="slot-play-btn">Играть</span></div>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="slot">
+                <img src="https://target-invention.ru/assets/images/games/diamond-of-jungle.webp" alt="Diamond of Jungle Панда" loading="lazy">
+                <span class="slot-tag new">NEW</span>                <div class="slot-overlay">
+                    <div class="slot-name">Diamond of Jungle</div>
+                    <div class="slot-prov">NetEnt</div>                </div>
+                <div class="slot-play"><span class="slot-play-btn">Играть</span></div>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="slot">
+                <img src="https://target-invention.ru/assets/images/games/aztec-clusters.webp" alt="Aztec Clusters Панда" loading="lazy">
+                                <div class="slot-overlay">
+                    <div class="slot-name">Aztec Clusters</div>
+                    <div class="slot-prov">Pragmatic Play</div>                </div>
+                <div class="slot-play"><span class="slot-play-btn">Играть</span></div>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="slot">
+                <img src="https://target-invention.ru/assets/images/games/divine-divas.webp" alt="Divine Divas Панда" loading="lazy">
+                <span class="slot-tag top">TOP</span>                <div class="slot-overlay">
+                    <div class="slot-name">Divine Divas</div>
+                    <div class="slot-prov">Play&rsquo;n GO</div>                </div>
+                <div class="slot-play"><span class="slot-play-btn">Играть</span></div>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="slot">
+                <img src="https://target-invention.ru/assets/images/games/dreamshock.webp" alt="Dreamshock Панда" loading="lazy">
+                                <div class="slot-overlay">
+                    <div class="slot-name">Dreamshock</div>
+                    <div class="slot-prov">NetEnt</div>                </div>
+                <div class="slot-play"><span class="slot-play-btn">Играть</span></div>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="slot">
+                <img src="https://target-invention.ru/assets/images/games/hot-fruit.webp" alt="Hot Fruit Panda" loading="lazy">
+                                <div class="slot-overlay">
+                    <div class="slot-name">Hot Fruit</div>
+                    <div class="slot-prov">Microgaming</div>                </div>
+                <div class="slot-play"><span class="slot-play-btn">Играть</span></div>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="slot">
+                <img src="https://target-invention.ru/assets/images/games/phoenix-rising.webp" alt="Phoenix Rising Panda" loading="lazy">
+                <span class="slot-tag new">NEW</span>                <div class="slot-overlay">
+                    <div class="slot-name">Phoenix Rising</div>
+                    <div class="slot-prov">Play&rsquo;n GO</div>                </div>
+                <div class="slot-play"><span class="slot-play-btn">Играть</span></div>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="slot">
+                <img src="https://target-invention.ru/assets/images/games/fruit-machine.webp" alt="Fruit Machine Panda" loading="lazy">
+                                <div class="slot-overlay">
+                    <div class="slot-name">Fruit Machine</div>
+                    <div class="slot-prov">Microgaming</div>                </div>
+                <div class="slot-play"><span class="slot-play-btn">Играть</span></div>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="slot">
+                <img src="https://target-invention.ru/assets/images/games/capymania-yellow.webp" alt="Capymania Yellow Панда" loading="lazy">
+                <span class="slot-tag hot">HOT</span>                <div class="slot-overlay">
+                    <div class="slot-name">Capymania Yellow</div>
+                    <div class="slot-prov">Pragmatic Play</div>                </div>
+                <div class="slot-play"><span class="slot-play-btn">Играть</span></div>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="slot">
+                <img src="https://target-invention.ru/assets/images/games/big-win-x25.webp" alt="Big Win x25 Панда" loading="lazy">
+                                <div class="slot-overlay">
+                    <div class="slot-name">Big Win x25</div>
+                    <div class="slot-prov">NetEnt</div>                </div>
+                <div class="slot-play"><span class="slot-play-btn">Играть</span></div>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="slot">
+                <img src="https://target-invention.ru/assets/images/games/fab-farm.webp" alt="Fab Farm Панда" loading="lazy">
+                                <div class="slot-overlay">
+                    <div class="slot-name">Fab Farm</div>
+                    <div class="slot-prov">Play&rsquo;n GO</div>                </div>
+                <div class="slot-play"><span class="slot-play-btn">Играть</span></div>
+            </a>
+            </div>
+</section>
+
+<section class="sec wrap">
+    <div class="sec-head" data-reveal>
+        <h2>Live <span>казино</span></h2>
+        <a href="/go/" class="more" rel="nofollow noindex">Все ведущие
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </a>
+    </div>
+    <div class="live-grid" data-reveal>
+                    <a href="/go/" rel="nofollow noindex" class="live-cell">
+                <span class="live-badge"><span class="live-dot"></span>Live</span>
+                <img src="https://target-invention.ru/assets/web3/b4794f57b328b2357f6397a5d327fe60.jpg" alt="Russian Roulette · Панда Live Casino" loading="lazy">
+                <div class="live-meta">
+                    <div class="live-name">Russian Roulette</div>
+                    <div class="live-prov">PRAGMATIC</div>
+                </div>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="live-cell">
+                <span class="live-badge"><span class="live-dot"></span>Live</span>
+                <img src="https://target-invention.ru/assets/web3/ab8fa6955c184e1d3d63a464137fe4a7.jpg" alt="Bac Bo · Panda Live Casino" loading="lazy">
+                <div class="live-meta">
+                    <div class="live-name">Bac Bo</div>
+                    <div class="live-prov">EVOLUTION</div>
+                </div>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="live-cell">
+                <span class="live-badge"><span class="live-dot"></span>Live</span>
+                <img src="https://target-invention.ru/assets/web3/fed8b63f53aeaa3ff40656e154e5624e.jpg" alt="Speed Baccarat · Панда Live Casino" loading="lazy">
+                <div class="live-meta">
+                    <div class="live-name">Speed Baccarat</div>
+                    <div class="live-prov">PRAGMATIC</div>
+                </div>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="live-cell">
+                <span class="live-badge"><span class="live-dot"></span>Live</span>
+                <img src="https://target-invention.ru/assets/web3/3f9801db8cf43976ad19441805d93158.png" alt="Ice Fishing · Panda Live Casino" loading="lazy">
+                <div class="live-meta">
+                    <div class="live-name">Ice Fishing</div>
+                    <div class="live-prov">EVOLUTION</div>
+                </div>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="live-cell">
+                <span class="live-badge"><span class="live-dot"></span>Live</span>
+                <img src="https://target-invention.ru/assets/web3/f5474c51b499212a702e6054704d671a.jpg" alt="Crazy Time · Панда Live Casino" loading="lazy">
+                <div class="live-meta">
+                    <div class="live-name">Crazy Time</div>
+                    <div class="live-prov">EVOLUTION</div>
+                </div>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="live-cell">
+                <span class="live-badge"><span class="live-dot"></span>Live</span>
+                <img src="https://target-invention.ru/assets/web3/fa179956a10b17fb3dc2859252a91d6a.jpg" alt="Live Lobby · Панда Live Casino" loading="lazy">
+                <div class="live-meta">
+                    <div class="live-name">Live Lobby</div>
+                    <div class="live-prov">EVOLUTION</div>
+                </div>
+            </a>
+            </div>
+</section>
+
+<section class="sec wrap">
+    <div class="demo-promo" data-reveal>
+        <div class="demo-left">
+            <span class="badge demo-badge">DEMO MODE · 0 ₽</span>
+            <h2 class="demo-title">Попробуй <span>бесплатно</span></h2>
+            <p class="demo-lead">Виртуальный баланс <b>10 000 ₽</b>. Без регистрации, без депозита, без риска. Все механики, мультипликаторы и бонусы — как в реальной игре.</p>
+            <ul class="demo-perks">
+                <li><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Без регистрации и e-mail</li>
+                <li><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Виртуальный баланс — обновляется одним кликом</li>
+                <li><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Все режимы — Slot, Crash, Plinko, Tower, Mines, X50</li>
+                <li><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>RTP, волатильность и механики — как в реальной</li>
+            </ul>
+            <div class="demo-actions">
+                <a href="/go/" rel="nofollow noindex" class="btn btn-gold btn-xl">Играть в демо</a>
+                <a href="/go/" rel="nofollow noindex" class="btn btn-ghost btn-xl">На реальные деньги</a>
+            </div>
+        </div>
+        <div class="demo-right">
+                            <a href="/go/" rel="nofollow noindex" class="demo-slot">
+                    <img src="https://target-invention.ru/assets/images/slots/originals/slot.webp" alt="Демо-режим Slot в Panda" loading="lazy">
+                    <span class="demo-tag">DEMO</span>
+                    <div class="demo-slot-overlay">
+                    <span class="demo-slot-btns">
+                        <span class="demo-mini-btn demo">Демо</span>
+                        <span class="demo-mini-btn real">Реал</span>
+                    </span>
+                    </div>
+                </a>
+                            <a href="/go/" rel="nofollow noindex" class="demo-slot">
+                    <img src="https://target-invention.ru/assets/images/slots/originals/crash.webp" alt="Демо-режим Crash в Панда" loading="lazy">
+                    <span class="demo-tag">DEMO</span>
+                    <div class="demo-slot-overlay">
+                    <span class="demo-slot-btns">
+                        <span class="demo-mini-btn demo">Демо</span>
+                        <span class="demo-mini-btn real">Реал</span>
+                    </span>
+                    </div>
+                </a>
+                            <a href="/go/" rel="nofollow noindex" class="demo-slot">
+                    <img src="https://target-invention.ru/assets/images/slots/originals/plinko.webp" alt="Демо-режим Plinko в Panda" loading="lazy">
+                    <span class="demo-tag">DEMO</span>
+                    <div class="demo-slot-overlay">
+                    <span class="demo-slot-btns">
+                        <span class="demo-mini-btn demo">Демо</span>
+                        <span class="demo-mini-btn real">Реал</span>
+                    </span>
+                    </div>
+                </a>
+                            <a href="/go/" rel="nofollow noindex" class="demo-slot">
+                    <img src="https://target-invention.ru/assets/images/slots/originals/tower.webp" alt="Демо-режим Tower в Панда" loading="lazy">
+                    <span class="demo-tag">DEMO</span>
+                    <div class="demo-slot-overlay">
+                    <span class="demo-slot-btns">
+                        <span class="demo-mini-btn demo">Демо</span>
+                        <span class="demo-mini-btn real">Реал</span>
+                    </span>
+                    </div>
+                </a>
+                            <a href="/go/" rel="nofollow noindex" class="demo-slot">
+                    <img src="https://target-invention.ru/assets/images/slots/originals/wheel.webp" alt="Демо-режим X50 в Панда" loading="lazy">
+                    <span class="demo-tag">DEMO</span>
+                    <div class="demo-slot-overlay">
+                    <span class="demo-slot-btns">
+                        <span class="demo-mini-btn demo">Демо</span>
+                        <span class="demo-mini-btn real">Реал</span>
+                    </span>
+                    </div>
+                </a>
+                            <a href="/go/" rel="nofollow noindex" class="demo-slot">
+                    <img src="https://target-invention.ru/assets/images/slots/originals/mines.webp" alt="Демо-режим Mines в Panda" loading="lazy">
+                    <span class="demo-tag">DEMO</span>
+                    <div class="demo-slot-overlay">
+                    <span class="demo-slot-btns">
+                        <span class="demo-mini-btn demo">Демо</span>
+                        <span class="demo-mini-btn real">Реал</span>
+                    </span>
+                    </div>
+                </a>
+                    </div>
+    </div>
+    <style>
+        .demo-promo{position:relative;display:grid;grid-template-columns:1fr;gap:24px;padding:28px;border-radius:24px;background:linear-gradient(135deg,var(--panel),var(--panel2));border:1px solid var(--line);overflow:hidden}
+        @media (min-width:920px){.demo-promo{grid-template-columns:1fr 1fr;gap:36px;padding:36px}}
+        .demo-promo::before{content:'';position:absolute;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--neon) 40%,transparent),transparent 70%);top:-150px;right:-150px;pointer-events:none}
+        .demo-badge{background:color-mix(in srgb,var(--neon) 20%,transparent);color:var(--neon);border-color:color-mix(in srgb,var(--neon) 35%,transparent)}
+        .demo-title{font-size:clamp(28px,4.5vw,44px);text-transform:uppercase;letter-spacing:.5px;margin:14px 0 10px;line-height:1.05}
+        .demo-title span{color:var(--neon)}
+        .demo-lead{font-size:15px;color:var(--muted);margin-bottom:18px;line-height:1.6}
+        .demo-lead b{color:var(--gold)}
+        .demo-perks{list-style:none;padding:0;margin:0 0 24px;display:flex;flex-direction:column;gap:10px}
+        .demo-perks li{display:flex;align-items:flex-start;gap:10px;font-size:14px;color:var(--text)}
+        .demo-perks li svg{width:18px;height:18px;color:var(--win);flex-shrink:0;margin-top:1px}
+        .demo-perks b{color:var(--gold)}
+        .demo-actions{display:flex;flex-wrap:wrap;gap:10px}
+        .demo-right{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-content:start}
+        .demo-slot{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:1/1.15;background:#000;border:1px solid var(--line);transition:transform .25s,box-shadow .25s,border-color .25s}
+        .demo-slot:hover{transform:translateY(-4px) scale(1.04);border-color:var(--neon);box-shadow:0 16px 36px -10px color-mix(in srgb,var(--neon) 50%,transparent);z-index:2}
+        .demo-slot img{width:100%;height:100%;object-fit:cover;transition:transform .35s,filter .25s}
+        .demo-slot:hover img{transform:scale(1.06);filter:brightness(.55)}
+        .demo-tag{position:absolute;top:8px;right:8px;font-family:'Russo One';font-size:9px;letter-spacing:1.5px;padding:4px 8px;border-radius:6px;color:#000;background:linear-gradient(135deg,var(--neon),var(--gold));z-index:2}
+        .demo-slot-overlay{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:10px;z-index:2}
+        .demo-slot-name{font-weight:800;font-size:11px;color:#fff;text-shadow:0 2px 8px #000;line-height:1.2;margin-bottom:6px}
+        .demo-slot-btns{display:flex;gap:4px;opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s}
+        .demo-slot:hover .demo-slot-btns{opacity:1;transform:translateY(0)}
+        .demo-mini-btn{flex:1;text-align:center;font-size:9px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:6px 4px;border-radius:6px}
+        .demo-mini-btn.demo{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.2)}
+        .demo-mini-btn.real{background:linear-gradient(135deg,var(--primary),var(--primary2));color:#fff}
+    </style>
+</section>
+
+<section class="sec wrap">
+    <div class="sec-head" data-reveal>
+        <h2>Калькулятор <span>бонуса</span></h2>
+    </div>
+    <div class="calc" data-reveal>
+        <div>
+            <div class="calc-title">Сколько внесёте на счёт?</div>
+            <div class="calc-help">Двигай слайдер — увидишь итоговую сумму с бонусом 100% и количество фриспинов</div>
+            <div class="calc-current">
+                <span class="calc-current-l">Депозит</span>
+                <span class="calc-current-v" id="calc-deposit">10 000 ₽</span>
+            </div>
+            <input id="calc-input" type="range" min="500" max="100000" step="500" value="10000" class="calc-slider">
+            <div class="calc-marks">
+                <span>500 ₽</span>
+                <span>50 000 ₽</span>
+                <span>100 000 ₽</span>
+            </div>
+        </div>
+        <div class="calc-result">
+            <div class="calc-result-label">Итого на балансе</div>
+            <div class="calc-result-value" id="calc-out">20 000 ₽</div>
+            <div class="calc-result-meta">+ <b id="calc-fs">125 фриспинов</b> в подарок</div>
+            <a href="/go/" rel="nofollow noindex" class="btn btn-primary" style="margin-top:14px;width:100%">Внести депозит</a>
+        </div>
+    </div>
+</section>
+
+<section class="sec wrap">
+    <div class="sec-head" data-reveal>
+        <h2>Что вас ждёт</h2>
+    </div>
+    <div class="cta-grid">
+                    <a href="/go/" rel="nofollow noindex" class="cta-card" data-reveal>
+                <span class="cta-pill">TOP</span>                <div class="cta-icon"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></div>
+                <h3 class="cta-title">Бонус 100% + 250 FS</h3>
+                <div class="cta-sub">На первый депозит</div>
+                <span class="cta-go">Перейти
+                <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+            </span>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="cta-card" data-reveal>
+                                <div class="cta-icon"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M6 12h.01M18 12h.01"/></svg></div>
+                <h3 class="cta-title">Кэшбэк до 15%</h3>
+                <div class="cta-sub">Каждую неделю на счёт</div>
+                <span class="cta-go">Перейти
+                <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+            </span>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="cta-card" data-reveal>
+                <span class="cta-pill">HOT</span>                <div class="cta-icon"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v6a5 5 0 0 1-10 0V4zM3 4h4v3a3 3 0 0 1-3 3 1 1 0 0 1-1-1V4zM21 4h-4v3a3 3 0 0 0 3 3 1 1 0 0 0 1-1V4z"/></svg></div>
+                <h3 class="cta-title">Турниры ₽5 000 000</h3>
+                <div class="cta-sub">Ежедневные призовые</div>
+                <span class="cta-go">Перейти
+                <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+            </span>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="cta-card" data-reveal>
+                                <div class="cta-icon"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="3"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
+                <h3 class="cta-title">Скачать APK</h3>
+                <div class="cta-sub">Android · iOS · Mobile</div>
+                <span class="cta-go">Перейти
+                <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+            </span>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="cta-card" data-reveal>
+                                <div class="cta-icon"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                <h3 class="cta-title">Рабочее зеркало</h3>
+                <div class="cta-sub">Заходи без VPN</div>
+                <span class="cta-go">Перейти
+                <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+            </span>
+            </a>
+                    <a href="/go/" rel="nofollow noindex" class="cta-card" data-reveal>
+                                <div class="cta-icon"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M2 4l3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14"/></svg></div>
+                <h3 class="cta-title">VIP-статус</h3>
+                <div class="cta-sub">Персональный менеджер</div>
+                <span class="cta-go">Перейти
+                <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+            </span>
+            </a>
+            </div>
+</section>
+
+    <section class="sec wrap">
+                <div class="about-grid" data-reveal>
+                            <aside class="about-toc">
+                    <div class="about-toc-title">Содержание</div>
+                    <ul>
+                                                    <li><a href="#kak-zarehystryrovatsia-na-panda-casino-dlia-yhry-na-denhy"><span class="dot"></span>Как зарегистрироваться на Panda Casino для игры на деньги</a></li>
+                                                    <li><a href="#osobennosty-platformy-panda-kazyno-onlayn"><span class="dot"></span>Особенности платформы Панда казино онлайн</a></li>
+                                                    <li><a href="#bonusnaia-systema-y-aktsyy-panda-casino"><span class="dot"></span>Бонусная система и акции Panda Casino</a></li>
+                                                    <li><a href="#yhrovye-avtomaty-y-live-kazyno-panda-kazyno"><span class="dot"></span>Игровые автоматы и live-казино Панда Казино</a></li>
+                                                    <li><a href="#popolnenye-schyota-y-vyvod-vyyhryshey"><span class="dot"></span>Пополнение счёта и вывод выигрышей</a></li>
+                                                    <li><a href="#sluzhba-podderzhky-y-bezopasnost-na-panda-casino"><span class="dot"></span>Служба поддержки и безопасность на Panda Casino</a></li>
+                                            </ul>
+                </aside>
+                        <article class="about-body">
+                <h2 id="kak-zarehystryrovatsia-na-panda-casino-dlia-yhry-na-denhy">Как зарегистрироваться на Panda Casino для игры на деньги</h2>
+<p>Регистрация на официальном сайте Panda Casino занимает всего несколько минут. Для открытия доступа к игровым автоматам и бонусным предложениям нужно заполнить электронную форму. После подтверждения данных появится возможность войти в личный кабинет и активировать приветственный бонус.</p>
+<ol>
+<li>Перейти на официальный сайт Панда Казино и выбрать пункт регистрации.</li>
+<li>Ввести адрес электронной почты, создать уникальный пароль и подтвердить возраст старше 18 лет.</li>
+<li>Подтвердить регистрацию через ссылку в электронном письме.</li>
+<li>Войти в личный кабинет и завершить настройку профиля.</li>
+</ol>
+<p>Платформа требует минимального количества информации для быстрой регистрации, обеспечивая при этом высокий уровень безопасности данных и быстрый вход в систему.</p>
+<h2 id="osobennosty-platformy-panda-kazyno-onlayn">Особенности платформы Панда казино онлайн</h2>
+<p>Казино Панда выделяется простым интерфейсом и быстрой навигацией между разделами. Официальный сайт онлайн казино постоянно обновляется, чтобы соответствовать современным стандартам и предпочтениям игроков России и СНГ. Доступно более 1 700 сертифицированных слотов от ведущих провайдеров.</p>
+<ul>
+<li>Яркий каталог игр: лицензированный софт Pragmatic Play, NetEnt, Play'n GO, Nolimit City, Hacksaw Gaming, BGaming.</li>
+<li>Доступность платформы с любых устройств через браузер — мобильная версия адаптируется под смартфоны.</li>
+<li>Проверенный уровень RTP (до 98,5 % по ряду игровых автоматов).</li>
+</ul>
+<p>Платформа работает по лицензии Кюрасао и предоставляет защищённый вход через официальный сайт и зеркало.</p>
+<h2 id="bonusnaia-systema-y-aktsyy-panda-casino">Бонусная система и акции Panda Casino</h2>
+<p>Panda Casino предлагает гибкую бонусную программу для новых и постоянных участников. Приветственный пакет на первый депозит составляет 125 % до 45 000 ₽ + 115 фриспинов. Вейджер устанавливается на уровне x40.</p>
+<ul>
+<li>Кэшбэк до 10 % каждую неделю.</li>
+<li>Персональные бонусы в рамках программы лояльности — бесплатные вращения и акции по запросу.</li>
+<li>Временные промокоды для активации дополнительных подарков в Panda Casino.</li>
+</ul>
+<p>Все актуальные акции отображаются в личном кабинете и доступны после регистрации.</p>
+<h2 id="yhrovye-avtomaty-y-live-kazyno-panda-kazyno">Игровые автоматы и live-казино Панда Казино</h2>
+<p>Каталог слотов Панда Казино охватывает более 1 700 игр с высокими коэффициентами выплат. Популярные позиции — Sweet Bonanza, Gates of Olympus, Big Bass Bonanza, Book of Dead. Для любителей live-казино доступны рулетка, блэкджек, баккара, покер с дилерами Evolution Gaming.</p>
+<ul>
+<li>Автоматизированная фильтрация — поиск по провайдерам и жанрам.</li>
+<li>Полный спектр ставок — от 1 ₽ до 300 000 ₽ на одну игру.</li>
+<li>Деморежим тестирования слотов без вложений.</li>
+</ul>
+<p>Платформа поддерживает систему быстрой загрузки игр и гарантирует честность розыгрышей.</p>
+<h2 id="popolnenye-schyota-y-vyvod-vyyhryshey">Пополнение счёта и вывод выигрышей</h2>
+<p>Casino Panda работает с ведущими платёжными системами, что обеспечивает быстрые депозиты и вывод средств. К зачислению принимаются рубли, пополнение счёта возможно с карты и электронными кошельками.</p>
+<ul>
+<li>Минимальный депозит — 600 ₽, минимальный вывод — 1 100 ₽.</li>
+<li>Среднее время вывода выигрыша — до 2 часов.</li>
+<li>Мониторинг и поддержка платежей — 24/7.</li>
+</ul>
+<p>Официальный сайт казино не взимает комиссию на ввод и вывод, что удобно для частых пользователей игровых автоматов.</p>
+<h2 id="sluzhba-podderzhky-y-bezopasnost-na-panda-casino">Служба поддержки и безопасность на Panda Casino</h2>
+<p>Служба поддержки Panda Casino работает круглосуточно. Для игроков предусмотрены оперативные консультации через онлайн-чат и электронную почту. Каждый запрос рассматривается в течение 10 минут. Официальный сайт онлайн казино подтверждён международной лицензией Кюрасао, что гарантирует защиту персональных данных пользователей и честные выплаты.</p>
+<p>Платформа продвигает ответственную игру: все участники должны соблюдать правила и подтверждать совершеннолетие при регистрации.</p>            </article>
+        </div>
+        <style>
+            .about-grid{display:grid;grid-template-columns:1fr;gap:24px}
+            @media (min-width:920px){.about-grid{grid-template-columns:260px 1fr;gap:36px}}
+            .about-toc{position:sticky;top:80px;align-self:start;padding:20px;border-radius:18px;background:var(--panel);border:1px solid var(--line);max-height:calc(100vh - 100px);overflow-y:auto}
+            .about-toc-title{font-family:'Russo One';font-size:13px;text-transform:uppercase;letter-spacing:1.5px;color:var(--gold);margin-bottom:14px}
+            .about-toc ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:4px}
+            .about-toc a{display:flex;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;font-size:13px;color:var(--muted);transition:all .2s;line-height:1.4}
+            .about-toc a:hover{background:rgba(255,255,255,.04);color:var(--text)}
+            .about-toc .dot{flex-shrink:0;width:6px;height:6px;border-radius:50%;background:var(--primary);margin-top:6px;opacity:.6;transition:opacity .2s,box-shadow .2s}
+            .about-toc a:hover .dot{opacity:1;box-shadow:0 0 8px var(--primary)}
+            .about-body{padding:28px;border-radius:18px;background:var(--panel);border:1px solid var(--line);font-size:15px;line-height:1.75;color:var(--text)}
+            .about-body h2{font-family:'Russo One';font-size:22px;text-transform:uppercase;letter-spacing:.5px;color:var(--gold);margin:28px 0 14px;padding-top:14px;line-height:1.2;scroll-margin-top:80px}
+            .about-body h2:first-child{margin-top:0;padding-top:0}
+            .about-body h3{font-size:18px;color:var(--text);margin:22px 0 10px;font-weight:700}
+            .about-body p{color:var(--muted);margin-bottom:14px}
+            .about-body strong,.about-body b{color:var(--text);font-weight:700}
+            .about-body em,.about-body i{color:var(--gold);font-style:normal;font-weight:600}
+            .about-body ul,.about-body ol{margin:14px 0 14px 0;padding-left:0;list-style:none}
+            .about-body ul li,.about-body ol li{position:relative;padding:6px 0 6px 28px;color:var(--muted);line-height:1.6}
+            .about-body ul li::before{content:'';position:absolute;left:6px;top:14px;width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--gold));box-shadow:0 0 8px color-mix(in srgb,var(--primary) 60%,transparent)}
+            .about-body ol{counter-reset:n}
+            .about-body ol li{counter-increment:n}
+            .about-body ol li::before{content:counter(n);position:absolute;left:0;top:6px;width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--primary2));color:#fff;font-weight:800;font-size:11px;display:flex;align-items:center;justify-content:center}
+            .about-body table{width:100%;border-collapse:separate;border-spacing:0;margin:18px 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+            .about-body table th,.about-body table td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}
+            .about-body table tr:last-child td{border-bottom:none}
+            .about-body table th{background:var(--panel2);color:var(--gold);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:1px}
+            .about-body table td{background:rgba(255,255,255,.02);color:var(--text)}
+            .about-body table tr:nth-child(even) td{background:rgba(255,255,255,.04)}
+            .about-body a{color:var(--primary);text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--primary) 40%,transparent);text-underline-offset:3px;transition:color .2s}
+            .about-body a:hover{color:var(--gold)}
+        </style>
+    </section>
+
+    <section class="sec wrap">
+        <div class="sec-head" data-reveal>
+            <h2>Отзывы <span>игроков</span></h2>
+            <span class="more"><svg width="14" height="14" fill="var(--gold)" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> Рейтинг 4.9 / 5</span>
+        </div>
+        <div itemscope itemtype="https://schema.org/Product" data-reveal>
+            <meta itemprop="name" content="Панда">
+            <span itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating" style="display:none">
+            <meta itemprop="ratingValue" content="4.9">
+            <meta itemprop="ratingCount" content="3">
+            <meta itemprop="bestRating" content="5">
+        </span>
+            <div class="reviews-grid">
+                                    <div class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+                        <div class="review-head">
+                            <span class="review-avatar" style="background:linear-gradient(135deg,#ff5722,#ff5722aa)">И</span>
+                            <div>
+                                <div class="review-name" itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Игорь, Москва</span></div>
+                                <div class="review-stars" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+                                    <meta itemprop="ratingValue" content="5">
+                                    <meta itemprop="bestRating" content="5">
+                                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                </div>
+                            </div>
+                            <span class="review-verified" title="Проверенный отзыв"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+                        </div>
+                        <div class="review-body" itemprop="reviewBody">Регистрация прошла быстро, личный кабинет открылся сразу. Бонус начислили за первый депозит, тестировал выплаты — все пришло за два часа. Удобный сервис для постоянной игры.</div>
+                    </div>
+                                    <div class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+                        <div class="review-head">
+                            <span class="review-avatar" style="background:linear-gradient(135deg,#7c5bff,#7c5bffaa)">Ю</span>
+                            <div>
+                                <div class="review-name" itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Юлия М., 34 года</span></div>
+                                <div class="review-stars" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+                                    <meta itemprop="ratingValue" content="5">
+                                    <meta itemprop="bestRating" content="5">
+                                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                </div>
+                            </div>
+                            <span class="review-verified" title="Проверенный отзыв"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+                        </div>
+                        <div class="review-body" itemprop="reviewBody">Выделю обширный каталог автоматов — слоты грузятся моментально. Моментальные выплаты порадовали, поддержка работает быстро. Использую мобильную версию на Android, все функции работают надежно.</div>
+                    </div>
+                                    <div class="review-card" itemprop="review" itemscope itemtype="https://schema.org/Review">
+                        <div class="review-head">
+                            <span class="review-avatar" style="background:linear-gradient(135deg,#ffb700,#ffb700aa)">С</span>
+                            <div>
+                                <div class="review-name" itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Сергей, Нижний Новгород</span></div>
+                                <div class="review-stars" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+                                    <meta itemprop="ratingValue" content="5">
+                                    <meta itemprop="bestRating" content="5">
+                                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                </div>
+                            </div>
+                            <span class="review-verified" title="Проверенный отзыв"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
+                        </div>
+                        <div class="review-body" itemprop="reviewBody">Пополнение счета и вывод выигрыша на Panda Casino простые, без лишних комиссий. Получил кэшбэк за неделю. Использую только лицензионные игры, интерфейс платформы интуитивный.</div>
+                    </div>
+                            </div>
+        </div>
+        <style>
+            .reviews-grid{display:grid;grid-template-columns:1fr;gap:14px}
+            @media (min-width:640px){.reviews-grid{grid-template-columns:repeat(2,1fr)}}
+            @media (min-width:1024px){.reviews-grid{grid-template-columns:repeat(3,1fr)}}
+            .review-card{padding:22px;border-radius:18px;background:linear-gradient(160deg,var(--panel),var(--panel2));border:1px solid var(--line);transition:transform .25s,border-color .25s,box-shadow .25s}
+            .review-card:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--primary) 50%,transparent);box-shadow:0 14px 32px -10px color-mix(in srgb,var(--primary) 30%,transparent)}
+            .review-head{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+            .review-avatar{flex-shrink:0;width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;color:#fff;box-shadow:0 0 0 2px rgba(255,255,255,.06)}
+            .review-name{font-weight:700;color:var(--text);font-size:14px;margin-bottom:2px}
+            .review-stars{display:flex;gap:1px;color:var(--gold);font-size:13px}
+            .review-verified{margin-left:auto;width:24px;height:24px;border-radius:50%;background:color-mix(in srgb,var(--win) 18%,transparent);color:var(--win);display:inline-flex;align-items:center;justify-content:center}
+            .review-body{font-size:14px;line-height:1.65;color:var(--muted)}
+            .sec-head .more{display:inline-flex;align-items:center;gap:6px;color:var(--gold);font-weight:700;text-transform:uppercase;font-size:13px;letter-spacing:1.2px}
+        </style>
+    </section>
+
+<section class="wrap">
+    <div class="trust-strip">
+        <div class="trust-track">
+                            <span class="trust-item">
+                <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>                </svg>
+                Лицензия Curaçao 365/JAZ            </span>
+                            <span class="trust-item">
+                <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>                </svg>
+                SSL 256-bit шифрование            </span>
+                            <span class="trust-item">
+                <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="1"/><path d="M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5z"/><path d="M3.8 20.2c-2.04-2.03-.02-7.36 4.5-11.9 4.54-4.52 9.87-6.54 11.9-4.5 2.04 2.03.02 7.36-4.5 11.9-4.54 4.52-9.87 6.54-11.9 4.5z"/>                </svg>
+                RNG аудит iTechLabs            </span>
+                            <span class="trust-item">
+                <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <path d="M18 11V6a2 2 0 0 0-4 0v5M6 11V8a2 2 0 0 1 4 0v3M14 10V4a2 2 0 0 0-4 0v6M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8V8a2 2 0 1 1 4 0"/>                </svg>
+                GamCare ответственная игра            </span>
+                            <span class="trust-item">
+                <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>                </svg>
+                Поддержка 24/7            </span>
+                            <span class="trust-item">
+                <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>                </svg>
+                Выплаты от 15 минут            </span>
+                            <span class="trust-item">
+                <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>                </svg>
+                Лицензия Curaçao 365/JAZ            </span>
+                            <span class="trust-item">
+                <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>                </svg>
+                SSL 256-bit шифрование            </span>
+                            <span class="trust-item">
+                <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="1"/><path d="M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5z"/><path d="M3.8 20.2c-2.04-2.03-.02-7.36 4.5-11.9 4.54-4.52 9.87-6.54 11.9-4.5 2.04 2.03.02 7.36-4.5 11.9-4.54 4.52-9.87 6.54-11.9 4.5z"/>                </svg>
+                RNG аудит iTechLabs            </span>
+                            <span class="trust-item">
+                <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <path d="M18 11V6a2 2 0 0 0-4 0v5M6 11V8a2 2 0 0 1 4 0v3M14 10V4a2 2 0 0 0-4 0v6M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8V8a2 2 0 1 1 4 0"/>                </svg>
+                GamCare ответственная игра            </span>
+                            <span class="trust-item">
+                <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>                </svg>
+                Поддержка 24/7            </span>
+                            <span class="trust-item">
+                <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>                </svg>
+                Выплаты от 15 минут            </span>
+                    </div>
+    </div>
+</section>
+
+<section class="sec wrap">
+    <div class="sec-head" data-reveal>
+        <h2>Вопросы и <span>ответы</span></h2>
+    </div>
+    <div class="faq-list">
+                    <details class="faq-item" data-reveal style="transition-delay:0ms" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                <summary class="faq-summary">
+                    <h3 class="faq-q" itemprop="name">Какие документы нужны для регистрации на Panda Casino?</h3>
+                    <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                </summary>
+                <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><span itemprop="text">Для создания учётной записи на Panda Casino потребуется действующая электронная почта и подтверждение возраста. Иногда администрация может запросить скан паспорта для верификации личности при выводе крупных выигрышей.</span></div>
+            </details>
+                    <details class="faq-item" data-reveal style="transition-delay:60ms" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                <summary class="faq-summary">
+                    <h3 class="faq-q" itemprop="name">Сколько времени занимает вывод выигрышей на Панда Казино?</h3>
+                    <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                </summary>
+                <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><span itemprop="text">В среднем средства поступают на карту или электронный кошелёк в течение 1–2 часов после подтверждения заявки. Задержки возможны при необходимости дополнительной проверки данных.</span></div>
+            </details>
+                    <details class="faq-item" data-reveal style="transition-delay:120ms" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                <summary class="faq-summary">
+                    <h3 class="faq-q" itemprop="name">Есть ли приветственный бонус у Панда Казино?</h3>
+                    <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                </summary>
+                <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><span itemprop="text">Приветственный бонус доступен после первого депозита: 125 % от суммы + 115 фриспинов. Для отыгрыша бонуса установлен вейджер x40. Получить его можно только после регистрации.</span></div>
+            </details>
+                    <details class="faq-item" data-reveal style="transition-delay:180ms" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                <summary class="faq-summary">
+                    <h3 class="faq-q" itemprop="name">Что делать при недоступности официального сайта Панда Казино?</h3>
+                    <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                </summary>
+                <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><span itemprop="text">В случае блокировки основного домена можно воспользоваться рабочим зеркалом. Его адрес всегда сообщается в рассылках или открыт в чате поддержки, чтобы обеспечить непрерывный вход в личный кабинет.</span></div>
+            </details>
+                    <details class="faq-item" data-reveal style="transition-delay:240ms" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                <summary class="faq-summary">
+                    <h3 class="faq-q" itemprop="name">Можно ли играть на Panda Casino с мобильного телефона?</h3>
+                    <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                </summary>
+                <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><span itemprop="text">Panda Casino полностью адаптирован под смартфоны и планшеты. Мобильная версия открывается через браузер, не требует отдельной установки и предоставляет полный функционал сайта.</span></div>
+            </details>
+            </div>
+</section>
+
+<section class="sec wrap">
+    <div class="bonus-card" style="text-align:center" data-reveal>
+        <div class="bonus-rays"></div>
+        <h2 style="font-size:clamp(28px,5vw,48px);text-transform:uppercase;letter-spacing:1px;margin-bottom:14px">Готовы испытать удачу?</h2>
+        <p style="font-size:16px;color:var(--muted);max-width:520px;margin:0 auto 22px">Регистрация — 2 минуты. Депозит — мгновенно. Бонус — автоматически.</p>
+        <a href="/go/" rel="nofollow noindex" class="btn btn-gold btn-xl">Получить бонус 100% + 250 FS</a>
+    </div>
+</section>
+
+<footer class="ftr">
+    <div class="wrap">
+        <div class="ftr-row">
+            <a href="/go/" rel="nofollow noindex" class="logo">
+                <span class="l1">Panda</span>
+                <span class="l2">CASINO</span>
+            </a>
+            <div class="ftr-payments">
+                                    <span class="pay-pill">Visa</span>
+                                    <span class="pay-pill">MasterCard</span>
+                                    <span class="pay-pill">МИР</span>
+                                    <span class="pay-pill">Bitcoin</span>
+                                    <span class="pay-pill">USDT</span>
+                                    <span class="pay-pill">ЮMoney</span>
+                            </div>
+        </div>
+        <div class="ftr-disc">
+            <span class="age-badge">18+</span>
+            Panda Casino работает по лицензии Curaçao eGaming · &copy; 2026 · Игра на реальные деньги доступна лицам старше 18 лет. Помните об ответственной игре.
+        </div>
+    </div>
+</footer>
+
+<div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="true"></div>
+
+<style>
+    @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+    /* Toasts */
+    .toast-stack{position:fixed;bottom:24px;left:24px;z-index:150;display:flex;flex-direction:column-reverse;gap:10px;pointer-events:none}
+    .toast{display:flex;align-items:center;gap:12px;min-width:280px;max-width:340px;padding:12px 14px;border-radius:14px;background:color-mix(in srgb,var(--panel) 92%,transparent);backdrop-filter:blur(12px);border:1px solid var(--line);box-shadow:0 14px 40px rgba(0,0,0,.5);pointer-events:auto;transform:translateX(-120%);opacity:0;transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .3s}
+    .toast.in{transform:translateX(0);opacity:1}
+    .toast-avatar{flex-shrink:0;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;color:#fff;font-family:'Russo One'}
+    .toast-body{flex:1;min-width:0;font-size:13px;line-height:1.35;color:var(--text)}
+    .toast-body b{color:var(--gold)}
+    .toast-body .toast-title{font-weight:700;margin-bottom:2px}
+    .toast-body .toast-meta{font-size:11px;color:var(--muted)}
+    .toast-action{flex-shrink:0;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:var(--primary);text-decoration:none;padding:6px 10px;border-radius:8px;border:1px solid color-mix(in srgb,var(--primary) 40%,transparent);transition:background .2s,color .2s}
+    .toast-action:hover{background:var(--primary);color:#fff}
+</style>
+
+<a href="/go/" rel="nofollow noindex" class="stick">
+    Получить бонус 100% + 250FS
+    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+</a>
+
+<script>
+    // Reveal on scroll
+    const obs = new IntersectionObserver((es) => {
+        es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }});
+    }, { threshold: 0, rootMargin: '300px 0px 300px 0px' });
+    document.querySelectorAll('[data-reveal]').forEach(el => obs.observe(el));
+    // Safety net — force-show anything still hidden after 2.5s (prevents black gaps if IO never fires)
+    setTimeout(() => {
+        document.querySelectorAll('[data-reveal]:not(.visible)').forEach(el => el.classList.add('visible'));
+    }, 2500);
+
+    // Countdown
+    (function(){
+        const tH = document.getElementById('t-h'), tM = document.getElementById('t-m'), tS = document.getElementById('t-s');
+        if (!tH) return;
+        const end = Date.now() + (23*3600 + 11*60 + 42) * 1000;
+        function tick() {
+            let s = Math.max(0, Math.floor((end - Date.now())/1000));
+            tH.textContent = String(Math.floor(s/3600)).padStart(2,'0');
+            tM.textContent = String(Math.floor((s%3600)/60)).padStart(2,'0');
+            tS.textContent = String(s%60).padStart(2,'0');
+        }
+        tick(); setInterval(tick, 1000);
+    })();
+
+    // Bonus calculator
+    (function(){
+        const inp = document.getElementById('calc-input'),
+            out = document.getElementById('calc-out'),
+            fs  = document.getElementById('calc-fs'),
+            dep = document.getElementById('calc-deposit');
+        if (!inp) return;
+        function fmt(n){return n.toLocaleString('ru-RU')+' ₽'}
+        function update(){
+            const v = parseInt(inp.value, 10);
+            const total = v * 2;
+            const spins = Math.min(250, Math.floor(v / 80));
+            if (dep) dep.textContent = fmt(v);
+            out.textContent = fmt(total);
+            fs.textContent = spins + ' фриспинов';
+            const p = ((v - inp.min) / (inp.max - inp.min)) * 100;
+            inp.style.setProperty('--p', p + '%');
+        }
+        inp.addEventListener('input', update); update();
+    })();
+
+    // Online jitter
+    (function(){
+        const el = document.getElementById('onlineCount');
+        if (!el) return;
+        let n = 2184;
+        setInterval(() => {
+            n += Math.floor(Math.random()*15) - 7;
+            n = Math.max(1500, Math.min(3500, n));
+            el.textContent = n.toLocaleString('ru-RU');
+        }, 2800);
+    })();
+
+    // Spotlight follows cursor (smoothed)
+    (function(){
+        const sp = document.getElementById('spotlight');
+        if (!sp || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        let tx = -1000, ty = -1000, x = -1000, y = -1000, raf;
+        document.addEventListener('mousemove', (e) => { tx = e.clientX; ty = e.clientY; });
+        function loop(){
+            x += (tx - x) * 0.12; y += (ty - y) * 0.12;
+            sp.style.transform = `translate3d(${x}px,${y}px,0) translate(-50%,-50%)`;
+            raf = requestAnimationFrame(loop);
+        }
+        loop();
+    })();
+
+    // 3D tilt on hero cards
+    (function(){
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        document.querySelectorAll('[data-tilt]').forEach(el => {
+            el.addEventListener('mousemove', (e) => {
+                const r = el.getBoundingClientRect();
+                const px = (e.clientX - r.left) / r.width;
+                const py = (e.clientY - r.top) / r.height;
+                const rx = (0.5 - py) * 8;  // max 8deg
+                const ry = (px - 0.5) * 10;
+                el.style.transform = `perspective(1200px) rotateX(${rx}deg) rotateY(${ry}deg) scale3d(1.02,1.02,1.02)`;
+            });
+            el.addEventListener('mouseleave', () => {
+                el.style.transform = '';
+            });
+        });
+    })();
+
+    // Live activity toasts — social proof
+    (function(){
+        const stack = document.getElementById('toastStack');
+        if (!stack) return;
+        const palette = ['#ff5722','#7c5bff','#16a34a','#ffd700','#dc2626','#06b6d4'];
+        const messages = [
+            {kind:'win',  name:'Кирилл',     city:'Москва',   sum:47800,  game:'Gates of Olympus'},
+            {kind:'reg',  name:'Анна',       city:'СПб',      sum:0,      game:''},
+            {kind:'win',  name:'Дмитрий',    city:'Казань',   sum:183220, game:'Big Bass Bonanza'},
+            {kind:'cash', name:'Lucky77',    city:'Сочи',     sum:142600, game:''},
+            {kind:'win',  name:'Marina***',  city:'Минск',    sum:12450,  game:'Sweet Bonanza'},
+            {kind:'reg',  name:'Игорь',      city:'Ростов',   sum:0,      game:''},
+            {kind:'win',  name:'Валерий',    city:'Уфа',      sum:240015, game:'Crazy Time'},
+            {kind:'bonus',name:'Ольга',      city:'Самара',   sum:0,      game:''},
+            {kind:'win',  name:'Sasha**',    city:'Тверь',    sum:42000,  game:'Mines'},
+            {kind:'cash', name:'Виктор',     city:'Калуга',   sum:67320,  game:''},
+        ];
+        const ref = '/go/';
+        const brand = 'Панда';
+        let idx = Math.floor(Math.random() * messages.length);
+        function fmt(n){return n.toLocaleString('ru-RU')+' ₽'}
+        function build(m){
+            const initial = m.name.charAt(0).toUpperCase();
+            const color = palette[Math.floor(Math.random()*palette.length)];
+            const t = document.createElement('div');
+            t.className = 'toast';
+            let title = '', meta = '', action = 'Играть';
+            if (m.kind === 'win'){ title = `${m.name} выиграл <b>+${fmt(m.sum)}</b>`; meta = `${m.game} · ${m.city}`; }
+            else if (m.kind === 'reg'){ title = `${m.name} зарегистрировался в ${brand}`; meta = `${m.city} · только что`; }
+            else if (m.kind === 'cash'){ title = `${m.name} вывел <b>${fmt(m.sum)}</b>`; meta = `${m.city} · 1 минуту назад`; }
+            else if (m.kind === 'bonus'){ title = `${m.name} активировала бонус 100%`; meta = `${m.city} · только что`; }
+            t.innerHTML = `<span class="toast-avatar" style="background:linear-gradient(135deg,${color},${color}aa)">${initial}</span>
+            <div class="toast-body"><div class="toast-title">${title}</div><div class="toast-meta">${meta}</div></div>
+            <a href="${ref}" rel="nofollow noindex" class="toast-action">${action}</a>`;
+            return t;
+        }
+        function pushOne(){
+            const m = messages[idx % messages.length];
+            idx++;
+            const t = build(m);
+            stack.appendChild(t);
+            requestAnimationFrame(() => requestAnimationFrame(() => t.classList.add('in')));
+            setTimeout(() => {
+                t.classList.remove('in');
+                setTimeout(() => t.remove(), 500);
+            }, 5500);
+        }
+        // First toast — 4s after load
+        setTimeout(() => {
+            pushOne();
+            setInterval(pushOne, 9000);
+        }, 4000);
+    })();
+
+    // Sparkle particles on click (anywhere on page)
+    (function(){
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const colors = [getComputedStyle(document.documentElement).getPropertyValue('--primary').trim() || '#ff0078',
+            getComputedStyle(document.documentElement).getPropertyValue('--gold').trim()    || '#ffd700',
+            getComputedStyle(document.documentElement).getPropertyValue('--neon').trim()    || '#00ffd5'];
+        document.addEventListener('click', (e) => {
+            for (let i = 0; i < 8; i++) {
+                const s = document.createElement('span');
+                s.className = 'cursor-spark';
+                s.style.left = e.clientX + 'px';
+                s.style.top  = e.clientY + 'px';
+                s.style.background = colors[i % colors.length];
+                s.style.boxShadow = `0 0 12px ${colors[i % colors.length]}`;
+                const ang = (Math.PI * 2 * i) / 8 + Math.random() * 0.5;
+                const dist = 30 + Math.random() * 50;
+                s.style.setProperty('--dx', Math.cos(ang) * dist + 'px');
+                s.style.setProperty('--dy', Math.sin(ang) * dist + 'px');
+                document.body.appendChild(s);
+                setTimeout(() => s.remove(), 800);
+            }
+        });
+    })();
+</script>
+
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"38f0286a2f184936833bbf18e6594bec","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
