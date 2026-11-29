@@ -111,7 +111,6 @@ def build_state():
         "created_utc": datetime.now(timezone.utc).isoformat(),
         "queue": queue,
         "cursor": 0,
-        "occurrences_by_url": grouped,
         "rejected_url_occurrences": rejected,
         "counts": {
             "source_url_occurrences": len(occurrences),
@@ -144,12 +143,16 @@ def merge_new_occurrences(state):
         if not normalized:
             rejected.append({"reason": reason, "occurrence": row})
         else:
-            grouped.setdefault(normalized, []).append(row)
+            grouped.setdefault(normalized, []).append(project_occurrence(row))
+
+    if TARGET_INDEX_FILE.exists():
+        target_index = json.loads(TARGET_INDEX_FILE.read_text(encoding="utf-8"))
+    else:
+        target_index = {}
 
     known_targets = set(state.get("queue", []))
-    by_url = state.setdefault("occurrences_by_url", {})
     for url in sorted(grouped):
-        existing = by_url.setdefault(url, [])
+        existing = target_index.setdefault(url, [])
         seen = {occurrence_key(x) for x in existing}
         for row in grouped[url]:
             key = occurrence_key(row)
@@ -168,6 +171,7 @@ def merge_new_occurrences(state):
             rejected_existing.append(item)
             rejected_seen.add(key)
 
+    write_compact_json(TARGET_INDEX_FILE, target_index)
     state["counts"]["source_url_occurrences"] = len(all_rows)
     state["counts"]["valid_unique_targets"] = len(state["queue"])
     state["counts"]["rejected_occurrences"] = len(rejected_existing)
