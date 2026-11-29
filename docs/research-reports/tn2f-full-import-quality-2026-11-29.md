@@ -20,7 +20,13 @@ Thus the paired Index/Sites pages contain **44 visible site records**, all in th
 
 There is a separate grade-summary discrepancy: the top summary says 6 ◎ and 11 ○, while the visible sections show 7 ◎ and 10 ○. Both distributions have 17 ◎/○ sites; the 27 □ and 24 △ counts are unchanged. Preserve both source statements. The visible table's actual row count is 44.
 
-## 2. Captured datasets
+## 2. Earlier preliminary source — all 68 rows now recovered
+
+The original 2019 preliminary survey page is a separate artifact: [eWTSP-News2019-Pre2F-USA-English-190327.html](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html). It explicitly lists 68 rows (6 ◎, 11 ○, 27 □, 24 △), with the 22 irrelevant/neglected results omitted. All 68 preliminary rows are now captured separately in `data/historical-records/tn2f/preliminary-2f-2019.jsonl`. No TN2F-## codes are assigned in this preliminary source; `original_site_code` is null for all 68 records.
+
+A domain-level comparison shows that all 44 later final Index rows have a hostname match in the preliminary dataset. Three final rows encounter repeated preliminary hostnames because the source separately lists SlideShare and IET under the IET URL, and GoodReads and Routledge under the Routledge URL. Preserve these as separate source observations. TN2F-04 differs only by URL scheme (HTTP in the later Index versus HTTPS in the preliminary page). This is a preliminary crosswalk, not an identity merge.
+
+## 3. Captured final paired datasets
 
 - `data/historical-records/tn2f/index-tn2f.jsonl`: 44 Index rows, TN2F-01 through TN2F-44, in source order.
 - `data/historical-records/tn2f/sites-tn2f.jsonl`: 44 matching Sites anchors, TN2F-01 through TN2F-44, in source order.
@@ -31,7 +37,7 @@ There is a separate grade-summary discrepancy: the top summary says 6 ◎ and 11
 
 The new pair is separate from the targeted subset so that the original scope and earlier work remain auditable.
 
-## 3. Source-level differences observed
+## 4. Source-level differences observed
 
 The paired pages should not be flattened into one record. Confirmed differences in the rendered source include:
 
@@ -49,14 +55,15 @@ TN2F-10 is labeled SlideShare but carries `https://www.theiet.org/` in both page
 
 This comparison is based on the rendered source text captured in this session. A complete machine-diff of original HTML files is not available because raw HTML binaries and companion DOCX files have not been acquired.
 
-## 4. Description coverage and fidelity
+## 5. Description coverage and fidelity
 
 The Sites page editor's note (3 August 2019) explicitly says that site descriptions were not documented well because the survey prioritized covering more sites. Some entries do contain prose or later forms, notably TN2F-04, TN2F-06, TN2F-07, TN2F-11, TN2F-12, TN2F-15 and TN2F-29.
 
 The 44 Sites records currently preserve the source metadata and mark prose/form transcription as incomplete. No editorial paraphrase is presented as verbatim historical description. Further description capture should proceed by site anchor and preserve author/date attribution.
 
-## 5. Validation
+## 6. Validation
 
+- Preliminary survey JSONL: 68 records; grade distribution 6 ◎, 11 ○, 27 □, 24 △; no original site codes assigned.
 - Index JSONL: 44 records; code sequence TN2F-01…TN2F-44; no duplicate site codes.
 - Sites JSONL: 44 records; code sequence TN2F-01…TN2F-44; no duplicate site codes.
 - Pair correspondence: 44/44 codes match in source order.
@@ -64,13 +71,13 @@ The 44 Sites records currently preserve the source metadata and mark prose/form 
 - The six prior targeted cross-reference records and relationships were not overwritten.
 - The 24 △ sites are not fabricated or backfilled; they remain outside the visible paired table and require a separate source if the project later needs those country-worthy candidates.
 
-## 6. Sources
+## 7. Sources
 
 - [Index-TN2F.html](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html)
 - [Sites-TN2F.html](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Sites-TN2F.html)
 - [World Source Documents register](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-SourceDocuments.html)
 
-## 7. Remaining work
+## 8. Remaining work
 
 1. Complete transcription of the narrative descriptions and the TN2F-06/TN2F-29 forms, within source-use limits and with attribution.
 2. Obtain and checksum the companion DOCX source if accessible.
