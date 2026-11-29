@@ -64,6 +64,12 @@ This is a targeted subset, not complete imports of these survey cases. Some desc
 
 This is a distinct, earlier source artifact. Do not merge its observations into the later final Index/Sites pair or overwrite changed URLs, names or evaluations.
 
+## TN2F preliminary survey — 2020 catalog-folder copy
+
+- `historical-records/tn2f/preliminary-2f-2020-copy.jsonl` — 68 rows from the copy of the preliminary survey page stored in the TN2F catalog folder; page footer reports an update on 2 May 2020.
+- This is preserved separately from the original 2019 B3-News page. A rendered-table comparison identifies a URL-scheme change for TN2F-04 (HTTP in the 2020 copy; HTTPS in the 2019 B3-News page).
+- No TN2F site codes are assigned in this copy. The companion DOCX and raw HTML binaries remain unacquired.
+
 ## TN2F full visible source pair
 
 - `historical-records/tn2f/index-tn2f.jsonl` — all 44 visible Index rows, TN2F-01 through TN2F-44, in source order.
