@@ -354,8 +354,9 @@ The capture is documented in [the 29 November activity log](../logs/2026-11-29.m
 
 The byte-preserved HTML captures have now been extracted into separate, loss-aware JSONL datasets. These are source extractions, not normalized current catalogue records:
 
-- `data/extracted-source-records/<case>/index-records.jsonl`
-- `data/extracted-source-records/<case>/sites-records.jsonl`
+- `data/extracted-source-records/<case>/index-records.jsonl` — full source-row extraction.
+- `data/extracted-source-records/<case>/index-fields.jsonl` — named field mapping (evaluation, name, visible URL, actual URL href, location, language, coded roles, description, note and search-page count), retaining the original cells and row HTML.
+- `data/extracted-source-records/<case>/sites-records.jsonl` — source record anchor, metadata, description/note blockquote and links.
 - `data/extracted-source-records/extraction-summary.json`
 
 Coverage from the captured pages:
