@@ -16,23 +16,17 @@ def norm(s): return re.sub(r"\s+"," ",s or "").strip()
 
 records=[json.loads(x) for x in DATA.read_text(encoding="utf-8").splitlines() if x.strip()]
 by_code={x["original_site_code"]:x for x in records}
-soup=BeautifulSoup(HTML.read_text(encoding="utf-8",errors="replace"),"html.parser")
-anchors=[a for a in soup.find_all("a",attrs={"name":True}) if CODE_RE.match(a.get("name",""))]
+source_html=HTML.read_text(encoding="utf-8",errors="replace")
+anchor_re=re.compile(r"""<a\b[^>]*(?:name|id)=["'](JP-\d{2})["'][^>]*>""",re.I)
+matches=list(anchor_re.finditer(source_html))
 seen=set(); duplicates=[]; comparisons=[]
-for anchor in anchors:
-    code=anchor["name"]
+for match_index,match in enumerate(matches):
+    code=match.group(1)
     if code in seen:
         duplicates.append(code); continue
     seen.add(code)
-    start=anchor.find_parent("p")
-    if start is None: continue
-    next_anchor=anchor.find_next("a",attrs={"name":CODE_RE})
-    end=next_anchor.find_parent("p") if next_anchor else None
-    nodes=[]; node=start
-    while node is not None and node is not end:
-        if getattr(node,"name",None): nodes.append(node)
-        node=node.next_sibling
-    fragment="".join(str(n) for n in nodes)
+    end=matches[match_index+1].start() if match_index+1<len(matches) else len(source_html)
+    fragment=source_html[match.start():end]
     block=BeautifulSoup(fragment,"html.parser")
     paragraphs=block.find_all("p")
     line_el=next((p for p in paragraphs if code in p.get_text(" ",strip=True)),None)
