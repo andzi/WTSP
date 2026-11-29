@@ -300,3 +300,11 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - `research-notes/tn3e-index-code-inventory.jsonl` preserves the 63 Index codes in Index row order and section placement. This is a code inventory, not yet a full field-level Index dataset.
 - The earlier 60-row visibility estimate is superseded. The separate 14 △ and 1 △－ rows in the interim grade table are still not rendered as a complete separate table. The 95/96/92 source count discrepancies remain unresolved.
 - See [TN3E Index complete rendered-table audit](../docs/research-reports/tn3e-index-complete-rendered-table-audit-2026-11-29.md).
+
+
+## TN3E complete Index dataset (29 November 2026)
+
+- `historical-records/tn3e/index-tn3e.jsonl` contains 63 Index table rows with Index-specific metadata and source order. The Index code inventory remains at `research-notes/tn3e-index-code-inventory.jsonl`.
+- Full 63/63 Index–Sites comparison found 48 exact matches and 15 records with field differences (URL scheme/path/trailing slash, site-name spacing, language representation, role typo, and search-page count formatting/value). Preserve both page versions; do not overwrite either.
+- The 63 visible Index rows are grouped 6/21/30/6. The aggregate 95/96/92 source count discrepancies and unrendered 14 △ + 1 △－ remain unresolved.
+- See [TN3E Index capture and full Sites comparison](../docs/research-reports/tn3e-index-capture-and-full-sites-comparison-2026-11-29.md).
