@@ -1,0 +1,272 @@
+{
+  "batch_id": "20261129T142231684871Z",
+  "created_utc": "2026-11-29T14:22:45.942132+00:00",
+  "cursor_start": 70,
+  "cursor_end": 80,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "http://www.innosupport.net/",
+      "final_url": "https://www.innosupport.net/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 96070,
+      "sha256": "a7de25725f015cf1eba7cba25a3cca4a4da8726d61c7850fdbf99a2b94d0687a",
+      "attempts": 1,
+      "batch_id": "20261129T142231684871Z",
+      "target_index": 70,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:031",
+          "source_code": "",
+          "site_name_raw": "InnoSupport",
+          "site_url_raw": "http://www.innosupport.net/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-31",
+          "source_code": "TN2A-31",
+          "site_name_raw": "InnoSupport",
+          "site_url_raw": "http://www.innosupport.net/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142231684871Z/responses/www.innosupport.net/3ada2fd99feb8b1b.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.innovation-portal.info/",
+      "final_url": "https://innovation-portal.info/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 46836,
+      "sha256": "cb2fd77ebd9427245622a385853dbd5bbb10f152997074da4fc7a22c17b0d961",
+      "attempts": 1,
+      "batch_id": "20261129T142231684871Z",
+      "target_index": 71,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-18",
+          "source_code": "UK-18",
+          "site_name_raw": "Innovation Portal",
+          "site_url_raw": "http://www.innovation-portal.info/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142231684871Z/responses/innovation-portal.info/f405c8f6929124e6.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://www.innovationmanagement.se/",
+      "final_url": "https://www.innovationmanagement.se/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 8240,
+      "error_body_sha256": "4d341dac7f37c2a2be8cd47f8d9dd465d94d1abffde90d21eded2f064235fdc6",
+      "attempts": 1,
+      "batch_id": "20261129T142231684871Z",
+      "target_index": 72,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:027",
+          "source_code": "",
+          "site_name_raw": "InnovationManagement.sa",
+          "site_url_raw": "http://www.innovationmanagement.se/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-27",
+          "source_code": "TN2A-27",
+          "site_name_raw": "InnovationManagement.se",
+          "site_url_raw": "http://www.innovationmanagement.se/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.innoviscop.com/",
+      "final_url": "http://www.innoviscop.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 36016,
+      "sha256": "cf767297202fc2232f0e5b894150572917f4c7cdb65f9825a4f264698280f0ed",
+      "attempts": 1,
+      "batch_id": "20261129T142231684871Z",
+      "target_index": 73,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-50",
+          "source_code": "TN3C-50",
+          "site_name_raw": "InnoviSCOP: Funding research and innovation",
+          "site_url_raw": "http://www.innoviscop.com/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142231684871Z/responses/www.innoviscop.com/fa69ff34b96d91b1.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.insightcentre.com/",
+      "final_url": "http://www.insightcentre.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Thu, 05 Mar 2015 09:31:17 GMT",
+      "etag": "\"7f74d3212757d01:0\"",
+      "byte_count": 9029,
+      "sha256": "e447982756204f3fa05c449911f255e65164fd13f4412ee1ad3d217d5a6e91ca",
+      "attempts": 1,
+      "batch_id": "20261129T142231684871Z",
+      "target_index": 74,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DEx-10",
+          "source_code": "DEx-10",
+          "site_name_raw": "The Insight Center",
+          "site_url_raw": "http://www.insightcentre.com/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142231684871Z/responses/www.insightcentre.com/ffdadb1dd26f9514.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.interaction-design.org/",
+      "final_url": "https://ixdf.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 378522,
+      "sha256": "cb21131d8f7cd91e06c8e6f9f0dcb76abcb5336fcac3ed4f1f8d79b5e9442e34",
+      "attempts": 1,
+      "batch_id": "20261129T142231684871Z",
+      "target_index": 75,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-58",
+          "source_code": "TN3B-58",
+          "site_name_raw": "IDF (Interaction Design Foundation)",
+          "site_url_raw": "http://www.interaction-design.org/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142231684871Z/responses/ixdf.org/3dc5d9d8dc7515fb.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://www.iphandbook.org/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "attempts": 2,
+      "batch_id": "20261129T142231684871Z",
+      "target_index": 76,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-01",
+          "source_code": "TN3E-01",
+          "site_name_raw": "ipHandbook",
+          "site_url_raw": "http://www.iphandbook.org/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.isiti.unimas.my/",
+      "final_url": "https://www.isiti.unimas.my/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 14:22:40 GMT",
+      "etag": null,
+      "byte_count": 201105,
+      "sha256": "e6469192840a1c9720e21377ddaec4d7fda9f48a4de3929a5c2dc4158a9a3ec3",
+      "attempts": 1,
+      "batch_id": "20261129T142231684871Z",
+      "target_index": 77,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-13",
+          "source_code": "MY-13",
+          "site_name_raw": "UNIMAS (Universiti Malaysia Sarawak) : ISITI (Institute of Social Informatics and Technological Innovations)",
+          "site_url_raw": "http://www.isiti.unimas.my/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142231684871Z/responses/www.isiti.unimas.my/d800c9dbd2aef7ac.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.ivi.ukm.my/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T142231684871Z",
+      "target_index": 78,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-08",
+          "source_code": "MY-08",
+          "site_name_raw": "UKM (Universiti Kebangsaan Malaysia) : IVI (Institute of Visual Informatics)",
+          "site_url_raw": "http://www.ivi.ukm.my/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.jaist.ac.jp/",
+      "final_url": "https://www.jaist.ac.jp/index.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Fri, 27 Nov 2026 01:19:17 GMT",
+      "etag": "\"1181e-66137d952f852\"",
+      "byte_count": 71710,
+      "sha256": "89369d357512429f5b7aacca1a048588910f8c74c703f89cd68ebb69cbd1215d",
+      "attempts": 1,
+      "batch_id": "20261129T142231684871Z",
+      "target_index": 79,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-58",
+          "source_code": "JP-58",
+          "site_name_raw": "JAIST (Japan Advaced Institute of Science and Technology)",
+          "site_url_raw": "http://www.jaist.ac.jp/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142231684871Z/responses/www.jaist.ac.jp/2d14c48245bd8581.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
