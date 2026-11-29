@@ -1,0 +1,312 @@
+{
+  "batch_id": "20261129T132802772108Z",
+  "generated_utc": "2026-11-29T13:35:14.998199+00:00",
+  "scope": "WTSP eWTSP HTML pages recursively plus explicitly linked recognized assets; excludes third-party catalog-listed sites.",
+  "batch_size_limit": 25,
+  "processed": 25,
+  "pages": [
+    {
+      "requested_url": "https://cpdm.iisc.ac.in/cpdm/ideaslab/paper_scans/UID_38.pdf",
+      "final_url": "https://dm.iisc.ac.in/dm/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 554125,
+      "sha256": "658a35c7d80a72b38be4123f0262d42ff914244dbd98e410323ba783df19b23f",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T132802772108Z/resources/dm.iisc.ac.in/b8edcce41e6c-dm.html",
+      "source_url": "https://cpdm.iisc.ac.in/cpdm/ideaslab/paper_scans/UID_38.pdf",
+      "batch_id": "20261129T132802772108Z",
+      "status": "archived",
+      "valid_source_capture": true
+    },
+    {
+      "requested_url": "https://gateway.edu.in/gsb/pdf/MOI.pdf",
+      "final_url": "https://gateway.edu.in/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 249633,
+      "sha256": "26aecfc7632e75b23490463ece4a0512fba97e968d8136bb46df72c7139a8136",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T132802772108Z/resources/gateway.edu.in/bb7f5eb7a23a-index.html",
+      "source_url": "https://gateway.edu.in/gsb/pdf/MOI.pdf",
+      "batch_id": "20261129T132802772108Z",
+      "status": "archived",
+      "valid_source_capture": true
+    }
+  ],
+  "assets": [
+    {
+      "requested_url": "http://ijiset.com/vol2/v2s1/IJISET_V2_I1_75.pdf",
+      "final_url": "https://ijiset.com/vol2/v2s1/IJISET_V2_I1_75.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Sun, 01 Feb 2015 01:56:07 GMT",
+      "etag": null,
+      "byte_count": 106707,
+      "sha256": "803f2d7c0a95124ca44502e93134048919f0a12304920ab0b341623b4db73be0",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T132802772108Z/resources/ijiset.com/53ddf535ed37-IJISET_V2_I1_75.pdf",
+      "source_url": "http://ijiset.com/vol2/v2s1/IJISET_V2_I1_75.pdf",
+      "batch_id": "20261129T132802772108Z",
+      "status": "archived",
+      "valid_source_capture": true
+    },
+    {
+      "requested_url": "https://www.ktu.edu.in/data/projects/ACECOLLEGE/Implementing%20the%20Theory%20of%20Problem%20Solving%20Methodology%20in%20Developing%20Innovative%20Products.pdf?=uWTI23gGiCWBGCam8u8IwC7sszxmNMDJ3FOYIvXCI16L4Kt4e5PmZLbRsqJkLZpXaOv9Dh03nuDC7l8TvIMPJ7KRCKlZHnUu6MZ5j6zF9TkG98deWV%2BU%2B9dcIA4Jhh6zeEDEHHCtx6NXQUtHvFh7zKwnuSI5OHWPZEmDgAQN2gc%3D",
+      "final_url": "https://www.ktu.edu.in/data/projects/ACECOLLEGE/Implementing%20the%20Theory%20of%20Problem%20Solving%20Methodology%20in%20Developing%20Innovative%20Products.pdf?=uWTI23gGiCWBGCam8u8IwC7sszxmNMDJ3FOYIvXCI16L4Kt4e5PmZLbRsqJkLZpXaOv9Dh03nuDC7l8TvIMPJ7KRCKlZHnUu6MZ5j6zF9TkG98deWV%2BU%2B9dcIA4Jhh6zeEDEHHCtx6NXQUtHvFh7zKwnuSI5OHWPZEmDgAQN2gc%3D",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Mon, 23 Nov 2026 09:11:45 GMT",
+      "etag": "\"6b040351-82d\"",
+      "byte_count": 2093,
+      "sha256": "bba6e1db650786e9e8ca600b137ca74366294e5fd510cc5f8ace6ad6cf7bb51a",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T132802772108Z/resources/www.ktu.edu.in/3815e1e1f130-Implementing-the-Theory-of-Problem-Solving-Methodology-in-Developing-Innovative-Products.pdf",
+      "source_url": "https://www.ktu.edu.in/data/projects/ACECOLLEGE/Implementing%20the%20Theory%20of%20Problem%20Solving%20Methodology%20in%20Developing%20Innovative%20Products.pdf?=uWTI23gGiCWBGCam8u8IwC7sszxmNMDJ3FOYIvXCI16L4Kt4e5PmZLbRsqJkLZpXaOv9Dh03nuDC7l8TvIMPJ7KRCKlZHnUu6MZ5j6zF9TkG98deWV%2BU%2B9dcIA4Jhh6zeEDEHHCtx6NXQUtHvFh7zKwnuSI5OHWPZEmDgAQN2gc%3D",
+      "batch_id": "20261129T132802772108Z",
+      "status": "archived",
+      "valid_source_capture": true
+    },
+    {
+      "requested_url": "http://www.ijirset.com/upload/july/65_CONCEPTS,.pdf",
+      "final_url": "http://www.ijirset.com/upload/july/65_CONCEPTS,.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 30 Nov 2020 17:07:50 GMT",
+      "etag": "\"5fc526e6-5f06c\"",
+      "byte_count": 389228,
+      "sha256": "d9d874d36169adbf09a9ab95e70dfed677d24886da063aa593e7ca18f51b499a",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T132802772108Z/resources/www.ijirset.com/51f43a0516cc-65_CONCEPTS-.pdf",
+      "source_url": "http://www.ijirset.com/upload/july/65_CONCEPTS,.pdf",
+      "batch_id": "20261129T132802772108Z",
+      "status": "archived",
+      "valid_source_capture": true
+    },
+    {
+      "requested_url": "https://www.venturecenter.co.in/pdfs/NCLISeminarSeries-6.pdf",
+      "final_url": "https://www.venturecenter.co.in/pdfs/NCLISeminarSeries-6.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 06 Jun 2024 17:23:32 GMT",
+      "etag": "\"a33c274136b8da1:0\"",
+      "byte_count": 81841,
+      "sha256": "ff536abbe9cdf6fb18415d7337e9247a7920934b4c42b43917e72a028417dd53",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T132802772108Z/resources/www.venturecenter.co.in/e2e2584fe2bb-NCLISeminarSeries-6.pdf",
+      "source_url": "https://www.venturecenter.co.in/pdfs/NCLISeminarSeries-6.pdf",
+      "batch_id": "20261129T132802772108Z",
+      "status": "archived",
+      "valid_source_capture": true
+    },
+    {
+      "requested_url": "http://aissmscoe.com/wp-content/uploads/2017/04/SHW-new-Faculty-Profiles-for-college-Website-1.pdf",
+      "final_url": "https://aissmscoe.com/wp-content/uploads/2017/04/SHW-new-Faculty-Profiles-for-college-Website-1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 20 Feb 2019 10:08:27 GMT",
+      "etag": "\"23af4-5c6d271b-44d223edc37a23b;;;\"",
+      "byte_count": 146164,
+      "sha256": "a3c54b274caff9e0054f501419e3894814f436861157a273d19734139c6b67ce",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T132802772108Z/resources/aissmscoe.com/9b058d7017ca-SHW-new-Faculty-Profiles-for-college-Website-1.pdf",
+      "source_url": "http://aissmscoe.com/wp-content/uploads/2017/04/SHW-new-Faculty-Profiles-for-college-Website-1.pdf",
+      "batch_id": "20261129T132802772108Z",
+      "status": "archived",
+      "valid_source_capture": true
+    },
+    {
+      "requested_url": "https://www.jocpr.com/articles/cutting-tools-evaluation-model-based-on-triz-and-ahpfce.pdf",
+      "final_url": "https://www.jocpr.com/articles/cutting-tools-evaluation-model-based-on-triz-and-ahpfce.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 29 Apr 2024 06:13:49 GMT",
+      "etag": "\"f6a5a-617362826c048\"",
+      "byte_count": 1010266,
+      "sha256": "e08f3a2e2e28b0d263bbb02d89c29a32eb6e47461d54e9df25e498947c2c8542",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T132802772108Z/resources/www.jocpr.com/27620201a0ea-cutting-tools-evaluation-model-based-on-triz-and-ahpfce.pdf",
+      "source_url": "https://www.jocpr.com/articles/cutting-tools-evaluation-model-based-on-triz-and-ahpfce.pdf",
+      "batch_id": "20261129T132802772108Z",
+      "status": "archived",
+      "valid_source_capture": true
+    },
+    {
+      "requested_url": "http://www.scielo.org.mx/pdf/iit/v11n2/v11n2a10.pdf",
+      "final_url": "https://www.scielo.org.mx/pdf/iit/v11n2/v11n2a10.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 29 Oct 2025 16:41:15 GMT",
+      "etag": "\"2debf-6424ecd0f895b\"",
+      "byte_count": 188095,
+      "sha256": "1bef6246ced08795c00cf3cf5b6870762e121f69bc13a3dc764359dbc0032c49",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T132802772108Z/resources/www.scielo.org.mx/3a99548e8f1c-v11n2a10.pdf",
+      "source_url": "http://www.scielo.org.mx/pdf/iit/v11n2/v11n2a10.pdf",
+      "batch_id": "20261129T132802772108Z",
+      "status": "archived",
+      "valid_source_capture": true
+    },
+    {
+      "requested_url": "http://www.uv.mx/personal/ermeneses/files/2019/02/TRIZ-contradicciones.pdf",
+      "final_url": "https://www.uv.mx/personal/ermeneses/files/2019/02/TRIZ-contradicciones.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 26 Apr 2019 21:30:26 GMT",
+      "etag": "\"ae176084db719a68c31eb22555d6673c\"",
+      "byte_count": 975807,
+      "sha256": "b444423f4fc205c98a9cd02102809f8ca7dc37bf38b77e3d118e73a1af7e516c",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T132802772108Z/resources/www.uv.mx/2261727cc223-TRIZ-contradicciones.pdf",
+      "source_url": "http://www.uv.mx/personal/ermeneses/files/2019/02/TRIZ-contradicciones.pdf",
+      "batch_id": "20261129T132802772108Z",
+      "status": "archived",
+      "valid_source_capture": true
+    }
+  ],
+  "failures": [
+    {
+      "requested_url": "http://innovation.technion.ac.il/upload/_dtdfr51r6v.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T132802772108Z"
+    },
+    {
+      "requested_url": "http://www.hit.ac.il/web/upload/triz.doc",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T132802772108Z"
+    },
+    {
+      "requested_url": "https://www.iati.co.il/files/files/ITTN-Brochure-program-2020%20(002).pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T132802772108Z"
+    },
+    {
+      "requested_url": "https://cumminscollege.org/wp-content/uploads/2019/03/How-to-Develop-a-New-Product-that-Will-Be-a-Market-Winner-Dr-Simon.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T132802772108Z"
+    },
+    {
+      "requested_url": "http://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T132802772108Z"
+    },
+    {
+      "requested_url": "http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T132802772108Z"
+    },
+    {
+      "requested_url": "https://nptel.ac.in/content/storage2/courses/107108010/mod01/lec01.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T132802772108Z"
+    },
+    {
+      "requested_url": "https://www.coep.org.in/sites/default/files/txt,%20pdf,%20docx,%20odt,%20doc,%20wps,%20ppt,%20pptx,%20rar,%20tar,%20jpeg,%20gif,%20xlr,%20xlsx,%20zip/2Day_TRIZ_Brochure_15_16Dec2017_Final_draft.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T132802772108Z"
+    },
+    {
+      "requested_url": "http://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'nopr.niscair.res.in'. (_ssl.c:1147)>",
+      "batch_id": "20261129T132802772108Z"
+    },
+    {
+      "requested_url": "https://www.djsce.ac.in/Common/Uploads/TabbedContentTemplate/272_VTBiodata_Prof%20Ravikant%20Hattale_02082021.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "batch_id": "20261129T132802772108Z"
+    },
+    {
+      "requested_url": "https://www.imtex.in/pdf/2021/imtex_connect_2021_retrospect.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "batch_id": "20261129T132802772108Z"
+    },
+    {
+      "requested_url": "http://sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T132802772108Z"
+    },
+    {
+      "requested_url": "http://www.nits.ac.in/departments/mech/syllabus/Course_MTech_CAD_CAM_and_Automation.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T132802772108Z"
+    },
+    {
+      "requested_url": "http://www.cce.iisc.ernet.in/ihb-ad-2020.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "batch_id": "20261129T132802772108Z"
+    },
+    {
+      "requested_url": "http://acacia.org.mx/busqueda/pdf/10_17_matriz_de_contradicciones.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T132802772108Z"
+    }
+  ],
+  "remaining_queue_count": 916,
+  "cumulative_counts": {
+    "pages": 325,
+    "assets": 561,
+    "failures": 139
+  },
+  "unresolved_failures": 111,
+  "complete": false
+}
