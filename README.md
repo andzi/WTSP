@@ -41,6 +41,7 @@ This repository is an independent working project informed by the original WTSP.
 - [South Korea Stage 3a source capture report](docs/research-reports/kr-stage3a-import-quality-2026-11-29.md)
 - [South Korea v0.7 provenance and count reconciliation](docs/research-reports/kr-stage2b-provenance-2023-2026-11-29.md)
 - [Taiwan Stage 3a source capture report](docs/research-reports/tw-stage3a-import-quality-2026-11-29.md)
+- [Malaysia Stage 4b source capture report](docs/research-reports/my-stage4b-import-quality-2026-11-29.md)
 - [JSON Schemas](schemas/)
 - [Pilot historical and current data](data/README.md)
 - [Source register](sources/source-register.md)
