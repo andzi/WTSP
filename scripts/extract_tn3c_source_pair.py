@@ -22,7 +22,9 @@ def extract_index(html,url):
     for a in soup.find_all("a",href=True):
         m=re.search(r"#(TN3C-\d{2})$",a["href"])
         if not m or "Sites-TN3C.html" not in a["href"]: continue
-        link_target_code=m.group(1); visible_code=clean(a.get_text(" ",strip=True));\n        if not CODE_RE.match(visible_code): continue\n        code=visible_code; tr=a.find_parent("tr")
+        link_target_code=m.group(1); visible_code=clean(a.get_text(" ",strip=True));
+        if not CODE_RE.match(visible_code): continue
+        code=visible_code; tr=a.find_parent("tr")
         if tr is None: continue
         key=(code,str(tr))
         if key in seen: continue
