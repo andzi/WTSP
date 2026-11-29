@@ -238,3 +238,6 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 
 
 **TN3B targeted subset update (2026-11-29):** The TN3B Index subset now contains 10 records: four earlier TN2A cross-reference records plus six records added from the UK Index audit (TN3B-34, -30, -59, -45, -78, -77). TN3B-45, -59, -77 and -78 appear in the source's deleted-from-World-Catalogs section; TN3B-77 has a UK-vs-USA location discrepancy between the UK and TN3B indexes. This remains a partial TN3B import. See [UK cross-catalog resolution report](../docs/research-reports/uk-index-cross-catalog-resolution-2026-11-29.md).
+
+
+**TN3C targeted subset update (2026-11-29):** The TN3C Index subset now contains 18 records: two earlier targeted records plus 16 records added from the UK Index audit (TN3C-22, -20, -21, -52, -63, -80, -81, -85, -68, -76, -101, -73, -45, -113, -117, -108). This remains a partial TN3C import. The registered ogjc host timed out; the same Index page on www.osaka-gu.ac.jp was accessible and used.
