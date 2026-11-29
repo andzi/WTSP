@@ -1,0 +1,73 @@
+{
+  "source_artifact_id": "src-my-sites-html-2020",
+  "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Sites-MY.html",
+  "source_path": "data/source-captures/unarchived-html/20261129T035758Z/MY/src-my-sites-html-2020/Sites-MY.html",
+  "capture_timestamp_utc": "2026-11-29T08:53:56.417Z",
+  "capture_timestamp_local": "2026-11-29T10:53:56+02:00",
+  "existing_form_record_count": 5,
+  "source_form_anchor_count": 5,
+  "unique_source_codes": 5,
+  "enriched_existing_records": 5,
+  "source_codes": [
+    "MY-01",
+    "MY-02",
+    "MY-05",
+    "MY-06",
+    "MY-07"
+  ],
+  "missing_existing_codes_in_source": [],
+  "source_codes_without_existing_record": [],
+  "duplicate_source_anchors": [],
+  "forms_with_source_description": 5,
+  "total_form_tables": 1,
+  "total_form_table_rows": 14,
+  "comparisons": [
+    {
+      "code": "MY-01",
+      "status": "enriched",
+      "description_paragraphs": 45,
+      "form_tables": 1,
+      "form_table_rows": 14,
+      "source_chars": 2173,
+      "source_block_html_chars": 6883
+    },
+    {
+      "code": "MY-02",
+      "status": "enriched",
+      "description_paragraphs": 1,
+      "form_tables": 0,
+      "form_table_rows": 0,
+      "source_chars": 152,
+      "source_block_html_chars": 614
+    },
+    {
+      "code": "MY-05",
+      "status": "enriched",
+      "description_paragraphs": 1,
+      "form_tables": 0,
+      "form_table_rows": 0,
+      "source_chars": 77,
+      "source_block_html_chars": 505
+    },
+    {
+      "code": "MY-06",
+      "status": "enriched",
+      "description_paragraphs": 1,
+      "form_tables": 0,
+      "form_table_rows": 0,
+      "source_chars": 53,
+      "source_block_html_chars": 493
+    },
+    {
+      "code": "MY-07",
+      "status": "enriched",
+      "description_paragraphs": 2,
+      "form_tables": 0,
+      "form_table_rows": 0,
+      "source_chars": 75,
+      "source_block_html_chars": 567
+    }
+  ],
+  "scope_note": "The Malaysia Index contains 18 entries. Five source-present Sites descriptions are preserved here; the 13 △ entries without Sites forms remain Index-only. No missing form or narrative is invented.",
+  "extraction_note": "Source block boundaries stop at the balanced closing of the site's main blockquote. This prevents trailing global navigation/footer tables from being misattributed to MY-07. MY-01's actual Site Description Form table is retained."
+}
