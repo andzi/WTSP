@@ -32,7 +32,7 @@ jobs:
           python-version: "3.x"
       - name: Build in bounded batches and commit every checkpoint
         env:
-          EWTSP_BATCH_SIZE: \${{ inputs.batch_size || '30' }}
+          EWTSP_BATCH_SIZE: ${{ inputs.batch_size || '30' }}
         shell: bash
         run: |
           set -euo pipefail
@@ -60,7 +60,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: ewtsp-mirror-verification-\${{ github.run_id }}
+          name: ewtsp-mirror-verification-${{ github.run_id }}
           path: |
             data/ewtsp-mirror/
             docs/research-reports/ewtsp-mirror-verification-2026-11-29.md
