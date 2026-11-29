@@ -1,12 +1,12 @@
-name: Recursive byte-preserving WTSP source mirror
+name: Bounded resumable WTSP source mirror
 
 on:
   workflow_dispatch:
     inputs:
-      max_pages:
-        description: Maximum number of WTSP HTML pages to visit in this run
+      batch_size:
+        description: Maximum URLs captured before a durable checkpoint and push
         required: false
-        default: "5000"
+        default: "25"
   push:
     branches: [main]
     paths:
@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: wtsp-full-source-mirror
@@ -31,16 +32,89 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Crawl WTSP source pages and linked files
-        env:
-          WTSP_MAX_PAGES: ${{ inputs.max_pages || '5000' }}
-        run: python scripts/mirror_wtsp_source_corpus.py
-      - name: Commit raw captures and exhaustive URL inventory
+
+      - name: Capture bounded batches and persist each checkpoint
+        id: mirror
         shell: bash
+        env:
+          WTSP_BATCH_SIZE: ${{ inputs.batch_size || '25' }}
         run: |
+          set -u
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/source-captures/full-mirror/ data/full-mirror-url-inventory.jsonl
-          git commit -m "Mirror WTSP source pages and linked files" || echo "No new mirror files"
-          git pull --rebase origin main
-          git push
+          batch=0
+          while true; do
+            batch=$((batch + 1))
+            echo "::group::WTSP capture batch ${batch}"
+            python scripts/mirror_wtsp_source_corpus.py
+            code=$?
+            echo "::endgroup::"
+            if [ "$code" -ne 0 ] && [ "$code" -ne 10 ]; then
+              echo "Crawler failed with exit code $code"
+              exit "$code"
+            fi
+
+            git add data/source-captures/full-mirror-batches/ data/full-mirror-inventory/ data/full-mirror-state/
+            if ! git diff --cached --quiet; then
+              git commit -m "Archive WTSP mirror batch ${batch}"
+            fi
+
+            pushed=0
+            for attempt in 1 2 3; do
+              git pull --rebase origin main || {
+                echo "Rebase failed; stop rather than overwrite concurrent changes."
+                exit 1
+              }
+              if git push origin HEAD:main; then
+                pushed=1
+                break
+              fi
+              echo "Push attempt ${attempt} failed; retrying after backoff."
+              sleep $((attempt * 10))
+            done
+            if [ "$pushed" -ne 1 ]; then
+              echo "Could not persist batch to remote. The always-run artifact step will preserve this runner's batch output."
+              exit 1
+            fi
+
+            if [ "$code" -eq 0 ]; then
+              break
+            fi
+          done
+
+      - name: Validate checkpoint and report unresolved failures
+        if: always()
+        shell: bash
+        run: |
+          if [ -f data/full-mirror-state/checkpoint.json ]; then
+            python - <<'PY'
+          import json, pathlib, sys
+          p = pathlib.Path("data/full-mirror-state/checkpoint.json")
+          s = json.loads(p.read_text(encoding="utf-8"))
+          counts = s.get("counts", {})
+          remaining = len(s.get("queue", []))
+          print("CUMULATIVE_COUNTS", json.dumps(counts))
+          print("QUEUE_REMAINING", remaining)
+          if remaining:
+              sys.exit(1)
+          if counts.get("failures", 0):
+              print("Mirror discovery queue drained, but unresolved failures remain; NOT COMPLETE.")
+              sys.exit(1)
+          print("Queue drained with no recorded failures. Independent scope reconciliation is still required before declaring the mirror complete.")
+          PY
+          else
+            echo "No durable checkpoint was written."
+            exit 1
+          fi
+
+      - name: Upload batch captures and checkpoint for recovery
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wtsp-mirror-recovery-${{ github.run_id }}
+          path: |
+            data/source-captures/full-mirror-batches/
+            data/full-mirror-inventory/
+            data/full-mirror-state/
+          if-no-files-found: warn
+          retention-days: 30
