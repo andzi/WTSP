@@ -765,7 +765,7 @@
     "https://www.trizland.ru/",
     "https://www.wallstreetmojo.com/"
   ],
-  "cursor": 190,
+  "cursor": 200,
   "occurrences_by_url": {
     "https://etria.eu/portal/": [
       {
@@ -18723,9 +18723,9 @@
     "source_url_occurrences": 1062,
     "valid_unique_targets": 761,
     "rejected_occurrences": 64,
-    "captured_html_candidates": 131,
+    "captured_html_candidates": 140,
     "non_html_responses": 0,
-    "failures": 59,
+    "failures": 60,
     "redacted_response_bodies": 1,
     "redacted_token_occurrences": 1
   },
@@ -24010,9 +24010,362 @@
           "site_url_raw": "https://freeflowpartners.co.nz/"
         }
       ]
+    },
+    {
+      "requested_url": "https://gianlluisribechini.com/",
+      "final_url": "https://gianlluisribechini.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12166,
+      "sha256": "8852c73c8917f2c448a486febb6b50ebf47a012a86c849d205c7a205b256fdb5",
+      "attempts": 1,
+      "batch_id": "20261129T143739622551Z",
+      "target_index": 190,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DEx-16",
+          "source_code": "DEx-16",
+          "site_name_raw": "Gian-Lluís Ribechini",
+          "site_url_raw": "https://gianlluisribechini.com/"
+        }
+      ],
+      "response_byte_count": 12166,
+      "response_sha256": "8852c73c8917f2c448a486febb6b50ebf47a012a86c849d205c7a205b256fdb5",
+      "secret_redactions": [],
+      "archive_byte_count": 12166,
+      "archive_sha256": "8852c73c8917f2c448a486febb6b50ebf47a012a86c849d205c7a205b256fdb5",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143739622551Z/responses/gianlluisribechini.com/ed6d5d4c38596603.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://global.honda/",
+      "final_url": "https://global.honda/en/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Thu, 24 Sep 2026 02:00:04 GMT",
+      "etag": "\"701a-65c30f55856e4\"",
+      "byte_count": 74708,
+      "sha256": "8d4aa30fef934df9fd09fe75706aeca1a6d240203b4db0bcaf517408f48ef229",
+      "attempts": 1,
+      "batch_id": "20261129T143739622551Z",
+      "target_index": 191,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-79",
+          "source_code": "TN3C-79",
+          "site_name_raw": "Honda",
+          "site_url_raw": "https://global.honda/"
+        }
+      ],
+      "response_byte_count": 74708,
+      "response_sha256": "8d4aa30fef934df9fd09fe75706aeca1a6d240203b4db0bcaf517408f48ef229",
+      "secret_redactions": [],
+      "archive_byte_count": 74708,
+      "archive_sha256": "8d4aa30fef934df9fd09fe75706aeca1a6d240203b4db0bcaf517408f48ef229",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143739622551Z/responses/global.honda/20a45ed6d8f78c7b.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://greatergood.berkeley.edu/",
+      "final_url": "https://greatergood.berkeley.edu/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 13:43:04 GMT",
+      "etag": null,
+      "byte_count": 92990,
+      "sha256": "78de3e2ae313ea715910deb5aca8684589c496774fbdc282123a66b22621f31c",
+      "attempts": 1,
+      "batch_id": "20261129T143739622551Z",
+      "target_index": 192,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-44",
+          "source_code": "TN3A2-44",
+          "site_name_raw": "UC Berkeley (University of California, Berkeley : Greater Good Science Center) : Greater Good Magazine",
+          "site_url_raw": "https://greatergood.berkeley.edu/"
+        }
+      ],
+      "response_byte_count": 92990,
+      "response_sha256": "78de3e2ae313ea715910deb5aca8684589c496774fbdc282123a66b22621f31c",
+      "secret_redactions": [],
+      "archive_byte_count": 92990,
+      "archive_sha256": "78de3e2ae313ea715910deb5aca8684589c496774fbdc282123a66b22621f31c",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143739622551Z/responses/greatergood.berkeley.edu/4f250b783b897520.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://hbr.org/",
+      "final_url": "https://hbr.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "\"a755ql1sek7dtj\"",
+      "byte_count": 344832,
+      "sha256": "3935f3bd81626bea7cebe816b07e8e4b25c525c2f4f688b86013fae3a0556815",
+      "attempts": 1,
+      "batch_id": "20261129T143739622551Z",
+      "target_index": 193,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-63",
+          "source_code": "TN3A2-63",
+          "site_name_raw": "Harvard Business Review",
+          "site_url_raw": "https://hbr.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-27",
+          "source_code": "TN3C-27",
+          "site_name_raw": "Harvard Business Review",
+          "site_url_raw": "https://hbr.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-12",
+          "source_code": "TN3D-12",
+          "site_name_raw": "Harvard Business Review",
+          "site_url_raw": "https://hbr.org/"
+        }
+      ],
+      "response_byte_count": 344832,
+      "response_sha256": "3935f3bd81626bea7cebe816b07e8e4b25c525c2f4f688b86013fae3a0556815",
+      "secret_redactions": [],
+      "archive_byte_count": 344832,
+      "archive_sha256": "3935f3bd81626bea7cebe816b07e8e4b25c525c2f4f688b86013fae3a0556815",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143739622551Z/responses/hbr.org/8569836fca2b1a8a.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://i-sim.org/",
+      "final_url": "https://i-sim.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 7329,
+      "sha256": "a50be921878f27c101b7db02cb80e90ca79ebcd80998c52a66129b703673f4d3",
+      "attempts": 1,
+      "batch_id": "20261129T143739622551Z",
+      "target_index": 194,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-20",
+          "source_code": "TN2F-20",
+          "site_name_raw": "I-SIM (International Society of Innovation Methods)",
+          "site_url_raw": "https://i-sim.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:20",
+          "source_code": "",
+          "site_name_raw": "I-SIM (International Society of Innovation Methods)",
+          "site_url_raw": "https://i-sim.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:20",
+          "source_code": "",
+          "site_name_raw": "I-SIM (International Society of Innovation Methods)",
+          "site_url_raw": "https://i-sim.org/"
+        }
+      ],
+      "response_byte_count": 7329,
+      "response_sha256": "a50be921878f27c101b7db02cb80e90ca79ebcd80998c52a66129b703673f4d3",
+      "secret_redactions": [],
+      "archive_byte_count": 7329,
+      "archive_sha256": "a50be921878f27c101b7db02cb80e90ca79ebcd80998c52a66129b703673f4d3",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143739622551Z/responses/i-sim.org/1cc84fd22186cbea.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://ic-3.com/en/",
+      "final_url": "https://www.ic-3.com/en/",
+      "http_status": 404,
+      "content_type": "text/html;charset=utf-8",
+      "status": "http_error",
+      "error": "HTTP Error 404: Not Found",
+      "error_body_byte_count": 234231,
+      "error_body_sha256": "c7b9d9355ae73d3086fec5c657b2682d4fea270b21874abc5922a1fcc739d310",
+      "attempts": 1,
+      "batch_id": "20261129T143739622551Z",
+      "target_index": 195,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-23",
+          "source_code": "DE-23",
+          "site_name_raw": "IC3 (The Innovation Instigators)",
+          "site_url_raw": "https://ic-3.com/en/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://ideaplant.jp/",
+      "final_url": "https://ideaplant.jp/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Fri, 13 Nov 2026 08:17:55 GMT",
+      "etag": "\"512e-6602410b1abcc\"",
+      "byte_count": 20782,
+      "sha256": "8e7f29a328e40e00422d876b7e6a79827974da39b9f95cce927ef8894a53cc13",
+      "attempts": 1,
+      "batch_id": "20261129T143739622551Z",
+      "target_index": 196,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-17",
+          "source_code": "JP-17",
+          "site_name_raw": "IdeaPlant (Rikie Ishii)",
+          "site_url_raw": "https://ideaplant.jp/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:026",
+          "source_code": "",
+          "site_name_raw": "Ideaplant",
+          "site_url_raw": "https://ideaplant.jp/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-26",
+          "source_code": "TN2A-26",
+          "site_name_raw": "Ideaplant",
+          "site_url_raw": "https://ideaplant.jp/"
+        }
+      ],
+      "response_byte_count": 20782,
+      "response_sha256": "8e7f29a328e40e00422d876b7e6a79827974da39b9f95cce927ef8894a53cc13",
+      "secret_redactions": [],
+      "archive_byte_count": 20782,
+      "archive_sha256": "8e7f29a328e40e00422d876b7e6a79827974da39b9f95cce927ef8894a53cc13",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143739622551Z/responses/ideaplant.jp/61fcd69776960a98.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://ideascale.com/",
+      "final_url": "https://ideascale.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 207593,
+      "sha256": "a6f9100f1e3551277a5509fca2dba1427542976bb4e4b9a70a2cdc688a76dae8",
+      "attempts": 1,
+      "batch_id": "20261129T143739622551Z",
+      "target_index": 197,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-07",
+          "source_code": "TN3C-07",
+          "site_name_raw": "IdeaScale",
+          "site_url_raw": "https://ideascale.com/"
+        }
+      ],
+      "response_byte_count": 207593,
+      "response_sha256": "a6f9100f1e3551277a5509fca2dba1427542976bb4e4b9a70a2cdc688a76dae8",
+      "secret_redactions": [],
+      "archive_byte_count": 207593,
+      "archive_sha256": "a6f9100f1e3551277a5509fca2dba1427542976bb4e4b9a70a2cdc688a76dae8",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143739622551Z/responses/ideascale.com/4c4cebc96d7fc8de.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://ideassystem.com/",
+      "final_url": "https://ideassystem.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 104063,
+      "sha256": "fc64e83b68b2c94efbc169a4c40e6e260fad9905f0bfed6eadcf708148ab3f74",
+      "attempts": 1,
+      "batch_id": "20261129T143739622551Z",
+      "target_index": 198,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-29",
+          "source_code": "TW-29",
+          "site_name_raw": "Ideas System",
+          "site_url_raw": "https://ideassystem.com/"
+        }
+      ],
+      "response_byte_count": 104063,
+      "response_sha256": "fc64e83b68b2c94efbc169a4c40e6e260fad9905f0bfed6eadcf708148ab3f74",
+      "secret_redactions": [],
+      "archive_byte_count": 104063,
+      "archive_sha256": "fc64e83b68b2c94efbc169a4c40e6e260fad9905f0bfed6eadcf708148ab3f74",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143739622551Z/responses/ideassystem.com/69e35586b46a71ac.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://ideation.jp/",
+      "final_url": "https://ideation.jp/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Wed, 25 Dec 2024 08:07:31 GMT",
+      "etag": null,
+      "byte_count": 49461,
+      "sha256": "26b9ef4e160cc71c8c54de39c8d913a55cbe429e3926e55abc4852adb26f5058",
+      "attempts": 1,
+      "batch_id": "20261129T143739622551Z",
+      "target_index": 199,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-12",
+          "source_code": "JP-12",
+          "site_name_raw": "Ideation Japan, Inc. (Teruyuki Kamimura)",
+          "site_url_raw": "https://ideation.jp/"
+        }
+      ],
+      "response_byte_count": 49461,
+      "response_sha256": "26b9ef4e160cc71c8c54de39c8d913a55cbe429e3926e55abc4852adb26f5058",
+      "secret_redactions": [],
+      "archive_byte_count": 49461,
+      "archive_sha256": "26b9ef4e160cc71c8c54de39c8d913a55cbe429e3926e55abc4852adb26f5058",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143739622551Z/responses/ideation.jp/0140025288c61198.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
     }
   ],
-  "updated_utc": "2026-11-29T14:37:37.223098+00:00",
-  "last_batch_id": "20261129T143728544736Z",
+  "updated_utc": "2026-11-29T14:37:45.485482+00:00",
+  "last_batch_id": "20261129T143739622551Z",
   "complete": false
 }
