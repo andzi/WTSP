@@ -34,3 +34,6 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 4. Keep any local copy, transcription or extracted dataset linked to its source and capture date.
 5. Respect copyright. Prefer links, bibliographic metadata, short quotations and original summaries over wholesale republication of source documents.
 6. If a source changes or disappears, retain the recorded historical reference and note the access failure.
+
+| S20 | TN2A final source index (Index-TN2A.html) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html | Final TN2A index; posted 26 Jul 2019, page footer updated 22 Mar 2023; 49 visible rows vs declared 50 entries across sections |
+| S21 | TN2A final site descriptions (Sites-TN2A.html) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Sites-TN2A.html | Final TN2A site-description file; posted 4 Aug 2019, page footer updated 26 May 2022; description completeness varies by site |
