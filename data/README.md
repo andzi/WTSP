@@ -91,6 +91,8 @@ This is a distinct, earlier source artifact. Do not merge its observations into 
 
 **Count clarification:** the source page's aggregate 68 includes 24 △ country-worthy candidates, but the paired World Catalog Index/Sites tables display only 44 ◎/○/□ records (7 ◎, 10 ○, 27 □). The Index top summary instead states 6 ◎ and 11 ○. Preserve both counts and do not invent 24 missing anchors.
 
+- Seven editorial, non-verbatim summaries of TN2F narratives/forms: `research-notes/tn2f-site-description-summaries.jsonl` (TN2F-04, -06, -07, -11, -12, -15 and -29). Writer/date and related form attribution are preserved; raw historical descriptions are not overwritten.
+
 ## TN2F cross-reference subset
 
 - `historical-records/tn2f/cross-referenced-index-records.jsonl` — six TN2F index records referenced by TN3B/TN3C/TN3D/TN3E.
