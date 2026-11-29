@@ -30,14 +30,14 @@ None of the historical row counts below is a unique-site count. Repeated sites a
 | MY — Malaysia | A | 18 (1 ◎, 4 □, 13 △) | 5 forms | Source note claims six forms, five render; 13 △ remain Index-only | All five visible forms captured source-faithfully |
 | TN2A — TRIZ worldwide | A | Final Index 49; preliminary HTML 62 | Final Sites 49 | Preliminary source declares 81 top-ranked; DOCX recovered and preserved; final source implies one missing □ | Final pair code-aligned; preliminary-to-final comparison retained separately |
 | TN2F — TRIZ USA | A | Final Index 44; preliminary versions 68 + 68 | Final Sites 44 | 24 △ preliminary-only; top summary grade split differs from visible sections | Final pair code-aligned; both preliminary versions preserved separately |
-| TN3A — creative thinking methods | C | Preliminary HTML: 1 visible candidate | No final Sites pair identified | Preliminary DOCX contains 68 candidate headings; source says 117 listed, 68 evaluated, 40 omitted (9-count gap); TN3A-04 unresolved | Preliminary DOCX preserved and extracted; no final coded pair identified |
+| TN3A — creative thinking methods | C | Final Index 20; preliminary DOCX 68 evaluated headings | Final Sites 20 | 20/20 codes match; 1 ◎/4 ○/15 □ catalog summary; 117 vs 68 evaluated + 40 quick-evaluated not shown = 9-count gap; TN3A-04 MindTools confirmed | Final Index/Sites imported; preliminary DOCX retained as separate version; cross-reference targets recorded |
 | TN3A2 — creative thinking methods | C | 95 | 96 | 95/96 codes match; TN3A2-07 Sites-only; 194 search results vs 170 grade subtotal | Visible Index/Sites pair extracted with raw HTML |
 | TN3B — creative/problem solving | C | 97 | 99 | TN3B-09 and -15 Sites-only; 194 search results vs 189 grade subtotal | Visible Index/Sites pair extracted with raw HTML |
 | TN3C — innovation process | C | 99 | 99 | 194 search results vs 206 grade subtotal | Visible Index/Sites pair extracted with raw HTML |
 | TN3D — quality/value/cost/productivity | C | 139 | 140 | TN3D-132 Sites-only with deletion/duplicate note; 223 search results vs 217 grade subtotal | Primary-host Index/Sites pair extracted with raw HTML |
 | TN3E — patents/IP | C | 63 structured records; 62 visible in current Index rendering | 63 | TN3E-20 Sites-only in current Index; preliminary list has 13 △ + 1 △－ visible, 17 － not individually listed; 95/96/92 count discrepancy | Full 63-row Index/Sites datasets retained; source-visible extraction and comparison document 15 field differences |
 | TW — Taiwan | A | 33 (11 World + 22 △) | 11 forms | TW-48 anchor/form mismatch (form body prints TW-15); alternate source versions differ | All 11 source-present forms captured with raw HTML |
-| UK — United Kingdom | A | Local Index 29 | Sites 29 | 50 external-code occurrences; 49 resolved to 48 unique historical records; TN3A-04 unresolved | Local pair code-aligned; external cross-references separately retained |
+| UK — United Kingdom | A | Local Index 29 | Sites 29 | 50 external-code occurrences; 49 resolved to 48 unique historical records; TN3A-04 now resolved against final TN3A Index | Local pair code-aligned; external cross-references separately retained |
 | X1BZ — Business-oriented SIG | C (project mapping) | Source 2; Index 2 | Sites 2 | Carol Augustin contribution; Index says evaluations tentative; unusual raw anchor IDs retained | All three original pages archived; source/Index/Sites datasets imported |
 | X2TL — Tools SIG | A + C (row-level source category) | Source 14; Index 7 | Sites 7 | Five source cross-references to existing codes; two ∆－ entries; Index says seven new sites not yet in World Catalogs (May 2020) | All three original pages archived; source/Index/Sites datasets imported |
 | RUL — Russian-language team | A | 40 | 40 | Header says 35 selected; 40 coded rows/anchors visible; 10 ◎, 17 ○, 13 □; roles tentatively filled for ◎/○; three source versions preserved | 40/40 Index/Sites codes match; all 40 retained; RUL-01 owner introduction remains a separate source |
@@ -48,9 +48,9 @@ None of the historical row counts below is a unique-site count. Repeated sites a
 
 Current repository inventory at this report revision:
 - 19 case folders under `data/historical-records/`;
-- 57 historical-record JSONL files;
-- 79 source-artifact manifest records, 73 with a `raw_archive.path`;
-- 93 source-register entries (S01–S93).
+- 59 historical-record JSONL files;
+- 81 source-artifact manifest records, 75 with a `raw_archive.path`;
+- 95 source-register entries (S01–S95).
 
 These are repository bookkeeping measures, not counts of websites. A registered artifact is not necessarily a successfully acquired binary, and a raw source-page archive is not the same thing as an archive of a website listed by that page.
 
@@ -58,10 +58,10 @@ These are repository bookkeeping measures, not counts of websites. A registered 
 
 The current evidence identifies at least these unresolved issues:
 
-1. **Catalog-wide source completeness:** the source-document register includes additional country/SIG/manuscript material beyond the currently tabulated case pairs. CN, RUL, X1BZ and X2TL source pairs have now been captured and transcribed. Remaining gaps include the unresolved TN3A final pair, TN2A count/DOCX source-version issues, and other country/SIG contributions not yet represented. Alternate source versions still require row-by-row comparison where applicable. See the [CN report](../data/historical-records/cn/extraction-report.md), [RUL report](../data/historical-records/rul/extraction-report.md) and [SIG import report](../docs/research-reports/sig-x1bz-x2tl-import-quality-2026-11-29.md).
+1. **Catalog-wide source completeness:** the source-document register includes additional country/SIG/manuscript material beyond the currently tabulated case pairs. CN, RUL, X1BZ, X2TL and TN3A final Index/Sites pairs have now been captured and transcribed. Remaining gaps include TN2A count/DOCX source-version issues and other country/SIG contributions not yet represented. Alternate source versions still require row-by-row comparison where applicable. See the [CN report](../data/historical-records/cn/extraction-report.md), [RUL report](../data/historical-records/rul/extraction-report.md) and [SIG import report](../docs/research-reports/sig-x1bz-x2tl-import-quality-2026-11-29.md).
 2. **TN2A:** 62 visible preliminary HTML rows vs 81 declared top-ranked sites; final Index has 49 visible rows while its section declarations imply 50; one □ identity remains unresolved.
 3. **TN2F:** final paired tables contain 44 rows, while the separate preliminary survey versions each contain 68; the 24 △ candidates are not rows in the final paired tables.
-4. **TN3A:** preliminary DOCX contains 68 candidate headings; no final TN3A Index/Sites pair has been established; TN3A-04 remains an unresolved cross-reference.
+4. **TN3A:** final Index/Sites pair has 20/20 matching codes and confirms TN3A-04 MindTools; the preliminary 117/68/40/9 arithmetic gap remains unresolved.
 5. **TN3A2/TN3B/TN3C/TN3D/TN3E:** retain the individual source count differences and Index/Sites-only codes shown in the table; do not force counts to reconcile.
 6. **Country-team forms:** MY and TW Sites counts are subsets by source design, not missing rows to be invented. JP/KR field-level differences and DE narrative fidelity remain separate review tasks.
 7. **Duplicates and repeated sites:** do not merge source observations merely because names or hostnames match. Preserve source-specific codes, grades, values and dates.
@@ -94,8 +94,8 @@ Current interim capture snapshot: 1,062 URL occurrences from the imported Index 
 
 ## 7. Immediate work queue
 
-1. Complete source-document register reconciliation for all still-unresolved named sources; CN, RUL, X1BZ and X2TL are now imported.
-2. Extend the active homepage-capture queue to include the newly imported CN, RUL, X1BZ and X2TL URL occurrences after the current 695-target run reaches a durable checkpoint; then reconcile the remaining Index/preliminary datasets.
+1. Complete source-document register reconciliation for all still-unresolved named sources; CN, RUL, X1BZ, X2TL and the final TN3A Index/Sites pair are now imported.
+2. Extend the active homepage-capture queue to include the newly imported CN, RUL, X1BZ, X2TL and TN3A URL occurrences after the current 695-target run reaches a durable checkpoint; then reconcile the remaining Index/preliminary datasets.
 3. Separate homepage URLs from deep links, malformed URLs, blank URLs and non-website entries; do not silently repair raw values.
 4. Capture website homepages in small, checkpointed batches; archive original response bytes and record failures without treating HTTP 200 error pages as success.
 5. Publish a site-occurrence status table with direct links to historical source rows and verified archive paths.
