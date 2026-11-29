@@ -160,3 +160,12 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - The underlying Word/Excel v0.7 attachments are not exposed by the forum page. Lee explicitly requested that v0.7 not be publicly uploaded before site-owner/key-person permission was obtained; email addresses were removed from the shared attachment.
 - Four incompatible count statements remain unresolved: 25 in the unfinished index; 27 in TFC 2023 slides; 28 in the Stage 3a history; and 8+6+24=38 in the same history table's additions breakdown. Do not select or normalize one as correct.
 - [Korea v0.7 provenance and count reconciliation report](../docs/research-reports/kr-stage2b-provenance-2023-2026-11-29.md).
+
+
+## Taiwan TRIZ Sites — Stage 3a manuscript (2024)
+
+- `historical-records/tw/index-tw.jsonl` — 33 visible Index rows: 11 World Catalog group and 22 △ Country Catalog group.
+- `historical-records/tw/sites-tw.jsonl` — 11 Site Description forms, seven by Ming-Hung Sung and four added by Youn-Jan Lin.
+- The visible page and related WTSP sources disagree on counts (7+25 in the July 2023 note; 11+19 in a February 2024 LinkedIn announcement; 11+22 in the visible Stage 3a Index table; 12+22 in the unfinished-manuscript index). No count is normalized.
+- TW-48 is listed in the Index, but the Site Description Form body prints TW-15. The source mismatch is retained.
+- Site-description prose is represented by short non-verbatim summaries; raw_description remains null. See the [Taiwan Stage 3a quality report](../docs/research-reports/tw-stage3a-import-quality-2026-11-29.md).
