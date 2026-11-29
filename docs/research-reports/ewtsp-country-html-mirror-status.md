@@ -78,7 +78,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 
 ## Current batch
 
-- Country: Hong Kong (4th-round survey) (S4-D-HONGKONG)
+- Country: India (4th-round survey) (S4-D-INDIA)
 - Batch size: 5
 - Captured HTML pages: 1
 - Remaining in this country queue: 0
@@ -90,7 +90,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 ## Source record
 
 - Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/
-- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-HongKong-211003.html
+- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-India-210826.html
 
 ## Failed URLs
 
