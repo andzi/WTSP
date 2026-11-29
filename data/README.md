@@ -476,3 +476,8 @@ This is a preliminary survey, not a final TN3A Index/Sites pair. The source stat
 
 
 See `historical-records/kr/sites-kr-extraction-report.md` for the source-code crosswalk and extraction counts. Existing non-verbatim editorial summaries are retained as separate fields; original source prose is stored in `raw_description`.
+
+
+## Japan Sites-JP raw HTML enrichment
+
+All 26 Sites-JP anchors match the existing 26 historical records. The existing manual `raw_description` text is retained unchanged; source HTML description text is stored separately as `raw_description_from_html`, with source line HTML, description paragraph HTML and complete source block HTML in `raw_record`. 21/26 manual descriptions match after whitespace normalization; five differences (JP-01, JP-09, JP-10, JP-29, JP-58) are documented in `sites-jp-html-enrichment-report.md` and remain unresolved rather than overwritten.
