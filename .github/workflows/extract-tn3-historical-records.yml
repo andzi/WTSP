@@ -1,0 +1,38 @@
+name: Extract TN3 historical HTML records
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/extract_historical_source_pages.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wtsp-tn3-historical-extraction
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install HTML parser
+        run: python -m pip install beautifulsoup4
+      - name: Extract Index and Sites records
+        run: python scripts/extract_historical_source_pages.py
+      - name: Commit extracted records
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/extracted-source-records/
+          git commit -m "Extract TN3 historical Index and Sites records"
+          git pull --rebase origin main
+          git push
