@@ -53,12 +53,13 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 | Taiwan (4th-round survey) (S4-D-TAIWAN) | 1 | 0 | 0 | 0 | YES |
 | Thailand (4th-round survey) (S4-D-THAILAND) | 1 | 0 | 0 | 0 | YES |
 | Vietnam (4th-round survey) (S4-D-VIETNAM) | 1 | 0 | 0 | 0 | YES |
+| Australia (4th-round survey) (S4-E-AUSTRALIA) | 1 | 0 | 0 | 0 | YES |
 | Taiwan (TW) | 1 | 0 | 0 | 0 | YES |
 | United Kingdom (UK) | 3 | 0 | 0 | 0 | YES |
 
 ## Current batch
 
-- Country: Vietnam (4th-round survey) (S4-D-VIETNAM)
+- Country: Australia (4th-round survey) (S4-E-AUSTRALIA)
 - Batch size: 5
 - Captured HTML pages: 1
 - Remaining in this country queue: 0
@@ -70,7 +71,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 ## Source record
 
 - Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/
-- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Vietnam-210919.html
+- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-E-Australia-210523.html
 
 ## Failed URLs
 
