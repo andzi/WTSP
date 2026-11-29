@@ -201,3 +201,7 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - The combined source page also contains site descriptions and a neglected-sites table; those components are not transcribed in this index-only pass.
 - The editor explicitly says duplicate checking of imported survey cases was not completed on 15 Dec 2022. Manual additions (DE-03, DE-12, DE-29) are noted in the report.
 - [Germany Stage 4b index capture report](../docs/research-reports/de-stage4b-index-capture-2026-11-29.md).
+
+
+- `historical-records/de/neglected-sites-2022.jsonl` — 14 separate rows from the Germany manuscript's “Websites Neglected (△ or －)” table. The source assigns no site codes and omits descriptions; the placeholder “##” is retained and original_site_code remains null.
+- [Germany neglected-sites capture report](../docs/research-reports/de-neglected-sites-capture-2026-11-29.md).
