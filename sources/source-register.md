@@ -118,3 +118,10 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 | S67 | TN3D World WTSP Catalog — Sites-TN3D.html (companion site descriptions) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Sites-TN3D.html | Toru Nakagawa; posted 13 Sep 2019; latest update 8 May 2022 (footer 26 May 2022); primary www host re-opened 29 Nov 2026; detailed descriptions through TN3D-140; includes TN3D-132 deletion/duplication note absent from Index deleted table; full row capture pending |
 
 | S68 | World WTSP Catalogs — World Source Documents | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-SourceDocuments.html | Toru Nakagawa; latest update 2 Apr 2023; official source-document register lists TN3D's submitted preliminary HTML and the Index-TN3D.html / Sites-TN3D.html set; the table does not list a TN3D DOCX filename or direct attachment URL |
+
+
+| S69 | TN3A2 Creative Think Method — Sites Descriptions | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Sites-TN3A2.html | Toru Nakagawa; original HTML response body archived byte-for-byte on 29 Nov 2026; source Last-Modified 3 Aug 2022; see `data/source-captures/tn3-remaining/20261129T035559Z/TN3A2/Sites-TN3A2.html` and artifact `src-tn3a2-sites-html-2022` |
+
+## Byte-preserving TN3 source capture batch — 29 November 2026
+
+The following original Index/Sites HTML response bodies were archived without HTML rewriting at `data/source-captures/tn3-remaining/20261129T035559Z/`: TN3A2 (Index + Sites), TN3B (Index + Sites), TN3C (Index + Sites), and TN3E (Index + Sites). All eight requests returned HTTP 200. Exact response byte counts, ETags, Last-Modified headers, final URLs and SHA-256 checksums are recorded in the capture manifest and linked source-artifact records. This is a raw-source archive; it does not claim that the structured historical datasets are complete.
