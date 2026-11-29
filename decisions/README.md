@@ -218,3 +218,22 @@ Consequences:
 - Store summaries in linked research-note records with explicit non-verbatim labeling.
 - Keep null summaries and source-description absence explicit; do not invent text where the source has none.
 - Apply this separation consistently to future country and survey captures; migrate earlier mixed records only through a logged, verified change.
+
+
+### D-018 — Evidence-gated execution and status reporting (2026-11-29T13:00:00+02:00)
+
+**Status:** Accepted.
+
+**Decision:** Apply the mandatory [WTSP project working protocol](../docs/project-working-protocol.md) to all substantive project work. Verify authoritative state immediately before reporting; distinguish planned, executed, locally committed, remotely pushed and independently verified results; use bounded resumable operations with durable checkpoints; and investigate recovery evidence before redesigning or rerunning a failed operation.
+
+**Context:** The first recursive source-mirror workflow (run 46245923018) was reported as still running based on stale state, although the run had completed with failure. Its log shows that the crawler produced a local commit of 1,357 changed files, but the final push failed with HTTP 408. The remote `main` branch did not contain that commit, and the initial workflow-artifact query returned no artifacts. The run log reports 364 pages, 1,301 asset attempts and 304 failures, with zero queued URLs; these counts do not establish completeness. The local runner commit and capture files must not be represented as remotely preserved or recovered without further evidence.
+
+**Rationale:** Reliable catalog research requires auditable distinctions between intention, execution, persistence and validation. A process status or log line alone is insufficient to establish the state of repository outputs or the completeness of a source mirror.
+
+**Consequences:**
+- Verify current GitHub branch/run/artifact state before each status report or write batch.
+- Record this incident and any corrections in the activity log.
+- First investigate whether any output from run 46245923018 is recoverable from GitHub objects, logs, artifacts or refs; distinguish retrievable bytes from log-only metadata.
+- Do not redesign or relaunch the crawler until the recovery assessment is recorded.
+- Future mirroring must use bounded batches and durable, independently verifiable checkpoints.
+- Do not claim a complete mirror based on zero pending URLs, a successful workflow or attempted capture counts.
