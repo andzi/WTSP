@@ -283,3 +283,12 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 
 
 - [DE Sites-DE source discovery report](../docs/research-reports/de-sites-source-discovery-2026-11-29.md) — the source page exists and covers 36 DE + 16 DEx codes; structured Sites records remain to be transcribed.
+
+
+## TN3E Sites metadata capture (29 November 2026)
+
+- `historical-records/tn3e/sites-tn3e.jsonl` contains 63 code-labelled records (TN3E-01–TN3E-63), with structured metadata fields captured for all 63. The 63-code inventory is in `research-notes/tn3e-sites-code-inventory.jsonl`.
+- Narrative fidelity is explicitly partial: 57 records have non-verbatim working summaries in `description_capture_summary_nonverbatim`; 6 have no substantive description captured; `raw_description` remains null for all 63. Do not treat summaries as historical quotations.
+- The 13-record targeted Index subset has been compared with Sites: all 13 codes match; 10 records match across evaluation/name/URL/location/language/roles/search-page count; 3 have source differences (TN3E-33 URL trailing slash, TN3E-53 URL trailing slash, TN3E-54 role-label capitalization). Keep both source versions.
+- TN3E-23's owner form is summarized and attributed to Bill Fowlkes, but verbatim field-level extraction is still pending. TN3E-62's personal-site-to-Mission-Barns transition is retained in the summary and requires separate historical identity states.
+- See [TN3E Sites metadata capture and Index comparison](../docs/research-reports/tn3e-sites-metadata-capture-and-index-comparison-2026-11-29.md).
