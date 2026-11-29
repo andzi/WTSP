@@ -1,0 +1,40 @@
+name: Enrich Japan Sites records with raw source HTML
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/enrich_jp_sites_raw_html.py"
+      - ".github/workflows/enrich-jp-sites-raw-html.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wtsp-jp-sites-html-enrichment
+  cancel-in-progress: false
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install HTML parser
+        run: python -m pip install beautifulsoup4
+      - name: Preserve source HTML blocks and compare manual transcriptions
+        run: python scripts/enrich_jp_sites_raw_html.py
+      - name: Commit enriched records and report
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/historical-records/jp/
+          git commit -m "Preserve raw Japan Sites HTML blocks" || echo "No enrichment changes"
+          git pull --rebase origin main
+          git push
