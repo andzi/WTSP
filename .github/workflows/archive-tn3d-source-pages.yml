@@ -6,11 +6,16 @@ on:
     paths:
       - ".github/workflows/archive-tn3d-source-pages.yml"
 
+concurrency:
+  group: archive-tn3d-source-pages
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
 jobs:
   archive:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -113,5 +118,6 @@ jobs:
             echo "No new source files to commit."
           else
             git commit -m "Archive original TN3D source pages"
+            git pull --rebase origin main
             git push
           fi
