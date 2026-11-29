@@ -143,3 +143,12 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - Visible distribution: 2 Stage 1 entries, 11 Stage 2, 3 Stage 3 and 3 Stage 4. The Stage 5 heading is present but no entries are exposed in the rendered page.
 - The page header says latest update 15 May 2024, while the footer says 22 Oct 2023. Both are retained. The linked manuscript destinations are rendered as image controls and were not exposed by the page extractor; no filenames or URLs have been guessed.
 - [Unfinished-manuscript register capture report](../docs/research-reports/unfinished-manuscripts-register-2026-11-29.md).
+
+
+## South Korea TRIZ Sites — Stage 3a manuscript (2024)
+
+- `historical-records/kr/index-kr.jsonl` — 26 Index v1.2 records from Min-Gyu Lee's South Korea TRIZ manuscript, dated 14 May 2024 and posted 15 May 2024.
+- `historical-records/kr/sites-kr.jsonl` — 26 corresponding site-description records from the same combined HTML page; the description component is dated 16 Apr 2024.
+- The source codes run KR-01–KR-13 and KR-15–KR-27. KR-14 is absent from both source components; no missing code was invented.
+- Composite historical evaluation strings and malformed URL strings are preserved. Site descriptions are represented by concise, clearly labeled non-verbatim summaries; raw_description remains null.
+- The history table contains a v0.7 count inconsistency (28 sites versus component additions totaling 38); see the [South Korea Stage 3a quality report](../docs/research-reports/kr-stage3a-import-quality-2026-11-29.md).
