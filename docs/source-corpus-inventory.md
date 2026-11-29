@@ -116,6 +116,10 @@ The source artifact manifest should capture:
 - capture date and checksum;
 - access status and capture fidelity.
 
+## TN2A final source pair
+
+The final Index-TN2A.html and Sites-TN2A.html pages have been found through the published A1 index's explicit site-code links. The 49 visible index rows and 49 site-description anchors are captured separately. The source declares 6 ◎, 15 ○, 24 □, 3 neglected and 2 later-inserted entries (50 total), but only 49 rows are visible; one □ row remains unresolved. Six site records contain narrative text; the Sites page editor note says descriptions were not documented well because survey coverage was prioritized. See [TN2A final import quality report](research-reports/tn2a-final-import-quality-2026-11-29.md).
+
 ## TN2A preliminary survey artifact
 
 The Source Documents register lists the later final pair `Index-TN2A.html` / `Sites-TN2A.html`. Separately, it lists the preliminary survey page `eWTSP-News2019-Pre2A-English-190315.html` as the submitted TN2A working material. The preliminary page is now captured as its own artifact with 62 visible rows. Its page-level counts state 81 top-ranked sites (6 ◎, 13 ○, 29 □, 33 △), but only 62 rows are visible in the accessible table extraction (6 ◎, 13 ○, 28 □, 15 △); the 19-row difference remains unresolved. Its linked DOCX was verified but could not be downloaded. See [TN2A preliminary import quality report](research-reports/tn2a-preliminary-import-quality-2026-11-29.md).
