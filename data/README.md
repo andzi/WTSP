@@ -56,6 +56,14 @@ This is a targeted subset, not a complete TN3B import.
 
 This is a targeted subset, not complete imports of these survey cases. Some description fields are partial because full-page retrieval timed out.
 
+## TN2F preliminary survey (2F, 2019)
+
+- `historical-records/tn2f/preliminary-2f-2019.jsonl` — all 68 rows from the 2019 preliminary TN2F HTML survey: 6 ◎, 11 ○, 27 □ and 24 △. The preliminary source has no TN2F-## site codes; `original_site_code` is null for all 68 records.
+- Source: `eWTSP-News2019-Pre2F-USA-English-190327.html`, posted 31 Mar 2019 and updated 9 Apr 2019.
+- The companion DOCX is linked by the original page but has not yet been acquired or checksummed.
+
+This is a distinct, earlier source artifact. Do not merge its observations into the later final Index/Sites pair or overwrite changed URLs, names or evaluations.
+
 ## TN2F full visible source pair
 
 - `historical-records/tn2f/index-tn2f.jsonl` — all 44 visible Index rows, TN2F-01 through TN2F-44, in source order.
