@@ -83,7 +83,7 @@ for row in asset_rows:
 
 seeds={TOP, PROJECT_INDEX, SOURCE_DOCS}
 if SOURCE_REGISTER.exists():
-    for u in re.findall(r"https?://[^\\s|)<>]+", SOURCE_REGISTER.read_text(encoding="utf-8")):
+    for u in re.findall(r"https?://[^\s|)<>]+", SOURCE_REGISTER.read_text(encoding="utf-8")):
         seeds.add(u.rstrip(".,;"))
 for u,row in known.items():
     if row.get("format") in {"html","web_article"}: seeds.add(u)
@@ -161,7 +161,7 @@ manifest={
  "not_yet_investigated_queue":remaining,
  "completion":"incomplete" if remaining or failures else "crawl_queue_exhausted"
 }
-(ROOT/"mirror-manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+(ROOT/"mirror-manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 # Append new captures to a URL-keyed crawl inventory, preserving all prior rows.
 inventory=Path("data/full-mirror-url-inventory.jsonl")
 old=load_jsonl(inventory); by={x.get("requested_url"):x for x in old}
@@ -169,5 +169,5 @@ for x in pages+assets: by[x["requested_url"]]=x
 for x in failures: by[x["url"]]=x
 for u in remaining: by.setdefault(u,{"url":u,"status":"not_yet_investigated"})
 inventory.parent.mkdir(parents=True,exist_ok=True)
-inventory.write_text("".join(json.dumps(x,ensure_ascii=False)+"\\n" for x in by.values()),encoding="utf-8")
+inventory.write_text("".join(json.dumps(x,ensure_ascii=False)+"\n" for x in by.values()),encoding="utf-8")
 print("RESULT",json.dumps({"pages":len(pages),"assets":len(assets),"failures":len(failures),"remaining":len(remaining),"manifest":str(ROOT/"mirror-manifest.json")}),flush=True)
