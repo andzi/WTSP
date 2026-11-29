@@ -23,7 +23,7 @@ Eight Index records and eight Sites records are stored separately. The relations
 | Case | Index page last updated | Sites page last updated |
 |---|---|---|
 | TN3C | 31 May 2022 | 27 April 2022 |
-| TN3D | 31 May 2022 | 9 May 2022 |
+| TN3D | 31 May 2022 | 8 May 2022 |
 | TN3E | 31 May 2022 | 18 May 2022 |
 
 Original posting dates are preserved in the source artifact manifest: TN3C Index 29 July 2019 / Sites 4 August 2019; TN3D Index and Sites 22 September 2019; TN3E Index and Sites 19 September 2019.
