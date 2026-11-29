@@ -295,6 +295,16 @@ def main():
     merge_new_occurrences(state)
     queue = state["queue"]
     cursor = int(state.get("cursor", 0))
+    if cursor >= len(queue):
+        state["complete"] = True
+        state["updated_utc"] = datetime.now(timezone.utc).isoformat()
+        write_compact_json(STATE_FILE, state)
+        print("CHECKPOINT", json.dumps({
+            "cursor": cursor, "total_targets": len(queue), "remaining": 0,
+            "counts": state["counts"], "complete": True,
+            "rejected_url_occurrences": len(state["rejected_url_occurrences"]),
+        }), flush=True)
+        return 0
     batch_id = STAMP
     batch_dir = BATCH_DIR / batch_id
     batch_dir.mkdir(parents=True, exist_ok=False)
