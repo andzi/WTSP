@@ -1,6 +1,6 @@
 # WTSP listed-site homepage capture — 29 November 2026
 
-**Snapshot:** 2026-11-29T14:48:05.124828+00:00  
+**Snapshot:** 2026-11-29T14:52:03.407176+00:00  
 **Workflow:** [Capture websites listed in WTSP — run 46273290753](https://github.com/andzi/WTSP/actions/runs/46273290753)  
 **Status:** in progress; this is a durable interim snapshot, not completion.
 
@@ -14,12 +14,12 @@ The queue is built from historical WTSP Index/preliminary records, preserving ea
 | Valid unique HTTP(S) targets | 773 |
 | Repeated valid occurrences | 245 |
 | Rejected raw URL occurrences for manual review | 64 |
-| Targets processed | 420 / 773 |
-| Targets remaining | 353 |
-| HTTP-200 HTML response candidates archived | 300 |
-| HTTP errors | 73 |
-| Network errors | 47 |
-| Other archived responses | 0 |
+| Targets processed | 520 / 773 |
+| Targets remaining | 253 |
+| HTTP-200 HTML response candidates archived | 379 |
+| HTTP-200 non-HTML responses archived | 1 |
+| HTTP errors | 89 |
+| Network errors | 51 |
 | Response bodies with token redaction | 2 |
 
 ## Detailed register and provenance
@@ -38,23 +38,26 @@ The [compact live checkpoint](../data/site-homepage-state/checkpoint.json) track
 
 | Response classification | Count |
 |---|---:|
-| HTTP-200 HTML candidates, same requested host | 237 |
-| HTTP-200 HTML candidates, redirected to another host | 63 |
+| HTTP-200 HTML candidates, same requested host | 305 |
+| HTTP-200 HTML candidates, redirected to another host | 74 |
 | Wayback snapshots among cross-host redirects | 2 |
-| HTTP errors | 73 |
-| Network errors | 47 |
+| HTTP-200 non-HTML responses | 1 |
+| HTTP errors | 89 |
+| Network errors | 51 |
 
-Host-changing redirects include both legitimate domain changes and Wayback snapshots. They are retained with their final URLs and are not automatically treated as proof of a currently live homepage. Of the same-host HTML candidates, 214 were requested at the URL root; paths such as `/portal` or `/en` remain distinct targets.
+Host-changing redirects include both legitimate domain changes and Wayback snapshots. They are retained with their final URLs and are not automatically treated as proof of a currently live homepage. Of the same-host HTML candidates, 276 were requested at the URL root; paths such as `/portal` or `/en` remain distinct targets.
+
+The single non-HTML response is `https://www.innovationservices.philips.com/`: HTTP 200 with `text/plain` content type and a 2-byte body. It is archived as a non-HTML response, not counted as an HTML homepage candidate.
 
 ## Archive integrity check at this snapshot
 
-- 300 response bodies have archive paths in the checkpoint.
-- An independent recursive Git-tree check found all 300 paths present and every stored file size equal to `archive_byte_count` (or `byte_count` for pre-redaction events).
+- 380 response bodies have archive paths in the checkpoint.
+- An independent recursive Git-tree check found all 380 paths present and every stored file size equal to `archive_byte_count` (or `byte_count` for pre-redaction events).
 - This establishes path existence and byte-size agreement. It does not claim independent SHA-256 recomputation from every Git blob.
 
 ## Redaction exceptions
 
-GitHub push protection blocked an earlier attempt to publish two homepage responses because their HTML contained Mapbox access tokens. The tokens were not pushed. The capture worker stores sanitized responses with tokens replaced by `[REDACTED_MAPBOX_TOKEN]` and preserves original response sizes/SHA-256 separately from sanitized archive sizes/SHA-256. Two response bodies have one token redaction each:
+GitHub push protection blocked two attempted homepage response commits because their HTML contained Mapbox access tokens. The tokens were not pushed. The capture worker stores sanitized responses with tokens replaced by `[REDACTED_MAPBOX_TOKEN]` and preserves original response sizes/SHA-256 separately from sanitized archive sizes/SHA-256. Two response bodies have one token redaction each:
 - `http://www.mpc.gov.my/` — original 171,916 bytes; sanitized archive 171,847 bytes.
 - `https://www.6kare.com/` — original 195,442 bytes; sanitized archive 195,373 bytes.
 
@@ -68,7 +71,7 @@ This queue covers the historical Index/preliminary datasets currently imported, 
 
 ## Next steps
 
-1. Finish the remaining 353 targets in checkpointed batches.
+1. Finish the remaining 253 targets in checkpointed batches.
 2. Classify redirects, Wayback snapshots, non-homepage paths, error pages and access denials separately.
 3. Reconcile the 64 malformed/ambiguous raw URL occurrences in the [manual-review file](../data/research-queues/homepage-url-manual-review.jsonl).
 4. Add remaining source cases and their Index occurrences before declaring catalog-wide coverage.
