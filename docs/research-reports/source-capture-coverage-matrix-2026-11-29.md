@@ -101,3 +101,8 @@ Registered the 19 Sep 2019 preliminary survey HTML as S65 / `src-tn3e-preliminar
 ## TN3D primary source-pair re-access (29 November 2026)
 
 The primary-host TN3D Index and Sites pages have both been reopened and registered as S66/S67. The Index reports 223 preliminary search results, original grade groups totalling 217, interim grade groups also totalling 217, and 140 ◎/○/□ entries in the simplified World Catalog. Its visible deleted table lists seven codes; the Sites page separately marks TN3D-132 as deleted due to duplication with TN3D-82, which is not listed in that Index deleted table. Existing repository TN3D data remains seven targeted cross-referenced Index rows and seven targeted Sites rows; full source-pair capture is pending. See [TN3D source-pair re-access and count audit](tn3d-source-pair-reaccess-and-count-audit-2026-11-29.md).
+
+
+## TN3D World Catalog count clarification (29 November 2026)
+
+The Index's 140-site simplified World Catalog statement is consistent with the three rendered section totals: 16 ◎ + 38 ○ + 86 □ = 140. Composite evaluations are included in these section totals. The seven separately listed deleted records are outside the 140. The 223 Yahoo Japan search-result count, 217 preliminary grade allocations and 140 World Catalog subset are distinct measures. This clarifies arithmetic only; full row-level Index/Sites import and the TN3D-132 cross-page deletion discrepancy remain pending. See [TN3D source-pair re-access and count audit](tn3d-source-pair-reaccess-and-count-audit-2026-11-29.md).
