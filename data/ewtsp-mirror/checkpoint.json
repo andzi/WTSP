@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
-    "http://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf",
-    "https://www.atlantis-press.com/article/25854154.pdf",
-    "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
-    "http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
-    "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
-    "https://www.seecore.org/d/20071106p.pdf",
-    "https://cnll.fr/media/2019_CNLL-Syntec-Systematic-Open-Source-Study.pdf",
-    "http://sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf",
-    "https://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
     "http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
     "http://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.baztech-2d77869d-c08b-4bd8-a744-cf36afd6080a/c/Karendal_theory_org_zarz_1-2018.pdf",
     "http://jamme.acmsse.h2.pl/papers_vol31_2/31243.pdf",
@@ -1786,8 +1776,12 @@
   ],
   "done": [
     "http://eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene%20Dathe_final%20print.pdf",
+    "http://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf",
     "http://irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
     "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
+    "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
+    "http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
+    "http://sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf",
     "http://www.improve2011.it/Full_Paper/88.pdf",
     "http://www.irbnet.de/daten/iconda/CIB15607.pdf",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
@@ -1796,16 +1790,21 @@
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan.html",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html",
     "https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
+    "https://cnll.fr/media/2019_CNLL-Syntec-Systematic-Open-Source-Study.pdf",
     "https://core.ac.uk/download/pdf/55624909.pdf",
     "https://core.ac.uk/download/pdf/82496832.pdf",
     "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y",
     "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
     "https://flore.unifi.it/retrieve/handle/2158/436257/15520/4.pdf",
     "https://gianlluisribechini.com/docs/A3SIR.pdf",
+    "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
     "https://matriz.org/wp-content/uploads/2020/10/MATRIZ-Online-Forum-2020-Report-VS.pdf",
+    "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+    "https://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
     "https://tfc20.eu/wp-content/uploads/TFC2020_PAPERS/pro_papers_TFC2020.zip",
     "https://triz-akademie.de/wp-content/uploads/2018/07/TRIZ-Future-2015_Gronauer-Naehler-TRIZ-as-an-amplifier-for-corporate-creativity-and-corporate-innovation-ability.pdf",
     "https://www.agileforinnovation.com/wp-content/uploads/2015/03/Systematic-Innovation-@-Agile-for-Innovation_2015.pdf",
+    "https://www.atlantis-press.com/article/25854154.pdf",
     "https://www.esc-engineering.com/documentazione/Applicazione%20metodo%20TRIZ%20alla%20progettazione%20-%20esempio.pdf",
     "https://www.ogu.ac.jp/assets/css/add_style.css",
     "https://www.ogu.ac.jp/assets/css/style.css",
@@ -2478,6 +2477,7 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jpapers/2018Papers/Naka-WTSP-TRIZSympo2018/Naka-WTSP-TRIZSymp2018-Slides-180913.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jpapers/2019Papers/Naka-WTSP2-TRIZSymp2019/Naka-WTSP2-TRIZSymp2019-190905.pdf",
     "https://www.polimi.it/fileadmin/_migrated/content_uploads/CV_KUCHARAVY_Dzmitry_07.pdf",
+    "https://www.seecore.org/d/20071106p.pdf",
     "https://www.thersa.org/globalassets/triz-rsa.pptx.pdf"
   ],
   "records": {
@@ -10568,6 +10568,90 @@
       "last_modified": "Thu, 02 Mar 2023 12:11:48 GMT",
       "etag": "\"61d19-5f5e9bbafe0b0\"",
       "kind": "asset"
+    },
+    "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf": {
+      "url": "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
+      "final_url": "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
+      "path": "eWTSP/_linked-assets/pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 501965,
+      "sha256": "5381180ee6e67776b8e79421517d7155da8c6a0dbd9f885553d6dbcf0988566c",
+      "last_modified": "Sun, 18 Dec 2016 14:52:44 GMT",
+      "etag": "\"7a8cd-543eff4a693b6\"",
+      "kind": "asset"
+    },
+    "https://www.atlantis-press.com/article/25854154.pdf": {
+      "url": "https://www.atlantis-press.com/article/25854154.pdf",
+      "final_url": "https://www.atlantis-press.com/article/25854154.pdf",
+      "path": "eWTSP/_linked-assets/www.atlantis-press.com/article/25854154.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=utf-8",
+      "bytes": 1574845,
+      "sha256": "eba7dd5456cd475c6e11a9480f5cdff98126f93e89665f56a3fb21481ff8b56e",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
+    },
+    "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf": {
+      "url": "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
+      "final_url": "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
+      "path": "eWTSP/_linked-assets/innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 12141,
+      "sha256": "4cf96e0fec127180a609efbc15931384b823b8a912e13af320b663fa83f54e1f",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
+    },
+    "https://www.seecore.org/d/20071106p.pdf": {
+      "url": "https://www.seecore.org/d/20071106p.pdf",
+      "final_url": "https://www.seecore.org/d/20071106p.pdf",
+      "path": "eWTSP/_linked-assets/www.seecore.org/d/20071106p.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 9687741,
+      "sha256": "e422f48f77caf9cfffab46f65576cce3a6ffbb639bbdae47609c8b2ac354b8e2",
+      "last_modified": "Tue, 09 Oct 2012 07:17:29 GMT",
+      "etag": null,
+      "kind": "asset"
+    },
+    "https://cnll.fr/media/2019_CNLL-Syntec-Systematic-Open-Source-Study.pdf": {
+      "url": "https://cnll.fr/media/2019_CNLL-Syntec-Systematic-Open-Source-Study.pdf",
+      "final_url": "https://cnll.fr/media/2019_CNLL-Syntec-Systematic-Open-Source-Study.pdf",
+      "path": "eWTSP/_linked-assets/cnll.fr/media/2019_CNLL-Syntec-Systematic-Open-Source-Study.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 2663520,
+      "sha256": "9e3497be274340764afd630092f44287d81dd99f8772b9a80a7978ec9f5306b5",
+      "last_modified": "Fri, 04 Jun 2021 07:36:24 GMT",
+      "etag": "\"60b9d7f8-28a460\"",
+      "kind": "asset"
+    },
+    "http://sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf": {
+      "url": "http://sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf",
+      "final_url": "http://sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf",
+      "path": "eWTSP/_linked-assets/sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 732371,
+      "sha256": "f59a28cf3c53d02507410cc0f853438465f5fbdf4d2fe09b422f588087010fa1",
+      "last_modified": "Fri, 30 Sep 2016 13:56:13 GMT",
+      "etag": "\"b2cd3-53db9f5134223\"",
+      "kind": "asset"
+    },
+    "https://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf": {
+      "url": "https://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
+      "final_url": "https://www.mba.uni.lodz.pl/",
+      "path": "eWTSP/_linked-assets/pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 284176,
+      "sha256": "777439fe3e691c627d0f85bbd500edaf824680cba6db9f706974144bb72d976a",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
     }
   },
   "failures": [
@@ -10714,15 +10798,27 @@
     {
       "url": "https://www.agileforinnovation.com/wp-content/uploads/2015/03/Systematic-Innovation-@-Agile-for-Innovation_2015.pdf",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "http://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T15:51:22.822726+00:00",
+  "updated_utc": "2026-11-29T15:52:28.627078+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 543,
-    "captures": 674,
-    "failures": 36
+    "remaining": 533,
+    "captures": 681,
+    "failures": 39
   },
   "failure_retry_passes": 0
 }
