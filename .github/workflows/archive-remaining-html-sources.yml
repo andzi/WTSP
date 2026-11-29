@@ -100,8 +100,8 @@ jobs:
                   manifest["failures"].append(failure)
                   print(f'FAILED {url}: {type(exc).__name__}: {exc}')
 
-          (root / "capture-manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
-          registry_path.write_text("".join(json.dumps(x, ensure_ascii=False) + "\\n" for x in records), encoding="utf-8")
+          (root / "capture-manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          registry_path.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in records), encoding="utf-8")
           print(f"Archived {len(manifest['files'])} unique HTML source URLs; failures={len(manifest['failures'])}; linked artifact IDs={sum(len(x['artifact_ids']) for x in manifest['files'])}")
 
           PY
