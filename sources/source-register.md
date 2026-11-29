@@ -105,3 +105,6 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 
 | S61 | TN3A Preliminary Internet Search (3A) HTML | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre3A-CreatThinkMehtod-190514.html | Toru Nakagawa; dated 14 May 2019, posted 18 May 2019, last updated 2 Apr 2020; targeted MindTools row captured without an original code; page count discrepancy 117 vs 68+40 |
 | S62 | TN3A Preliminary Internet Search (3A) detailed DOCX | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3A-CreatThinkMethod-190514.docx | Exact linked file; unsupported by viewer and direct download failed; binary not captured or inspected |
+
+
+| S63 | Germany TRIZ and Around-TRIZ Sites — Sites-DE descriptions | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/Sites-DE.html | Toru Nakagawa; posted 16 Dec 2022, updated 30 Jan 2024; describes DE-01–36 and DEx-01–16; page verified, 52 description records not yet transcribed |
