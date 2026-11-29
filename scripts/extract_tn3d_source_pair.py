@@ -113,8 +113,8 @@ def extract_sites(html,url):
         })
     return out,dup
 
-index_url="https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-CreativeProblemSolve/Index-TN3D.html"
-sites_url="https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-CreativeProblemSolve/Sites-TN3D.html"
+index_url="https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+sites_url="https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Sites-TN3D.html"
 idx,idxdup=extract_index(read(ROOT/"Index-TN3D.html"),index_url)
 sts,stsdup=extract_sites(read(ROOT/"Sites-TN3D.html"),sites_url)
 write_jsonl(OUT/"index-tn3d.jsonl",idx); write_jsonl(OUT/"sites-tn3d.jsonl",sts)
@@ -124,9 +124,9 @@ manifest={"team_case_code":"TN3D","capture_timestamp_utc":NOW,
  "index_visible_rows":len(idx),"sites_visible_anchors":len(sts),
  "index_duplicate_codes":idxdup,"sites_duplicate_codes":stsdup,
  "codes_only_in_index":sorted(ic-sc),"codes_only_in_sites":sorted(sc-ic),
- "matching_codes":len(ic&sc),"index_declared_search_result_total":194,
- "index_declared_evaluation_counts":{"◎":3,"○":36,"□":78,"△":70,"irrelevant_or_neglected":19},
- "index_declared_evaluation_sum":206,
+ "matching_codes":len(ic&sc),"index_declared_search_result_total":223,
+ "index_declared_evaluation_counts":{"◎":16,"○":38,"□":86,"△":36,"irrelevant_or_neglected":41},
+ "index_declared_evaluation_sum":217,
  "note":"The declared 223 Yahoo search results and evaluation subtotal 217 are distinct source claims. This extraction captures visible Index rows and Sites anchors only; it does not invent unshown records."}
 (OUT/"extraction-manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 report=["# TN3D complete visible source-pair extraction","",f"Extraction timestamp (UTC): {NOW}","",
