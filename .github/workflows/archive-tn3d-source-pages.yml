@@ -1,6 +1,7 @@
 name: Archive TN3D original source pages
 
 on:
+  workflow_dispatch:
   push:
     paths:
       - ".github/workflows/archive-tn3d-source-pages.yml"
