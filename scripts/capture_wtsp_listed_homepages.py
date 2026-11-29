@@ -24,6 +24,7 @@ QUEUE_PARTS = [
 ]
 STATE_DIR = Path("data/site-homepage-state")
 STATE_FILE = STATE_DIR / "checkpoint.json"
+TARGET_INDEX_FILE = STATE_DIR / "target-index.json"
 BATCH_DIR = Path("data/site-homepage-captures/batches")
 BATCH_SIZE = max(1, min(int(os.getenv("WTSP_SITE_BATCH_SIZE", "10")), 25))
 TIMEOUT = int(os.getenv("WTSP_SITE_TIMEOUT_SECONDS", "20"))
@@ -38,6 +39,20 @@ def write_json(path, value):
     tmp = path.with_suffix(path.suffix + ".tmp")
     tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     tmp.replace(path)
+
+
+def write_compact_json(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    tmp.replace(path)
+
+
+def project_occurrence(row):
+    return {k: row.get(k) for k in (
+        "source_dataset", "historical_record_id", "source_code",
+        "site_name_raw", "site_url_raw", "capture_url_candidate", "source_url"
+    )}
 
 
 def load_occurrences():
