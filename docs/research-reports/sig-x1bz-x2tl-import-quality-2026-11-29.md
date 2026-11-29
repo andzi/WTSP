@@ -54,7 +54,7 @@ The source contribution contains 14 observations:
 - Five observations explicitly linked to existing WTSP codes: X2TL-03 → TN2A-03; X2TL-04 → RUL-12; X2TL-05 → TN3B-12; X2TL-07 → TN3A2-06; X2TL-13 → TN3D-43.
 - Two observations evaluated `∆－` (X2TL-08 and X2TL-10), with the source note stating they appear unrelated to TRIZ despite the name.
 
-The seven new entries are the only ones in Index-X2TL and Sites-X2TL. The Index page explicitly says they were not yet included in the World WTSP Catalogs as of 23 May 2020. Do not treat this SIG Index as proof of inclusion in the published World A/C indexes.
+The seven new entries are the only ones in Index-X2TL and Sites-X2TL. The Index page explicitly says they were not yet included in the World WTSP Catalogs as of 23 May 2020. All five cross-reference targets (TN2A-03, RUL-12, TN3B-12, TN3A2-06 and TN3D-43) were checked against their corresponding imported Index datasets and are present. Do not treat this SIG Index as proof of inclusion in the published World A/C indexes.
 
 The source category column distinguishes `TRIZ` from `Around TRIZ`. This is preserved verbatim and mapped row-by-row to A or C for the repository's two-domain architecture. The artifact as a whole is therefore marked A_and_C.
 
