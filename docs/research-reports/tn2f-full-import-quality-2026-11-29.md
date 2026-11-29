@@ -39,7 +39,28 @@ A domain-level comparison shows that all 44 later final Index rows have a hostna
 
 The new pair is separate from the targeted subset so that the original scope and earlier work remain auditable.
 
-## 4. Source-level differences observed
+## 4. Preliminary-to-final version crosswalk
+
+The 2019 preliminary list and the 2020 catalog-folder copy each have 68 rows. The first 44 rows correspond in sequence to the 44 later coded Index records TN2F-01 through TN2F-44. The 24 △ rows remain only in the preliminary versions. An 88-link crosswalk is stored in `data/relationships/tn2f-preliminary-to-final-crosswalk.jsonl`: 44 links from the 2019 preliminary version and 44 from the 2020 copy. Crosswalk links preserve source-version differences and do not merge records.
+
+The 2019 preliminary-to-final comparison identifies these visible changes:
+
+| Final code | Preliminary value | Later Index value |
+|---|---|---|
+| TN2F-04 | HTTPS Ideation International URL | HTTP URL |
+| TN2F-07 | ○ | ◎ |
+| TN2F-09 | ○ | ○L←○ |
+| TN2F-10 | ○ | ○L←○ |
+| TN2F-14 | Name “SpringerLink”; grade ○ | Name “Springer : SpringerLink”; grade ○L←○ |
+| TN2F-15 | ○ | ○□←○ |
+| TN2F-17 | ○ | ○L←○ |
+| TN2F-18 | □ | ○L←□ |
+| TN2F-29 | □ | ○←□ |
+| TN2F-37 | □ | ○L←□ |
+
+The crosswalk uses sequence position together with site label and URL evidence. Hostname-only matching would be ambiguous for the IET and Routledge domains, which occur under multiple names in the preliminary table.
+
+## 5. Source-level differences observed
 
 The paired pages should not be flattened into one record. Confirmed differences in the rendered source include:
 
