@@ -1,0 +1,29 @@
+{
+  "team_case_code": "TN3A2",
+  "capture_timestamp_utc": "2026-11-29T04:17:13.912525+00:00",
+  "source_artifacts": [
+    "src-tn3a2-index-html-2022",
+    "src-tn3a2-sites-html-2022"
+  ],
+  "index_visible_rows": 95,
+  "sites_visible_anchors": 95,
+  "index_duplicate_codes": [
+    "TN3A2-20"
+  ],
+  "sites_duplicate_codes": [],
+  "codes_only_in_index": [],
+  "codes_only_in_sites": [
+    "TN3A2-07"
+  ],
+  "matching_codes": 94,
+  "index_declared_search_result_total": 194,
+  "index_declared_evaluation_counts": {
+    "◎": 1,
+    "○": 15,
+    "□": 65,
+    "△": 33,
+    "irrelevant_or_neglected": 56
+  },
+  "index_declared_evaluation_sum": 170,
+  "note": "The declared 194 Yahoo search results and evaluation subtotal 170 are distinct source claims. This extraction captures visible Index rows and Sites anchors only; it does not invent unshown records."
+}
