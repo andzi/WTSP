@@ -40,7 +40,11 @@ The following 15 **visible** preliminary entries do not appear in the final visi
 
 Their absence from the final World TRIZ list is consistent with the final catalog focusing on ◎/○/□ entries, with a small separate neglected-sites section. Do not delete the preliminary records.
 
-## 3. Grade and notation changes visible in the final source
+## 3. Explicit source-version crosswalk
+
+The 47 preliminary-to-final matches are represented in `data/relationships/tn2a-preliminary-to-final-crosswalk.jsonl`. Each link preserves the preliminary row ID, final record ID/site code, both source grades, names and URL strings. Matching removes the URL scheme, leading www prefix and embedded whitespace for comparison only; the original strings remain unchanged in the source records. This is a source-version crosswalk, not a canonical identity merge.
+
+## 4. Grade and notation changes visible in the final source
 
 Examples of explicit or marked changes:
 - IET: preliminary □; final notation says ○ from □.
@@ -56,7 +60,7 @@ Examples of explicit or marked changes:
 
 The meanings of L and all composite marks are not inferred here. The exact strings and accompanying notes remain in the final historical index records.
 
-## 4. Interpretation limits
+## 5. Interpretation limits
 
 - Hostname matching is an identity-reconciliation aid, not proof that two historical records are identical in every respect.
 - URL changes, names and evaluations remain source-specific observations.
@@ -64,7 +68,7 @@ The meanings of L and all composite marks are not inferred here. The exact strin
 - The 19-row preliminary discrepancy (81 top-ranked claimed vs 62 visible: 1 □ and 18 △ not exposed) may be related to the final Index's one-row □ discrepancy. The arithmetic is consistent with the same missing □ candidate persisting through the later catalog: 28 visible preliminary □ rows minus five visible reclassifications (IET, 12Manage, Free Flow Partners, QFDI and KS Toolkit) equal 23 visible final □ rows; declared counts 29 minus five equal the final section header's 24. This does not identify the missing site. The original page links to a DOCX containing the original 106 search outputs; its exact URL is verified but the binary is not yet acquired.
 - No current website availability or quality is inferred.
 
-## 5. Next steps
+## 6. Next steps
 
 1. Acquire the linked preliminary DOCX and identify the 19 missing preliminary rows (1 □ and 18 △) without guessing. Investigate the final Index's missing □ row independently.
 2. Review all explicit cross-references to TN3 survey records (for example TN3B-07, TN3D-08, TN3D-10, TN3B-04, TN3C-03, TN3C-23, TN3D-16, TN3B-35, TN3D-11, TN3E-20, TN3B-75 and TN3D-45).
