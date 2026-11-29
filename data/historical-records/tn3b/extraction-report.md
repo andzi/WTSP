@@ -1,6 +1,6 @@
 # TN3B complete visible source-pair extraction
 
-Extraction timestamp (UTC): 2026-11-29T04:21:07.197641+00:00
+Extraction timestamp (UTC): 2026-11-29T04:21:42.830954+00:00
 
 - Visible Index rows extracted: **97**
 - Sites description anchors extracted: **99**
@@ -12,7 +12,7 @@ Extraction timestamp (UTC): 2026-11-29T04:21:07.197641+00:00
 
 ## Historical count statements retained
 
-The Index page says Yahoo Japan returned 194 sites. Its displayed evaluation subtotals are 10 ◎ + 26 ○ + 64 □ + 33 △ + 56 irrelevant/neglected = 189. The 24-count difference is unresolved and is not filled by inference.
+The Index page says Yahoo Japan returned 194 sites. Its displayed evaluation subtotals are 10 ◎ + 26 ○ + 64 □ + 33 △ + 56 irrelevant/neglected = 189. The 5-count difference is unresolved and is not filled by inference.
 
 The extraction counts only visible coded Index rows and named Sites anchors. Differences between Index and Sites are reported as source discrepancies, not silently repaired.
 

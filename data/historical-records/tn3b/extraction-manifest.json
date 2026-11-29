@@ -1,6 +1,6 @@
 {
   "team_case_code": "TN3B",
-  "capture_timestamp_utc": "2026-11-29T04:21:07.197641+00:00",
+  "capture_timestamp_utc": "2026-11-29T04:21:42.830954+00:00",
   "source_artifacts": [
     "src-tn3b-index-html-2022",
     "src-tn3b-sites-html-2022"
@@ -24,5 +24,5 @@
     "irrelevant_or_neglected": 56
   },
   "index_declared_evaluation_sum": 189,
-  "note": "The declared 194 Yahoo search results and evaluation subtotal 170 are distinct source claims. This extraction captures visible Index rows and Sites anchors only; it does not invent unshown records."
+  "note": "The declared 194 Yahoo search results and evaluation subtotal 189 are distinct source claims. This extraction captures visible Index rows and Sites anchors only; it does not invent unshown records."
 }
