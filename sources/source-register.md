@@ -155,3 +155,6 @@ The archived HTML source pages link to 180 unique document/media URLs. A byte-pr
 
 
 Primary-host recovery completed: 12 of the 13 old-ogjc-host failures were retrieved successfully from identical paths on `www.osaka-gu.ac.jp` and preserved separately at `data/source-captures/linked-assets-primary-host-recovery/20261129T041216Z/`. One TN3E image path returned a soft 404 HTML page and remains unresolved. Original ogjc URLs remain recorded as failed aliases. The individually addressable registry is `data/linked-assets.jsonl`; see the updated [linked source assets archive report](../docs/research-reports/linked-source-assets-archive-2026-11-29.md).
+
+
+Final reconciliation: `data/linked-assets.jsonl` contains 180 unique discovered linked URLs — 158 original-host captures, 12 valid primary-host recoveries, 9 pre-existing source-artifact archives, and one unresolved TN3E image soft-404. Thus 179/180 linked URLs have original bytes preserved. The unresolved image is not represented by the HTTP 200 soft-404 body as if it were a valid image.
