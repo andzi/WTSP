@@ -1,0 +1,27 @@
+{
+  "team_case_code": "TN3D",
+  "capture_timestamp_utc": "2026-11-29T04:25:50.120723+00:00",
+  "source_artifacts": [
+    "src-tn3d-index-primary-html-2022",
+    "src-tn3d-sites-primary-html-2022"
+  ],
+  "index_visible_rows": 139,
+  "sites_visible_anchors": 140,
+  "index_duplicate_codes": [],
+  "sites_duplicate_codes": [],
+  "codes_only_in_index": [],
+  "codes_only_in_sites": [
+    "TN3D-132"
+  ],
+  "matching_codes": 139,
+  "index_declared_search_result_total": 223,
+  "index_declared_evaluation_counts": {
+    "◎": 16,
+    "○": 38,
+    "□": 86,
+    "△": 36,
+    "irrelevant_or_neglected": 41
+  },
+  "index_declared_evaluation_sum": 217,
+  "note": "The declared 223 Yahoo search results and evaluation subtotal 217 are distinct source claims. This extraction captures visible Index rows and Sites anchors only; it does not invent unshown records."
+}
