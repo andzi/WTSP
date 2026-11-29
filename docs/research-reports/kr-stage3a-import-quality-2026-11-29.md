@@ -39,7 +39,7 @@ The Index metadata is transcribed, preserving names, grades, locations, language
 
 The Site Descriptions section contains short one-line introductions, key-person names, Korean site names and additional notes. To avoid reproducing the full source prose, the capture stores concise editorial summaries in `raw_record`, labels them as non-verbatim, and leaves `raw_description: null`. These summaries do not replace the original text.
 
-The Index and Sites sections contain material differences that are preserved independently. For example, the IP Education Portal URL in the Sites section is a deeper path than the root URL in the Index; the evaluation note for KR-03 is dated 17 May 2024, after the page's 15 May posted date/footer.
+The Index and Sites sections contain material differences that are preserved independently. The Sites component lists only the Korean-language URL for KR-10, KR-11 and KR-12, while the Index also lists malformed or secondary English-language URL strings; KR-21's Index URL is rendered as `http;//www.uniinno.com`, while the Sites component shows `http://www.uniinno.com`. The IP Education Portal URL in the Sites section is a deeper path than the root URL in the Index. The Sites component also lists additional URLs for KSA (KR-23), eTRIZ (KR-24), QM&E Innovation (KR-16), Uni Innovation Lab (KR-21) and TRIZ Solver (KR-20). These component-specific values are retained separately. The evaluation note for KR-03 is dated 17 May 2024, after the page's 15 May posted date/footer.
 
 ## 4. Source anomalies and open questions
 
