@@ -10,12 +10,12 @@
 ## 1. Captured local UK records
 
 - `data/historical-records/uk/index-uk-local-2022.jsonl`: 29 UK-coded rows — 15 TRIZ and 14 Around-TRIZ.
-- `data/historical-records/uk/sites-uk-2022.jsonl`: 29 matching site-description records, each with a concise editorial summary; no long source prose is reproduced.
+- `data/historical-records/uk/sites-uk-2022.jsonl`: 29 matching site-description records; 26 have concise editorial summaries (164 words total), while five have no substantive description in the source page or only an access note. No long source prose is reproduced.
 - Local code sequence: UK-01 through UK-29. Index order is preserved within the TRIZ and Around-TRIZ groups.
 
 ## 2. Important distinction: published Index-UK contains external cross-references
 
-The published Index-UK page is not limited to 29 UK-coded records. Its rendered table contains 24 TRIZ rows and 55 Around-TRIZ rows (79 total). Of these, 29 carry UK-01–UK-29 codes; the other 50 rows carry codes from TN2A, TN2F and TN3 catalog cases. They are separate cross-catalog references and are **not included** in the 29-row local dataset. They must be captured in a separate relationship/cross-reference dataset rather than merged into UK site identities.
+The published Index-UK page is not limited to 29 UK-coded records. Its rendered table contains 24 TRIZ rows and 55 Around-TRIZ rows (79 total). Of these, 29 carry UK-01–UK-29 codes; the other 50 rows carry codes from TN2A, TN2F and TN3 catalog cases. They are separate cross-catalog references and are **not included** in the 29-row local dataset. They are captured in a separate relationship/cross-reference dataset rather than merged into UK site identities.
 
 Three local UK records explicitly cross-reference existing catalog records: UK-01 ↔ TN2A-04, UK-02 ↔ TN2A-09 and UK-19 ↔ TN2A-33. UK-04 and UK-05 are marked as global sites (USA).
 
@@ -32,7 +32,7 @@ All Index evaluation strings are preserved, including L◎?, G◎, ◎〇 and �
 - The editor's note on the Index page calls this the first manuscript and requests UK TRIZ colleagues to revise and enhance both the site list and descriptions.
 - Historical search counts and access notes (e.g. Bath, Brunel, Cranfield, Northumbria, Nottingham Trent) are statements from 2022, not current measurements.
 - Cross-catalog references should be mapped to existing TN2A/TN2F/TN3 codes; do not create duplicate canonical entities.
-- Capture the 50 external-code rows separately, preserving repeated entries where the same code appears in both TRIZ and Around-TRIZ sections.
+- The 50 external-code rows are captured separately. Exact-code resolution links 49 occurrences to 48 unique historical records; TN3A-04 remains unresolved. See the [cross-catalog resolution report](uk-index-cross-catalog-resolution-2026-11-29.md).
 - Recheck current websites and roles in a separate research pass.
 
 ## 6. Index/Sites component differences
