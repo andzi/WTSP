@@ -33,6 +33,10 @@ The preliminary page declares 81 top-ranked sites but only 62 rows are visible i
 
 The source pages imply 50 records across their section counts, but only 49 rows are visible; one □ record remains unresolved. This final pair is distinct from the preliminary 2A survey dataset.
 
+## TN2A preliminary-to-final comparison
+
+- [TN2A preliminary-to-final comparison report](../docs/research-reports/tn2a-preliminary-final-comparison-2026-11-29.md) — 47 hostname matches between the 62 visible preliminary rows and 49 visible final index rows; 15 preliminary-only △ records; two later additions.
+
 ## Pilot: Japan (JP-01)
 
 The pilot uses the historical Japan team index and site-description pages:
