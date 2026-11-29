@@ -189,6 +189,24 @@ def fetch(url):
         "attempts": MAX_RETRIES, **(last_error or {"error": "unknown failure"})
     }
 
+def recover_unresolved_failures():
+    failures = {}
+    if INVENTORY_DIR.exists():
+        for path in sorted(INVENTORY_DIR.glob("*.jsonl")):
+            for row in load_jsonl(path):
+                if row.get("status") not in {"failed_capture", "response_too_large"}:
+                    continue
+                url = row.get("requested_url") or row.get("url")
+                if not url:
+                    continue
+                host = (urlsplit(url).hostname or "").lower()
+                # These were truncated artifacts of the earlier over-escaped seed regex,
+                # not valid source URLs. The corrected parser re-adds the full source URL.
+                if host in {"www.o", "www.ogjc.o"} or url == "https://www.linkedin.com/pul":
+                    continue
+                failures[url] = row
+    return failures
+
 def main():
     seeds, known = seed_urls()
     if STATE_FILE.exists():
@@ -205,6 +223,9 @@ def main():
     queue = deque(state.get("queue", []))
     queued = set(state.get("queued", []))
     visited = set(state.get("visited", []))
+    unresolved = {x.get("requested_url"): x for x in state.get("unresolved_failures", []) if x.get("requested_url")}
+    if not state.get("unresolved_failures"):
+        unresolved.update(recover_unresolved_failures())
     # Merge correctly parsed seeds into an existing checkpoint after parser fixes.
     for seed in seeds:
         if seed not in queued and seed not in visited:
@@ -243,9 +264,12 @@ def main():
             info["batch_id"] = BATCH_ID
             batch_failures.append(info)
             batch_events.append(info)
+            if info.get("status") in {"failed_capture", "response_too_large"}:
+                unresolved[url] = info
             print("FAIL", url, info.get("status"), info.get("error", ""), flush=True)
             continue
 
+        unresolved.pop(url, None)
         final = normalize(info.get("final_url") or url) or url
         ctype = info.get("content_type", "")
         is_file = is_asset(final, ctype)
@@ -289,7 +313,16 @@ def main():
             batch_events.append(info)
         print("OK", info["status"], url, info["byte_count"], flush=True)
 
+    # Retry each failed/oversized URL once after the discovery queue has been exhausted.
+    # This gives transient failures a fresh request without creating an infinite retry loop.
+    if not queue and unresolved and not state.get("retry_phase", False):
+        retry_urls = sorted(unresolved)
+        for retry_url in retry_urls:
+            visited.discard(retry_url)
+            queue.append(retry_url)
+        state["retry_phase"] = True
     remaining = list(queue)
+    state["unresolved_failures"] = list(unresolved.values())
     state["queue"] = remaining
     state["queued"] = sorted(queued)
     state["visited"] = sorted(visited)
@@ -309,7 +342,8 @@ def main():
         "scope": state["scope"], "batch_size_limit": BATCH_SIZE, "processed": processed,
         "pages": batch_pages, "assets": batch_assets, "failures": batch_failures,
         "remaining_queue_count": len(remaining), "cumulative_counts": state["counts"],
-        "complete": len(remaining) == 0 and state["counts"]["failures"] == 0
+        "unresolved_failures": len(unresolved),
+        "complete": len(remaining) == 0 and len(unresolved) == 0
     }
     write_json(batch_root / "batch-manifest.json", manifest)
     INVENTORY_DIR.mkdir(parents=True, exist_ok=True)
@@ -319,7 +353,7 @@ def main():
     result = {
         "batch_id": BATCH_ID, "processed": processed, "pages": len(batch_pages),
         "assets": len(batch_assets), "failures": len(batch_failures),
-        "remaining": len(remaining), "cumulative_counts": state["counts"],
+        "remaining": len(remaining), "unresolved_failures": len(unresolved), "cumulative_counts": state["counts"],
         "manifest": str(batch_root / "batch-manifest.json"),
         "checkpoint": str(STATE_FILE), "inventory": str(inventory_path),
         "complete": manifest["complete"]
