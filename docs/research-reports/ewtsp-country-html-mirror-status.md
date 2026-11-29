@@ -78,7 +78,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 
 ## Current batch
 
-- Country: Thailand (4th-round survey) (S4-D-THAILAND)
+- Country: Vietnam (4th-round survey) (S4-D-VIETNAM)
 - Batch size: 5
 - Captured HTML pages: 1
 - Remaining in this country queue: 0
@@ -90,7 +90,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 ## Source record
 
 - Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/
-- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Thailand-210614.html
+- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Vietnam-210919.html
 
 ## Failed URLs
 
