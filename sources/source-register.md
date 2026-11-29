@@ -212,3 +212,7 @@ The TN3C and TN3E source-page response bodies in the 29 Nov TN3 capture batch we
 | S91 | RUL Russian-language source document (later eWTSP-Outputs copy) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-B-Russia/eWTSP-B-RussianLang-190724.html | Later output-location response differs in byte count/hash from S89; retained as a distinct copy/version |
 | S92 | RUL country-team Index | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html | 40 visible coded rows; header says “35 Selected Sites”; all 40 rows retained and discrepancy documented |
 | S93 | RUL country-team Sites descriptions | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html | 40 visible site anchors; header says “35 Selected Sites”; all 40 anchors retained |
+
+
+| S94 | TN3A World WTSP Catalog Index — Creative Thinking Methods | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html | Toru Nakagawa; posted 28 Jul 2019; 20 visible Index rows; preliminary search summary and evaluation distribution preserved |
+| S95 | TN3A World WTSP Catalog Sites descriptions — Creative Thinking Methods | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Sites-TN3A.html | Toru Nakagawa; posted 28 Jul 2019; 20 visible site anchors; exact code pair with Index-TN3A |
