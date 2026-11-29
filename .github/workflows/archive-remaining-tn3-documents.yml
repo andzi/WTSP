@@ -1,0 +1,71 @@
+name: Archive linked TN3 survey manuscripts
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/archive-remaining-tn3-documents.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wtsp-remaining-tn3-documents
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Download explicitly linked TN3 manuscript DOCX files
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib, json
+          from datetime import datetime, timezone
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+
+          base = "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/"
+          sources = {
+              "TN3A2/eWTSP-Survey-3A2-CreativeThinkMethod-190516.docx": base + "eWTSP-Survey-3A2-CreativeThinkMethod-190516.docx",
+              "TN3B/eWTSP-Survey-3B-CreativeProblemSolvingMethod-190621.docx": base + "eWTSP-Survey-3B-CreativeProblemSolvingMethod-190621.docx",
+              "TN3C/eWTSP-Survey-3C-InnovationManagement-190704.docx": base + "eWTSP-Survey-3C-InnovationManagement-190704.docx",
+              "TN3E/eWTSP-Survey-3E-Patennt-190919.docx": base + "eWTSP-Survey-3E-Patennt-190919.docx",
+          }
+          root = Path("data/source-captures/tn3-remaining/20261129T030803Z/manuscripts")
+          root.mkdir(parents=True, exist_ok=True)
+          manifest = {"capture_timestamp_utc": datetime.now(timezone.utc).isoformat(),
+                      "capture_method": "byte-preserving HTTP response-body download",
+                      "selection": "Only manuscript DOCX files explicitly linked from the corresponding TN3 Index/Sites HTML pages; shared French preliminary document excluded.",
+                      "files": []}
+          for rel, url in sources.items():
+              req = Request(url, headers={"User-Agent": "WTSP-source-archive/1.0"})
+              with urlopen(req, timeout=90) as response:
+                  body = response.read()
+                  info = {"path": str(root / rel), "requested_url": url, "final_url": response.geturl(),
+                          "http_status": response.status, "content_type": response.headers.get("Content-Type"),
+                          "last_modified": response.headers.get("Last-Modified"), "etag": response.headers.get("ETag"),
+                          "byte_count": len(body), "sha256": hashlib.sha256(body).hexdigest()}
+              target = root / rel
+              target.parent.mkdir(parents=True, exist_ok=True)
+              target.write_bytes(body)
+              manifest["files"].append(info)
+              print(f'{rel}: {len(body)} bytes sha256={info["sha256"]}')
+          (root / "capture-manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+          PY
+      - name: Commit archived manuscripts
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/source-captures/tn3-remaining/20261129T030803Z/manuscripts/
+          git commit -m "Archive linked TN3 survey manuscripts"
+          git pull --rebase origin main
+          git push
