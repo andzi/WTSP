@@ -9,12 +9,12 @@
 |---|---:|
 | Source occurrences | 50 |
 | Unique external codes | 49 |
-| Occurrences matched to an existing captured record | 13 |
-| Unique external codes matched | 12 |
-| Unresolved occurrences | 37 |
-| Unique unresolved external codes | 37 |
+| Occurrences matched to an existing captured record | 19 |
+| Unique external codes matched | 18 |
+| Unresolved occurrences | 31 |
+| Unique unresolved external codes | 31 |
 
-Resolved codes: TN2A-04, TN2A-47, TN2A-09, TN2A-33, TN2A-08, TN2A-17, TN2A-35, TN2A-46, TN2F-29, TN3D-16, TN3B-75 and TN3A2-14. TN2F-29 appears twice in the UK index (TRIZ and Around-TRIZ) but resolves to the same captured TN2F record.
+Resolved codes: TN2A-04, TN2A-47, TN2A-09, TN2A-33, TN2A-08, TN2A-17, TN2A-35, TN2A-46, TN2F-29, TN3D-16, TN3B-75, TN3A2-14, TN3B-34, TN3B-30, TN3B-59, TN3B-45, TN3B-78 and TN3B-77. TN2F-29 appears twice in the UK index (TRIZ and Around-TRIZ) but resolves to the same captured TN2F record.
 
 ## 2. Why some codes remain unresolved
 
@@ -37,3 +37,8 @@ Machine-readable results are in `data/relationships/uk-index-cross-catalog-resol
 ## 4. MindTools identity candidate (not merged)
 
 A strong same-site candidate cluster links TN3A-04, TN3A2-22, TN3B-34 and TN3D-43. The source rows use the MindTools name and mindtools.com domain, and their notes explicitly cross-reference one another. TN3A2-22 is captured; TN3A-04, TN3B-34 and TN3D-43 remain unresolved because their target case records are not imported. This is recorded as an editorial identity hypothesis only; no canonical site ID or merge is assigned. See [MindTools identity candidate report](mindtools-cross-catalog-identity-candidate-2026-11-29.md).
+
+
+## 5. TN3B cross-reference records added
+
+Six previously unresolved codes were found in the complete rendered TN3B Index and captured as targeted records: TN3B-34, TN3B-30, TN3B-59, TN3B-45, TN3B-78 and TN3B-77. The latter four appear in the TN3B page's “Deleted from World WTSP Catalogs” section, with current historical evaluations `△←□` or `－←□`; the UK Index retains the older `□` evaluation. TN3B-30 is `○□` in TN3B versus `□` in the UK Index. TN3B-34 also has a different historical evaluation string. TN3B-77 has a location conflict: UK Index says UK, TN3B Index says USA. Exact code matches resolve the references, but these differences remain visible and are not normalized.
