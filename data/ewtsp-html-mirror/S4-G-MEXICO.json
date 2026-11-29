@@ -1,0 +1,38 @@
+{
+  "country_code": "S4-G-MEXICO",
+  "country": "Mexico (4th-round survey)",
+  "folder_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/",
+  "queue": [],
+  "queued": [
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Mexico-210829.html"
+  ],
+  "done": [
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Mexico-210829.html"
+  ],
+  "records": {
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Mexico-210829.html": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Mexico-210829.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Mexico-210829.html",
+      "path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Mexico-210829.html",
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 56468,
+      "sha256": "5f9c5c57717351b300ed03e61f81d81d9e8f4ee3272914ee93edb43e549ce35d",
+      "last_modified": "Mon, 30 Aug 2021 02:01:24 GMT"
+    }
+  },
+  "failures": [],
+  "skipped_links": [],
+  "updated_utc": "2026-11-29T22:30:24.184105+00:00",
+  "last_batch": {
+    "processed": 1,
+    "remaining": 0,
+    "captured_html": 1,
+    "failures": 0
+  },
+  "verification": {
+    "unresolved_same_country_html_links": [],
+    "rewritten_local_html_links": 0,
+    "complete": true
+  }
+}
