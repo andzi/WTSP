@@ -1,0 +1,372 @@
+{
+  "batch_id": "20261129T144421721737Z",
+  "created_utc": "2026-11-29T14:44:31.638311+00:00",
+  "cursor_start": 300,
+  "cursor_end": 310,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://videos.asq.org/",
+      "final_url": "https://videos.asq.org/",
+      "http_status": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 199,
+      "error_body_sha256": "5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10",
+      "attempts": 1,
+      "batch_id": "20261129T144421721737Z",
+      "target_index": 300,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-36",
+          "source_code": "TN2F-36",
+          "site_name_raw": "ASQ (American Society for Quality) TV",
+          "site_url_raw": "https://videos.asq.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:36",
+          "source_code": "",
+          "site_name_raw": "ASQ (American Society for Quality) TV",
+          "site_url_raw": "https://videos.asq.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:36",
+          "source_code": "",
+          "site_name_raw": "ASQ (American Society for Quality) TV",
+          "site_url_raw": "https://videos.asq.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://vimeo.com/",
+      "final_url": "https://vimeo.com/watch-home?lohp=1",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 1299397,
+      "sha256": "976e3681640c993585bfd1397c87e3ba1c30e31fbe081665647948623c97e027",
+      "attempts": 1,
+      "batch_id": "20261129T144421721737Z",
+      "target_index": 301,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-12",
+          "source_code": "TN2F-12",
+          "site_name_raw": "Vimeo",
+          "site_url_raw": "https://vimeo.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:12",
+          "source_code": "",
+          "site_name_raw": "Vimeo",
+          "site_url_raw": "https://vimeo.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:12",
+          "source_code": "",
+          "site_name_raw": "Vimeo",
+          "site_url_raw": "https://vimeo.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 1299397,
+      "response_sha256": "976e3681640c993585bfd1397c87e3ba1c30e31fbe081665647948623c97e027",
+      "secret_redactions": [],
+      "archive_byte_count": 1299397,
+      "archive_sha256": "976e3681640c993585bfd1397c87e3ba1c30e31fbe081665647948623c97e027",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144421721737Z/responses/vimeo.com/7a44bb7c3a82d2e2.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://vinemgmt.cc/",
+      "final_url": "https://vinemgmt.cc/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 14:43:30 GMT",
+      "etag": null,
+      "byte_count": 345185,
+      "sha256": "f7e73157e53da9fa353ced7227369e5a0092db6890a594327345e1db01b461fd",
+      "attempts": 1,
+      "batch_id": "20261129T144421721737Z",
+      "target_index": 302,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-32",
+          "source_code": "TW-32",
+          "site_name_raw": "Vine Management Consulting",
+          "site_url_raw": "https://vinemgmt.cc/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-tw-Taiwan-230716.html"
+        }
+      ],
+      "response_byte_count": 345185,
+      "response_sha256": "f7e73157e53da9fa353ced7227369e5a0092db6890a594327345e1db01b461fd",
+      "secret_redactions": [],
+      "archive_byte_count": 345185,
+      "archive_sha256": "f7e73157e53da9fa353ced7227369e5a0092db6890a594327345e1db01b461fd",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144421721737Z/responses/vinemgmt.cc/53caf4a2e700c9a7.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://visme.co/",
+      "final_url": "https://www.visme.co/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 376848,
+      "sha256": "f53e80331ddf1c28d6958df9f5f17013165077d4261a5af50140b806f5837f87",
+      "attempts": 1,
+      "batch_id": "20261129T144421721737Z",
+      "target_index": 303,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-41",
+          "source_code": "TN3A2-41",
+          "site_name_raw": "Visme blog (Visual Learning Center)",
+          "site_url_raw": "https://visme.co/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 376848,
+      "response_sha256": "f53e80331ddf1c28d6958df9f5f17013165077d4261a5af50140b806f5837f87",
+      "secret_redactions": [],
+      "archive_byte_count": 376848,
+      "archive_sha256": "f53e80331ddf1c28d6958df9f5f17013165077d4261a5af50140b806f5837f87",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144421721737Z/responses/www.visme.co/0f740af13e0a9041.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://vitexextrusions.com/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'vitexextrusions.com'. (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T144421721737Z",
+      "target_index": 304,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-102",
+          "source_code": "TN3D-102",
+          "site_name_raw": "Vitex Extrusion",
+          "site_url_raw": "https://vitexextrusions.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://web.stanford.edu/",
+      "final_url": "https://www.stanford.edu/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "\"g9rddc7kwqgs4m\"",
+      "byte_count": 787642,
+      "sha256": "c00a0df4b510fd6dc2356cd4262fdb4107938c65217a47e917741a609061990b",
+      "attempts": 1,
+      "batch_id": "20261129T144421721737Z",
+      "target_index": 305,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-14",
+          "source_code": "TN3D-14",
+          "site_name_raw": "Stanford University",
+          "site_url_raw": "https://web.stanford.edu/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 787642,
+      "response_sha256": "c00a0df4b510fd6dc2356cd4262fdb4107938c65217a47e917741a609061990b",
+      "secret_redactions": [],
+      "archive_byte_count": 787642,
+      "archive_sha256": "c00a0df4b510fd6dc2356cd4262fdb4107938c65217a47e917741a609061990b",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144421721737Z/responses/www.stanford.edu/1d202d286b7e98c0.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://wiki.en.it-processmaps.com/",
+      "final_url": "https://wiki.en.it-processmaps.com/index.php/Main_Page",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sat, 14 Feb 2026 17:05:20 GMT",
+      "etag": null,
+      "byte_count": 64366,
+      "sha256": "97918f96edf80f2a609d4c9148664f30b4f9d67b7b615b29bfa8e1c2eae7c763",
+      "attempts": 1,
+      "batch_id": "20261129T144421721737Z",
+      "target_index": 306,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-50",
+          "source_code": "TN3D-50",
+          "site_name_raw": "IT Process Maps",
+          "site_url_raw": "https://wiki.en.it-processmaps.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 64366,
+      "response_sha256": "97918f96edf80f2a609d4c9148664f30b4f9d67b7b615b29bfa8e1c2eae7c763",
+      "secret_redactions": [],
+      "archive_byte_count": 64366,
+      "archive_sha256": "97918f96edf80f2a609d4c9148664f30b4f9d67b7b615b29bfa8e1c2eae7c763",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144421721737Z/responses/wiki.en.it-processmaps.com/c06a8577bfa611df.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.12manage.com/",
+      "final_url": "https://www.12manage.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Tue, 11 Aug 2026 08:43:41 GMT",
+      "etag": "\"59ac-658c177bc23dc\"",
+      "byte_count": 22956,
+      "sha256": "e1530a27e50c559c38766e7ee350eabb189d76d3d1c071988459872c546c01db",
+      "attempts": 1,
+      "batch_id": "20261129T144421721737Z",
+      "target_index": 307,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:038",
+          "source_code": "",
+          "site_name_raw": "12Manage",
+          "site_url_raw": "https://www.12manage.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-38",
+          "source_code": "TN2A-38",
+          "site_name_raw": "12Manage",
+          "site_url_raw": "https://www.12manage.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        }
+      ],
+      "response_byte_count": 22956,
+      "response_sha256": "e1530a27e50c559c38766e7ee350eabb189d76d3d1c071988459872c546c01db",
+      "secret_redactions": [],
+      "archive_byte_count": 22956,
+      "archive_sha256": "e1530a27e50c559c38766e7ee350eabb189d76d3d1c071988459872c546c01db",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144421721737Z/responses/www.12manage.com/c5603297a7fac8bd.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.3dcs.com/",
+      "final_url": "https://www.metrologicdcs.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 360745,
+      "sha256": "3bfed9b57067b315024a75351e7819ba7f21441ceb9639d8e4ea2121625b47ed",
+      "attempts": 1,
+      "batch_id": "20261129T144421721737Z",
+      "target_index": 308,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-79",
+          "source_code": "TN3D-79",
+          "site_name_raw": "DCS (Dimensional Control Systems)",
+          "site_url_raw": "https://www.3dcs.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 360745,
+      "response_sha256": "3bfed9b57067b315024a75351e7819ba7f21441ceb9639d8e4ea2121625b47ed",
+      "secret_redactions": [],
+      "archive_byte_count": 360745,
+      "archive_sha256": "3bfed9b57067b315024a75351e7819ba7f21441ceb9639d8e4ea2121625b47ed",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144421721737Z/responses/www.metrologicdcs.com/0b90ef9485049b22.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.3ds.com/",
+      "final_url": "https://www.3ds.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Tue, 24 Nov 2026 09:08:16 GMT",
+      "etag": null,
+      "byte_count": 591642,
+      "sha256": "8ed31d1f4525f64b02ace4bf47f2d4e7b96bada058b770f5e56d06853c1087fc",
+      "attempts": 1,
+      "batch_id": "20261129T144421721737Z",
+      "target_index": 309,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-97",
+          "source_code": "TN3D-97",
+          "site_name_raw": "Dassault Systems : 3DS (3DEXPERIENCE Company)",
+          "site_url_raw": "https://www.3ds.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 591642,
+      "response_sha256": "8ed31d1f4525f64b02ace4bf47f2d4e7b96bada058b770f5e56d06853c1087fc",
+      "secret_redactions": [],
+      "archive_byte_count": 591642,
+      "archive_sha256": "8ed31d1f4525f64b02ace4bf47f2d4e7b96bada058b770f5e56d06853c1087fc",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144421721737Z/responses/www.3ds.com/226f5fc94c18eb7a.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
