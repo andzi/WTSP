@@ -1,0 +1,354 @@
+{
+  "batch_id": "20261129T145027836433Z",
+  "created_utc": "2026-11-29T14:50:41.422349+00:00",
+  "cursor_start": 480,
+  "cursor_end": 490,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.isixsigma.com/",
+      "final_url": "https://www.isixsigma.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 238361,
+      "sha256": "92b820bb9adc191bce7a16768e8da0fc40fbd3c4046cd00bfbb39cb61627de87",
+      "attempts": 1,
+      "batch_id": "20261129T145027836433Z",
+      "target_index": 480,
+      "source_occurrence_count": 4,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-08",
+          "source_code": "TN2F-08",
+          "site_name_raw": "iSixSigma",
+          "site_url_raw": "https://www.isixsigma.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:08",
+          "source_code": "",
+          "site_name_raw": "iSixSigma",
+          "site_url_raw": "https://www.isixsigma.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:08",
+          "source_code": "",
+          "site_name_raw": "iSixSigma",
+          "site_url_raw": "https://www.isixsigma.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-07",
+          "source_code": "TN3D-07",
+          "site_name_raw": "iSixSigma",
+          "site_url_raw": "https://www.isixsigma.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 238361,
+      "response_sha256": "92b820bb9adc191bce7a16768e8da0fc40fbd3c4046cd00bfbb39cb61627de87",
+      "secret_redactions": [],
+      "archive_byte_count": 238361,
+      "archive_sha256": "92b820bb9adc191bce7a16768e8da0fc40fbd3c4046cd00bfbb39cb61627de87",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145027836433Z/responses/www.isixsigma.com/128659a32514e320.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.iso.org/",
+      "final_url": "https://www.iso.org/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5540,
+      "error_body_sha256": "aa9302457ddf3a422d8cf35ff98d35c381ba56d42967a3d5632410f37a331145",
+      "attempts": 1,
+      "batch_id": "20261129T145027836433Z",
+      "target_index": 481,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-82",
+          "source_code": "TN3C-82",
+          "site_name_raw": "ISO (International Organization for Standardization)",
+          "site_url_raw": "https://www.iso.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-02",
+          "source_code": "TN3D-02",
+          "site_name_raw": "ISO (International Organization for Standardization)",
+          "site_url_raw": "https://www.iso.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.ispim-innovation.com/",
+      "final_url": "https://www.ispim-innovation.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": "W/\"bb7c16e4e26ccb834f3c1de1f6b41758\"",
+      "byte_count": 979439,
+      "sha256": "06c3ad955a42119d628d3c38e64fda96d922499f7e5b861a6ab02280f521d011",
+      "attempts": 1,
+      "batch_id": "20261129T145027836433Z",
+      "target_index": 482,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-15",
+          "source_code": "TN3C-15",
+          "site_name_raw": "ISPIM (International Society for Professional Innovation Management)",
+          "site_url_raw": "https://www.ispim-innovation.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 979439,
+      "response_sha256": "06c3ad955a42119d628d3c38e64fda96d922499f7e5b861a6ab02280f521d011",
+      "secret_redactions": [],
+      "archive_byte_count": 979439,
+      "archive_sha256": "06c3ad955a42119d628d3c38e64fda96d922499f7e5b861a6ab02280f521d011",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145027836433Z/responses/www.ispim-innovation.com/6f282a9ddaa91cc6.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.itonics.de/",
+      "final_url": "https://www.itonics-innovation.com:443/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Fri, 27 Nov 2026 15:03:09 GMT",
+      "etag": null,
+      "byte_count": 509603,
+      "sha256": "5ce37ebdf9c34c5ad20b65749d2c6010f343104c3548621d6127267930bff5cd",
+      "attempts": 1,
+      "batch_id": "20261129T145027836433Z",
+      "target_index": 483,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-90",
+          "source_code": "TN3C-90",
+          "site_name_raw": "ITONICS",
+          "site_url_raw": "https://www.itonics.de/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 509603,
+      "response_sha256": "5ce37ebdf9c34c5ad20b65749d2c6010f343104c3548621d6127267930bff5cd",
+      "secret_redactions": [],
+      "archive_byte_count": 509603,
+      "archive_sha256": "5ce37ebdf9c34c5ad20b65749d2c6010f343104c3548621d6127267930bff5cd",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145027836433Z/responses/www.itonics-innovation.com/6c00836b1c8f67c8.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.ivey.uwo.ca/",
+      "final_url": "https://www.ivey.uwo.ca/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 77632,
+      "sha256": "aa51172834305fb9092d10fa2c8b6e9c89f9b4ffe6180d086aabbdd594f59a42",
+      "attempts": 1,
+      "batch_id": "20261129T145027836433Z",
+      "target_index": 484,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-95",
+          "source_code": "TN3C-95",
+          "site_name_raw": "Western University, Canada : Ivey Business School",
+          "site_url_raw": "https://www.ivey.uwo.ca/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 77632,
+      "response_sha256": "aa51172834305fb9092d10fa2c8b6e9c89f9b4ffe6180d086aabbdd594f59a42",
+      "secret_redactions": [],
+      "archive_byte_count": 77632,
+      "archive_sha256": "aa51172834305fb9092d10fa2c8b6e9c89f9b4ffe6180d086aabbdd594f59a42",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145027836433Z/responses/www.ivey.uwo.ca/379ed77eabe689a5.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.ivma.org.au/",
+      "final_url": "https://ivma.org.au/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 111575,
+      "sha256": "231a7e9c07f530ca7bbc47cf105a11b841918050bc93fdcc858ed6f1a646d47f",
+      "attempts": 1,
+      "batch_id": "20261129T145027836433Z",
+      "target_index": 485,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-83",
+          "source_code": "TN3D-83",
+          "site_name_raw": "IVMA (Institute of Value Management Australia)",
+          "site_url_raw": "https://www.ivma.org.au/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 111575,
+      "response_sha256": "231a7e9c07f530ca7bbc47cf105a11b841918050bc93fdcc858ed6f1a646d47f",
+      "secret_redactions": [],
+      "archive_byte_count": 111575,
+      "archive_sha256": "231a7e9c07f530ca7bbc47cf105a11b841918050bc93fdcc858ed6f1a646d47f",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145027836433Z/responses/ivma.org.au/059377ea7bdb1c5a.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.j-platpat.inpit.go.jp/",
+      "final_url": "https://www.j-platpat.inpit.go.jp/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sat, 28 Nov 2026 08:41:11 GMT",
+      "etag": "\"e104-661522381e729\"",
+      "byte_count": 57604,
+      "sha256": "c74be271bbd406a7763fc21feeac10eb89a60aac86efe8448ecc723f00e83221",
+      "attempts": 1,
+      "batch_id": "20261129T145027836433Z",
+      "target_index": 486,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-32",
+          "source_code": "TN3E-32",
+          "site_name_raw": "J-PlatPat (Japan Platform for Patent Information)",
+          "site_url_raw": "https://www.j-platpat.inpit.go.jp/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 57604,
+      "response_sha256": "c74be271bbd406a7763fc21feeac10eb89a60aac86efe8448ecc723f00e83221",
+      "secret_redactions": [],
+      "archive_byte_count": 57604,
+      "archive_sha256": "c74be271bbd406a7763fc21feeac10eb89a60aac86efe8448ecc723f00e83221",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145027836433Z/responses/www.j-platpat.inpit.go.jp/8473ebf6ec1fe268.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.jakemp.com/",
+      "final_url": "https://www.jakemp.com/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 146,
+      "error_body_sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+      "attempts": 1,
+      "batch_id": "20261129T145027836433Z",
+      "target_index": 487,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-28",
+          "source_code": "TN3E-28",
+          "site_name_raw": "J A Kemp",
+          "site_url_raw": "https://www.jakemp.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.japan.go.jp/",
+      "final_url": "https://www.japan.go.jp/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Thu, 26 Nov 2026 08:26:36 GMT",
+      "etag": "\"05c6a08dec7d4690df2258e53f01b91c\"",
+      "byte_count": 110994,
+      "sha256": "f888abdac74ad4badf52d674f49eec1800d9b75914c1560e075329ddf4c512b3",
+      "attempts": 1,
+      "batch_id": "20261129T145027836433Z",
+      "target_index": 488,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-56",
+          "source_code": "TN3C-56",
+          "site_name_raw": "Japan Government （The Government of Japan）",
+          "site_url_raw": "https://www.japan.go.jp/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 110994,
+      "response_sha256": "f888abdac74ad4badf52d674f49eec1800d9b75914c1560e075329ddf4c512b3",
+      "secret_redactions": [],
+      "archive_byte_count": 110994,
+      "archive_sha256": "f888abdac74ad4badf52d674f49eec1800d9b75914c1560e075329ddf4c512b3",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145027836433Z/responses/www.japan.go.jp/29552072a72c6c78.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.jejunu.ac.kr/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T145027836433Z",
+      "target_index": 489,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-10",
+          "source_code": "KR-10",
+          "site_name_raw": "Jeju National University",
+          "site_url_raw": "https://www.jejunu.ac.kr/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html"
+        }
+      ]
+    }
+  ]
+}
