@@ -269,3 +269,6 @@ A2 and A2P both include MY-01 (◎). Searches of their rendered pages did not fi
 The Germany manuscript page (posted 16 Dec 2022, updated 29 Dec 2022) combines 19 TRIZ sites in Germany (DE-01–19), 17 Around-TRIZ sites (DE-20–36), 16 sites found outside Germany (DEx-01–16), extensive site descriptions and a separate neglected-sites table. The 52-row Index is captured in `data/historical-records/de/index-de-2022.jsonl`; the descriptions and neglected-sites table remain pending.
 
 Nakagawa states that duplicate checking for sites imported from other WTSP survey cases had not been completed on 15 Dec 2022. DE-03, DE-12 and DE-29 are described as manually inserted because they were missing from the survey. DEx records are out-of-Germany observations and must not be merged as German sites. See [Germany Stage 4b index capture report](research-reports/de-stage4b-index-capture-2026-11-29.md).
+
+
+The Germany manuscript's separate neglected-sites table contains 14 visible rows, now captured in `data/historical-records/de/neglected-sites-2022.jsonl`. These rows have no source site codes and the source omits their descriptions; they remain separate from the 52-row main Index. See [the neglected-sites capture report](research-reports/de-neglected-sites-capture-2026-11-29.md).
