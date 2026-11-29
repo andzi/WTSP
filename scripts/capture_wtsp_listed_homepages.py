@@ -52,7 +52,7 @@ def normalize_candidate(raw):
     """Strictly validate; do not repair malformed historical source URLs."""
     if not isinstance(raw, str) or not raw or raw != raw.strip():
         return None, "blank_or_outer_whitespace"
-    if re.search(r"[\\s\\x00-\\x1f]", raw):
+    if re.search(r"[\s\x00-\x1f]", raw):
         return None, "embedded_whitespace_or_control"
     try:
         p = urlsplit(raw)
@@ -89,7 +89,7 @@ def build_state():
         grouped.setdefault(normalized, []).append(row)
     queue = sorted(grouped)
     return {
-        "schema_version": 1,
+        "schema_version": 2,
         "scope": "Unique strictly valid HTTP(S) URL targets extracted from historical WTSP Index/preliminary rows; each target retains every source occurrence. Raw historical URLs remain unchanged in occurrence records.",
         "created_utc": datetime.now(timezone.utc).isoformat(),
         "queue": queue,
@@ -184,7 +184,10 @@ def classify(url, info, body):
 def main():
     if STATE_FILE.exists():
         state = json.loads(STATE_FILE.read_text(encoding="utf-8"))
-        if state.get("schema_version") != 1:
+        if state.get("schema_version") == 1:
+            write_json(STATE_DIR / "checkpoint-v1-invalid-url-regex.json", state)
+            state = build_state()
+        elif state.get("schema_version") != 2:
             raise RuntimeError("Checkpoint schema mismatch; refusing to overwrite.")
     else:
         state = build_state()
