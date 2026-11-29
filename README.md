@@ -38,6 +38,7 @@ This repository is an independent working project informed by the original WTSP.
 - [X1BZ/X2TL SIG source-pair import quality report](docs/research-reports/sig-x1bz-x2tl-import-quality-2026-11-29.md)
 - [CN country-team Index/Sites extraction report](data/historical-records/cn/extraction-report.md)
 - [RUL Russian-language Index/Sites extraction report](data/historical-records/rul/extraction-report.md)
+- [TN3A final Index/Sites extraction report](data/historical-records/tn3a/extraction-report.md)
 - [WTSP listed-site homepage capture queue summary](data/research-queues/homepage-capture-queue-summary.json)
 - [Japan index import quality report](docs/research-reports/jp-index-import-quality-2026-11-29.md)
 - [TN2A preliminary import quality report](docs/research-reports/tn2a-preliminary-import-quality-2026-11-29.md)
