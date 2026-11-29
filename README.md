@@ -45,6 +45,7 @@ This repository is an independent working project informed by the original WTSP.
 - [Germany Stage 4b index capture report](docs/research-reports/de-stage4b-index-capture-2026-11-29.md)
 - [Germany neglected-sites capture report](docs/research-reports/de-neglected-sites-capture-2026-11-29.md)
 - [UK Stage 4b source-pair capture report](docs/research-reports/uk-stage4b-source-pair-capture-2026-11-29.md)
+- [UK Index cross-catalog occurrence report](docs/research-reports/uk-index-cross-catalog-occurrences-2026-11-29.md)
 - [JSON Schemas](schemas/)
 - [Pilot historical and current data](data/README.md)
 - [Source register](sources/source-register.md)
