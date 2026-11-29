@@ -169,3 +169,11 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - The visible page and related WTSP sources disagree on counts (7+25 in the July 2023 note; 11+19 in a February 2024 LinkedIn announcement; 11+22 in the visible Stage 3a Index table; 12+22 in the unfinished-manuscript index). No count is normalized.
 - TW-48 is listed in the Index, but the Site Description Form body prints TW-15. The source mismatch is retained.
 - Site-description prose is represented by short non-verbatim summaries; raw_description remains null. See the [Taiwan Stage 3a quality report](../docs/research-reports/tw-stage3a-import-quality-2026-11-29.md).
+
+
+## Taiwan Stage 3a — World Catalog integration check
+
+- `research-notes/tw-stage3a-world-integration-check.jsonl` records five observations from the World Catalog top page, A parent page, A1, A2 and A2P.
+- No Taiwan site code appears in the published A1, A2 or A2P pages inspected. A1 is dated Aug 2021; A2 Dec 2020; A2P Aug 2021.
+- The A3 World TRIZ Sites Extended Index for □ is explicitly marked under construction. Therefore the captured Taiwan Stage 3a manuscript is not evidenced as integrated into the published A World Catalog components; unpublished or later integration files remain possible.
+- [Taiwan Stage 3a quality report](../docs/research-reports/tw-stage3a-import-quality-2026-11-29.md) includes the integration check.
