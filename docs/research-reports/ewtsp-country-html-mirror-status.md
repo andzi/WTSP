@@ -5,7 +5,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 
 | Country | HTML pages captured | Queue remaining | Failures | Unresolved local HTML links | Complete |
 |---|---:|---:|---:|---:|---|
-| Japan (JP) | 5 | 0 | 1 | 1 | NO |
+| Japan (JP) | 5 | 0 | 0 | 0 | YES |
 
 ## Current batch
 
@@ -13,9 +13,10 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 - Batch size: 5
 - Captured HTML pages: 5
 - Remaining in this country queue: 0
-- Failures: 1
-- Unresolved same-country HTML links: 1
-- Complete: NO
+- Failures: 0
+- Unresolved same-country HTML links: 0
+- Skipped dead source links (404): 1
+- Complete: YES
 
 ## Source record
 
@@ -24,4 +25,8 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 
 ## Failed URLs
 
-- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/World-A-TRIZSites-Catalogs.html — ValueError: redirected outside the country folder: https://www.ogu.ac.jp/404.html
+- None
+
+## Skipped dead source links (404)
+
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/World-A-TRIZSites-Catalogs.html — obsolete empty placeholder anchor; source returns 404
