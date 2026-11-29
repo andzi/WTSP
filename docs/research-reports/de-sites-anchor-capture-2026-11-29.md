@@ -55,3 +55,18 @@ No current website verification, canonical identity merge, or new evaluation has
 A separate one-record dataset, `data/historical-records/de/de03-owner-form-2022.jsonl`, now captures the structured fields of the owner-contributed WTSP Standard Form embedded under DE-03. It preserves the form's site name, two URLs, location/language, roles, owner evaluation, application phases, application field, methods, writer and form date. The writer is Michael Orloff; the form date is 26 Dec 2022.
 
 The long-form introduction is not copied into this record. The linked close introduction remains separately registered as HTML and PDF artifacts; the PDF binary has not been downloaded or checksummed. The form capture is marked `transcribed_unverified` pending comparison with an archived original page/binary.
+
+
+## Completed full description transcription — 29 November 2026
+
+The 52 Sites-DE records are no longer locator-only placeholders. A reproducible parser enriched all 52 existing JSONL records with source line text/HTML, all top-level description blocks and paragraphs, complete source-block HTML, and extracted raw_description text.
+
+- Source anchors: 52 unique (36 DE + 16 DEx).
+- Existing records enriched: 52/52; no missing or extra codes; no duplicate anchors.
+- Narrative text present: 51 records.
+- No substantive narrative: DEx-16; its complete source block is still preserved.
+- Existing record IDs, row order, Index cross-reference IDs and source-section classifications were retained.
+
+The original Sites-DE.html response body remains preserved separately. The DE-03 owner-contributed Standard Form/PDF remains a separate source artifact and was not substituted for the page description.
+
+See `data/historical-records/de/sites-de-extraction-report.md` and the reproducible parser `scripts/extract_de_sites_descriptions.py`.
