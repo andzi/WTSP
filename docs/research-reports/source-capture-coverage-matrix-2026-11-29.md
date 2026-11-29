@@ -8,7 +8,7 @@
 
 | Case | Index / preliminary rows | Sites / description rows | Other captured rows | Source artifacts | Current capture status |
 |---|---:|---:|---:|---:|---|
-| DE | Index 52 | — | Neglected 14 | 3 | Index + neglected list; no Sites dataset captured |
+| DE | Index 52 (36 DE + 16 DEx) | Sites-DE page verified for all 52 codes; structured JSONL not yet captured | Neglected 14 | 4 | Index + neglected list captured; Sites-DE page exists (updated 30 Jan 2024) but its 52 description records remain to be transcribed |
 | JP | Index 26 | Sites 26 | — | 4 | Paired capture; equal row counts, source-level completeness audit still needed |
 | KR | Index 26 | Sites 26 | — | 4 | Paired capture; equal row counts, source-level completeness audit still needed |
 | MY | Index 18 (1 ◎, 4 □, 13 △) | Sites 5 (MY-01, -02, -05, -06, -07) | — | 3 | Five forms match all 1 ◎ + 4 □ records; 13 △ entries have no forms. Sites editor note says six, but five render (one-count discrepancy) |
@@ -27,8 +27,8 @@
 
 - 15 case folders under `data/historical-records`.
 - 31 historical-record JSONL files.
-- 48 source-artifact manifest records (48 unique IDs).
-- 62 source-register entries.
+- 49 source-artifact manifest records (49 unique IDs).
+- 63 source-register entries.
 - UK external-code relationship set: 50 occurrences, 49 unique codes; 49 occurrences resolve to 48 unique captured records; TN3A-04 remains unresolved as an exact coded record.
 - UK Sites editorial summaries are separate from historical raw records: 26 summaries, 164 words total, stored in `data/research-notes/uk-site-description-summaries.jsonl`.
 
@@ -36,7 +36,7 @@
 
 1. Equal Index/Sites row counts do not by themselves prove field-level completeness. JP and KR still need source-to-record audits.
 2. MY and TW Sites counts are subsets of their Indexes, not automatically missing captures: MY's five forms cover its 1 ◎ + 4 □ rows; TW's 11 forms cover its 11 World Catalog rows. Preserve the remaining editor/version discrepancies and TW-48/TW-15 form-code mismatch.
-3. DE has an Index and neglected-sites file but no Sites dataset in the current tree.
+3. DE has an Index and neglected-sites file plus a verified Sites-DE page covering DE-01–36 and DEx-01–16; the 52 Sites description records have not yet been transcribed into JSONL.
 4. TN3B/C/D/E datasets are targeted cross-reference subsets, not complete imports. Their row counts must not be presented as full case totals.
 5. TN3A has only a preliminary no-code MindTools record; TN3A-04 remains a candidate linkage, not an exact-code resolution.
 6. TN2A and TN3A preliminary source count discrepancies and inaccessible DOCX links remain documented in their case reports.
@@ -44,15 +44,18 @@
 
 ## 4. Recommended next capture order
 
-1. **MY/TW source discrepancy review:** resolve the MY six-versus-five editor note and compare TW's 11+22, 12+22 and 11+19 source claims; inspect the TW-48/TW-15 form mismatch without reassigning codes.
-2. **DE Sites source acquisition:** locate and capture the corresponding Sites page or document why no page exists.
-3. **TN3A original coded Index recovery:** inspect the registered DOCX if it becomes accessible; otherwise retain TN3A-04 as unresolved.
-4. **Full TN3B/C/D/E Index imports:** replace targeted-only coverage with complete, source-verified case imports while preserving current targeted files and their provenance.
-5. **TN3A2 full Index import:** the source lists 194 sites; only two targeted records are currently captured.
-6. **JP/KR source-to-record audits:** verify row-by-row alignment, source dates, and field completeness.
-7. **TN2A preliminary DOCX recovery:** revisit the 19-row gap if the source file becomes accessible.
+1. **DE Sites structured import:** capture 52 description records from the verified Sites-DE page; keep summaries separate from historical raw fields.
+2. **Full TN3B/C/D/E Index imports:** replace targeted-only coverage with complete, source-verified case imports while preserving current targeted files and their provenance.
+3. **TN3A2 full Index import:** the source lists 194 sites; only two targeted records are currently captured.
+4. **TN3A original coded Index recovery:** inspect the registered DOCX if it becomes accessible; the preliminary no-code MindTools candidate is captured, but TN3A-04 remains unresolved.
+5. **JP/KR source-to-record audits:** verify row-by-row alignment, source dates, and field completeness.
+6. **TN2A preliminary DOCX recovery:** revisit the 19-row gap if the source file becomes accessible.
+7. **MY/TW discrepancy follow-up:** resolve MY's six-versus-five editor note and compare TW's 11+22, 12+22 and 11+19 source claims; inspect TW-48/TW-15 without reassigning codes.
 
 This matrix is a dated coverage snapshot, not a claim that the WTSP source corpus is complete.
 
 
 See the [MY/TW Sites subset reconciliation report](my-tw-sites-subset-reconciliation-2026-11-29.md) for the row-by-row findings and source-version differences.
+
+
+See the [DE Sites-DE source discovery report](de-sites-source-discovery-2026-11-29.md) for the verified source page and its 52-code coverage statement.
