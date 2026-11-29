@@ -320,3 +320,8 @@ The targeted TN3E Index subset now contains 13 records: one earlier capture plus
 ## TN3A preliminary MindTools source
 
 A targeted row from the 14 May 2019 preliminary TN3A HTML survey is captured without assigning a code not shown in that source. It lists MindTools at the same exact URL as the later UK Index TN3A-04 row. This supports a candidate linkage, not exact-code resolution. The detailed DOCX link is registered but the file was not downloaded; a source count discrepancy (117 stated vs 68 visible + 40 omitted) remains unresolved. See [MindTools candidate analysis](research-reports/mindtools-cross-catalog-identity-candidate-2026-11-29.md).
+
+
+## Dated source-capture coverage matrix
+
+The repository-wide case/file coverage snapshot is maintained in [Source-capture coverage matrix — 29 Nov 2026](research-reports/source-capture-coverage-matrix-2026-11-29.md). It distinguishes paired captures, partial pairs, targeted cross-reference subsets, preliminary-only material and outstanding source gaps.
