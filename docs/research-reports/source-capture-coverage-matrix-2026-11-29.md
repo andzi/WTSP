@@ -1,0 +1,55 @@
+# WTSP source-capture coverage matrix
+
+**Snapshot:** 2026-11-29  
+**Repository:** `andzi/WTSP`, branch `main`  
+**Scope:** Historical-record JSONL files present in the repository tree, source-artifact manifest and source register. Counts are file-row counts, not unique canonical sites.
+
+## 1. Coverage by case
+
+| Case | Index / preliminary rows | Sites / description rows | Other captured rows | Source artifacts | Current capture status |
+|---|---:|---:|---:|---:|---|
+| DE | Index 52 | — | Neglected 14 | 3 | Index + neglected list; no Sites dataset captured |
+| JP | Index 26 | Sites 26 | — | 4 | Paired capture; equal row counts, source-level completeness audit still needed |
+| KR | Index 26 | Sites 26 | — | 4 | Paired capture; equal row counts, source-level completeness audit still needed |
+| MY | Index 18 | Sites 5 | — | 3 | Partial pair; 13-row count difference requires reconciliation |
+| TN2A | Final Index 49 | Sites 49 | Preliminary HTML 62 | 5 | Final pair code-aligned; preliminary HTML exposes 62 vs 81 declared; linked DOCX remains unavailable |
+| TN2F | Final Index 44 | Sites 44 | Preliminary 2019: 68; 2020 copy: 68 | Cross-reference Index 6; description subset 6 | Final pair captured; preliminary versions kept separate; 24 △ records remain preliminary-only |
+| TN3A | — | — | Preliminary targeted row 1 (no code) | 2 | One MindTools row captured; original coded TN3A Index/Sites pair not captured; linked DOCX unavailable |
+| TN3A2 | — | — | Targeted Index subset 2 | 1 | Targeted only; source Index lists 194 sites |
+| TN3B | — | — | Targeted Index subset 10; description subset 4 | 2 | Targeted only; full Index/Sites pair not imported |
+| TN3C | — | — | Targeted Index subset 18; description subset 2 | 2 | Targeted only; full Index/Sites pair not imported |
+| TN3D | — | — | Targeted Index subset 7; description subset 5 | 2 | Targeted only; full Index/Sites pair not imported |
+| TN3E | — | — | Targeted Index subset 13; description subset 1 | 2 | Targeted only; full Index/Sites pair not imported |
+| TW | Index 33 | Sites 11 | — | 2 | Partial pair; 22-row count difference requires reconciliation |
+| UK | Local Index 29 | Sites 29 | External-code occurrences 50; 49 resolved | 3 | Local pair code-aligned; 49/50 external occurrences resolve to 48 unique historical records |
+
+## 2. Aggregate repository snapshot
+
+- 15 case folders under `data/historical-records`.
+- 31 historical-record JSONL files.
+- 48 source-artifact manifest records (48 unique IDs).
+- 62 source-register entries.
+- UK external-code relationship set: 50 occurrences, 49 unique codes; 49 occurrences resolve to 48 unique captured records; TN3A-04 remains unresolved as an exact coded record.
+- UK Sites editorial summaries are separate from historical raw records: 26 summaries, 164 words total, stored in `data/research-notes/uk-site-description-summaries.jsonl`.
+
+## 3. Interpretation and limits
+
+1. Equal Index/Sites row counts do not by themselves prove field-level completeness. JP and KR still need source-to-record audits.
+2. MY and TW have count differences (18 vs 5; 33 vs 11). Do not assume missing rows are errors until the source page structure and description availability are checked.
+3. DE has an Index and neglected-sites file but no Sites dataset in the current tree.
+4. TN3B/C/D/E datasets are targeted cross-reference subsets, not complete imports. Their row counts must not be presented as full case totals.
+5. TN3A has only a preliminary no-code MindTools record; TN3A-04 remains a candidate linkage, not an exact-code resolution.
+6. TN2A and TN3A preliminary source count discrepancies and inaccessible DOCX links remain documented in their case reports.
+7. Historical evaluations, source locations and naming differences remain source-specific. No canonical identity merge is implied by exact code matching.
+
+## 4. Recommended next capture order
+
+1. **MY and TW reconciliation:** establish whether the smaller Sites datasets are deliberate description-only subsets or incomplete captures.
+2. **DE Sites source acquisition:** locate and capture the corresponding Sites page or document why no page exists.
+3. **TN3A original coded Index recovery:** inspect the registered DOCX if it becomes accessible; otherwise retain TN3A-04 as unresolved.
+4. **Full TN3B/C/D/E Index imports:** replace targeted-only coverage with complete, source-verified case imports while preserving current targeted files and their provenance.
+5. **TN3A2 full Index import:** the source lists 194 sites; only two targeted records are currently captured.
+6. **JP/KR source-to-record audits:** verify row-by-row alignment, source dates, and field completeness.
+7. **TN2A preliminary DOCX recovery:** revisit the 19-row gap if the source file becomes accessible.
+
+This matrix is a dated coverage snapshot, not a claim that the WTSP source corpus is complete.
