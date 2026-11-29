@@ -1,0 +1,1321 @@
+{
+  "capture_timestamp_local": "2026-11-29T04:12:16.535261+00:00",
+  "capture_timestamp_utc": "20261129T041216Z",
+  "capture_method": "byte-preserving HTTP response-body download from primary host; alternate-host alias recovery only",
+  "original_failed_manifest": "data/source-captures/linked-assets/20261129T040828Z/capture-manifest.json",
+  "files": [
+    {
+      "original_failed_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/Engl.GIF",
+      "alternate_request_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/Engl.GIF",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/Engl.GIF",
+      "http_status": 200,
+      "content_type": "image/gif",
+      "last_modified": "Thu, 23 Aug 2001 08:45:54 GMT",
+      "etag": "\"415-38c2e84c4b480\"",
+      "byte_count": 1045,
+      "sha256": "482be27620a559be68dec4386d1c3af116cf6d2e547f062b070b406c130e2623",
+      "path": "data/source-captures/linked-assets-primary-host-recovery/20261129T041216Z/assets/38/38efc42232e3a440-Engl.GIF",
+      "source_references": [
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Engl.GIF"
+        }
+      ]
+    },
+    {
+      "original_failed_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/EnglPDF.GIF",
+      "alternate_request_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/EnglPDF.GIF",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/EnglPDF.GIF",
+      "http_status": 200,
+      "content_type": "image/gif",
+      "last_modified": "Sat, 14 Jan 2006 01:17:36 GMT",
+      "etag": "\"3d6-40a4758d2ac00\"",
+      "byte_count": 982,
+      "sha256": "0b7e8f6479f924c2af63baa1f98cec5271a7dcab7038faf04f53c4f880c3763f",
+      "path": "data/source-captures/linked-assets-primary-host-recovery/20261129T041216Z/assets/96/96298053e2ed2df2-EnglPDF.GIF",
+      "source_references": [
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../EnglPDF.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../EnglPDF.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../EnglPDF.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../EnglPDF.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../EnglPDF.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../EnglPDF.GIF"
+        }
+      ]
+    },
+    {
+      "original_failed_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/Item2.GIF",
+      "alternate_request_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/Item2.GIF",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/Item2.GIF",
+      "http_status": 200,
+      "content_type": "image/gif",
+      "last_modified": "Thu, 23 Aug 2001 08:45:54 GMT",
+      "etag": "\"37c-38c2e84c4b480\"",
+      "byte_count": 892,
+      "sha256": "940e2fc6ac973e6eb9f8d465e43b70d49b6df202b0e78a3004867bf73c2c6caf",
+      "path": "data/source-captures/linked-assets-primary-host-recovery/20261129T041216Z/assets/4f/4f06dbd642d0dab1-Item2.GIF",
+      "source_references": [
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Item2.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Item2.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Item2.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Item2.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Item2.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Item2.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Item2.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Item2.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Item2.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Item2.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Item2.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Item2.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Item2.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Item2.GIF"
+        }
+      ]
+    },
+    {
+      "original_failed_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/Jap.GIF",
+      "alternate_request_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/Jap.GIF",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/Jap.GIF",
+      "http_status": 200,
+      "content_type": "image/gif",
+      "last_modified": "Thu, 23 Aug 2001 08:45:54 GMT",
+      "etag": "\"401-38c2e84c4b480\"",
+      "byte_count": 1025,
+      "sha256": "b4e941a29ae7c2b87810059e16e7b34b7646250296b005c30f76d9b7cc50a161",
+      "path": "data/source-captures/linked-assets-primary-host-recovery/20261129T041216Z/assets/57/572ba9d60f2008e8-Jap.GIF",
+      "source_references": [
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Jap.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Jap.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../Jap.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Jap.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Jap.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../Jap.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Jap.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Jap.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../Jap.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Jap.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Jap.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../Jap.GIF"
+        }
+      ]
+    },
+    {
+      "original_failed_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/New.GIF",
+      "alternate_request_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/New.GIF",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/New.GIF",
+      "http_status": 200,
+      "content_type": "image/gif",
+      "last_modified": "Thu, 28 Mar 2002 14:33:49 GMT",
+      "etag": "\"3a1-39d40ac944d40\"",
+      "byte_count": 929,
+      "sha256": "db1f99248045495b29dbf589f20e61aea01ab358cf1949ac1658489db8f7906c",
+      "path": "data/source-captures/linked-assets-primary-host-recovery/20261129T041216Z/assets/5b/5b2765e6fc412770-New.GIF",
+      "source_references": [
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../New.GIF"
+        }
+      ]
+    },
+    {
+      "original_failed_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
+      "alternate_request_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 30 Sep 2022 09:59:26 GMT",
+      "etag": "\"d0a19-5e9e20c8cfb80\"",
+      "byte_count": 854553,
+      "sha256": "dcac4caffaebc4ec4732c5a57b3a79cc3a1ea69603c8a5d704f233eb043c562b",
+      "path": "data/source-captures/linked-assets-primary-host-recovery/20261129T041216Z/assets/9f/9f3e746c4168a380-eTFC2022-Nakagawa-WTSP5-220914.pdf",
+      "source_references": [
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf"
+        }
+      ]
+    },
+    {
+      "original_failed_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/eWTSP-Pre2-fr-French-190324.docx",
+      "alternate_request_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/eWTSP-Pre2-fr-French-190324.docx",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/eWTSP-Pre2-fr-French-190324.docx",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "last_modified": "Tue, 09 Apr 2019 09:52:46 GMT",
+      "etag": "\"18bad-58615ea3f3780\"",
+      "byte_count": 101293,
+      "sha256": "85a78664d4f2031def85e6785453e3168373977546e33fe1ab4c0faf755fb8fb",
+      "path": "data/source-captures/linked-assets-primary-host-recovery/20261129T041216Z/assets/46/466526b6d16a49b2-eWTSP-Pre2-fr-French-190324.docx",
+      "source_references": [
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/eWTSP-Pre2-fr-French-190324.docx"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/eWTSP-Pre2-fr-French-190324.docx"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/eWTSP-Pre2-fr-French-190324.docx"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/eWTSP-Pre2-fr-French-190324.docx"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/eWTSP-Pre2-fr-French-190324.docx"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/eWTSP-Pre2-fr-French-190324.docx"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/eWTSP-Pre2-fr-French-190324.docx"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/eWTSP-Pre2-fr-French-190324.docx"
+        }
+      ]
+    },
+    {
+      "original_failed_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3C-InnovationManagement-190704.docx",
+      "alternate_request_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3C-InnovationManagement-190704.docx",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3C-InnovationManagement-190704.docx",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "last_modified": "Sat, 06 Jul 2019 14:47:38 GMT",
+      "etag": "\"2ed82-58d044aceb680\"",
+      "byte_count": 191874,
+      "sha256": "d0093e1d9d677492cf81c5dd11dddd16bdb22618db1478c2cdc1caff58f7381b",
+      "path": "data/source-captures/linked-assets-primary-host-recovery/20261129T041216Z/assets/b1/b1b53a2957e90a08-eWTSP-Survey-3C-InnovationManagement-190704.docx",
+      "source_references": [
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3C-InnovationManagement-190704.docx"
+        },
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3C-InnovationManagement-190704.docx"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3C-InnovationManagement-190704.docx"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3C-InnovationManagement-190704.docx"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3C-InnovationManagement-190704.docx"
+        }
+      ]
+    },
+    {
+      "original_failed_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3E-Patennt-190919.docx",
+      "alternate_request_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3E-Patennt-190919.docx",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3E-Patennt-190919.docx",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "last_modified": "Thu, 19 Sep 2019 16:01:36 GMT",
+      "etag": "\"321bd-592ea116e5800\"",
+      "byte_count": 205245,
+      "sha256": "59039a85d112ad23af303858001f79729016220102254ed3d7b40c438264f6d2",
+      "path": "data/source-captures/linked-assets-primary-host-recovery/20261129T041216Z/assets/aa/aa7db5f8cf6ec27b-eWTSP-Survey-3E-Patennt-190919.docx",
+      "source_references": [
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3E-Patennt-190919.docx"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3E-Patennt-190919.docx"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3E-Patennt-190919.docx"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3E-Patennt-190919.docx"
+        }
+      ]
+    },
+    {
+      "original_failed_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C_Item2.GIF",
+      "alternate_request_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C_Item2.GIF",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C_Item2.GIF",
+      "http_status": 200,
+      "content_type": "image/gif",
+      "last_modified": "Wed, 22 Aug 2001 13:59:20 GMT",
+      "etag": "\"37c-38c1ec7da1e00\"",
+      "byte_count": 892,
+      "sha256": "940e2fc6ac973e6eb9f8d465e43b70d49b6df202b0e78a3004867bf73c2c6caf",
+      "path": "data/source-captures/linked-assets-primary-host-recovery/20261129T041216Z/assets/52/520da8948231b9bd-Sites-TN3C_Item2.GIF",
+      "source_references": [
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "Sites-TN3C_Item2.GIF"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "Sites-TN3C_Item2.GIF"
+        }
+      ]
+    },
+    {
+      "original_failed_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E_clip_image002.png",
+      "alternate_request_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E_clip_image002.png",
+      "final_url": "https://www.ogu.ac.jp/404.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 88271,
+      "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+      "path": "data/source-captures/linked-assets-primary-host-recovery/20261129T041216Z/assets/e9/e97cbada18ecba98-404.html",
+      "source_references": [
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "Index-TN3E_clip_image002.png"
+        }
+      ]
+    },
+    {
+      "original_failed_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eforum/e2017Forum/eNaka-WorldTRIZSitesProject2017/Banner-WorldTRIZSitesProject.png",
+      "alternate_request_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eforum/e2017Forum/eNaka-WorldTRIZSitesProject2017/Banner-WorldTRIZSitesProject.png",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eforum/e2017Forum/eNaka-WorldTRIZSitesProject2017/Banner-WorldTRIZSitesProject.png",
+      "http_status": 200,
+      "content_type": "image/png",
+      "last_modified": "Sat, 09 Dec 2017 13:29:10 GMT",
+      "etag": "\"10e3-55fe849471580\"",
+      "byte_count": 4323,
+      "sha256": "3d0a8c2d796b39b5ba6067f7e3f67f23b12b82ae3a16393616cad41c367878a5",
+      "path": "data/source-captures/linked-assets-primary-host-recovery/20261129T041216Z/assets/3c/3c99f1663acafa9b-Banner-WorldTRIZSitesProject.png",
+      "source_references": [
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../eforum/e2017Forum/eNaka-WorldTRIZSitesProject2017/Banner-WorldTRIZSitesProject.png"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../eforum/e2017Forum/eNaka-WorldTRIZSitesProject2017/Banner-WorldTRIZSitesProject.png"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../eforum/e2017Forum/eNaka-WorldTRIZSitesProject2017/Banner-WorldTRIZSitesProject.png"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../eforum/e2017Forum/eNaka-WorldTRIZSitesProject2017/Banner-WorldTRIZSitesProject.png"
+        }
+      ]
+    },
+    {
+      "original_failed_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf",
+      "alternate_request_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Sun, 20 Oct 2019 16:12:26 GMT",
+      "etag": "\"3d169-59559d5412e80\"",
+      "byte_count": 250217,
+      "sha256": "9e130eb30f572236753da9c2da444a7f1a3379a602f065438bc9f868560b7478",
+      "path": "data/source-captures/linked-assets-primary-host-recovery/20261129T041216Z/assets/4b/4bfa5e51060f1d50-eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf",
+      "source_references": [
+        {
+          "source_artifact_id": "src-tn3c-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "source_artifact_id": "src-tn3c-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "source_artifact_id": "src-tn3e-index-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "source_artifact_id": "src-tn3e-sites-html-2022",
+          "source_page_url": "https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        }
+      ]
+    }
+  ],
+  "failures": []
+}
