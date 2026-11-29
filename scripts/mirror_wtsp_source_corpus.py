@@ -34,7 +34,7 @@ BATCH_SIZE = max(1, min(int(os.getenv("WTSP_BATCH_SIZE", "25")), 100))
 TIMEOUT = int(os.getenv("WTSP_TIMEOUT_SECONDS", "30"))
 MAX_BYTES = int(os.getenv("WTSP_MAX_RESPONSE_BYTES", str(100 * 1024 * 1024)))
 MAX_RETRIES = 3
-STAMP = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+STAMP = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
 BATCH_ID = STAMP
 
 EXTS = {
