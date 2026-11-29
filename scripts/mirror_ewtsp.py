@@ -76,7 +76,7 @@ def rewrite(path,source,mapping):
  if updated!=text:path.write_text(updated,encoding="utf-8")
  return n
 def main():
- site_urls=sitemap(); anchors=[ROOT,ROOT+"eWTSP-index.html",ROOT+"eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html"]; seeds=sorted(set(site_urls+anchors)); s=json.loads(STATE.read_text()) if STATE.exists() else {"root":ROOT,"queue":seeds,"queued":seeds,"done":[],"records":{},"failures":[]}
+ site_urls=sitemap(); anchors=[ROOT+"index.html",ROOT+"eWTSP-index.html",ROOT+"eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html"]; seeds=sorted(set(site_urls+anchors)); s=json.loads(STATE.read_text()) if STATE.exists() else {"root":ROOT,"queue":seeds,"queued":seeds,"done":[],"records":{},"failures":[]}
  if s["root"]!=ROOT:raise RuntimeError("scope mismatch")
  for u in seeds:
   if u not in s["queued"] and u not in s["done"]:s["queue"].append(u);s["queued"].append(u)
