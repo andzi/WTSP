@@ -45,12 +45,13 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 | Hong Kong (4th-round survey) (S4-D-HONGKONG) | 1 | 0 | 0 | 0 | YES |
 | India (4th-round survey) (S4-D-INDIA) | 1 | 0 | 0 | 0 | YES |
 | Indonesia (4th-round survey) (S4-D-INDONESIA) | 1 | 0 | 0 | 0 | YES |
+| Korea (4th-round survey) (S4-D-KOREA) | 1 | 0 | 0 | 0 | YES |
 | Taiwan (TW) | 1 | 0 | 0 | 0 | YES |
 | United Kingdom (UK) | 3 | 0 | 0 | 0 | YES |
 
 ## Current batch
 
-- Country: Indonesia (4th-round survey) (S4-D-INDONESIA)
+- Country: Korea (4th-round survey) (S4-D-KOREA)
 - Batch size: 5
 - Captured HTML pages: 1
 - Remaining in this country queue: 0
@@ -62,7 +63,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 ## Source record
 
 - Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/
-- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Indonesia-211005.html
+- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html
 
 ## Failed URLs
 
