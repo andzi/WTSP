@@ -5,14 +5,14 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 
 | Country | HTML pages captured | Queue remaining | Failures | Unresolved local HTML links | Complete |
 |---|---:|---:|---:|---:|---|
-| Japan (JP) | 4 | 1 | 1 | 1 | NO |
+| Japan (JP) | 5 | 0 | 1 | 1 | NO |
 
 ## Current batch
 
 - Country: Japan (JP)
 - Batch size: 5
-- Captured HTML pages: 4
-- Remaining in this country queue: 1
+- Captured HTML pages: 5
+- Remaining in this country queue: 0
 - Failures: 1
 - Unresolved same-country HTML links: 1
 - Complete: NO
