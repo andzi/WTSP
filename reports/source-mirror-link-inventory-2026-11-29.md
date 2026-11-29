@@ -1356,3 +1356,101 @@ This report lists the source URLs recorded in the mirror manifests and links eac
 | 37 | [source](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Sites-TN3C.html) | 200 | 1 | http_200_not_found_html |
 | 38 | [source](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/Sites-TN3C.html) | 200 | 1 | http_200_not_found_html |
 | 39 | [source](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/Sites-TN3D.html) | 200 | 1 | http_200_not_found_html |
+
+
+---
+
+# Additional manifest batch
+
+| Batch ID | HTML records | Asset records | Failed records | Manifest |
+|---|---:|---:|---:|---|
+| 20261129T125635344242Z | 0 | 14 | 11 | [manifest](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T125635344242Z/batch-manifest.json) |
+| 20261129T133517925659Z | 0 | 8 | 17 | [manifest](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T133517925659Z/batch-manifest.json) |
+| 20261129T134018966009Z | 1 | 11 | 13 | [manifest](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T134018966009Z/batch-manifest.json) |
+
+**This batch:** 1 HTML records; 33 asset records; 41 failed capture records.
+
+## Successful captures
+
+| # | Type | Original source URL | HTTP | Content type | Bytes | Archived copy |
+|---:|---|---|---:|---|---:|---|
+| 1 | Asset | [source](http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf) | 200 | application/pdf | 1297038 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T125635344242Z/resources/oxygen.korea.ac.kr/f29fe5f9d97e-TRIZ.pdf) |
+| 2 | Asset | [source](http://contents.kocw.or.kr/document/wcu/2012/JunNam/LeeBongKee_04/02_6_TRIZ.pdf) | 200 | application/pdf | 452296 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T125635344242Z/resources/contents.kocw.or.kr/396284021ecd-02_6_TRIZ.pdf) |
+| 3 | Asset | [source](http://elearning.kocw.net/document/wcu/2012/JunNam/LeeBongKee_04/02_5_TRIZ.pdf) | 200 | application/pdf | 893172 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T125635344242Z/resources/elearning.kocw.net/33a5f9597d10-02_5_TRIZ.pdf) |
+| 4 | Asset | [source](https://www.bioin.or.kr/InnoDS/data/upload/policy_rep/1271828055946.pdf) | 200 | application/pdf;charset=UTF-8 | 8764504 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T125635344242Z/resources/www.bioin.or.kr/4c2ddf3fc198-1271828055946.pdf) |
+| 5 | Asset | [source](https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf) | 200 | text/html;charset=utf-8 | 1055 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T125635344242Z/resources/www.posri.re.kr/0e1e60b3c6f2-63_3628_file_pdf_Report10-89.pdf) |
+| 6 | Asset | [source](http://isdl.cau.ac.kr/education.data/creative.design/Lecture8.pdf) | 200 | application/pdf | 2996736 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T125635344242Z/resources/isdl.cau.ac.kr/1ddec7b84ac0-Lecture8.pdf) |
+| 7 | Asset | [source](https://tspace.library.utoronto.ca/bitstream/1807/25586/16/Fung_Keith_KK_201011_MASc_thesis.pdf) | 200 | application/pdf;charset=UTF-8 | 5356401 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T125635344242Z/resources/utoronto.scholaris.ca/4131cc998135-content.pdf) |
+| 8 | Asset | [source](http://www.ijitee.org/wp-content/uploads/papers/v9i7/G5701059720.pdf) | 200 | application/pdf | 662581 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T125635344242Z/resources/www.ijitee.org/4f6117f564df-G5701059720.pdf) |
+| 9 | Asset | [source](https://prism.ucalgary.ca/bitstream/handle/1880/107674/Maris%20Stoletove%20-%20Inventive%20Problem%20Solving%20OERs%20-%20from%20Students%20to%20Students.pdf?sequence=1&isAllowed=y) | 200 | application/pdf;charset=UTF-8 | 1023844 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T125635344242Z/resources/ucalgary.scholaris.ca/6c0df564c1e8-content.pdf) |
+| 10 | Asset | [source](http://www.eng.uwaterloo.ca/~jzelek/teaching/syde361/TRIZ40.pdf) | 200 | application/pdf | 220783 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T125635344242Z/resources/www.eng.uwaterloo.ca/027399878992-TRIZ40.pdf) |
+| 11 | Asset | [source](https://www.en.kku.ac.th/web/wp-content/uploads/204%20%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%B4%E0%B8%94%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AA%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%B0triz.pdf) | 200 | application/pdf | 1663511 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T125635344242Z/resources/www.en.kku.ac.th/56ed3d84bbd0-204-triz.pdf) |
+| 12 | Asset | [source](https://www.stou.ac.th/Schools/sst/main/KM/KM%20Post/56/EcoECD.pdf) | 200 | application/pdf | 1805622 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T125635344242Z/resources/www.stou.ac.th/52b71decdbae-EcoECD.pdf) |
+| 13 | Asset | [source](https://innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf) | 200 | application/pdf | 514239 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T125635344242Z/resources/innovationmanagement.se/75fdb9365029-Systematic_Innovation_Using_TRIZ2.pdf) |
+| 14 | Asset | [source](https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf) | 200 | application/pdf | 660048 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T125635344242Z/resources/www.iaarc.org/18e2bd510d75-Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf) |
+| 15 | Asset | [source](http://www.uv.mx/personal/ermeneses/files/2019/02/Clase10-TRIZ_parte1.pdf) | 200 | application/pdf | 1393602 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T133517925659Z/resources/www.uv.mx/3e3fa4645b28-Clase10-TRIZ_parte1.pdf) |
+| 16 | Asset | [source](https://cimat.repositorioinstitucional.mx/jspui/bitstream/1008/94/2/TE%20195.pdf) | 200 | application/pdf | 817304 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T133517925659Z/resources/cimat.repositorioinstitucional.mx/a1d248890e47-TE-195.pdf) |
+| 17 | Asset | [source](http://maestriaindustrial.itcelaya.edu.mx/wp-content/uploads/2017/05/asignaturas.pdf) | 200 | application/pdf | 3256753 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T133517925659Z/resources/maestriaindustrial.itcelaya.edu.mx/05d6a23e9f0d-asignaturas.pdf) |
+| 18 | Asset | [source](https://www.uaeh.edu.mx/investigacion/icbi/LI_SisIntDist/Virgilio_Lopez/Revista_Unam.pdf) | 200 | application/pdf | 6865535 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T133517925659Z/resources/www.uaeh.edu.mx/94bcf48213f1-Revista_Unam.pdf) |
+| 19 | Asset | [source](http://iaidres.org.mx/assets/gestion_de_desarrollo_empresarial_capitulo_4.pdf) | 200 | application/pdf | 27991089 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T133517925659Z/resources/iaidres.org.mx/8c892b5b3d26-gestion_de_desarrollo_empresarial_capitulo_4.pdf) |
+| 20 | Asset | [source](http://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf) | 200 | text/html; charset=utf-8 | 340870 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T133517925659Z/resources/openaccess.uoc.edu/c4a8379bdd61-Direcci-n-de-la-innovaci-n-Executive-_M-dulo-2_Gesti-n-operativa-de-la-innovaci-n.pdf) |
+| 21 | Asset | [source](https://www.tdx.cat/bitstream/handle/10803/10384/chulvi.pdf?sequence=1&isAllowed=y) | 200 | application/pdf;charset=ISO-8859-1 | 8430308 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T133517925659Z/resources/www.tdx.cat/ba1a9954bb15-chulvi.pdf) |
+| 22 | Asset | [source](http://dsp.tecnalia.com/bitstream/handle/11556/1006/jmse-08-00823.pdf?sequence=1&isAllowed=y) | 200 | application/pdf;charset=UTF-8 | 989302 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T133517925659Z/resources/dsp.tecnalia.com/6ac7987e5f87-content.pdf) |
+| 23 | HTML page | [source](http://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf) | 200 | text/html; charset=utf-8 | 7109 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T134018966009Z/resources/oa.upm.es/ec232ee402b0-.within.website) |
+| 24 | Asset | [source](https://4.interreg-sudoe.eu/contenido-dinamico/libreria-ficheros/6677BB7E-997C-4300-68A1-CF2542F1A3A7.pdf) | 200 | application/pdf | 1035062 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T134018966009Z/resources/4.interreg-sudoe.eu/49083c483dc3-6677BB7E-997C-4300-68A1-CF2542F1A3A7.pdf) |
+| 25 | Asset | [source](http://digital.csic.es/bitstream/10261/10212/1/AC111_1_Lozano%20Suaza.pdf?origin=publication_detail) | 200 | application/pdf | 47755432 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T134018966009Z/resources/digital.csic.es/16716b13c96c-AC111_1_Lozano-Suaza.pdf) |
+| 26 | Asset | [source](https://riunet.upv.es/bitstream/handle/10251/7202/tesisUPV3154.pdf) | 200 | application/pdf;charset=UTF-8 | 4298927 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T134018966009Z/resources/riunet.upv.es/72adf7a3a673-content.pdf) |
+| 27 | Asset | [source](https://riunet.upv.es/bitstream/handle/10251/96142/IJC2017_Book_of_Proceedings.pdf?sequence=4) | 200 | application/pdf;charset=UTF-8 | 6250685 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T134018966009Z/resources/riunet.upv.es/31df39b51cac-content.pdf) |
+| 28 | Asset | [source](https://publicacoes.riqual.org/ficheiros/TROIA_VII/TROIA_VII.pdf) | 200 | application/pdf | 6233628 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T134018966009Z/resources/publicacoes.riqual.org/62aa048e975f-TROIA_VII.pdf) |
+| 29 | Asset | [source](https://repositorio.iscte-iul.pt/bitstream/10071/19758/1/PhD_Hugo_Mesquita_Fernandes.pdf) | 200 | application/pdf;charset=UTF-8 | 4172588 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T134018966009Z/resources/repositorio.iscte-iul.pt/edfa7b7000a4-content.pdf) |
+| 30 | Asset | [source](https://www.ijee.ie/articles/Vol22-1/IJEE1618.pdf) | 200 | application/pdf | 132470 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T134018966009Z/resources/www.ijee.ie/5a8ea12f6373-IJEE1618.pdf) |
+| 31 | Asset | [source](https://www.ijee.ie/articles/Vol22-3/17_ijee1773.pdf) | 200 | application/pdf | 217235 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T134018966009Z/resources/www.ijee.ie/bc6b848e8918-17_ijee1773.pdf) |
+| 32 | Asset | [source](https://www.leanbusinessireland.ie/includes/documents/2013%20LEAN%20EDUCATE%2001%20July%20For%20Web.pdf) | 200 | application/pdf | 968888 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T134018966009Z/resources/www.leanbusinessireland.ie/538142a713ab-2013-LEAN-EDUCATE-01-July-For-Web.pdf) |
+| 33 | Asset | [source](https://afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf) | 200 | application/pdf | 426620 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T134018966009Z/resources/afscheid.vanamerongen.org/ae654e44bba7-133CE2006_BodercBookDesignTrajectory.pdf) |
+| 34 | Asset | [source](https://www.atiner.gr/presentations/MGT2017-0023.pdf) | 200 | application/pdf | 617719 | [archive](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T134018966009Z/resources/www.atiner.gr/9f565da05741-MGT2017-0023.pdf) |
+
+## Failed capture records
+
+| # | Requested source URL | HTTP | Attempts | Error |
+|---:|---|---:|---:|---|
+| 1 | [source](https://www.koreascience.or.kr/article/JAKO201428764978393.pdf) | — | 3 | Remote end closed connection without response |
+| 2 | [source](http://jksqm.jatsxml.org/upload/pdf/jksqm-46-2-259.pdf) | — | 3 | <urlopen error [Errno -2] Name or service not known> |
+| 3 | [source](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.auric.or.kr/) | 200 | 1 | http_200_not_found_html |
+| 4 | [source](http://ijergs.org/files/documents/INNOVATION32.pdf) | 404 | 3 | HTTP Error 404: Not Found |
+| 5 | [source](http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf) | — | 3 | <urlopen error [Errno -2] Name or service not known> |
+| 6 | [source](https://www2.mtec.or.th/th/e-magazine/admin/upload/284_57.pdf) | — | 3 | <urlopen error timed out> |
+| 7 | [source](http://www.hu.ac.th/conference/conference2019/proceedings2019/FullText/01%20-%20%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%20-%20%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B8%B2%E0%B8%A2/G9-He/1-025He-NO%20(%E0%B8%AA%E0%B8%A1%E0%B8%84%E0%B9%80%E0%B8%93%20%20%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%87)%20726-735.pdf) | — | 3 | <urlopen error timed out> |
+| 8 | [source](http://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf) | — | 3 | <urlopen error [Errno -2] Name or service not known> |
+| 9 | [source](http://biotriz.be/data/documents/BioTRIZ_Biomimetic-Design.pdf) | — | 3 | <urlopen error [Errno -2] Name or service not known> |
+| 10 | [source](https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf) | 403 | 3 | HTTP Error 403: Forbidden |
+| 11 | [source](https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf) | 404 | 3 | HTTP Error 404:  |
+| 12 | [source](http://dgpi.escatep.ipn.mx/images/pdf/Asignaturasf%20PDF/Innovacion%20empresarial/MFEB25%20Gesti%C2%A2n%20en%20PyMES%20para%20la%20innovaci%C2%A2n.pdf) | — | 3 | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1147)> |
+| 13 | [source](https://repositorio.tec.mx/bitstream/handle/11285/568542/GutierrezFranco_TesisMaestria.pdf?sequence=11) | 403 | 3 | HTTP Error 403: Forbidden |
+| 14 | [source](https://fcav.uat.edu.mx/siaap/data/TMDE035%20Erick.pdf) | 404 | 3 | HTTP Error 404: Not Found |
+| 15 | [source](http://www.fcb.uanl.mx/nw/images/cv_english/Ricardo_Alberto_Gomez_Flores.pdf) | 404 | 3 | HTTP Error 404: Not Found |
+| 16 | [source](http://tigger.itc.mx/biblioteca/views/doc/Adquisicion2012.pdf) | 404 | 3 | HTTP Error 404: Not Found |
+| 17 | [source](http://www.itmatamoros.edu.mx/wp-content/uploads/PDF/Posgrado/MEMORIA_COLOQUIO_2011.pdf) | — | 3 | <urlopen error [Errno -2] Name or service not known> |
+| 18 | [source](http://repositorio.udlap.mx/xmlui/bitstream/handle/123456789/13316/Manuscript.pdf?sequence=1&isAllowed=y) | 502 | 3 | HTTP Error 502: Bad Gateway |
+| 19 | [source](https://www.fcca.umich.mx/doctorado/Descarga/Tesis/T6.pdf) | — | 3 | <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1147)> |
+| 20 | [source](https://www.ai.org.mx/sites/default/files/04.el-papel-de-la-ingenieria-en-la-innovacion-y-en-la-ciencia-y-la-tecnologia.pdf) | 404 | 3 | HTTP Error 404: Not Found |
+| 21 | [source](http://amexcomp.mx/files/Castro-Rodriguez-LibroIHC-ISBN.pdf) | 404 | 3 | HTTP Error 404: Not Found |
+| 22 | [source](https://www.aeipro.com/files/selected_proceedings/2010/sp10_0233_0241.3018.pdf) | 404 | 3 | HTTP Error 404: Not Found |
+| 23 | [source](http://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1) | 404 | 3 | HTTP Error 404: Not Found |
+| 24 | [source](http://di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf) | — | 3 | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)> |
+| 25 | [source](https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y) | — | 3 | <urlopen error timed out> |
+| 26 | [source](https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf) | 403 | 3 | HTTP Error 403: Forbidden |
+| 27 | [source](https://addi.ehu.es/bitstream/10810/32540/1/ADDI_Article%20Ch%26%20A.pdf) | 404 | 3 | HTTP Error 404: Not Found |
+| 28 | [source](https://addi.ehu.eus/bitstream/handle/10810/34610/TESIS_VELEZ_GARDOQUI_ALEXANDER.pdf?sequence=1&isAllowed=y) | 404 | 3 | HTTP Error 404: Not Found |
+| 29 | [source](https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf) | 403 | 3 | HTTP Error 403: Forbidden |
+| 30 | [source](https://digitum.um.es/xmlui/bitstream/10201/46942/1/TESIS-Carlos%20Garc%C3%ADa%20Moreno.pdf) | 403 | 3 | HTTP Error 403: Forbidden |
+| 31 | [source](https://repositorio.ipl.pt/bitstream/10400.21/11172/1/Design_AAbreu.pdf) | 403 | 3 | HTTP Error 403: Forbidden |
+| 32 | [source](https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf) | 403 | 3 | HTTP Error 403: Forbidden |
+| 33 | [source](http://icqis.esce.ipvc.pt/book/proceed2019.pdf) | 404 | 3 | HTTP Error 404: Not Found |
+| 34 | [source](https://www.isel.pt/media/uploads/tinymce/SIGQ_2016_Relatorio_Internacionalizacao_aprovado_CG_04_12_2017.pdf) | 404 | 3 | HTTP Error 404: Not Found |
+| 35 | [source](https://ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf) | 403 | 3 | HTTP Error 403: Forbidden |
+| 36 | [source](https://socius.rc.iseg.ulisboa.pt/cv_membros/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf) | — | 3 | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1147)> |
+| 37 | [source](https://bibliotecadigital.ipb.pt/bitstream/10198/12827/1/PO11.pdf) | 403 | 3 | HTTP Error 403: Forbidden |
+| 38 | [source](http://www.irdg.ie/wp-content/uploads/2014/11/Final-IRDG-Workshop-Materials-Darrell-Mann.pdf) | 403 | 3 | HTTP Error 403: Forbidden |
+| 39 | [source](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.cambridgeconsultants.com/) | 200 | 1 | http_200_not_found_html |
+| 40 | [source](http://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf) | — | 3 | <urlopen error [Errno -2] Name or service not known> |
+| 41 | [source](https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf) | — | 3 | <urlopen error timed out> |
