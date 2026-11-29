@@ -11,6 +11,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 | Germany (DE) | 3 | 0 | 0 | 0 | YES |
 | Finland (FI) | 1 | 0 | 0 | 0 | YES |
 | Greece (GR) | 1 | 0 | 0 | 0 | YES |
+| Hungary (HU) | 1 | 0 | 0 | 0 | YES |
 | Japan (JP) | 5 | 0 | 0 | 0 | YES |
 | South Korea (KR) | 1 | 0 | 0 | 0 | YES |
 | MENA Arabic Region (MENA) | 1 | 0 | 0 | 0 | YES |
@@ -21,9 +22,9 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 
 ## Current batch
 
-- Country: United Kingdom (UK)
+- Country: Hungary (HU)
 - Batch size: 5
-- Captured HTML pages: 3
+- Captured HTML pages: 1
 - Remaining in this country queue: 0
 - Failures: 0
 - Unresolved same-country HTML links: 0
@@ -32,8 +33,8 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 
 ## Source record
 
-- Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/
-- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html, https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Sites-UK.html
+- Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/
+- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Hungary-230801.html
 
 ## Failed URLs
 
