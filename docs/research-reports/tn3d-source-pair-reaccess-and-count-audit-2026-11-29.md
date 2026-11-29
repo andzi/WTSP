@@ -118,3 +118,18 @@ This does not resolve the distinct 223-vs-217 survey-stage gap. The 223 value is
 ## 9. Official source-document register cross-check
 
 The WTSP [World Source Documents](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-SourceDocuments.html) page (Toru Nakagawa; latest update 2 April 2023) describes the source-document workflow and lists the TN3D preliminary HTML file plus the published Index-TN3D.html / Sites-TN3D.html set. It does not list a separate TN3D DOCX filename or direct attachment URL. This is corroborating provenance for the HTML pair, not evidence that the page-level “Download the .docx file” link is absent. The exact DOCX destination remains unresolved; no guessed filename or URL has been used.
+
+
+## 8. Completed full visible Index/Sites transcription — 29 November 2026
+
+The complete visible primary-host source pair has now been extracted into separate historical datasets:
+
+- `data/historical-records/tn3d/index-tn3d.jsonl`: 139 visible Index rows, preserving source row order, code labels, raw evaluation strings, metadata, notes, raw cells and raw row HTML.
+- `data/historical-records/tn3d/sites-tn3d.jsonl`: 140 visible Sites anchors/description blocks, preserving source line text, description HTML, block HTML, attribution and source order.
+- `data/historical-records/tn3d/extraction-manifest.json` and `extraction-report.md`: exact code crosswalk and declared count statements.
+
+**Verified cross-page result:** 139 codes match; TN3D-132 appears only on the Sites page. This is the exact code-level discrepancy already highlighted in the earlier re-access audit: the Sites page includes TN3D-132 with an explicit deletion/duplicate note, while the Index visible table omits it. The Index's 140-site simplified World Catalog statement corresponds to the 140 visible Sites anchors, while the Index table contains 139 visible rows.
+
+The 2019 Yahoo search result total is 223 and the initial evaluation subtotals add to 217 (a six-result gap). This is separate from the 139/140 Index/Sites code discrepancy. The two discrepancies must not be conflated.
+
+No records were inferred to fill the missing Index row. The original Index and Sites HTML response bodies remain preserved separately at `data/source-captures/tn3d/20261129T030225Z/`. The prior targeted cross-reference subsets remain unchanged.
