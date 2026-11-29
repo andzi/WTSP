@@ -1,6 +1,6 @@
 # Taiwan Stage 3a — complete source-form narrative extraction
 
-Extraction timestamp (UTC): 2026-11-29T04:50:03.188255+00:00
+Extraction timestamp (UTC): 2026-11-29T04:50:48.343938+00:00
 
 - Existing form records enriched: **11**
 - Site-description anchors after SiteDesc section: **11**
@@ -8,7 +8,7 @@ Extraction timestamp (UTC): 2026-11-29T04:50:03.188255+00:00
 - Existing records missing from source: none
 - Source anchors without existing record: none
 - Duplicate anchors: none
-- Printed form-code mismatches: []
+- Printed form-code mismatches: [{'anchor_code': 'TW-48', 'printed_form_code': 'TW-15', 'source_block_site_code_mentions': []}]
 
 ## Scope and preservation
 
