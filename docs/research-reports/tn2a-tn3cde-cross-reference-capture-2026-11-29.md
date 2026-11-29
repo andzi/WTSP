@@ -55,3 +55,18 @@ The relationship file stores eight TN2A-originating links plus one reverse-sourc
 1. Reopen the TN3C/TN3D/TN3E pages when available and complete full-page transcription for the partial records.
 2. Compare the source values in the Index and Sites artifacts and record any differences.
 3. Follow remaining TN2A references into other survey cases only when explicit source evidence is available.
+
+## 5. Follow-up: original host accessible and eight description summaries completed
+
+The earlier attempts to open the ogjc.osaka-gu.ac.jp mirror timed out. Repeating the source opens on the original www.osaka-gu.ac.jp host succeeded for all three Sites pages:
+- TN3C Sites page, last updated 27 April 2022.
+- TN3D Sites page, last updated 8 May 2022.
+- TN3E Sites page, last updated 18 May 2022.
+
+The eight targeted anchors were located and reviewed:
+TN3C-03, TN3C-23, TN3D-08, TN3D-10, TN3D-11, TN3D-16, TN3D-45 and TN3E-20.
+
+An editorial, non-verbatim summary was created for each record in `data/research-notes/tn3cde-site-description-summaries.jsonl`. Each summary preserves the source page, page version, source writer/date and applicable editor notes. These summaries are not presented as the original WTSP prose and do not overwrite existing historical raw_description fields.
+
+The full Sites pages also confirm that the records contain different levels of detail: TN3C-03/23, TN3D-08/10/11/16/45 and TN3E-20 all have source descriptions or editorial notes. The targeted subset now has summaries for all eight records; the rest of the TN3C/D/E cases remain outside this task.
+
