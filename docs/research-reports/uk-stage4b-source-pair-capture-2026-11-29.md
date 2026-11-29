@@ -1,0 +1,36 @@
+# United Kingdom TRIZ and Around-TRIZ Sites — Stage 4b source pair capture
+
+**Capture timestamp:** 2026-11-29T03:05:13+02:00  
+**Author/editor:** Toru Nakagawa  
+**Manuscript date:** 1 Mar 2022  
+**Posted:** 2 Mar 2022  
+**Index-UK updated:** 16 Dec 2022  
+**Sites-UK footer:** 2 Mar 2022  
+
+## 1. Captured local UK records
+
+- `data/historical-records/uk/index-uk-local-2022.jsonl`: 29 UK-coded rows — 15 TRIZ and 14 Around-TRIZ.
+- `data/historical-records/uk/sites-uk-2022.jsonl`: 29 matching site-description records, each with a concise editorial summary; no long source prose is reproduced.
+- Local code sequence: UK-01 through UK-29. Index order is preserved within the TRIZ and Around-TRIZ groups.
+
+## 2. Important distinction: published Index-UK contains external cross-references
+
+The published Index-UK page is not limited to 29 UK-coded records. Its rendered table contains 24 TRIZ rows and 55 Around-TRIZ rows (79 total). Of these, 29 carry UK-01–UK-29 codes; the other 50 rows carry codes from TN2A, TN2F and TN3 catalog cases. They are separate cross-catalog references and are **not included** in the 29-row local dataset. They must be captured in a separate relationship/cross-reference dataset rather than merged into UK site identities.
+
+Three local UK records explicitly cross-reference existing catalog records: UK-01 ↔ TN2A-04, UK-02 ↔ TN2A-09 and UK-19 ↔ TN2A-33. UK-04 and UK-05 are marked as global sites (USA).
+
+## 3. Source-version discrepancy
+
+Index-UK.html says posted 2 Mar 2022 and updated 16 Dec 2022. Sites-UK.html says posted 2 Mar 2022 and its footer still says last updated 2 Mar 2022. The 2023 Source Documents register lists the UK pair as published on 2 Mar 2022 but does not explain the later Index update. These page-level dates are preserved independently.
+
+## 4. Evaluation and description fidelity
+
+All Index evaluation strings are preserved, including L◎?, G◎, ◎〇 and □?. These are not normalized to the five base symbols in the historical layer. The Sites page includes About Us extracts and editor notes for many records; summaries are concise, non-verbatim and clearly labeled. No current site verification is implied.
+
+## 5. Notes and next work
+
+- The editor's note on the Index page calls this the first manuscript and requests UK TRIZ colleagues to revise and enhance both the site list and descriptions.
+- Historical search counts and access notes (e.g. Bath, Brunel, Cranfield, Northumbria, Nottingham Trent) are statements from 2022, not current measurements.
+- Cross-catalog references should be mapped to existing TN2A/TN2F/TN3 codes; do not create duplicate canonical entities.
+- Capture the 50 external-code rows separately, preserving repeated entries where the same code appears in both TRIZ and Around-TRIZ sections.
+- Recheck current websites and roles in a separate research pass.
