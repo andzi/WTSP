@@ -36,3 +36,9 @@ Index fields (names, grades, URLs, locations, languages, roles, single-line desc
 2. Compare the 18-row Malaysia Index with the published A1/A2 World Catalog and determine whether MY-01 alone is integrated at the ◎/○ level; the four □ sites depend on the A3 extended index.
 3. Preserve the six-versus-five Sites-page count discrepancy and the mismatch between the source register's 7 May 2023 revision date and the Sites page's 2020 footer.
 4. Recheck all 18 current websites separately before assigning current status or editorial evaluation.
+
+## 6. Check against the published World TRIZ Catalog components
+
+The A2 Basic Index and A2P print catalog both contain **MY-01 (◎)**. Searches of the rendered A2/A2P pages did not find MY-02, MY-05, MY-06 or MY-07 (the four □ sites). The A parent page explicitly marks A3 Extended Index (□) and A3P as under construction.
+
+This indicates **partial Stage 5 integration** of the Malaysia source set: MY-01 is present in the published ◎/○ World Catalog components; the four □ sites are not evidenced in a published A3 component. The 13 △ sites are country-catalog entries and are not expected in A2. The finding is limited to the accessible published components inspected; it does not exclude unpublished files. Machine-readable observations are in `data/research-notes/my-stage4b-world-integration-check.jsonl`.
