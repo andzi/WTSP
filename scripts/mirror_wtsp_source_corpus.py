@@ -190,23 +190,24 @@ def fetch(url):
     }
 
 def recover_unresolved_failures():
-    failures = {}
+    latest = {}
     if INVENTORY_DIR.exists():
         for path in sorted(INVENTORY_DIR.glob("*.jsonl")):
             for row in load_jsonl(path):
-                if row.get("status") not in {"failed_capture", "response_too_large"}:
-                    continue
                 url = row.get("requested_url") or row.get("url")
-                if not url:
-                    continue
-                host = (urlsplit(url).hostname or "").lower()
-                # These were truncated artifacts of the earlier over-escaped seed regex,
-                # not valid source URLs. The corrected parser re-adds the full source URL.
-                if host in {"www.o", "www.ogjc.o"} or url == "https://www.linkedin.com/pul":
-                    continue
-                failures[url] = row
+                if url:
+                    latest[url] = row
+    failures = {}
+    for url, row in latest.items():
+        if row.get("status") not in {"failed_capture", "response_too_large"}:
+            continue
+        host = (urlsplit(url).hostname or "").lower()
+        # These were truncated artifacts of the earlier over-escaped seed regex,
+        # not valid source URLs. The corrected parser re-adds the full source URL.
+        if host in {"www.o", "www.ogjc.o"} or url == "https://www.linkedin.com/pul":
+            continue
+        failures[url] = row
     return failures
-
 def main():
     seeds, known = seed_urls()
     if STATE_FILE.exists():
