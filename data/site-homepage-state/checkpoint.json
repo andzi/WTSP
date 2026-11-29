@@ -699,7 +699,7 @@
     "https://yawlfoundation.org/",
     "https://zh.wikipedia.org/"
   ],
-  "cursor": 30,
+  "cursor": 40,
   "occurrences_by_url": {
     "https://etria.eu/portal/": [
       {
@@ -17451,9 +17451,9 @@
     "source_url_occurrences": 992,
     "valid_unique_targets": 695,
     "rejected_occurrences": 62,
-    "captured_html_candidates": 19,
+    "captured_html_candidates": 26,
     "non_html_responses": 0,
-    "failures": 11
+    "failures": 14
   },
   "results": [
     {
@@ -18193,9 +18193,262 @@
           "site_url_raw": "http://journals.sagepub.com/"
         }
       ]
+    },
+    {
+      "requested_url": "http://kaicentre.com/",
+      "final_url": "https://kai.foundation/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 105772,
+      "sha256": "0ded8ee7b33d2ae91cb5f3a9cfe7c9248b9ad536b0bb9d8caafcf3a4bd96be4a",
+      "attempts": 1,
+      "batch_id": "20261129T142044176415Z",
+      "target_index": 30,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-59",
+          "source_code": "TN3B-59",
+          "site_name_raw": "KAI",
+          "site_url_raw": "http://kaicentre.com/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142044176415Z/responses/kai.foundation/cd4fbc25fb7a0d82.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://link.springer.com/",
+      "final_url": "https://link.springer.com/?error=cookies_not_supported&code=9ca8a932-a868-4231-b004-b263ee0abba5",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 205799,
+      "sha256": "a00ede291798f8b9b4d48cc9da1292e4482e8452335c0644eb8e8ef029e82538",
+      "attempts": 1,
+      "batch_id": "20261129T142044176415Z",
+      "target_index": 31,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-35",
+          "source_code": "TN3B-35",
+          "site_name_raw": "Springer : Springer Link",
+          "site_url_raw": "http://link.springer.com/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142044176415Z/responses/link.springer.com/31d9be95a8b957a9.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://managementhelp.org/",
+      "final_url": "https://management.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 09:49:35 GMT",
+      "etag": null,
+      "byte_count": 225992,
+      "sha256": "fd37a80ecd9846076453bb6fd98d02450ca8c4efde9078dbe18db84515aadb44",
+      "attempts": 1,
+      "batch_id": "20261129T142044176415Z",
+      "target_index": 32,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-01",
+          "source_code": "TN3B-01",
+          "site_name_raw": "Free Management Library",
+          "site_url_raw": "http://managementhelp.org/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142044176415Z/responses/management.org/9ca9848a6176a684.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://medium.muz.li/",
+      "final_url": "https://medium.muz.li/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5542,
+      "error_body_sha256": "8ffc4d823c87d9a2f39b27a4584e4f40ddf56738091192ee23416fe4e21eb4d9",
+      "attempts": 1,
+      "batch_id": "20261129T142044176415Z",
+      "target_index": 33,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-56",
+          "source_code": "TN3B-56",
+          "site_name_raw": "Muzli",
+          "site_url_raw": "http://medium.muz.li/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://mhsung.idv.fcu.edu.tw/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T142044176415Z",
+      "target_index": 34,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-07",
+          "source_code": "TW-07",
+          "site_name_raw": "Intelligent Innovation- TRIZ (萃思) (Ming-Hung Sung)",
+          "site_url_raw": "http://mhsung.idv.fcu.edu.tw/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://mint-leipzig.de/",
+      "final_url": "http://mint-leipzig.de/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Thu, 26 Jan 2023 12:43:17 GMT",
+      "etag": "\"385f-5f32a17d4556c\"",
+      "byte_count": 14431,
+      "sha256": "8fca4911e5a79ad4f13d3f261f652f105a8101ded33980250fba6f640cff1f47",
+      "attempts": 1,
+      "batch_id": "20261129T142044176415Z",
+      "target_index": 35,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-33",
+          "source_code": "DE-33",
+          "site_name_raw": "MINT Network Leipzig",
+          "site_url_raw": "http://mint-leipzig.de/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142044176415Z/responses/mint-leipzig.de/cd4fec318d2d8b95.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://mitsloan.mit.edu/",
+      "final_url": "https://mitsloan.mit.edu/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 03:19:12 GMT",
+      "etag": "W/\"1795922352\"",
+      "byte_count": 64712,
+      "sha256": "6646a8d051721df8e3e489a37a35f18bde204eda40d1992c853128c1271c3170",
+      "attempts": 1,
+      "batch_id": "20261129T142044176415Z",
+      "target_index": 36,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-13",
+          "source_code": "TN3B-13",
+          "site_name_raw": "MIT Sloan School of Management",
+          "site_url_raw": "http://mitsloan.mit.edu/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142044176415Z/responses/mitsloan.mit.edu/c095300145c81c2e.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://mytriz.com.my/",
+      "final_url": "https://mytriz.com.my/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 13111,
+      "sha256": "10bc8ded419615b168eb16007ad80044e46cad83f5e17b4323e4c505f43248ff",
+      "attempts": 1,
+      "batch_id": "20261129T142044176415Z",
+      "target_index": 37,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-01",
+          "source_code": "MY-01",
+          "site_name_raw": "MyTRIZ (Malaysia TRIZ Innovation Association) Official Website",
+          "site_url_raw": "http://mytriz.com.my/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142044176415Z/responses/mytriz.com.my/525ccda46e095a50.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://netman.co.jp/",
+      "final_url": "https://www.netman.co.jp/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": "W/\"416ac5a65d1839acba25df8340f2718f\"",
+      "byte_count": 669575,
+      "sha256": "ae25ec1aa816f0e0a1b196654b6e287daff70883b7c5ad12214b1896eed16b83",
+      "attempts": 1,
+      "batch_id": "20261129T142044176415Z",
+      "target_index": 38,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-37",
+          "source_code": "JP-37",
+          "site_name_raw": "Netman (Ken-ichi Nagaya)",
+          "site_url_raw": "http://netman.co.jp/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142044176415Z/responses/www.netman.co.jp/302ceb13c55bf4d3.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://newandimproved.com/",
+      "final_url": "http://newandimproved.com/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 52,
+      "error_body_sha256": "889403e5cfbb7981f7a26aced0d7492524e5397d6996f7fccd67562d2a4a71a3",
+      "attempts": 1,
+      "batch_id": "20261129T142044176415Z",
+      "target_index": 39,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-54",
+          "source_code": "TN3B-54",
+          "site_name_raw": "New & Improved",
+          "site_url_raw": "http://newandimproved.com/"
+        }
+      ]
     }
   ],
-  "updated_utc": "2026-11-29T14:20:38.467402+00:00",
-  "last_batch_id": "20261129T141945380537Z",
+  "updated_utc": "2026-11-29T14:20:55.278658+00:00",
+  "last_batch_id": "20261129T142044176415Z",
   "complete": false
 }

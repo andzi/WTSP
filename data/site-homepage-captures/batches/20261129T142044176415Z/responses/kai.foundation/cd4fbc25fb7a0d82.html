@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<link rel="pingback" href="https://kai.foundation/xmlrpc.php" />
+
+	<script type="text/javascript">
+		document.documentElement.className = 'js';
+	</script>
+
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><style id="et-builder-googlefonts-cached-inline">/* Original: https://fonts.googleapis.com/css?family=Source+Sans+Pro:200,200italic,300,300italic,regular,italic,600,600italic,700,700italic,900,900italic&#038;subset=latin,latin-ext&#038;display=swap *//* User Agent: Mozilla/5.0 (Unknown; Linux x86_64) AppleWebKit/538.1 (KHTML, like Gecko) Safari/538.1 Daum/4.1 */@font-face {font-family: 'Source Sans Pro';font-style: italic;font-weight: 200;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZYokSdi18E.ttf) format('truetype');}@font-face {font-family: 'Source Sans Pro';font-style: italic;font-weight: 300;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZZMkidi18E.ttf) format('truetype');}@font-face {font-family: 'Source Sans Pro';font-style: italic;font-weight: 400;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xK1dSBYKcSV-LCoeQqfX1RYOo3qPZ7psDc.ttf) format('truetype');}@font-face {font-family: 'Source Sans Pro';font-style: italic;font-weight: 600;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZY4lCdi18E.ttf) format('truetype');}@font-face {font-family: 'Source Sans Pro';font-style: italic;font-weight: 700;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZZclSdi18E.ttf) format('truetype');}@font-face {font-family: 'Source Sans Pro';font-style: italic;font-weight: 900;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZZklydi18E.ttf) format('truetype');}@font-face {font-family: 'Source Sans Pro';font-style: normal;font-weight: 200;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i94_wmRdr.ttf) format('truetype');}@font-face {font-family: 'Source Sans Pro';font-style: normal;font-weight: 300;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwmRdr.ttf) format('truetype');}@font-face {font-family: 'Source Sans Pro';font-style: normal;font-weight: 400;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qNq7g.ttf) format('truetype');}@font-face {font-family: 'Source Sans Pro';font-style: normal;font-weight: 600;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwmRdr.ttf) format('truetype');}@font-face {font-family: 'Source Sans Pro';font-style: normal;font-weight: 700;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwmRdr.ttf) format('truetype');}@font-face {font-family: 'Source Sans Pro';font-style: normal;font-weight: 900;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3iu4nwmRdr.ttf) format('truetype');}/* User Agent: Mozilla/5.0 (Windows NT 6.1; WOW64; rv:27.0) Gecko/20100101 Firefox/27.0 */@font-face {font-family: 'Source Sans Pro';font-style: italic;font-weight: 200;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZYokSdi18I.woff) format('woff');}@font-face {font-family: 'Source Sans Pro';font-style: italic;font-weight: 300;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZZMkidi18I.woff) format('woff');}@font-face {font-family: 'Source Sans Pro';font-style: italic;font-weight: 400;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xK1dSBYKcSV-LCoeQqfX1RYOo3qPZ7psDQ.woff) format('woff');}@font-face {font-family: 'Source Sans Pro';font-style: italic;font-weight: 600;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZY4lCdi18I.woff) format('woff');}@font-face {font-family: 'Source Sans Pro';font-style: italic;font-weight: 700;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZZclSdi18I.woff) format('woff');}@font-face {font-family: 'Source Sans Pro';font-style: italic;font-weight: 900;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZZklydi18I.woff) format('woff');}@font-face {font-family: 'Source Sans Pro';font-style: normal;font-weight: 200;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i94_wmRdo.woff) format('woff');}@font-face {font-family: 'Source Sans Pro';font-style: normal;font-weight: 300;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwmRdo.woff) format('woff');}@font-face {font-family: 'Source Sans Pro';font-style: normal;font-weight: 400;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qNq7j.woff) format('woff');}@font-face {font-family: 'Source Sans Pro';font-style: normal;font-weight: 600;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwmRdo.woff) format('woff');}@font-face {font-family: 'Source Sans Pro';font-style: normal;font-weight: 700;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwmRdo.woff) format('woff');}@font-face {font-family: 'Source Sans Pro';font-style: normal;font-weight: 900;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3iu4nwmRdo.woff) format('woff');}/* User Agent: Mozilla/5.0 (Windows NT 6.3; rv:39.0) Gecko/20100101 Firefox/39.0 */@font-face {font-family: 'Source Sans Pro';font-style: italic;font-weight: 200;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZYokSdi18Q.woff2) format('woff2');}@font-face {font-family: 'Source Sans Pro';font-style: italic;font-weight: 300;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZZMkidi18Q.woff2) format('woff2');}@font-face {font-family: 'Source Sans Pro';font-style: italic;font-weight: 400;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xK1dSBYKcSV-LCoeQqfX1RYOo3qPZ7psDI.woff2) format('woff2');}@font-face {font-family: 'Source Sans Pro';font-style: italic;font-weight: 600;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZY4lCdi18Q.woff2) format('woff2');}@font-face {font-family: 'Source Sans Pro';font-style: italic;font-weight: 700;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZZclSdi18Q.woff2) format('woff2');}@font-face {font-family: 'Source Sans Pro';font-style: italic;font-weight: 900;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZZklydi18Q.woff2) format('woff2');}@font-face {font-family: 'Source Sans Pro';font-style: normal;font-weight: 200;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i94_wmRdu.woff2) format('woff2');}@font-face {font-family: 'Source Sans Pro';font-style: normal;font-weight: 300;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwmRdu.woff2) format('woff2');}@font-face {font-family: 'Source Sans Pro';font-style: normal;font-weight: 400;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qNq7l.woff2) format('woff2');}@font-face {font-family: 'Source Sans Pro';font-style: normal;font-weight: 600;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwmRdu.woff2) format('woff2');}@font-face {font-family: 'Source Sans Pro';font-style: normal;font-weight: 700;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwmRdu.woff2) format('woff2');}@font-face {font-family: 'Source Sans Pro';font-style: normal;font-weight: 900;font-display: swap;src: url(https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3iu4nwmRdu.woff2) format('woff2');}</style><meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<script type="text/javascript">
+			let jqueryParams=[],jQuery=function(r){return jqueryParams=[...jqueryParams,r],jQuery},$=function(r){return jqueryParams=[...jqueryParams,r],$};window.jQuery=jQuery,window.$=jQuery;let customHeadScripts=!1;jQuery.fn=jQuery.prototype={},$.fn=jQuery.prototype={},jQuery.noConflict=function(r){if(window.jQuery)return jQuery=window.jQuery,$=window.jQuery,customHeadScripts=!0,jQuery.noConflict},jQuery.ready=function(r){jqueryParams=[...jqueryParams,r]},$.ready=function(r){jqueryParams=[...jqueryParams,r]},jQuery.load=function(r){jqueryParams=[...jqueryParams,r]},$.load=function(r){jqueryParams=[...jqueryParams,r]},jQuery.fn.ready=function(r){jqueryParams=[...jqueryParams,r]},$.fn.ready=function(r){jqueryParams=[...jqueryParams,r]};</script>
+	<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>KAI - Kirton Adaption-Innovation Inventory - cognitive style measure</title>
+	<meta name="description" content="KAI Kirton Adaption-Innovation Inventory - official website. Psychometric tool used to build teams using problem-solving style, for 45 years." />
+	<link rel="canonical" href="https://kai.foundation/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="KAI - Kirton Adaption-Innovation Inventory - cognitive style measure" />
+	<meta property="og:description" content="KAI Kirton Adaption-Innovation Inventory - official website. Psychometric tool used to build teams using problem-solving style, for 45 years." />
+	<meta property="og:url" content="https://kai.foundation/" />
+	<meta property="og:site_name" content="KAI" />
+	<meta property="article:modified_time" content="2026-08-28T13:48:44+00:00" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/kai.foundation\/","url":"https:\/\/kai.foundation\/","name":"KAI - Kirton Adaption-Innovation Inventory - cognitive style measure","isPartOf":{"@id":"https:\/\/kai.foundation\/#website"},"about":{"@id":"https:\/\/kai.foundation\/#organization"},"datePublished":"2013-05-08T10:34:52+00:00","dateModified":"2026-08-28T13:48:44+00:00","description":"KAI Kirton Adaption-Innovation Inventory - official website. Psychometric tool used to build teams using problem-solving style, for 45 years.","breadcrumb":{"@id":"https:\/\/kai.foundation\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/kai.foundation\/"]}]},{"@type":"BreadcrumbList","@id":"https:\/\/kai.foundation\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https:\/\/kai.foundation\/#website","url":"https:\/\/kai.foundation\/","name":"KAI","description":"Developing Leaders &amp; Teams","publisher":{"@id":"https:\/\/kai.foundation\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/kai.foundation\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https:\/\/kai.foundation\/#organization","name":"KAI Foundation","url":"https:\/\/kai.foundation\/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/kai.foundation\/#\/schema\/logo\/image\/","url":"https:\/\/kai.foundation\/wp-content\/uploads\/2016\/06\/KAI-logo.png","contentUrl":"https:\/\/kai.foundation\/wp-content\/uploads\/2016\/06\/KAI-logo.png","width":337,"height":104,"caption":"KAI Foundation"},"image":{"@id":"https:\/\/kai.foundation\/#\/schema\/logo\/image\/"}}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//js.hs-scripts.com' />
+<link rel='dns-prefetch' href='//use.fontawesome.com' />
+<link rel="alternate" type="application/rss+xml" title="KAI &raquo; Feed" href="https://kai.foundation/feed/" />
+<link rel="alternate" type="application/rss+xml" title="KAI &raquo; Comments Feed" href="https://kai.foundation/comments/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://kai.foundation/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fkai.foundation%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://kai.foundation/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fkai.foundation%2F&#038;format=xml" />
+<meta content="KAI child theme v.4.9.4.1620231687" name="generator"/><link rel='stylesheet' id='ut-style-css' href='https://kai.foundation/wp-content/plugins/fast-flow-dashboard/assets/css/style.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='selectize-css' href='https://kai.foundation/wp-content/plugins/fast-flow-dashboard/assets/css/selectize.default.css?ver=1.0' media='' />
+
+<link rel='stylesheet' id='wp-block-library-css' href='https://kai.foundation/wp-includes/css/dist/block-library/common.min.css?ver=7.1.5' media='all' />
+
+<link rel='stylesheet' id='metaslider-blocks-editor-css-css' href='https://kai.foundation/wp-content/plugins/ml-slider/admin/assets/dist/css/editor-block.css?ver=3.114.0' media='all' property='stylesheet' />
+<style id="font-awesome-svg-styles-default-inline-css">
+.svg-inline--fa {
+  display: inline-block;
+  height: 1em;
+  overflow: visible;
+  vertical-align: -.125em;
+}
+/*# sourceURL=font-awesome-svg-styles-default-inline-css */
+</style>
+<link rel='stylesheet' id='font-awesome-svg-styles-css' href='https://kai.foundation/wp-content/uploads/font-awesome/v5.15.3/css/svg-with-js.css' media='all' />
+<style id="font-awesome-svg-styles-inline-css">
+   .wp-block-font-awesome-icon svg::before,
+   .wp-rich-text-font-awesome-icon svg::before {content: unset;}
+/*# sourceURL=font-awesome-svg-styles-inline-css */
+</style>
+<link rel='stylesheet' id='font-awesome-official-css' href='https://use.fontawesome.com/releases/v5.15.3/css/all.css' media='all' integrity="sha384-SZXxX4whJ79/gErwcOYf+zWLeJdY/qpuqC4cAa9rOGUstPomtqpuNWT9wdPEn2fk" crossorigin="anonymous" />
+<link rel='stylesheet' id='font-awesome-official-v4shim-css' href='https://use.fontawesome.com/releases/v5.15.3/css/v4-shims.css' media='all' integrity="sha384-C2B+KlPW+WkR0Ld9loR1x3cXp7asA0iGVodhCoJ4hwrWm/d9qKS59BGisq+2Y0/D" crossorigin="anonymous" />
+<style id="font-awesome-official-v4shim-inline-css">
+@font-face {
+font-family: "FontAwesome";
+font-display: block;
+src: url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-brands-400.eot"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-brands-400.eot?#iefix") format("embedded-opentype"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-brands-400.woff2") format("woff2"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-brands-400.woff") format("woff"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-brands-400.ttf") format("truetype"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-brands-400.svg#fontawesome") format("svg");
+}
+
+@font-face {
+font-family: "FontAwesome";
+font-display: block;
+src: url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-solid-900.eot"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-solid-900.eot?#iefix") format("embedded-opentype"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-solid-900.woff2") format("woff2"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-solid-900.woff") format("woff"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-solid-900.ttf") format("truetype"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-solid-900.svg#fontawesome") format("svg");
+}
+
+@font-face {
+font-family: "FontAwesome";
+font-display: block;
+src: url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-regular-400.eot"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-regular-400.eot?#iefix") format("embedded-opentype"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-regular-400.woff2") format("woff2"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-regular-400.woff") format("woff"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-regular-400.ttf") format("truetype"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-regular-400.svg#fontawesome") format("svg");
+unicode-range: U+F004-F005,U+F007,U+F017,U+F022,U+F024,U+F02E,U+F03E,U+F044,U+F057-F059,U+F06E,U+F070,U+F075,U+F07B-F07C,U+F080,U+F086,U+F089,U+F094,U+F09D,U+F0A0,U+F0A4-F0A7,U+F0C5,U+F0C7-F0C8,U+F0E0,U+F0EB,U+F0F3,U+F0F8,U+F0FE,U+F111,U+F118-F11A,U+F11C,U+F133,U+F144,U+F146,U+F14A,U+F14D-F14E,U+F150-F152,U+F15B-F15C,U+F164-F165,U+F185-F186,U+F191-F192,U+F1AD,U+F1C1-F1C9,U+F1CD,U+F1D8,U+F1E3,U+F1EA,U+F1F6,U+F1F9,U+F20A,U+F247-F249,U+F24D,U+F254-F25B,U+F25D,U+F267,U+F271-F274,U+F279,U+F28B,U+F28D,U+F2B5-F2B6,U+F2B9,U+F2BB,U+F2BD,U+F2C1-F2C2,U+F2D0,U+F2D2,U+F2DC,U+F2ED,U+F328,U+F358-F35B,U+F3A5,U+F3D1,U+F410,U+F4AD;
+}
+@font-face {
+font-family: "FontAwesome";
+font-display: block;
+src: url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-brands-400.eot"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-brands-400.eot?#iefix") format("embedded-opentype"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-brands-400.woff2") format("woff2"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-brands-400.woff") format("woff"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-brands-400.ttf") format("truetype"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-brands-400.svg#fontawesome") format("svg");
+}
+
+@font-face {
+font-family: "FontAwesome";
+font-display: block;
+src: url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-solid-900.eot"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-solid-900.eot?#iefix") format("embedded-opentype"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-solid-900.woff2") format("woff2"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-solid-900.woff") format("woff"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-solid-900.ttf") format("truetype"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-solid-900.svg#fontawesome") format("svg");
+}
+
+@font-face {
+font-family: "FontAwesome";
+font-display: block;
+src: url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-regular-400.eot"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-regular-400.eot?#iefix") format("embedded-opentype"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-regular-400.woff2") format("woff2"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-regular-400.woff") format("woff"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-regular-400.ttf") format("truetype"),
+		url("https://use.fontawesome.com/releases/v5.15.3/webfonts/fa-regular-400.svg#fontawesome") format("svg");
+unicode-range: U+F004-F005,U+F007,U+F017,U+F022,U+F024,U+F02E,U+F03E,U+F044,U+F057-F059,U+F06E,U+F070,U+F075,U+F07B-F07C,U+F080,U+F086,U+F089,U+F094,U+F09D,U+F0A0,U+F0A4-F0A7,U+F0C5,U+F0C7-F0C8,U+F0E0,U+F0EB,U+F0F3,U+F0F8,U+F0FE,U+F111,U+F118-F11A,U+F11C,U+F133,U+F144,U+F146,U+F14A,U+F14D-F14E,U+F150-F152,U+F15B-F15C,U+F164-F165,U+F185-F186,U+F191-F192,U+F1AD,U+F1C1-F1C9,U+F1CD,U+F1D8,U+F1E3,U+F1EA,U+F1F6,U+F1F9,U+F20A,U+F247-F249,U+F24D,U+F254-F25B,U+F25D,U+F267,U+F271-F274,U+F279,U+F28B,U+F28D,U+F2B5-F2B6,U+F2B9,U+F2BB,U+F2BD,U+F2C1-F2C2,U+F2D0,U+F2D2,U+F2DC,U+F2ED,U+F328,U+F358-F35B,U+F3A5,U+F3D1,U+F410,U+F4AD;
+}
+/*# sourceURL=font-awesome-official-v4shim-inline-css */
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:root { --wp--style--global--content-size: 823px;--wp--style--global--wide-size: 1080px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='contact-form-7-css' href='https://kai.foundation/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.7' media='all' />
+<link rel='stylesheet' id='dashicons-css' href='https://kai.foundation/wp-includes/css/dashicons.min.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='thickbox-css' href='https://kai.foundation/wp-includes/js/thickbox/thickbox.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='fwc-credit-css' href='https://kai.foundation/wp-content/plugins/fast-woocredit-pro/assets/css/fwc_credit.css?ver=1792683907' media='all' />
+<link rel='stylesheet' id='woocommerce-layout-css' href='https://kai.foundation/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=11.3.0' media='all' />
+<link rel='stylesheet' id='woocommerce-smallscreen-css' href='https://kai.foundation/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=11.3.0' media='only screen and (max-width: 768px)' />
+<link rel='stylesheet' id='woocommerce-general-css' href='https://kai.foundation/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=11.3.0' media='all' />
+<style id="woocommerce-inline-inline-css">
+.woocommerce form .form-row .required { visibility: visible; }
+/*# sourceURL=woocommerce-inline-inline-css */
+</style>
+<link rel='stylesheet' id='megamenu-css' href='https://kai.foundation/wp-content/uploads/maxmegamenu/style.css?ver=1e6f15' media='all' />
+<link rel='stylesheet' id='UserAccessManagerLoginForm-css' href='https://kai.foundation/wp-content/plugins/user-access-manager/assets/css/uamLoginForm.css?ver=2.3.20' media='screen' />
+<link rel='stylesheet' id='divi-ajax-filter-styles-css' href='https://kai.foundation/wp-content/plugins/divi-ajax-filter/divi/divi-4/styles/style.min.css?ver=5.4.9' media='all' />
+<link rel='stylesheet' id='popup-maker-site-css' href='https://kai.foundation/wp-content/plugins/popup-maker/dist/assets/site.css?ver=1.25.0' media='all' />
+<style id="popup-maker-site-inline-css">
+/* Popup Google Fonts */
+@import url('//fonts.googleapis.com/css?family=Montserrat:100');
+
+/* Popup Theme 2631: Default Theme */
+.pum-theme-2631, .pum-theme-default-theme { background-color: rgba( 0, 0, 0, 0.50 ) } 
+.pum-theme-2631 .pum-container, .pum-theme-default-theme .pum-container { padding: 18px; border-radius: 0px; border: 15px solid #00acee; box-shadow: 1px 1px 3px 0px rgba( 2, 2, 2, 0.23 ); background-color: rgba( 255, 255, 255, 0.95 ) } 
+.pum-theme-2631 .pum-title, .pum-theme-default-theme .pum-title { color: #00acee; text-align: left; text-shadow: 0px 0px 0px rgba( 2, 2, 2, 0.23 ); font-family: inherit; font-weight: 600; font-size: 34px; line-height: 36px } 
+.pum-theme-2631 .pum-content, .pum-theme-default-theme .pum-content { color: #606060; font-family: inherit; font-weight: 600 } 
+.pum-theme-2631 .pum-content + .pum-close, .pum-theme-default-theme .pum-content + .pum-close { position: absolute; height: auto; width: auto; left: auto; right: -14px; bottom: auto; top: -15px; padding: 8px; color: #ffffff; font-family: inherit; font-weight: 700; font-size: 16px; line-height: 16px; border: 1px none #ffffff; border-radius: 0px; box-shadow: 1px 1px 3px 0px rgba( 255, 255, 255, 0.00 ); text-shadow: 0px 0px 0px rgba( 0, 0, 0, 0.23 ); background-color: rgba( 0, 172, 238, 1.00 ) } 
+
+/* Popup Theme 2829: Content Only - For use with page builders or block editor */
+.pum-theme-2829, .pum-theme-content-only { background-color: rgba( 0, 0, 0, 0.70 ) } 
+.pum-theme-2829 .pum-container, .pum-theme-content-only .pum-container { padding: 0px; border-radius: 0px; border: 1px none #000000; box-shadow: 0px 0px 0px 0px rgba( 2, 2, 2, 0.00 ) } 
+.pum-theme-2829 .pum-title, .pum-theme-content-only .pum-title { color: #000000; text-align: left; text-shadow: 0px 0px 0px rgba( 2, 2, 2, 0.23 ); font-family: inherit; font-weight: 400; font-size: 32px; line-height: 36px } 
+.pum-theme-2829 .pum-content, .pum-theme-content-only .pum-content { color: #8c8c8c; font-family: inherit; font-weight: 400 } 
+.pum-theme-2829 .pum-content + .pum-close, .pum-theme-content-only .pum-content + .pum-close { position: absolute; height: 18px; width: 18px; left: auto; right: 7px; bottom: auto; top: 7px; padding: 0px; color: #000000; font-family: inherit; font-weight: 700; font-size: 20px; line-height: 20px; border: 1px none #ffffff; border-radius: 15px; box-shadow: 0px 0px 0px 0px rgba( 2, 2, 2, 0.00 ); text-shadow: 0px 0px 0px rgba( 0, 0, 0, 0.00 ); background-color: rgba( 255, 255, 255, 0.00 ) } 
+
+/* Popup Theme 2673: Floating Bar - Soft Blue */
+.pum-theme-2673, .pum-theme-floating-bar { background-color: rgba( 255, 255, 255, 0.00 ) } 
+.pum-theme-2673 .pum-container, .pum-theme-floating-bar .pum-container { padding: 8px; border-radius: 0px; border: 1px none #000000; box-shadow: 1px 1px 3px 0px rgba( 2, 2, 2, 0.23 ); background-color: rgba( 238, 246, 252, 1.00 ) } 
+.pum-theme-2673 .pum-title, .pum-theme-floating-bar .pum-title { color: #505050; text-align: left; text-shadow: 0px 0px 0px rgba( 2, 2, 2, 0.23 ); font-family: inherit; font-weight: 400; font-size: 32px; line-height: 36px } 
+.pum-theme-2673 .pum-content, .pum-theme-floating-bar .pum-content { color: #505050; font-family: inherit; font-weight: 400 } 
+.pum-theme-2673 .pum-content + .pum-close, .pum-theme-floating-bar .pum-content + .pum-close { position: absolute; height: 18px; width: 18px; left: auto; right: 5px; bottom: auto; top: 50%; padding: 0px; color: #505050; font-family: Sans-Serif; font-weight: 700; font-size: 15px; line-height: 18px; border: 1px solid #505050; border-radius: 15px; box-shadow: 0px 0px 0px 0px rgba( 2, 2, 2, 0.00 ); text-shadow: 0px 0px 0px rgba( 0, 0, 0, 0.00 ); background-color: rgba( 255, 255, 255, 0.00 ); transform: translate(0, -50%) } 
+
+/* Popup Theme 2633: Enterprise Blue */
+.pum-theme-2633, .pum-theme-enterprise-blue { background-color: rgba( 0, 0, 0, 0.50 ) } 
+.pum-theme-2633 .pum-container, .pum-theme-enterprise-blue .pum-container { padding: 28px; border-radius: 5px; border: 1px none #000000; box-shadow: 0px 10px 25px 4px rgba( 2, 2, 2, 0.50 ); background-color: rgba( 255, 255, 255, 1.00 ) } 
+.pum-theme-2633 .pum-title, .pum-theme-enterprise-blue .pum-title { color: #315b7c; text-align: left; text-shadow: 0px 0px 0px rgba( 2, 2, 2, 0.23 ); font-family: inherit; font-weight: 100; font-size: 34px; line-height: 36px } 
+.pum-theme-2633 .pum-content, .pum-theme-enterprise-blue .pum-content { color: #2d2d2d; font-family: inherit; font-weight: 100 } 
+.pum-theme-2633 .pum-content + .pum-close, .pum-theme-enterprise-blue .pum-content + .pum-close { position: absolute; height: 28px; width: 28px; left: auto; right: 8px; bottom: auto; top: 8px; padding: 4px; color: #ffffff; font-family: Times New Roman; font-weight: 100; font-size: 20px; line-height: 20px; border: 1px none #ffffff; border-radius: 42px; box-shadow: 0px 0px 0px 0px rgba( 2, 2, 2, 0.23 ); text-shadow: 0px 0px 0px rgba( 0, 0, 0, 0.23 ); background-color: rgba( 49, 91, 124, 1.00 ) } 
+
+/* Popup Theme 2632: Light Box */
+.pum-theme-2632, .pum-theme-lightbox { background-color: rgba( 0, 0, 0, 0.60 ) } 
+.pum-theme-2632 .pum-container, .pum-theme-lightbox .pum-container { padding: 18px; border-radius: 3px; border: 8px solid #000000; box-shadow: 0px 0px 30px 0px rgba( 2, 2, 2, 1.00 ); background-color: rgba( 255, 255, 255, 1.00 ) } 
+.pum-theme-2632 .pum-title, .pum-theme-lightbox .pum-title { color: #000000; text-align: left; text-shadow: 0px 0px 0px rgba( 2, 2, 2, 0.23 ); font-family: inherit; font-weight: 100; font-size: 32px; line-height: 36px } 
+.pum-theme-2632 .pum-content, .pum-theme-lightbox .pum-content { color: #000000; font-family: inherit; font-weight: 100 } 
+.pum-theme-2632 .pum-content + .pum-close, .pum-theme-lightbox .pum-content + .pum-close { position: absolute; height: 26px; width: 26px; left: auto; right: -13px; bottom: auto; top: -13px; padding: 0px; color: #ffffff; font-family: Arial; font-weight: 100; font-size: 24px; line-height: 24px; border: 2px solid #ffffff; border-radius: 26px; box-shadow: 0px 0px 15px 1px rgba( 2, 2, 2, 0.75 ); text-shadow: 0px 0px 0px rgba( 0, 0, 0, 0.23 ); background-color: rgba( 0, 0, 0, 1.00 ) } 
+
+/* Popup Theme 2634: Hello Box */
+.pum-theme-2634, .pum-theme-hello-box { background-color: rgba( 0, 0, 0, 0.75 ) } 
+.pum-theme-2634 .pum-container, .pum-theme-hello-box .pum-container { padding: 30px; border-radius: 80px; border: 14px solid #81d742; box-shadow: 0px 0px 0px 0px rgba( 2, 2, 2, 0.00 ); background-color: rgba( 255, 255, 255, 1.00 ) } 
+.pum-theme-2634 .pum-title, .pum-theme-hello-box .pum-title { color: #2d2d2d; text-align: left; text-shadow: 0px 0px 0px rgba( 2, 2, 2, 0.23 ); font-family: Montserrat; font-weight: 100; font-size: 32px; line-height: 36px } 
+.pum-theme-2634 .pum-content, .pum-theme-hello-box .pum-content { color: #2d2d2d; font-family: inherit; font-weight: 100 } 
+.pum-theme-2634 .pum-content + .pum-close, .pum-theme-hello-box .pum-content + .pum-close { position: absolute; height: auto; width: auto; left: auto; right: -30px; bottom: auto; top: -30px; padding: 0px; color: #2d2d2d; font-family: Times New Roman; font-weight: 100; font-size: 32px; line-height: 28px; border: 1px none #ffffff; border-radius: 28px; box-shadow: 0px 0px 0px 0px rgba( 2, 2, 2, 0.23 ); text-shadow: 0px 0px 0px rgba( 0, 0, 0, 0.23 ); background-color: rgba( 255, 255, 255, 1.00 ) } 
+
+/* Popup Theme 2635: Cutting Edge */
+.pum-theme-2635, .pum-theme-cutting-edge { background-color: rgba( 0, 0, 0, 0.50 ) } 
+.pum-theme-2635 .pum-container, .pum-theme-cutting-edge .pum-container { padding: 18px; border-radius: 0px; border: 1px none #000000; box-shadow: 0px 10px 25px 0px rgba( 2, 2, 2, 0.50 ); background-color: rgba( 30, 115, 190, 1.00 ) } 
+.pum-theme-2635 .pum-title, .pum-theme-cutting-edge .pum-title { color: #ffffff; text-align: left; text-shadow: 0px 0px 0px rgba( 2, 2, 2, 0.23 ); font-family: Sans-Serif; font-weight: 100; font-size: 26px; line-height: 28px } 
+.pum-theme-2635 .pum-content, .pum-theme-cutting-edge .pum-content { color: #ffffff; font-family: inherit; font-weight: 100 } 
+.pum-theme-2635 .pum-content + .pum-close, .pum-theme-cutting-edge .pum-content + .pum-close { position: absolute; height: 24px; width: 24px; left: auto; right: 0px; bottom: auto; top: 0px; padding: 0px; color: #1e73be; font-family: Times New Roman; font-weight: 100; font-size: 32px; line-height: 24px; border: 1px none #ffffff; border-radius: 0px; box-shadow: -1px 1px 1px 0px rgba( 2, 2, 2, 0.10 ); text-shadow: -1px 1px 1px rgba( 0, 0, 0, 0.10 ); background-color: rgba( 238, 238, 34, 1.00 ) } 
+
+/* Popup Theme 2636: Framed Border */
+.pum-theme-2636, .pum-theme-framed-border { background-color: rgba( 255, 255, 255, 0.50 ) } 
+.pum-theme-2636 .pum-container, .pum-theme-framed-border .pum-container { padding: 18px; border-radius: 0px; border: 20px outset #dd3333; box-shadow: 1px 1px 3px 0px rgba( 2, 2, 2, 0.97 ) inset; background-color: rgba( 255, 251, 239, 1.00 ) } 
+.pum-theme-2636 .pum-title, .pum-theme-framed-border .pum-title { color: #000000; text-align: left; text-shadow: 0px 0px 0px rgba( 2, 2, 2, 0.23 ); font-family: inherit; font-weight: 100; font-size: 32px; line-height: 36px } 
+.pum-theme-2636 .pum-content, .pum-theme-framed-border .pum-content { color: #2d2d2d; font-family: inherit; font-weight: 100 } 
+.pum-theme-2636 .pum-content + .pum-close, .pum-theme-framed-border .pum-content + .pum-close { position: absolute; height: 20px; width: 20px; left: auto; right: -20px; bottom: auto; top: -20px; padding: 0px; color: #ffffff; font-family: Tahoma; font-weight: 700; font-size: 16px; line-height: 18px; border: 1px none #ffffff; border-radius: 0px; box-shadow: 0px 0px 0px 0px rgba( 2, 2, 2, 0.23 ); text-shadow: 0px 0px 0px rgba( 0, 0, 0, 0.23 ); background-color: rgba( 0, 0, 0, 0.55 ) } 
+
+
+/*# sourceURL=popup-maker-site-inline-css */
+</style>
+<link rel='stylesheet' id='divi-style-parent-css' href='https://kai.foundation/wp-content/themes/Divi/style-static.min.css?ver=4.27.9' media='all' />
+<link rel='stylesheet' id='divi-style-pum-css' href='https://kai.foundation/wp-content/themes/kai-child-theme/style.css?ver=4.9.4.1620231687' media='all' />
+<script id="jquery-core-js" src="https://kai.foundation/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-core-js-after">
+window.metaslider_jQuery = window.jQuery;
+//# sourceURL=jquery-core-js-after
+</script>
+<script id="jquery-migrate-js" src="https://kai.foundation/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script id="jquery-js-after">
+jqueryParams.length&&$.each(jqueryParams,function(e,r){if("function"==typeof r){var n=String(r);n.replace("$","jQuery");var a=new Function("return "+n)();$(document).ready(a)}});
+//# sourceURL=jquery-js-after
+</script>
+<script data-wp-strategy="defer" defer id="wc-jquery-blockui-js" src="https://kai.foundation/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.3.0"></script>
+<script data-wp-strategy="defer" defer id="wc-js-cookie-js" src="https://kai.foundation/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.3.0"></script>
+<script id="woocommerce-js-extra">
+var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","i18n_password_show":"Show password","i18n_password_hide":"Hide password"};
+//# sourceURL=woocommerce-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="woocommerce-js" src="https://kai.foundation/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=11.3.0"></script>
+<link rel="https://api.w.org/" href="https://kai.foundation/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://kai.foundation/wp-json/wp/v2/pages/13" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://kai.foundation/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.1.5" />
+<meta name="generator" content="WooCommerce 11.3.0" />
+<link rel='shortlink' href='https://kai.foundation/' />
+			<!-- DO NOT COPY THIS SNIPPET! Start of Page Analytics Tracking for HubSpot WordPress plugin v11.3.75-->
+			<script class="hsq-set-content-id" data-content-id="standard-page">
+				var _hsq = _hsq || [];
+				_hsq.push(["setContentType", "standard-page"]);
+			</script>
+			<!-- DO NOT COPY THIS SNIPPET! End of Page Analytics Tracking for HubSpot WordPress plugin -->
+			
+       <script type="text/javascript">
+
+               var ajaxurl = "https:\/\/kai.foundation\/wp-admin\/admin-ajax.php";
+
+       </script><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />	<noscript><style>.woocommerce-product-gallery{ opacity: 1 !important; }</style></noscript>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G2FYMK8LBY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-G2FYMK8LBY');
+</script>
+<!--- accordions all closed ---><script>
+jQuery(function($){
+    $('.et_pb_accordion .et_pb_toggle_open').addClass('et_pb_toggle_close').removeClass('et_pb_toggle_open');
+
+    $('.et_pb_accordion .et_pb_toggle').click(function() {
+      $this = $(this);
+      setTimeout(function(){
+         $this.closest('.et_pb_accordion').removeClass('et_pb_accordion_toggling');
+      },700);
+    });
+});
+</script>
+<!--- accordion close button --->
+<script>
+jQuery(function($){
+  $('.et_pb_toggle_title').click(function(){
+    var $toggle = $(this).closest('.et_pb_toggle');
+    if (!$toggle.hasClass('et_pb_accordion_toggling')) {
+      var $accordion = $toggle.closest('.et_pb_accordion');
+      if ($toggle.hasClass('et_pb_toggle_open')) {
+        $accordion.addClass('et_pb_accordion_toggling');
+        $toggle.find('.et_pb_toggle_content').slideToggle(700, function() { 
+          $toggle.removeClass('et_pb_toggle_open').addClass('et_pb_toggle_close'); 
+        });
+      }
+      setTimeout(function(){ 
+        $accordion.removeClass('et_pb_accordion_toggling'); 
+      }, 750);
+    }
+  }); // Fixed missing closing wrapper
+}); // Fixed missing closing wrapper
+</script>
+
+<!---script to strip titles from CAF descriptions--->
+<!---<script>
+jQuery(document).ready(function($) {
+    function cleanCafExcerpts() {
+        $('.caf-module-type-excerpt').each(function() {
+            var $excerptModule = $(this);
+            var text = $excerptModule.text().trim();
+            
+            // 1. Isolate the unique item container boundary for this specific card
+            var $cardParent = $excerptModule.closest('.caf-builder-item-main, [class*="-item"], [class*="-row"], .caf-builder-module-main');
+            if (!$cardParent.length) {
+                $cardParent = $excerptModule.parent();
+            }
+            
+            // 2. Fetch the text from any distinct H1/H2 and H3 elements rendering inside this specific card
+            var $title = $cardParent.find('h1, h2, h3, h4');
+            var $author = $cardParent.find('h3');
+            
+            var titleText = $title.length ? $title.text().trim() : '';
+            var authorText = $author.length ? $author.text().trim() : '';
+            
+            // 3. Subtract the distinct Title explicitly if it prefixes the text string
+            if (titleText && text.toLowerCase().indexOf(titleText.toLowerCase()) === 0) {
+                text = text.substring(titleText.length).trim();
+            }
+            
+            // 4. Subtract the distinct Author line explicitly if it follows next
+            if (authorText && text.toLowerCase().indexOf(authorText.toLowerCase()) === 0) {
+                text = text.substring(authorText.length).trim();
+            }
+            
+            // 5. THE FLAT STRING FIX: If the title/author text is baked directly into the raw text stream,
+            // this rule finds the "by [Author Name]" sequence and aggressively strips everything up to
+            // the first uppercase word of the actual article body sentence (like "Hindsight").
+            // It protects single letter contractions like "I've" or "As both" via a lookahead.
+            var flatTextPattern = /^.*?\bby\s+(?:Dr\s+|Prof\s+)?([A-Z][a-z]+(?:\s+[A-Z][a-z]+)*)(?:[,\s]+(?:PCC|MCC|MPP|JD|MBA|MS|BSc|PhD|MA|BA|and\s+[A-Z][a-z]+)*)*\s*(?=[A-Z])/;
+            
+            if (flatTextPattern.test(text)) {
+                text = text.replace(flatTextPattern, '').trim();
+            } else {
+                // Secondary loose fallback if credentials vary or names contain complex initials
+                text = text.replace(/^.*?\bby\s+[^.!?]*?([A-Z][A-Za-z]+)(?=\s+[A-Z][a-z]{2,})/i, '');
+            }
+            
+            // 6. Clean up remaining connector phrases and leading punctuation segments
+            var cleanText = text.replace(/^([,\s\w.&–—|-]*\bby\b[,\s\w.&–—|-]*|[,\s\w.&–—|-]*\bDr\b[,\s\w.&–—|-]*)/i, '');
+            cleanText = cleanText.replace(/^[:\s,;\-–—\s|.]+/, ''); 
+            
+            // 7. EMERGENCY RECOVERY: If a pronoun initial was accidentally clipped, patch it back
+            if (cleanText.indexOf("'ve") === 0) {
+                cleanText = "I" + cleanText;
+            } else if (cleanText.indexOf("s both") === 0 || cleanText.indexOf("s a ") === 0) {
+                cleanText = "A" + cleanText;
+            } else if (cleanText.indexOf("t’s") === 0 || cleanText.indexOf("t's") === 0) {
+                cleanText = "I" + cleanText;
+            }
+            
+            // 8. Enforce proper capitalization on the final, verified body paragraph
+            if (cleanText.length > 0) {
+                cleanText = cleanText.charAt(0).toUpperCase() + cleanText.slice(1);
+            }
+            
+            // 9. Push the filtered string cleanly back to the module text node
+            if ($excerptModule.text() !== cleanText) {
+                $excerptModule.text(cleanText);
+            }
+        });
+    }
+
+    // Run cleanup on page load
+    cleanCafExcerpts();
+
+    // Re-run whenever a user clicks an AJAX filter option
+    $(document).ajaxSuccess(function(event, xhr, settings) {
+        if (settings.data && (settings.data.indexOf('action=caf') !== -1 || settings.data.indexOf('caf_') !== -1)) {
+            setTimeout(cleanCafExcerpts, 350);
+        }
+    });
+});
+</script>---><script id="daf-mobile-filter-tablet-max">window.dafMobileFilterTabletMax=980;window.dafMobileFilterDesktopMin=function(includeTablet){if(!includeTablet){return 769;}var max=+window.dafMobileFilterTabletMax;if(!isFinite(max)||max<768){max=980;}return max+1;};</script><link rel="stylesheet" id="et-core-unified-13-cached-inline-styles" href="https://kai.foundation/wp-content/et-cache/13/et-core-unified-13.min.css?ver=1793983766" /><link rel="stylesheet" id="et-core-unified-deferred-13-cached-inline-styles" href="https://kai.foundation/wp-content/et-cache/13/et-core-unified-deferred-13.min.css?ver=1793983766" />
+<link rel='stylesheet' id='rpwe-style-css' href='https://kai.foundation/wp-content/plugins/recent-posts-widget-extended/assets/css/rpwe-frontend.css?ver=2.0.2' media='all' />
+
+</head>
+<body class="home wp-singular page-template-default page page-id-13 wp-theme-Divi wp-child-theme-kai-child-theme theme-Divi woocommerce-no-js mega-menu-primary-menu mega-menu-secondary-menu metaslider-plugin et_pb_button_helper_class et_fullwidth_nav et_fixed_nav et_show_nav et_hide_fixed_logo et_secondary_nav_enabled et_secondary_nav_only_menu et_primary_nav_dropdown_animation_fade et_secondary_nav_dropdown_animation_fade et_header_style_centered et_pb_svg_logo et_pb_footer_columns4 et_cover_background et_pb_gutter et_pb_gutters3 et_pb_pagebuilder_layout et_no_sidebar et_divi_theme et-db">
+	<div id="page-container">
+
+					<div id="top-header">
+			<div class="container clearfix">
+
+			
+
+
+			</div> <!-- .container -->
+		</div> <!-- #top-header -->
+		
+	
+			<header id="main-header" data-height-onload="66">
+			<div class="container clearfix et_menu_container">
+							<div class="logo_container">
+					<span class="logo_helper"></span>
+					<a href="https://kai.foundation/">
+						<img src="/wp-content/uploads/2021/01/kai-foundation-0121.svg" alt="KAI" id="logo" data-height-percentage="54" />
+					</a>
+				</div>
+							<div id="et-top-navigation" data-height="66" data-fixed-height="40">
+											<nav id="top-menu-nav">
+						<div id="mega-menu-wrap-primary-menu" class="mega-menu-wrap"><div class="mega-menu-toggle"><div class="mega-toggle-blocks-left"></div><div class="mega-toggle-blocks-center"></div><div class="mega-toggle-blocks-right"><div class='mega-toggle-block mega-menu-toggle-block mega-toggle-block-1' id='mega-toggle-block-1'><span aria-expanded="false" aria-haspopup="true" role="button" class='mega-toggle-label'><span class='mega-toggle-label-closed'>MENU</span><span class='mega-toggle-label-open'>MENU</span></span></div></div></div><ul id="mega-menu-primary-menu" class="mega-menu max-mega-menu mega-menu-horizontal mega-no-js" data-event="hover_intent" data-effect="fade_up" data-effect-speed="200" data-effect-mobile="slide_left" data-effect-speed-mobile="200" data-panel-inner-width="500px" data-mobile-force-width="false" data-second-click="go" data-document-click="collapse" data-vertical-behaviour="accordion" data-breakpoint="1347" data-unbind="true" data-mobile-state="expand_active" data-mobile-direction="vertical"><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-home mega-current-menu-item mega-page_item mega-page-item-13 mega-current_page_item mega-menu-item-4238" id="mega-menu-item-4238"><a class="mega-menu-link" href="https://kai.foundation/" aria-current="page">Home</a></li><li class="mega-mega-menu mega-menu-item mega-menu-item-type-custom mega-menu-item-object-custom mega-menu-item-has-children mega-align-bottom-left mega-menu-flyout mega-menu-item-4239 mega-menu" id="mega-menu-item-4239"><a class="mega-menu-link" href="#" aria-expanded="false" aria-controls="mega-sub-menu-4239">About KAI<span class="mega-indicator" aria-hidden="true"></span></a>
+<ul class="mega-sub-menu" id='mega-sub-menu-4239'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-5119" id="mega-menu-item-5119"><a class="mega-menu-link" href="https://kai.foundation/about-kai/">What is KAI?</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-4884" id="mega-menu-item-4884"><a class="mega-menu-link" href="https://kai.foundation/our-team/">Our Team</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-5126" id="mega-menu-item-5126"><a class="mega-menu-link" href="https://kai.foundation/orc/">Occupational Research Centre</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-5860" id="mega-menu-item-5860"><a class="mega-menu-link" href="https://kai.foundation/michael-kirton-kai/">Dr Michael Kirton</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-5142" id="mega-menu-item-5142"><a class="mega-menu-link" href="https://kai.foundation/kai-advisory-council/">KAI Advisory Council</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-5177" id="mega-menu-item-5177"><a class="mega-menu-link" href="https://kai.foundation/kai-research/">KAI & Academic Research</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-5171" id="mega-menu-item-5171"><a class="mega-menu-link" href="https://kai.foundation/data-protection-respondents/">Your Privacy</a></li></ul>
+</li><li class="mega-menu-item mega-menu-item-type-custom mega-menu-item-object-custom mega-menu-item-has-children mega-align-bottom-left mega-menu-flyout mega-menu-item-4242" id="mega-menu-item-4242"><a class="mega-menu-link" href="#" aria-expanded="false" aria-controls="mega-sub-menu-4242">Resources<span class="mega-indicator" aria-hidden="true"></span></a>
+<ul class="mega-sub-menu" id='mega-sub-menu-4242'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-4618" id="mega-menu-item-4618"><a class="mega-menu-link" href="https://kai.foundation/kai-videos/">Videos</a></li><li class="mega-menu-item mega-menu-item-type-custom mega-menu-item-object-custom mega-menu-item-5682" id="mega-menu-item-5682"><a class="mega-menu-link" href="/kai-podcasts">Podcasts</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-5683" id="mega-menu-item-5683"><a class="mega-menu-link" href="https://kai.foundation/kai-foundation-five/">About KAI (podcasts)</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-5249" id="mega-menu-item-5249"><a class="mega-menu-link" href="https://kai.foundation/blog-articles/">Blog &#038; Articles</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-4537" id="mega-menu-item-4537"><a class="mega-menu-link" href="https://kai.foundation/blog-page/">KAI in the News</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-4521" id="mega-menu-item-4521"><a class="mega-menu-link" href="https://kai.foundation/case-studies-page/">Case Studies</a></li></ul>
+</li><li class="mega-menu-item mega-menu-item-type-custom mega-menu-item-object-custom mega-menu-item-has-children mega-align-bottom-left mega-menu-flyout mega-menu-item-4247" id="mega-menu-item-4247"><a class="mega-menu-link" href="#" aria-expanded="false" aria-controls="mega-sub-menu-4247">KAI Courses & Events<span class="mega-indicator" aria-hidden="true"></span></a>
+<ul class="mega-sub-menu" id='mega-sub-menu-4247'>
+<li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-4664" id="mega-menu-item-4664"><a class="mega-menu-link" href="https://kai.foundation/kai-accreditation-course/">The KAI Accreditation Course</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-4486" id="mega-menu-item-4486"><a class="mega-menu-link" href="https://kai.foundation/kai-accreditation-course-dates/">KAI Accreditation Course Dates</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-4678" id="mega-menu-item-4678"><a class="mega-menu-link" href="https://kai.foundation/events-all/">KAI Events</a></li></ul>
+</li><li class="mega-menu-item mega-menu-item-type-taxonomy mega-menu-item-object-product_cat mega-menu-item-4481" id="mega-menu-item-4481"><a class="mega-menu-link" href="https://kai.foundation/product-category/kai-books/">Buy KAI Books</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-4248" id="mega-menu-item-4248"><a class="mega-menu-link" href="https://kai.foundation/contact-us/">Contact Us</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-4789" id="mega-menu-item-4789"><a class="mega-menu-link" href="https://kai.foundation/my-account/">KAI Practitioner Login</a></li></ul></div>						</nav>
+					
+					
+					
+										<div id="et_top_search">
+						<span id="et_search_icon"></span>
+					</div>
+					
+					<div id="et_mobile_nav_menu">
+				<div class="mobile_nav closed">
+					<span class="select_page">Select Page</span>
+					<span class="mobile_menu_bar mobile_menu_bar_toggle"></span>
+				</div>
+			</div>				</div> <!-- #et-top-navigation -->
+
+			</div> <!-- .container -->
+			<div class="et_search_outer">
+				<div class="container et_search_form_container">
+					<form role="search" method="get" class="et-search-form" action="https://kai.foundation/">
+					<input type="search" class="et-search-field" placeholder="Search &hellip;" value="" name="s" title="Search for:" />					</form>
+					<span class="et_close_search_field"></span>
+				</div>
+			</div>
+			
+				<!--- added by Angus, secondary menu area for logged-in users--->
+							
+<!--- added by Angus, login for clients --->
+		<div id="sticky"><a href="https://kai.foundation/respondent-login/">Have a code for KAI?<br>Log in here</a></div>
+		<div id="blanker"></div>
+		</header> <!-- #main-header -->
+	
+				<div id="et-main-area"> 	
+<div id="main-content">
+
+
+			
+				<article id="post-13" class="post-13 page type-page status-publish hentry">
+
+				
+					<div class="entry-content">
+					<div class="et-l et-l--post">
+			<div class="et_builder_inner_content et_pb_gutters3">
+		<div class="et_pb_section et_pb_section_1 et_pb_fullwidth_section et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div id="hp-hero" class="et_pb_module et_pb_fullwidth_code et_pb_fullwidth_code_0">
+				
+				
+				
+				
+				<div class="et_pb_code_inner"><div id="hp-hero-text"><p>Helping you to build better teams for more than 45 years.</p> 
+<a class="bounce-link" href="/about-kai/">Find out more about KAI</a></div></div>
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_2 et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div id="home-hero-mobile" class="et_pb_row et_pb_row_0">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_0  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_image et_pb_image_0">
+				
+				
+				
+				
+				<span class="et_pb_image_wrap "><img fetchpriority="high" decoding="async" width="1024" height="396" src="https://kai.foundation/wp-content/uploads/2021/02/slide1-1200x500-ret-1024x396.jpg" alt="KAI Adaption Innovation" title="slide1-1200x500-ret" srcset="https://kai.foundation/wp-content/uploads/2021/02/slide1-1200x500-ret-1024x396.jpg 1024w, https://kai.foundation/wp-content/uploads/2021/02/slide1-1200x500-ret-980x379.jpg 980w, https://kai.foundation/wp-content/uploads/2021/02/slide1-1200x500-ret-480x186.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw" class="wp-image-2971" /></span>
+			</div><div class="et_pb_module et_pb_text et_pb_text_0  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h1>Helping you to build better teams for more than 45 years.</h1>
+<p><a class="bounce-link" href="/about-kai/">Find out more about KAI</a></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_3 et_pb_with_background et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div id="hp-boxes" class="et_pb_row et_pb_row_1 et_pb_equal_columns">
+				<div class="et_pb_column et_pb_column_1_3 et_pb_column_1  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div id="hp-box-1" class="et_pb_module et_pb_text et_pb_text_2 et_animated  et_pb_text_align_center et_pb_bg_layout_dark">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h3 style="font-size:2.5vw;font-weight:600;padding-bottom:5px;">Webinars &#038; Workshops</h3>
+<p style="line-height:1.4em !important;">We run a range of online events throughout the year<br />&nbsp;</p>
+<p><a class="bounce-link"  href="/events/">View our latest events here</a></div>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_3 et_pb_column_2  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div id="hp-new-course-flash" class="et_pb_module et_pb_text et_pb_text_5 et_animated et_clickable  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h3 style="font-size:2.5vw;font-weight:600;">Build better teams</h3>
+<p>KAI helps build teams in all kinds of businesses and organizations &#8211; find out more <b>here</b></p></div>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_3 et_pb_column_3  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div id="hp-box-3" class="et_pb_module et_pb_text et_pb_text_6 et_animated et_clickable  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h3 style="font-size:2.5vw;font-weight:600;">KAI Accreditation</h3>
+<p>Use KAI in your own consultancy &#8211; <b>more details</b></p>
+<p><a class="bounce-link"  href="/kai-accreditation-course-dates//">Next course starts 22nd March 2027</a></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_4 et_pb_with_background et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_2">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_4  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_8  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h1>This is the official web site for KAI – <br />the Kirton Adaption-Innovation Inventory.</h1></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_5 et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_3">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_5  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_9  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h3>KAI is one of the world&#8217;s foremost measures for problem-solving, teamwork and creativity. </h3></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_6 et_pb_with_background et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_4">
+				<div class="et_pb_column et_pb_column_1_2 et_pb_column_6  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_10  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><p>KAI measures style of problem solving and creativity. It is available both online and as a paper form, and is used:</p>
+<ul>
+<li>In the training of managers and key teams as part of the management of change</li>
+<li>In group training and individual development as part of the management of diversity</li>
+<li>For the enhancement of group cohesion and effectiveness</li>
+<li>To improve leadership techniques</li>
+<li>With problem-solving and team building</li>
+</ul></div>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_2 et_pb_column_7  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_11  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><p>Typically, KAI Practitioners are HR managers, company directors, business consultants &#038; trainers.</p>
+<p>The Kirton Adaption-Innovation Inventory is also widely used by academics in the fields of business, psychology, sociology and education. KAI can only be used by Certificated Practitioners.</p></div>
+			</div><div class="et_pb_module et_pb_accordion et_pb_accordion_0">
+				
+				
+				
+				
+				<div class="et_pb_toggle et_pb_module et_pb_accordion_item et_pb_accordion_item_0  et_pb_toggle_open">
+				
+				
+				
+				
+				<h5 class="et_pb_toggle_title">KAI is benchmarked against a variety of other measures -  click here for more details.</h5>
+				<div class="et_pb_toggle_content clearfix">We have benchmarked the Kirton Inventory against many other leading personality measures. These include <a href="https://kai.foundation/kai-and-j-p-dimension-of-the-mbti/">MBTI</a>, <a href="https://kai.foundation/kai-16pf/">16PF</a> and <a href="https://kai.foundation/1273-2/">NEO</a>. You can read more about KAI Relationships and Norms in the Resources section of our site. This also contains many articles by leading academics and management consultants. These give concrete examples of using the Kirton Adaption innovation Inventory in practice. KAI is very beneficial in building teams and identifying cognitive style.</p>
+<p>You can find many examples of how the Kirton Adaption Innovation Inventory can be used in specific industries. For example, among airline pilots or military personnel. You will find some fascinating articles detailing how the Inventory can be used in therapy, such as for vulnerable groups including teenagers.</p>
+<p>Over the past 40 years, we have sent out more than a million Kirton Inventories to consultants around the world, This makes it one of the most robust psychometric instruments available.</p>
+<p>Read more about cognitive style on the Wikipedia page <a href="https://en.wikipedia.org/wiki/Cognitive_style#A_model_and_instrument_which_evidently_measures_cognitive_style_to_the_exclusion_of_cognitive_level" target="_blank" rel="noopener">here</a>.</p></div>
+			</div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_7 et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_5">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_8  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_12 et_animated  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h3>In use for over 45 years, KAI is supported by academic research from around the world.</h3>
+<p>Start using KAI in your organisation &#8211; <a href="/contact-us/">click here to contact us today.</a></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_8 et_pb_with_background et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_7">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_9  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div id="hp-articles" class="et_pb_module et_pb_text et_pb_text_13  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h4>We regularly publish new articles about KAI, and its application in business and industry.</h4>
+<p>Some articles are on this site, and some are available on other industry magazine sites. You can find a wide range of articles on our <a href="https://kai.foundation/blog-articles/">blog page</a>.</p>
+<p>Here are our most recent articles:</div>
+			</div><div class="et_pb_module et_pb_code et_pb_code_0">
+				
+				
+				
+				
+				<div class="et_pb_code_inner"><div id="rpwe_widget-3" class="et_pb_widget rpwe_widget recent-posts-extended amrwidget"><h4 class="widgettitle">Recent Posts</h4><div  class="rpwe-block"><ul class="rpwe-ul"><li class="rpwe-li rpwe-clearfix"><a class="rpwe-img" href="https://kai.foundation/always-lifting-karen-norheim-of-american-crane-talks-to-kathryn-jablokow/" target="_self"><img decoding="async" width="320" height="198" src="https://kai.foundation/wp-content/uploads/2026/11/karen-norheim-kathryn-jablokow.jpg" class="rpwe-aligncenter rpwe-thumb the-post-thumbnail wp-post-image" alt="Always Lifting &#8211; Karen Norheim of American Crane talks to Kathryn Jablokow" srcset="https://kai.foundation/wp-content/uploads/2026/11/karen-norheim-kathryn-jablokow.jpg 320w, https://kai.foundation/wp-content/uploads/2026/11/karen-norheim-kathryn-jablokow-300x186.jpg 300w, https://kai.foundation/wp-content/uploads/2026/11/karen-norheim-kathryn-jablokow-150x93.jpg 150w" sizes="(max-width: 320px) 100vw, 320px" /></a><h3 class="rpwe-title"><a href="https://kai.foundation/always-lifting-karen-norheim-of-american-crane-talks-to-kathryn-jablokow/" target="_self">Always Lifting &#8211; Karen Norheim of American Crane talks to Kathryn Jablokow</a></h3><div class="rpwe-summary">In this podcast Karen Norheim of American Crane talks to Kathryn Jablokow about a range of issues affecting construction in the US, and how KAI has helped the business develop.<a href="https://kai.foundation/always-lifting-karen-norheim-of-american-crane-talks-to-kathryn-jablokow/" class="more-link">...read more</a></div></li><li class="rpwe-li rpwe-clearfix"><a class="rpwe-img" href="https://kai.foundation/life-with-michael-kirton/" target="_self"><img class="rpwe-aligncenter rpwe-thumb" src="https://kai.foundation/wp-content/uploads/2022/02/1958-MJK-and-VK-wedding-landscape-480x300.jpg" alt="Life with Michael Kirton" height="300" width="480" loading="lazy" decoding="async"></a><h3 class="rpwe-title"><a href="https://kai.foundation/life-with-michael-kirton/" target="_self">Life with Michael Kirton</a></h3><div class="rpwe-summary">In this article, Dr Veronica Kirton expounds on ner married life with Dr Kirton, including some of the early development of KAI.<a href="https://kai.foundation/life-with-michael-kirton/" class="more-link">...read more</a></div></li><li class="rpwe-li rpwe-clearfix"><a class="rpwe-img" href="https://kai.foundation/bridging-a-brief-guide/" target="_self"><img class="rpwe-aligncenter rpwe-thumb" src="https://kai.foundation/wp-content/uploads/2026/11/Main-Image-2-480x300.png" alt="Bridging – A Brief Guide" height="300" width="480" loading="lazy" decoding="async"></a><h3 class="rpwe-title"><a href="https://kai.foundation/bridging-a-brief-guide/" target="_self">Bridging – A Brief Guide</a></h3><div class="rpwe-summary">When two or more people who are wide apart on the KAI continuum, they are likely to find collaborating and communicating more difficult. A “Bridger” is a person who facilitates their teamwork. This can be for two individuals, or for two groups of individuals.<a href="https://kai.foundation/bridging-a-brief-guide/" class="more-link">...read more</a></div></li><li class="rpwe-li rpwe-clearfix"><a class="rpwe-img" href="https://kai.foundation/mind-the-gap-getting-opposite-styles-to-collaborate-successfully/" target="_self"><img class="rpwe-aligncenter rpwe-thumb" src="https://kai.foundation/wp-content/uploads/2021/11/bridger-480x300.jpg" alt="Mind the Gap: Getting Opposite Styles to Collaborate Successfully" height="300" width="480" loading="lazy" decoding="async"></a><h3 class="rpwe-title"><a href="https://kai.foundation/mind-the-gap-getting-opposite-styles-to-collaborate-successfully/" target="_self">Mind the Gap: Getting Opposite Styles to Collaborate Successfully</a></h3><div class="rpwe-summary">What happens when two highly successful leaders, charged with transforming a business, sit at opposite ends of the KAI continuum? In a recent consultancy case, two strong leaders at a large Italian consulting organization needed to collaborate despite an extraordinary 49-point difference in their KAI style.<a href="https://kai.foundation/mind-the-gap-getting-opposite-styles-to-collaborate-successfully/" class="more-link">...read more</a></div></li><li class="rpwe-li rpwe-clearfix"><a class="rpwe-img" href="https://kai.foundation/celebrating-dr-kirtons-legacy/" target="_self"><img class="rpwe-aligncenter rpwe-thumb" src="https://kai.foundation/wp-content/uploads/2026/10/MJK-lecturing-in-Hong-Kong-2001-3-1-480x300.jpg" alt="Celebrating Dr Kirton’s Legacy: Insights from the Past to Carry Forward with Style" height="300" width="480" loading="lazy" decoding="async"></a><h3 class="rpwe-title"><a href="https://kai.foundation/celebrating-dr-kirtons-legacy/" target="_self">Celebrating Dr Kirton’s Legacy: Insights from the Past to Carry Forward with Style</a></h3><div class="rpwe-summary">To pay tribute to Dr Kirton, and to celebrate the 50th anniversary of KAI, Dr Wolfe offers a vivid portrait of the man behind Adaption-Innovation – including a clear explanation of why his work has so much to teach us.<a href="https://kai.foundation/celebrating-dr-kirtons-legacy/" class="more-link">...read more</a></div></li><li class="rpwe-li rpwe-clearfix"><a class="rpwe-img" href="https://kai.foundation/adaption-innovation-theory-in-a-changing-world-of-work/" target="_self"><img class="rpwe-aligncenter rpwe-thumb" src="https://kai.foundation/wp-content/uploads/2023/09/mjkpsw5-ret-480x300.jpg" alt="Adaption-Innovation Theory in a Changing World of Work" height="300" width="480" loading="lazy" decoding="async"></a><h3 class="rpwe-title"><a href="https://kai.foundation/adaption-innovation-theory-in-a-changing-world-of-work/" target="_self">Adaption-Innovation Theory in a Changing World of Work</a></h3><div class="rpwe-summary">For many years, innovation has been treated as an unquestionably ‘good thing’. But after working with Adaption-Innovation theory and KAI for more than two decades, I've come to believe we may not be asking the right question. Instead of assuming we always need more innovation, we should sometimes ask: do &hellip;<a href="https://kai.foundation/adaption-innovation-theory-in-a-changing-world-of-work/" class="more-link">...read more</a></div></li></ul></div><!-- Generated by http://wordpress.org/plugins/recent-posts-widget-extended/ --></div></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div>		</div>
+	</div>
+						</div>
+
+				
+				</article>
+
+			
+
+</div>
+
+
+	<span class="et_pb_scroll_top et-pb-icon"></span>
+
+
+			<footer id="main-footer">
+				
+<div class="container">
+	<div id="footer-widgets" class="clearfix">
+		<div class="footer-widget"><div id="text-48" class="fwidget et_pb_widget widget_text">			<div class="textwidget"><p><b>© KAI Foundation</b><br />
+Beverley House<br />
+55 Heronsgate Rd<br />
+Chorleywood<br />
+Herts WD3 5BA, United Kingdom</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-5158" src="https://kai.foundation/wp-content/uploads/2021/11/contact-block-blue.jpg" alt="" width="195" height="66" srcset="https://kai.foundation/wp-content/uploads/2021/11/contact-block-blue.jpg 195w, https://kai.foundation/wp-content/uploads/2021/11/contact-block-blue-150x51.jpg 150w" sizes="(max-width: 195px) 100vw, 195px" /></p>
+</div>
+		</div></div><div class="footer-widget"><div id="text-38" class="fwidget et_pb_widget widget_text"><h4 class="title">Quick Links</h4>			<div class="textwidget"><p><a href="/about-kai/">What is KAI?</a><br />
+<a href="/kai-accreditation-course-dates/">KAI Course Dates</a><br />
+<a href="/my-account/">Practitioner login</a><br />
+<a href="/contact-us/">Contact us</a><br />
+<a href="https://en.wikipedia.org/wiki/Cognitive_style#A_model_and_instrument_which_evidently_measures_cognitive_style_to_the_exclusion_of_cognitive_level" target="_blank">Cognitive Style Wikipedia page</a><br />
+<a href="/signup/">Join our mailing list</a></p>
+</div>
+		</div></div><div class="footer-widget"><div id="text-50" class="fwidget et_pb_widget widget_text">			<div class="textwidget"><p><a href="/data-protection-2023/">Privacy &amp; Data Protection</a><br />
+<a href="/cookies/">Cookies on this site</a></p>
+<p class="small" style="display: block;">KAI Foundation is a trading name of KAI Distribution Centre Ltd, registered no. 04250012. VAT no. 772506818</p>
+</div>
+		</div></div><div class="footer-widget"></div>	</div>
+</div>
+
+
+		
+				<div id="footer-bottom">
+					<div class="container clearfix">
+				<ul class="et-social-icons">
+
+	<li class="et-social-icon et-social-facebook">
+		<a href="#" class="icon">
+			<span>Facebook</span>
+		</a>
+	</li>
+	<li class="et-social-icon et-social-twitter">
+		<a href="#" class="icon">
+			<span>Twitter</span>
+		</a>
+	</li>
+	<li class="et-social-icon et-social-google-plus">
+		<a href="#" class="icon">
+			<span>Google</span>
+		</a>
+	</li>
+	<li class="et-social-icon et-social-instagram">
+		<a href="#" class="icon">
+			<span>Instagram</span>
+		</a>
+	</li>
+	<li class="et-social-icon et-social-rss">
+		<a href="https://kai.foundation/feed/" class="icon">
+			<span>RSS</span>
+		</a>
+	</li>
+
+</ul><p id="footer-info">Designed by <a href="https://www.elegantthemes.com" title="Premium WordPress Themes">Elegant Themes</a> | Powered by <a href="https://www.wordpress.org">WordPress</a></p>					</div>	<!-- .container -->
+				</div>
+			</footer> <!-- #main-footer -->
+		</div> <!-- #et-main-area -->
+
+
+	</div> <!-- #page-container -->
+
+	<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/kai-child-theme/*","/wp-content/themes/Divi/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<div 
+	id="pum-6985" 
+	role="dialog" 
+	aria-modal="false"
+	aria-labelledby="pum_popup_title_6985"
+	class="pum pum-overlay pum-theme-2631 pum-theme-default-theme popmake-overlay click_open" 
+	data-popmake="{&quot;id&quot;:6985,&quot;slug&quot;:&quot;example-auto-opening-announcement-popup&quot;,&quot;theme_id&quot;:2631,&quot;cookies&quot;:[],&quot;triggers&quot;:[{&quot;type&quot;:&quot;click_open&quot;,&quot;settings&quot;:{&quot;extra_selectors&quot;:&quot;&quot;,&quot;cookie_name&quot;:null}}],&quot;mobile_disabled&quot;:null,&quot;tablet_disabled&quot;:null,&quot;meta&quot;:{&quot;display&quot;:{&quot;stackable&quot;:false,&quot;overlay_disabled&quot;:false,&quot;scrollable_content&quot;:false,&quot;disable_reposition&quot;:false,&quot;size&quot;:false,&quot;responsive_min_width&quot;:false,&quot;responsive_min_width_unit&quot;:false,&quot;responsive_max_width&quot;:false,&quot;responsive_max_width_unit&quot;:false,&quot;custom_width&quot;:false,&quot;custom_width_unit&quot;:false,&quot;custom_height&quot;:false,&quot;custom_height_unit&quot;:false,&quot;custom_height_auto&quot;:false,&quot;location&quot;:false,&quot;position_from_trigger&quot;:false,&quot;position_top&quot;:false,&quot;position_left&quot;:false,&quot;position_bottom&quot;:false,&quot;position_right&quot;:false,&quot;position_fixed&quot;:false,&quot;animation_type&quot;:false,&quot;animation_speed&quot;:false,&quot;animation_origin&quot;:false,&quot;overlay_zindex&quot;:false,&quot;zindex&quot;:false},&quot;close&quot;:{&quot;text&quot;:false,&quot;button_delay&quot;:false,&quot;overlay_click&quot;:false,&quot;esc_press&quot;:false,&quot;f4_press&quot;:false},&quot;click_open&quot;:[]}}">
+
+	<div id="popmake-6985" class="pum-container popmake theme-2631 pum-responsive pum-responsive-medium responsive size-medium">
+
+				
+							<div id="pum_popup_title_6985" class="pum-title popmake-title">
+				Our Spring Sale Has Started			</div>
+		
+		
+				<div class="pum-content popmake-content" tabindex="0">
+			<p>You can see how this popup was set up in our step-by-step guide: https://wppopupmaker.com/guides/auto-opening-announcement-popups/</p>
+		</div>
+
+				
+							<button type="button" class="pum-close popmake-close" aria-label="Close">
+			&#215;			</button>
+		
+	</div>
+
+</div>
+<div 
+	id="pum-4196" 
+	role="dialog" 
+	aria-modal="false"
+	class="pum pum-overlay pum-theme-2631 pum-theme-default-theme popmake-overlay click_open" 
+	data-popmake="{&quot;id&quot;:4196,&quot;slug&quot;:&quot;resend-pdf&quot;,&quot;theme_id&quot;:2631,&quot;cookies&quot;:[],&quot;triggers&quot;:[{&quot;type&quot;:&quot;click_open&quot;,&quot;settings&quot;:{&quot;extra_selectors&quot;:&quot;&quot;,&quot;cookie_name&quot;:null}}],&quot;mobile_disabled&quot;:null,&quot;tablet_disabled&quot;:null,&quot;meta&quot;:{&quot;display&quot;:{&quot;stackable&quot;:false,&quot;overlay_disabled&quot;:false,&quot;scrollable_content&quot;:false,&quot;disable_reposition&quot;:false,&quot;size&quot;:false,&quot;responsive_min_width&quot;:false,&quot;responsive_min_width_unit&quot;:false,&quot;responsive_max_width&quot;:false,&quot;responsive_max_width_unit&quot;:false,&quot;custom_width&quot;:false,&quot;custom_width_unit&quot;:false,&quot;custom_height&quot;:false,&quot;custom_height_unit&quot;:false,&quot;custom_height_auto&quot;:false,&quot;location&quot;:false,&quot;position_from_trigger&quot;:false,&quot;position_top&quot;:false,&quot;position_left&quot;:false,&quot;position_bottom&quot;:false,&quot;position_right&quot;:false,&quot;position_fixed&quot;:false,&quot;animation_type&quot;:false,&quot;animation_speed&quot;:false,&quot;animation_origin&quot;:false,&quot;overlay_zindex&quot;:false,&quot;zindex&quot;:false},&quot;close&quot;:{&quot;text&quot;:false,&quot;button_delay&quot;:false,&quot;overlay_click&quot;:false,&quot;esc_press&quot;:false,&quot;f4_press&quot;:false},&quot;click_open&quot;:[]}}">
+
+	<div id="popmake-4196" class="pum-container popmake theme-2631 pum-responsive pum-responsive-medium responsive size-medium">
+
+				
+				
+		
+				<div class="pum-content popmake-content" tabindex="0">
+					</div>
+
+				
+							<button type="button" class="pum-close popmake-close" aria-label="Close">
+			&#215;			</button>
+		
+	</div>
+
+</div>
+<div 
+	id="pum-2637" 
+	role="dialog" 
+	aria-modal="false"
+	class="pum pum-overlay pum-theme-2631 pum-theme-default-theme popmake-overlay click_open" 
+	data-popmake="{&quot;id&quot;:2637,&quot;slug&quot;:&quot;newsletter-signup&quot;,&quot;theme_id&quot;:2631,&quot;cookies&quot;:[],&quot;triggers&quot;:[{&quot;type&quot;:&quot;click_open&quot;,&quot;settings&quot;:{&quot;extra_selectors&quot;:&quot;&quot;,&quot;cookie_name&quot;:null}}],&quot;mobile_disabled&quot;:null,&quot;tablet_disabled&quot;:null,&quot;meta&quot;:{&quot;display&quot;:{&quot;stackable&quot;:false,&quot;overlay_disabled&quot;:false,&quot;scrollable_content&quot;:false,&quot;disable_reposition&quot;:false,&quot;size&quot;:false,&quot;responsive_min_width&quot;:false,&quot;responsive_min_width_unit&quot;:false,&quot;responsive_max_width&quot;:false,&quot;responsive_max_width_unit&quot;:false,&quot;custom_width&quot;:false,&quot;custom_width_unit&quot;:false,&quot;custom_height&quot;:false,&quot;custom_height_unit&quot;:false,&quot;custom_height_auto&quot;:false,&quot;location&quot;:false,&quot;position_from_trigger&quot;:false,&quot;position_top&quot;:false,&quot;position_left&quot;:false,&quot;position_bottom&quot;:false,&quot;position_right&quot;:false,&quot;position_fixed&quot;:false,&quot;animation_type&quot;:false,&quot;animation_speed&quot;:false,&quot;animation_origin&quot;:false,&quot;overlay_zindex&quot;:false,&quot;zindex&quot;:false},&quot;close&quot;:{&quot;text&quot;:false,&quot;button_delay&quot;:false,&quot;overlay_click&quot;:false,&quot;esc_press&quot;:false,&quot;f4_press&quot;:false},&quot;click_open&quot;:[]}}">
+
+	<div id="popmake-2637" class="pum-container popmake theme-2631 pum-responsive pum-responsive-medium responsive size-medium">
+
+				
+				
+		
+				<div class="pum-content popmake-content" tabindex="0">
+			<h2>Join our mailing list!</h2>
+<p>We&#8217;re adding more great content all the time, including Podcasts, videos, case studies and blogs &#8211; so why not join our mailing list now to receive great information about KAI direct to your inbox! </p>
+<p class="small">We will not share your information with third parties under any circumstances, and you can opt out at any time using the ‘unsubscribe’ link in our emails.</p>
+<p><a href="/signup/" id="signup-link">Sign me up!</a></p>
+		</div>
+
+				
+							<button type="button" class="pum-close popmake-close" aria-label="Close">
+			&#215;			</button>
+		
+	</div>
+
+</div>
+
+    <script type="text/javascript">
+
+            $fast_tagger_ajax_url =
+
+            "https:\/\/kai.foundation\/wp-admin\/admin-ajax.php"
+    </script>	<script type="text/javascript">
+				var et_animation_data = [{"class":"et_pb_text_2","style":"flip","repeat":"once","duration":"1000ms","delay":"0ms","intensity":"50%","starting_opacity":"0%","speed_curve":"ease-in-out"},{"class":"et_pb_text_5","style":"flip","repeat":"once","duration":"1000ms","delay":"0ms","intensity":"50%","starting_opacity":"0%","speed_curve":"ease-in-out"},{"class":"et_pb_text_6","style":"flip","repeat":"once","duration":"1000ms","delay":"0ms","intensity":"50%","starting_opacity":"0%","speed_curve":"ease-in-out"},{"class":"et_pb_text_12","style":"fold","repeat":"once","duration":"1000ms","delay":"0ms","intensity":"50%","starting_opacity":"0%","speed_curve":"ease-in-out"}];
+					var et_link_options_data = [{"class":"et_pb_text_5","url":"\/about-kai\/","target":"_self"},{"class":"et_pb_text_6","url":"\/kai-accreditation-course\/","target":"_self"}];
+			</script>
+	            <script type="text/javascript">
+			            		var wcff_date_picker_meta = [];
+            		var wcff_color_picker_meta = [];
+            		var wcff_fields_rules_meta = [];
+            		var wcff_pricing_rules_meta = [];
+            	</script>
+        	<script id="wc-no-js">
+		(function () {
+			var c = document.body.className;
+			c = c.replace(/woocommerce-no-js/, 'woocommerce-js');
+			document.body.className = c;
+		})();
+		
+</script>
+<script type="text/javascript">
+
+/***********************************************
+* Fixed ToolTip script- (c) Dynamic Drive (www.dynamicdrive.com)
+* Please keep this notice intact
+* Visit http://www.dynamicdrive.com/ for full source code
+***********************************************/
+		
+var tipwidth='150px' //default tooltip width
+var tipbgcolor='lightyellow'  //tooltip bgcolor
+var disappeardelay=250  //tooltip disappear speed onMouseout (in miliseconds)
+var vertical_offset="0px" //horizontal offset of tooltip from anchor link
+var horizontal_offset="-3px" //horizontal offset of tooltip from anchor link
+
+/////No further editting needed
+
+var ie4=document.all
+var ns6=document.getElementById&&!document.all
+
+if (ie4||ns6)
+document.write('<div id="fixedtipdiv" style="visibility:hidden;width:'+tipwidth+';background-color:'+tipbgcolor+'" ></div>')
+
+function getposOffset(what, offsettype){
+var totaloffset=(offsettype=="left")? what.offsetLeft : what.offsetTop;
+var parentEl=what.offsetParent;
+while (parentEl!=null){
+totaloffset=(offsettype=="left")? totaloffset+parentEl.offsetLeft : totaloffset+parentEl.offsetTop;
+parentEl=parentEl.offsetParent;
+}
+return totaloffset;
+}
+
+
+function showhide(obj, e, visible, hidden, tipwidth){
+if (ie4||ns6)
+dropmenuobj.style.left=dropmenuobj.style.top=-500
+if (tipwidth!=""){
+dropmenuobj.widthobj=dropmenuobj.style
+dropmenuobj.widthobj.width=tipwidth
+}
+if (e.type=="click" && obj.visibility==hidden || e.type=="mouseover")
+obj.visibility=visible
+else if (e.type=="click")
+obj.visibility=hidden
+}
+
+function iecompattest(){
+return (document.compatMode && document.compatMode!="BackCompat")? document.documentElement : document.body
+}
+
+function clearbrowseredge(obj, whichedge){
+var edgeoffset=(whichedge=="rightedge")? parseInt(horizontal_offset)*-1 : parseInt(vertical_offset)*-1
+if (whichedge=="rightedge"){
+var windowedge=ie4 && !window.opera? iecompattest().scrollLeft+iecompattest().clientWidth-15 : window.pageXOffset+window.innerWidth-15
+dropmenuobj.contentmeasure=dropmenuobj.offsetWidth
+if (windowedge-dropmenuobj.x < dropmenuobj.contentmeasure)
+edgeoffset=dropmenuobj.contentmeasure-obj.offsetWidth
+}
+else{
+var windowedge=ie4 && !window.opera? iecompattest().scrollTop+iecompattest().clientHeight-15 : window.pageYOffset+window.innerHeight-18
+dropmenuobj.contentmeasure=dropmenuobj.offsetHeight
+if (windowedge-dropmenuobj.y < dropmenuobj.contentmeasure)
+edgeoffset=dropmenuobj.contentmeasure+obj.offsetHeight
+}
+return edgeoffset
+}
+
+function fixedtooltip(menucontents, obj, e, tipwidth){
+if (window.event) event.cancelBubble=true
+else if (e.stopPropagation) e.stopPropagation()
+clearhidetip()
+dropmenuobj=document.getElementById? document.getElementById("fixedtipdiv") : fixedtipdiv
+dropmenuobj.innerHTML=menucontents
+if (!dropmenuobj.repositioned){
+document.body.appendChild(dropmenuobj)
+dropmenuobj.repositioned = true
+}
+
+if (ie4||ns6){
+showhide(dropmenuobj.style, e, "visible", "hidden", tipwidth)
+dropmenuobj.x=getposOffset(obj, "left")
+dropmenuobj.y=getposOffset(obj, "top")
+dropmenuobj.style.left=dropmenuobj.x-clearbrowseredge(obj, "rightedge")+"px"
+dropmenuobj.style.top=dropmenuobj.y-clearbrowseredge(obj, "bottomedge")+obj.offsetHeight+"px"
+}
+}
+
+function hidetip(e){
+if (typeof dropmenuobj!="undefined"){
+if (ie4||ns6)
+dropmenuobj.style.visibility="hidden"
+}
+}
+
+function delayhidetip(){
+if (ie4||ns6)
+delayhide=setTimeout("hidetip()",disappeardelay)
+}
+
+function clearhidetip(){
+if (typeof delayhide!="undefined")
+clearTimeout(delayhide)
+}
+
+</script><script id="selectize-js" src="https://kai.foundation/wp-content/plugins/fast-flow-dashboard/assets/js/selectize.js?ver=1.0"></script>
+<script id="wp-hooks-js" src="https://kai.foundation/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="wp-i18n-js" src="https://kai.foundation/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="swv-js" src="https://kai.foundation/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7"></script>
+<script id="contact-form-7-js-before">
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/kai.foundation\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    }
+};
+//# sourceURL=contact-form-7-js-before
+</script>
+<script id="contact-form-7-js" src="https://kai.foundation/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7"></script>
+<script id="daf-saved-filter-replay-js" src="https://kai.foundation/wp-content/plugins/divi-ajax-filter/js/saved-filter-replay.js?ver=1794417342"></script>
+<script id="fwc_variation_script-js-extra">
+var fwc_variation_vars = {"fwc_credit_label":"Credits"};
+//# sourceURL=fwc_variation_script-js-extra
+</script>
+<script id="fwc_variation_script-js" src="https://kai.foundation/wp-content/plugins/fast-woocredit-pro/assets/js/fwc_variation_script.js?ver=1792683907"></script>
+<script id="thickbox-js-extra">
+var thickboxL10n = {"next":"Next \u003E","prev":"\u003C Prev","image":"Image","of":"of","close":"Close","noiframes":"This feature requires inline frames. You have iframes disabled or your browser does not support them.","loadingAnimation":"https://kai.foundation/wp-includes/js/thickbox/loadingAnimation.gif"};
+//# sourceURL=thickbox-js-extra
+</script>
+<script id="thickbox-js" src="https://kai.foundation/wp-includes/js/thickbox/thickbox.js?ver=3.1-20121105"></script>
+<script id="fwc-credit-script-js-extra">
+var cart_ajax = {"ajaxurl":"https://kai.foundation/wp-admin/admin-ajax.php","settings_nonce":"a465d08db9","settings_error":"Please reload the page and try again."};
+//# sourceURL=fwc-credit-script-js-extra
+</script>
+<script id="fwc-credit-script-js" src="https://kai.foundation/wp-content/plugins/fast-woocredit-pro/assets/js/fwc_credit.js?ver=1792683907"></script>
+<script id="leadin-script-loader-js-js-extra">
+var leadin_wordpress = {"userRole":"visitor","pageType":"home","leadinPluginVersion":"11.3.75"};
+//# sourceURL=leadin-script-loader-js-js-extra
+</script>
+<script async defer id='hs-script-loader' src="https://js.hs-scripts.com/7185386.js?integration=WordPress&#038;ver=11.3.75"></script>
+<script id="divi-custom-script-js-extra">
+var DIVI = {"item_count":"%d Item","items_count":"%d Items"};
+var et_builder_utils_params = {"condition":{"diviTheme":true,"extraTheme":false},"scrollLocations":["app","top"],"builderScrollLocations":{"desktop":"app","tablet":"app","phone":"app"},"onloadScrollLocation":"app","builderType":"fe"};
+var et_frontend_scripts = {"builderCssContainerPrefix":"#et-boc","builderCssLayoutPrefix":"#et-boc .et-l"};
+var et_pb_custom = {"ajaxurl":"https://kai.foundation/wp-admin/admin-ajax.php","images_uri":"https://kai.foundation/wp-content/themes/Divi/images","builder_images_uri":"https://kai.foundation/wp-content/themes/Divi/includes/builder/images","et_frontend_nonce":"2e8542edd0","subscription_failed":"Please, check the fields below to make sure you entered the correct information.","et_ab_log_nonce":"7aa2602afc","fill_message":"Please, fill in the following fields:","contact_error_message":"Please, fix the following errors:","invalid":"Invalid email","captcha":"Captcha","prev":"Prev","previous":"Previous","next":"Next","wrong_captcha":"You entered the wrong number in captcha.","wrong_checkbox":"Checkbox","ignore_waypoints":"no","is_divi_theme_used":"1","widget_search_selector":".widget_search","ab_tests":[],"is_ab_testing_active":"","page_id":"13","unique_test_id":"","ab_bounce_rate":"5","is_cache_plugin_active":"no","is_shortcode_tracking":"","tinymce_uri":"https://kai.foundation/wp-content/themes/Divi/includes/builder/frontend-builder/assets/vendors","accent_color":"#7EBEC5","waypoints_options":{"context":[".pum-overlay"]}};
+var et_pb_box_shadow_elements = [];
+//# sourceURL=divi-custom-script-js-extra
+</script>
+<script id="divi-custom-script-js" src="https://kai.foundation/wp-content/themes/Divi/js/scripts.min.js?ver=4.27.9"></script>
+<script id="sourcebuster-js-js" src="https://kai.foundation/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=11.3.0"></script>
+<script id="wc-order-attribution-js-extra">
+var wc_order_attribution = {"params":{"lifetime":1.0e-5,"session":30,"base64":false,"ajaxurl":"https://kai.foundation/wp-admin/admin-ajax.php","prefix":"wc_order_attribution_","allowTracking":true},"fields":{"source_type":"current.typ","referrer":"current_add.rf","utm_campaign":"current.cmp","utm_source":"current.src","utm_medium":"current.mdm","utm_content":"current.cnt","utm_id":"current.id","utm_term":"current.trm","utm_source_platform":"current.plt","utm_creative_format":"current.fmt","utm_marketing_tactic":"current.tct","session_entry":"current_add.ep","session_start_time":"current_add.fd","session_pages":"session.pgs","session_count":"udata.vst","user_agent":"udata.uag"}};
+//# sourceURL=wc-order-attribution-js-extra
+</script>
+<script id="wc-order-attribution-js" src="https://kai.foundation/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=11.3.0"></script>
+<script id="jquery-ui-core-js-before">
+jQuery.uiBackCompat = true;
+//# sourceURL=jquery-ui-core-js-before
+</script>
+<script id="jquery-ui-core-js" src="https://kai.foundation/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2"></script>
+<script id="popup-maker-site-js-extra">
+var pum_vars = {"version":"1.25.0","pm_dir_url":"https://kai.foundation/wp-content/plugins/popup-maker/","ajaxurl":"https://kai.foundation/wp-admin/admin-ajax.php","restapi":"https://kai.foundation/wp-json/pum/v1","rest_nonce":null,"default_theme":"2631","debug_mode":"","disable_tracking":"","disable_url_params":"","home_url":"/","message_position":"top","core_sub_forms_enabled":"1","popups":[],"cookie_domain":"","paramNames":{"popup_id":"pid","cta":"cta","notrack":"notrack"},"analytics_enabled":"1","analytics_route":"analytics","analytics_api":"https://kai.foundation/wp-json/pum/v1"};
+var pum_sub_vars = {"ajaxurl":"https://kai.foundation/wp-admin/admin-ajax.php","message_position":"top"};
+var pum_popups = {"pum-6985":{"triggers":[],"cookies":[],"disable_on_mobile":false,"disable_on_tablet":false,"explain":null,"type_section":null,"theme_id":2631,"size":"medium","responsive_min_width":"0%","responsive_max_width":"100%","custom_width":"640px","custom_height_auto":false,"custom_height":"380px","scrollable_content":false,"animation_type":"fade","animation_speed":350,"animation_origin":"center top","open_sound":"none","custom_sound":"","location":"center top","position_top":100,"position_bottom":0,"position_left":0,"position_right":0,"position_from_trigger":false,"position_fixed":false,"overlay_disabled":false,"stackable":false,"disable_reposition":false,"zindex":1999999999,"close_button_delay":0,"close_on_form_submission":false,"close_on_form_submission_delay":0,"close_on_overlay_click":false,"close_on_esc_press":false,"close_on_f4_press":false,"disable_form_reopen":false,"disable_accessibility":false,"theme_slug":"default-theme","id":6985,"slug":"example-auto-opening-announcement-popup"},"pum-4196":{"triggers":[],"cookies":[],"disable_on_mobile":false,"disable_on_tablet":false,"explain":null,"type_section":null,"theme_id":2631,"size":"medium","responsive_min_width":"0%","responsive_max_width":"100%","custom_width":"640px","custom_height_auto":false,"custom_height":"380px","scrollable_content":false,"animation_type":"fade","animation_speed":350,"animation_origin":"center top","open_sound":"none","custom_sound":"","location":"center top","position_top":100,"position_bottom":0,"position_left":0,"position_right":0,"position_from_trigger":false,"position_fixed":false,"overlay_disabled":false,"stackable":false,"disable_reposition":false,"zindex":1999999999,"close_button_delay":0,"close_on_form_submission":false,"close_on_form_submission_delay":0,"close_on_overlay_click":false,"close_on_esc_press":false,"close_on_f4_press":false,"disable_form_reopen":false,"disable_accessibility":false,"theme_slug":"default-theme","id":4196,"slug":"resend-pdf"},"pum-2637":{"triggers":[],"cookies":[],"disable_on_mobile":false,"disable_on_tablet":false,"explain":null,"type_section":null,"theme_id":2631,"size":"medium","responsive_min_width":"0%","responsive_max_width":"100%","custom_width":"640px","custom_height_auto":false,"custom_height":"380px","scrollable_content":false,"animation_type":"fade","animation_speed":350,"animation_origin":"center top","open_sound":"none","custom_sound":"","location":"center top","position_top":100,"position_bottom":0,"position_left":0,"position_right":0,"position_from_trigger":false,"position_fixed":false,"overlay_disabled":false,"stackable":false,"disable_reposition":false,"zindex":1999999999,"close_button_delay":0,"close_on_form_submission":false,"close_on_form_submission_delay":0,"close_on_overlay_click":false,"close_on_esc_press":false,"close_on_f4_press":false,"disable_form_reopen":false,"disable_accessibility":false,"theme_slug":"default-theme","id":2637,"slug":"newsletter-signup"}};
+//# sourceURL=popup-maker-site-js-extra
+</script>
+<script id="popup-maker-site-js" src="https://kai.foundation/wp-content/plugins/popup-maker/dist/assets/site.js?defer&#038;ver=1.25.0"></script>
+<script id="et-core-common-js" src="https://kai.foundation/wp-content/themes/Divi/core/admin/js/common.js?ver=4.27.9"></script>
+<script id="divi-ajax-filter-variations-nonce-js-extra">
+var diviAjaxFilterVariations = {"ajaxurl":"/wp-admin/admin-ajax.php","nonce":"17e2400a69"};
+//# sourceURL=divi-ajax-filter-variations-nonce-js-extra
+</script>
+<script id="google-recaptcha-js" src="https://www.google.com/recaptcha/api.js?render=6LcQ004kAAAAAB_1lOUTMfkxFw9ZlHVlGjaMlFif&#038;ver=3.0"></script>
+<script id="wp-polyfill-js" src="https://kai.foundation/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0"></script>
+<script id="wpcf7-recaptcha-js-before">
+var wpcf7_recaptcha = {
+    "sitekey": "6LcQ004kAAAAAB_1lOUTMfkxFw9ZlHVlGjaMlFif",
+    "actions": {
+        "homepage": "homepage",
+        "contactform": "contactform"
+    }
+};
+//# sourceURL=wpcf7-recaptcha-js-before
+</script>
+<script id="wpcf7-recaptcha-js" src="https://kai.foundation/wp-content/plugins/contact-form-7/modules/recaptcha/index.js?ver=6.1.7"></script>
+<script id="hoverIntent-js" src="https://kai.foundation/wp-includes/js/hoverIntent.min.js?ver=1.10.2"></script>
+<script id="megamenu-js" src="https://kai.foundation/wp-content/plugins/megamenu/js/maxmegamenu.min.js?ver=3.10.10"></script>
+<script id="fitvids-js" src="https://kai.foundation/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/jquery.fitvids.js?ver=4.27.9"></script>
+<script id="easypiechart-js" src="https://kai.foundation/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/easypiechart.js?ver=4.27.9"></script>
+<script id="salvattore-js" src="https://kai.foundation/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/salvattore.js?ver=4.27.9"></script>
+    <style>
+            </style>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function(event) {
+                    });
+    </script>
+
+
+    
+    <style>
+            </style>
+
+
+    <script>
+        var accordions_active = null;
+        var accordions_tabs_active = null;
+    </script>
+
+
+    
+
+
+</body>
+</html>
