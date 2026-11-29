@@ -39,7 +39,7 @@ jobs:
           pending = {}
           for row in records:
               url = row.get("source_url")
-              if row.get("format") != "html" or not url or row.get("raw_archive") or row.get("archive_status"):
+              if row.get("format") not in {"html", "web_article"} or not url or row.get("raw_archive") or row.get("archive_status"):
                   continue
               pending.setdefault(url, []).append(row)
 
@@ -55,7 +55,7 @@ jobs:
               "capture_timestamp_local": now.isoformat(),
               "capture_timestamp_utc": stamp,
               "capture_method": "byte-preserving HTTP response-body download; no HTML rewriting",
-              "selection": "All unique source_url values in data/source-artifacts.jsonl where format=html and raw_archive is absent at workflow start.",
+              "selection": "All unique source_url values in data/source-artifacts.jsonl where format is html or web_article and raw_archive is absent at workflow start.",
               "files": [],
               "failures": []
           }
