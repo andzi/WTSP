@@ -120,6 +120,10 @@ The source artifact manifest should capture:
 
 The final Index-TN2A.html and Sites-TN2A.html pages have been found through the published A1 index's explicit site-code links. The 49 visible index rows and 49 site-description anchors are captured separately. The source declares 6 ◎, 15 ○, 24 □, 3 neglected and 2 later-inserted entries (50 total), but only 49 rows are visible; one □ row remains unresolved. Six site records contain narrative text; the Sites page editor note says descriptions were not documented well because survey coverage was prioritized. See [TN2A final import quality report](research-reports/tn2a-final-import-quality-2026-11-29.md).
 
+## TN2F preliminary survey source (2019)
+
+The original 2F preliminary HTML page has now been recovered at the verified WTSP B3-News2019 URL. It contains all 68 rows: 6 ◎, 11 ○, 27 □ and 24 △. All 68 are captured separately in `data/historical-records/tn2f/preliminary-2f-2019.jsonl`. This artifact assigns no TN2F-## codes, so the historical records retain `original_site_code: null`. The companion DOCX link is visible but the binary remains unacquired. See the TN2F full visible-pair quality report for the relationship between this preliminary survey and the later 44-row Index/Sites pair.
+
 ## TN2F full visible source pair
 
 All 44 visible Index rows and 44 matching Sites anchors (TN2F-01 through TN2F-44) have been transcribed into separate historical datasets. The 68-site aggregate includes 24 △ country-worthy candidates that are not displayed in the paired ◎/○/□ World Catalog tables. The visible table sections contain 7 ◎, 10 ○ and 27 □ (44 total), while the top summary says 6 ◎ and 11 ○; both source statements are preserved. Narrative/form transcription and a complete raw-HTML field diff remain partial. See [TN2F full visible-pair import quality report](research-reports/tn2f-full-import-quality-2026-11-29.md).
