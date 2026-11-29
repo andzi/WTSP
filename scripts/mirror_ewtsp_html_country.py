@@ -24,13 +24,26 @@ REPORT = Path("docs/research-reports/ewtsp-country-html-mirror-status.md")
 BATCH = max(1, min(int(os.getenv("EWTSP_HTML_BATCH_SIZE", "5")), 10))
 
 class HTMLLinks(HTMLParser):
+    """Collect navigational anchors; ignore empty placeholder anchors."""
     def __init__(self):
         super().__init__()
         self.hrefs = []
+        self.anchor = None
     def handle_starttag(self, tag, attrs):
-        for key, value in attrs:
-            if key and value and key.lower() == "href":
-                self.hrefs.append(value.strip())
+        attrs = dict(attrs)
+        if tag.lower() == "a":
+            href = attrs.get("href", "").strip()
+            self.anchor = {"href": href, "has_content": False} if href else None
+        elif self.anchor and tag.lower() == "img" and attrs.get("alt", "").strip():
+            self.anchor["has_content"] = True
+    def handle_data(self, data):
+        if self.anchor and data.strip():
+            self.anchor["has_content"] = True
+    def handle_endtag(self, tag):
+        if tag.lower() == "a" and self.anchor:
+            if self.anchor["has_content"]:
+                self.hrefs.append(self.anchor["href"])
+            self.anchor = None
 
 def normalize(url):
     p = urlsplit(url.strip())
@@ -86,8 +99,19 @@ def main():
     state_path.parent.mkdir(parents=True, exist_ok=True)
     state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {
         "country_code": code, "country": cfg["country"], "folder_url": folder_url,
-        "queue": seeds[:], "queued": seeds[:], "done": [], "records": {}, "failures": []
+        "queue": seeds[:], "queued": seeds[:], "done": [], "records": {}, "failures": [],
+        "skipped_links": []
     }
+    state.setdefault("skipped_links", [])
+    # Reclassify the already-observed obsolete empty-anchor 404 from the first Japan crawl.
+    for failure in list(state.get("failures", [])):
+        if (failure.get("url", "").endswith("/World-A-TRIZSites-Catalogs.html")
+                and "404.html" in failure.get("error", "")):
+            state["skipped_links"].append({"url": failure["url"], "reason": "obsolete empty placeholder anchor; source returns 404"})
+            state["failures"].remove(failure)
+            done_urls = set(state.get("done", []))
+            done_urls.discard(failure["url"])
+            state["done"] = sorted(done_urls)
     if state["country_code"] != code or state["folder_url"] != folder_url:
         raise SystemExit("Country checkpoint scope mismatch")
     queue = deque(state.get("queue", []))
@@ -123,8 +147,13 @@ def main():
                     queued.add(candidate)
             print("HTML_CAPTURE", code, url, target.as_posix(), len(body), flush=True)
         except Exception as exc:
-            state["failures"].append({"url": url, "error": type(exc).__name__ + ": " + str(exc)})
-            print("HTML_FAIL", code, url, str(exc), flush=True)
+            message = type(exc).__name__ + ": " + str(exc)
+            if url not in seeds and "404.html" in message:
+                state["skipped_links"].append({"url": url, "reason": "source link redirects to 404"})
+                print("HTML_SKIP_404", code, url, flush=True)
+            else:
+                state["failures"].append({"url": url, "error": message})
+                print("HTML_FAIL", code, url, str(exc), flush=True)
 
     mapping = {url: Path(row["path"]) for url, row in state["records"].items()}
     rewritten = 0
@@ -198,12 +227,15 @@ def main():
               "- Remaining in this country queue: {}".format(len(queue)),
               "- Failures: {}".format(len(state["failures"])),
               "- Unresolved same-country HTML links: {}".format(len(unresolved)),
+              "- Skipped dead source links (404): {}".format(len(state["skipped_links"])),
               "- Complete: {}".format("YES" if state["verification"]["complete"] else "NO"), "",
               "## Source record", "",
               "- Country folder: " + folder_url,
               "- Seed pages: " + ", ".join(seeds), "",
               "## Failed URLs", ""]
     lines += ["- {} — {}".format(x["url"], x["error"]) for x in state["failures"]] or ["- None"]
+    lines += ["", "## Skipped dead source links (404)", ""]
+    lines += ["- {} — {}".format(x["url"], x["reason"]) for x in state["skipped_links"]] or ["- None"]
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("BATCH_RESULT", json.dumps(state["last_batch"]), flush=True)
