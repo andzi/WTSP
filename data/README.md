@@ -334,3 +334,17 @@ The Index's stated 140 World Catalog total matches the arithmetic of its histori
 ## Byte-preserving source captures
 
 Original source-page response bodies and directly linked case-specific source documents are stored separately from normalized historical records under `data/source-captures/<case-code>/<capture-id>/`. Each capture folder contains the downloaded original bytes plus `capture-manifest.json` with source URL, HTTP metadata, byte count and SHA-256. Do not edit captured files in place; create a new timestamped capture for a later retrieval. The first TN3D capture is `data/source-captures/tn3d/20261129T030225Z/` (Index HTML, Sites HTML, and linked source documents). Only the DOCX whose filename identifies TN3D is the TN3D working manuscript; other linked DOCX files are shared navigation links and are retained with their exact URLs in the manifest.
+
+
+## Remaining TN3 byte-preserving captures (29 November 2026)
+
+The following original response bodies are archived separately from extracted historical records:
+
+- `data/source-captures/tn3-remaining/20261129T030803Z/`
+- Eight HTML files: Index and Sites for TN3A2, TN3B, TN3C and TN3E.
+- Four explicitly linked case-specific manuscript DOCX files in `manuscripts/`.
+- Two JSON manifests record original URLs, HTTP response metadata, byte counts and SHA-256 checksums.
+- All 12 downloads returned HTTP 200. The shared French preliminary-survey DOCX link appearing in the page navigation was excluded because it is not a case-specific manuscript.
+- Captured bytes are immutable. Later retrievals belong in a new timestamped folder; never overwrite a prior capture.
+
+The capture is documented in [the 29 November activity log](../logs/2026-11-29.md). The archival workflow definitions are in `.github/workflows/archive-remaining-tn3-source-pages.yml` and `.github/workflows/archive-remaining-tn3-documents.yml`.
