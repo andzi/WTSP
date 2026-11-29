@@ -1,0 +1,38 @@
+{
+  "country_code": "S4-A-GERMANY",
+  "country": "Germany (4th-round survey)",
+  "folder_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/",
+  "queue": [],
+  "queued": [
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Germany-210512.html"
+  ],
+  "done": [
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Germany-210512.html"
+  ],
+  "records": {
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Germany-210512.html": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Germany-210512.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Germany-210512.html",
+      "path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Germany-210512.html",
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 120161,
+      "sha256": "ea09e5e716acf30e20b5eb7684b1189beb84dfbc612081d5565674d1ff37d0c4",
+      "last_modified": "Mon, 16 Aug 2021 10:12:39 GMT"
+    }
+  },
+  "failures": [],
+  "skipped_links": [],
+  "updated_utc": "2026-11-29T22:28:38.921476+00:00",
+  "last_batch": {
+    "processed": 1,
+    "remaining": 0,
+    "captured_html": 1,
+    "failures": 0
+  },
+  "verification": {
+    "unresolved_same_country_html_links": [],
+    "rewritten_local_html_links": 0,
+    "complete": true
+  }
+}
