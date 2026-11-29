@@ -1,6 +1,11 @@
 name: Build country-by-country WTSP HTML mirror
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/mirror_ewtsp_html_country.py"
+      - ".github/workflows/build-ewtsp-html-country.yml"
   workflow_dispatch:
     inputs:
       country:
@@ -36,8 +41,8 @@ jobs:
           python-version: "3.x"
       - name: Mirror one country's HTML pages in small durable batches
         env:
-          EWTSP_COUNTRY: \${{ inputs.country }}
-          EWTSP_HTML_BATCH_SIZE: \${{ inputs.batch_size || '5' }}
+          EWTSP_COUNTRY: ${{ inputs.country }}
+          EWTSP_HTML_BATCH_SIZE: ${{ inputs.batch_size || '5' }}
         shell: bash
         run: |
           set -euo pipefail
@@ -50,7 +55,7 @@ jobs:
             code=$?
             set -e
             git add -A eWTSP-html data/ewtsp-html-mirror docs/research-reports/ewtsp-country-html-mirror-status.md
-            if ! git diff --cached --quiet; then git commit -m "Mirror \${{ inputs.country }} WTSP HTML checkpoint"; fi
+            if ! git diff --cached --quiet; then git commit -m "Mirror ${{ inputs.country || 'JP' }} WTSP HTML checkpoint"; fi
             pushed=0
             for attempt in 1 2 3; do
               git pull --rebase origin main
