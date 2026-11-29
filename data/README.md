@@ -263,3 +263,7 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 
 
 - [Repository-wide source-capture coverage matrix](../docs/research-reports/source-capture-coverage-matrix-2026-11-29.md) — dated snapshot of case-level historical-record and source-artifact coverage.
+
+
+- `research-notes/tw-site-description-summaries.jsonl` — 11 separate non-verbatim summaries/notes (168 words total) linked to Taiwan Stage 3a historical records; no editorial summary remains in the raw records.
+- [MY/TW Sites subset reconciliation report](../docs/research-reports/my-tw-sites-subset-reconciliation-2026-11-29.md).
