@@ -1,0 +1,82 @@
+{
+  "capture_id": "20261129T030225Z",
+  "captured_at_utc": "2026-11-29T03:02:25.914596+00:00",
+  "captured_at_europe_vilnius": "2026-11-29T05:02:25.914596+02:00",
+  "team_code": "TN3D",
+  "attribution": "Toru Nakagawa / original WTSP source pages",
+  "capture_method": "HTTP response body saved byte-for-byte; no HTML rewriting, normalization, or editorial changes",
+  "files": [
+    {
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Thu, 23 Mar 2023 05:13:27 GMT",
+      "etag": "\"3352d-5f78a562eabc0\"",
+      "bytes": 210221,
+      "sha256": "76e9336008614edb9199f3e75e6273b31fd4ee5ab915cf7e6dfbe4780e756165",
+      "path": "data/source-captures/tn3d/20261129T030225Z/Index-TN3D.html"
+    },
+    {
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Sites-TN3D.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Sites-TN3D.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Tue, 31 May 2022 14:17:40 GMT",
+      "etag": "\"595a5-5e04f6f6ce900\"",
+      "bytes": 365989,
+      "sha256": "7fbb6d78c108497e43bf24733c5c53456bca023cc7f88a3a80a51a357150b94f",
+      "path": "data/source-captures/tn3d/20261129T030225Z/Sites-TN3D.html"
+    },
+    {
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/eWTSP-Pre2-fr-French-190324.docx",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/eWTSP-Pre2-fr-French-190324.docx",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "last_modified": "Tue, 09 Apr 2019 09:52:46 GMT",
+      "etag": "\"18bad-58615ea3f3780\"",
+      "bytes": 101293,
+      "sha256": "85a78664d4f2031def85e6785453e3168373977546e33fe1ab4c0faf755fb8fb",
+      "path": "data/source-captures/tn3d/20261129T030225Z/linked-document-1.docx",
+      "discovered_from": "TN3D Index/Sites page anchor"
+    },
+    {
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3B-CreativeProblemSolvingMethod-190621.docx",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3B-CreativeProblemSolvingMethod-190621.docx",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "last_modified": "Sun, 23 Jun 2019 15:17:09 GMT",
+      "etag": "\"28ceb-58bff306e2740\"",
+      "bytes": 167147,
+      "sha256": "169e1c2e66f24b4202f405fd250d2fb5fd4a875644af036f4e6cd5b9fbde148f",
+      "path": "data/source-captures/tn3d/20261129T030225Z/linked-document-2.docx",
+      "discovered_from": "TN3D Index/Sites page anchor"
+    },
+    {
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3C-InnovationManagement-190704.docx",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3C-InnovationManagement-190704.docx",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "last_modified": "Sat, 06 Jul 2019 14:47:38 GMT",
+      "etag": "\"2ed82-58d044aceb680\"",
+      "bytes": 191874,
+      "sha256": "d0093e1d9d677492cf81c5dd11dddd16bdb22618db1478c2cdc1caff58f7381b",
+      "path": "data/source-captures/tn3d/20261129T030225Z/linked-document-3.docx",
+      "discovered_from": "TN3D Index/Sites page anchor"
+    },
+    {
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3D-Quality-190911.docx",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3D-Quality-190911.docx",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "last_modified": "Thu, 12 Sep 2019 08:52:42 GMT",
+      "etag": "\"3d6b2-5925742ad0a80\"",
+      "bytes": 251570,
+      "sha256": "69b104ad48cc3bed67a21866d6febc068018b367cffbdecc52e2e892d0e85fe9",
+      "path": "data/source-captures/tn3d/20261129T030225Z/linked-document-4.docx",
+      "discovered_from": "TN3D Index/Sites page anchor"
+    }
+  ],
+  "docx_links_found": 4,
+  "note": "Original response bodies are preserved as downloaded. This is a source snapshot, not a claim that the pages are still current."
+}
