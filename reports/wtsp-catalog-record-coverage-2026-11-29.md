@@ -46,13 +46,11 @@ None of the historical row counts below is a unique-site count. Repeated sites a
 
 ## 3. Repository-wide source-corpus measures
 
-The dated coverage matrix reports:
-- 15 case folders under `data/historical-records`;
-- 31 historical-record JSONL files;
-- 64 unique source-artifact manifest records;
-- 58 manifest records with primary raw-archive pointers;
-- 61 archive file references including copies and six failed mirror aliases;
-- 63 source-register entries.
+Current repository inventory at this report revision:
+- 19 case folders under `data/historical-records/`;
+- 57 historical-record JSONL files;
+- 79 source-artifact manifest records, 73 with a `raw_archive.path`;
+- 93 source-register entries (S01–S93).
 
 These are repository bookkeeping measures, not counts of websites. A registered artifact is not necessarily a successfully acquired binary, and a raw source-page archive is not the same thing as an archive of a website listed by that page.
 
