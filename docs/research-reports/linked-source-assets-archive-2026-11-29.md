@@ -63,3 +63,18 @@ A follow-up workflow retried all 13 failed `www.ogjc.osaka-gu.ac.jp` asset paths
 - `data/linked-assets.jsonl` now records the original URL, primary-host recovery URL, capture metadata and explicit soft-404 status. The original ogjc URL remains recorded as a failed TLS alias; the alternate host is not substituted into source provenance.
 
 Thus the linked-asset crawl has 158 original-host captures plus 12 valid alternate-host recoveries. One asset remains unresolved (the TN3E image soft-404); the two hostnames are retained as separate observations.
+
+
+## Final linked-asset registry reconciliation — 29 November 2026
+
+The 9 URLs that the crawl classified as already archived were cross-matched to existing original DOC/DOCX/PDF source artifacts and added to `data/linked-assets.jsonl` as `already_archived_as_source_artifact`, without copying or relabeling their existing archive bytes. The linked-assets registry now contains exactly 180 unique URL records:
+
+| Status | URLs |
+|---|---:|
+| Newly archived from original linked URL | 158 |
+| Recovered from primary host after old-host TLS failure | 12 |
+| Already archived under registered source-artifact records | 9 |
+| Unresolved soft-404 response | 1 |
+| **Total discovered** | **180** |
+
+Therefore, original bytes are preserved for 179 of 180 discovered linked URLs. The single unresolved item is the TN3E `Index-TN3E_clip_image002.png` link, which returned an HTML 404 page on the primary host. `data/linked-assets.jsonl` now provides one stable record per discovered URL, including provenance and archive/recovery status.
