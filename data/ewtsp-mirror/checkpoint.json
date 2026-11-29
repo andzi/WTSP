@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "http://digilib.uin-suka.ac.id/8079/1/BAB%20I%2C%20V%2C%20DAFTAR%20PUSTAKA.pdf",
-    "https://eprints.uns.ac.id/9139/1/80812207200909511.pdf",
-    "http://repository.unsada.ac.id/635/1/PENGEMBANGAN%20PRODUK%20GANTUNGAN%20KUNCI%20%20DENGAN%20METODE%20TRIZ%20UNTUK%20MENINGKATKAN%20PENJUALAN%20PRODUK.pdf",
-    "http://digilib.its.ac.id/public/ITS-Undergraduate-12645-Paper.pdf",
-    "https://eprints.umm.ac.id/61839/1/pendahuluan.pdf",
-    "https://media.neliti.com/media/publications/188585-ID-penerapan-metode-5s-dan-perancangan-fasi.pdf",
-    "https://media.neliti.com/media/publications/93821-ID-usulan-perbaikan-kualitas-pelayanan-pada.pdf",
-    "http://repository.wima.ac.id/5261/7/BAB%206.pdf",
-    "http://dosen.univpancasila.ac.id/dosenfile/4295211009143381690509June2015.pdf",
-    "http://www.untag-smd.ac.id/files/Perpustakaan_Digital_2/PUBLIC%20POLICY%20Public%20administration%20and%20public%20policy%20102%20Strategic%20Management%20for%20Public%20and%20Non.pdf",
     "https://e-library.toyota.co.id/e-lib/repository/Lean-Six-Sigma-Approaches-in-Manufacturing-Services-and-Production.pdf",
     "http://repositorii.urindo.ac.id/repository2/files/original/921702a2970e18d361e9dd3cf0443d96e3664cc7.pdf",
     "http://lib.unnes.ac.id/35102/1/UPLOAD_HENDRAS.pdf",
@@ -1293,9 +1283,12 @@
     "http://contents.kocw.or.kr/document/wcu/2012/JunNam/LeeBongKee_04/02_6_TRIZ.pdf",
     "http://dgpi.escatep.ipn.mx/images/pdf/Asignaturasf%20PDF/Innovacion%20empresarial/MFEB25%20Gesti%C2%A2n%20en%20PyMES%20para%20la%20innovaci%C2%A2n.pdf",
     "http://di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf",
+    "http://digilib.its.ac.id/public/ITS-Undergraduate-12645-Paper.pdf",
+    "http://digilib.uin-suka.ac.id/8079/1/BAB%20I%2C%20V%2C%20DAFTAR%20PUSTAKA.pdf",
     "http://digital.csic.es/bitstream/10261/10212/1/AC111_1_Lozano%20Suaza.pdf?origin=publication_detail",
     "http://dl.ifip.org/db/conf/ifip5-4/cai2008/RegazzoniN08.pdf",
     "http://dl.lib.uom.lk/bitstream/handle/123/16638/TH4391-2.pdf?sequence=2&isAllowed=y",
+    "http://dosen.univpancasila.ac.id/dosenfile/4295211009143381690509June2015.pdf",
     "http://dsp.tecnalia.com/bitstream/handle/11556/1006/jmse-08-00823.pdf?sequence=1&isAllowed=y",
     "http://earsiv.cankaya.edu.tr:8080/xmlui/bitstream/handle/20.500.12416/4741/%C3%87elebi%20Yaz%C4%B1c%C4%B1o%C4%9Flu%2C%20N.%20Mine.pdf?sequence=1&isAllowed=y",
     "http://elearning.kocw.net/document/wcu/2012/JunNam/LeeBongKee_04/02_5_TRIZ.pdf",
@@ -1342,6 +1335,8 @@
     "http://repositorio.udlap.mx/xmlui/bitstream/handle/123456789/13316/Manuscript.pdf?sequence=1&isAllowed=y",
     "http://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
     "http://repository.ubaya.ac.id/4315/13/Aplikasi%20Metode%20TRIZ%20dalam%20Upaya%20Perbaikan%20Kualitas%20Layanan_2013.pdf",
+    "http://repository.unsada.ac.id/635/1/PENGEMBANGAN%20PRODUK%20GANTUNGAN%20KUNCI%20%20DENGAN%20METODE%20TRIZ%20UNTUK%20MENINGKATKAN%20PENJUALAN%20PRODUK.pdf",
+    "http://repository.wima.ac.id/5261/7/BAB%206.pdf",
     "http://scholar.unand.ac.id/49015/32/04.%20Daftar%20Pustaka.pdf",
     "http://search.shamaa.org/PDF/Articles/EGJfeau/JfeauVol32No4P2Y2016/jfeau_2016-v32-n4-p2_463-539.pdf",
     "http://sites.cjcu.edu.tw/wSiteFile/File/C0200/1611041456023%E5%AA%92%E9%AB%94%E7%B3%BB%E9%99%B3%E7%82%AB%E5%8A%A9%E5%8A%A9%E7%90%86%E6%95%99%E6%8E%88.pptx",
@@ -1394,6 +1389,7 @@
     "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
     "http://www.singep.org.br/4singep/resultado/684.pdf",
     "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
+    "http://www.untag-smd.ac.id/files/Perpustakaan_Digital_2/PUBLIC%20POLICY%20Public%20administration%20and%20public%20policy%20102%20Strategic%20Management%20for%20Public%20and%20Non.pdf",
     "http://www.utepsa.edu/v2/docs/CONVENIOS%20INTERNACIONALES.pdf",
     "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
     "http://www.uv.mx/personal/ermeneses/files/2019/02/Clase10-TRIZ_parte1.pdf",
@@ -1429,6 +1425,8 @@
     "https://dtk.tankonyvtar.hu/xmlui/bitstream/handle/123456789/7577/G3_02_fejlesztes_modszertani_ismeretek.pdf?sequence=1&isAllowed=y",
     "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y",
     "https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf",
+    "https://eprints.umm.ac.id/61839/1/pendahuluan.pdf",
+    "https://eprints.uns.ac.id/9139/1/80812207200909511.pdf",
     "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
     "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
     "https://europark.arp.pl/aktualnosci/innowacje-za-pomoca-triz-wprowadzenie/program_triz_5.06_v2-3.pdf",
@@ -1449,6 +1447,8 @@
     "https://lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf",
     "https://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
     "https://matriz.org/wp-content/uploads/2020/10/MATRIZ-Online-Forum-2020-Report-VS.pdf",
+    "https://media.neliti.com/media/publications/188585-ID-penerapan-metode-5s-dan-perancangan-fasi.pdf",
+    "https://media.neliti.com/media/publications/93821-ID-usulan-perbaikan-kualitas-pelayanan-pada.pdf",
     "https://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1",
     "https://nptel.ac.in/content/storage2/courses/107108010/mod01/lec01.pdf",
     "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
@@ -15968,15 +15968,55 @@
     {
       "url": "https://dspace.uii.ac.id/bitstream/handle/123456789/16579/06%20daftar%20pustaka.pdf?sequence=12&isAllowed=y",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "http://digilib.uin-suka.ac.id/8079/1/BAB%20I%2C%20V%2C%20DAFTAR%20PUSTAKA.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://eprints.uns.ac.id/9139/1/80812207200909511.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "http://repository.unsada.ac.id/635/1/PENGEMBANGAN%20PRODUK%20GANTUNGAN%20KUNCI%20%20DENGAN%20METODE%20TRIZ%20UNTUK%20MENINGKATKAN%20PENJUALAN%20PRODUK.pdf",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "http://digilib.its.ac.id/public/ITS-Undergraduate-12645-Paper.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://eprints.umm.ac.id/61839/1/pendahuluan.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://media.neliti.com/media/publications/188585-ID-penerapan-metode-5s-dan-perancangan-fasi.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://media.neliti.com/media/publications/93821-ID-usulan-perbaikan-kualitas-pelayanan-pada.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "http://repository.wima.ac.id/5261/7/BAB%206.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "http://dosen.univpancasila.ac.id/dosenfile/4295211009143381690509June2015.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "http://www.untag-smd.ac.id/files/Perpustakaan_Digital_2/PUBLIC%20POLICY%20Public%20administration%20and%20public%20policy%20102%20Strategic%20Management%20for%20Public%20and%20Non.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T16:45:37.673568+00:00",
+  "updated_utc": "2026-11-29T16:46:30.401612+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 30,
+    "remaining": 20,
     "captures": 1077,
-    "failures": 137
+    "failures": 147
   },
   "failure_retry_passes": 1
 }
