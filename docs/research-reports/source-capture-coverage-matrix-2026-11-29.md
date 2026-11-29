@@ -15,7 +15,7 @@
 | TN2A | Final Index 49 | Sites 49 | Preliminary HTML 62 | 5 | Final pair code-aligned; preliminary HTML exposes 62 vs 81 declared; linked DOCX remains unavailable |
 | TN2F | Final Index 44 | Sites 44 | Preliminary 2019: 68; 2020 copy: 68 | Cross-reference Index 6; description subset 6 | Final pair captured; preliminary versions kept separate; 24 △ records remain preliminary-only |
 | TN3A | — | — | Preliminary targeted row 1 (no code) | 2 | Preliminary HTML and linked DOCX byte-preserved; one MindTools row captured without an original code; original coded TN3A Index/Sites pair remains unavailable |
-| TN3A2 | — | — | Targeted Index subset 2 | 3 | Original Index + Sites HTML pair and linked DOCX byte-preserved; only two targeted Index records structured; source Index lists 194 sites |
+| TN3A2 | 95 visible Index rows | 96 Sites anchors | Complete visible Index/Sites extraction | 4 | Original Index + Sites HTML and linked DOCX preserved; 95/96 codes match; Sites-only TN3A2-07; Index declares 194 search results but evaluation subtotals sum to 170 |
 | TN3B | — | — | Targeted Index subset 10; description subset 4 | 3 | Original Index + Sites HTML pair and linked DOCX byte-preserved; structured records remain targeted subsets |
 | TN3C | — | — | Targeted Index subset 18; description subset 2 | 3 | Original Index + Sites HTML pair and linked DOCX byte-preserved; structured records remain targeted subsets |
 | TN3D | — | — | Targeted Index subset 7; description subset 5 | 3 | Original Index + Sites HTML pair and linked DOCX byte-preserved; structured records remain targeted subsets |
@@ -46,7 +46,7 @@
 
 1. **DE Sites description fidelity:** if needed, add separately attributed concise summaries for selected records; do not treat the 52-row anchor map as a full prose transcription.
 2. **TN3E source recovery, then full TN3B/C/D Index imports:** TN3E's accessible rendering is incomplete against its own section counts; recover the companion DOCX or a complete authoritative rendering before importing. Then replace targeted-only TN3B/C/D coverage with complete, source-verified imports while preserving existing targeted files and provenance.
-3. **TN3A2 full Index import:** the source lists 194 sites; only two targeted records are currently captured.
+3. **TN3A2 extraction:** completed 95 visible Index rows and 96 Sites description anchors; 95 codes match, with TN3A2-07 present only in Sites. The 194 search-result total versus 170 evaluation subtotal remains an unresolved source-level count discrepancy.
 4. **TN3A original coded Index recovery:** inspect the registered DOCX if it becomes accessible; the preliminary no-code MindTools candidate is captured, but TN3A-04 remains unresolved.
 5. **JP/KR source-to-record audits:** verify row-by-row alignment, source dates, and field completeness.
 6. **TN2A preliminary DOCX recovery:** revisit the 19-row gap if the source file becomes accessible.
@@ -130,3 +130,8 @@ Current artifact register: 61 unique records; 59 have raw archive references. On
 ## Final registered source-archive check — 29 November 2026
 
 The public Taiwan Stage 3a LinkedIn announcement was captured as a raw `text/html` response (197,628 bytes; HTTP 200) at `data/source-captures/unarchived-html/20261129T040157Z/`. The source-artifact register now has 61 unique records, 59 with raw archive references, and two failed TN3D mirror aliases whose primary-host equivalents are preserved separately. A repository-wide integrity check found all 61 raw archive paths in the Git tree with matching byte sizes. No further registered source artifacts remain without an original-response archive except the two mirror aliases, which are explicitly documented as failures.
+
+
+## TN3A2 complete visible source-pair extraction — 29 November 2026
+
+The full visible TN3A2 source pair is now transcribed into `data/historical-records/tn3a2/index-tn3a2.jsonl` (95 rows) and `sites-tn3a2.jsonl` (96 anchors). Ninety-five codes match; TN3A2-07 is present only on the Sites page. The Index's visible anchor text TN3A2-20a is retained as a distinct code even though its hyperlink target points to TN3A2-20. The extraction preserves raw row/block HTML and does not infer missing records. The Index says the Yahoo search returned 194 sites, while its displayed evaluation subtotals add to 170; the 24-site gap remains unresolved. See `data/historical-records/tn3a2/extraction-report.md`.
