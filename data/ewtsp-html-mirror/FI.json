@@ -1,0 +1,38 @@
+{
+  "country_code": "FI",
+  "country": "Finland",
+  "folder_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/",
+  "queue": [],
+  "queued": [
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Finland-230729.html"
+  ],
+  "done": [
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Finland-230729.html"
+  ],
+  "records": {
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Finland-230729.html": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Finland-230729.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Finland-230729.html",
+      "path": "eWTSP-html/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Finland-230729.html",
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 27696,
+      "sha256": "3ce095ec979230bd5076ede6dcdd09316c7ea367b395d74d73b86864d44ce252",
+      "last_modified": "Sat, 21 Oct 2023 07:15:25 GMT"
+    }
+  },
+  "failures": [],
+  "skipped_links": [],
+  "updated_utc": "2026-11-29T22:12:30.097434+00:00",
+  "last_batch": {
+    "processed": 1,
+    "remaining": 0,
+    "captured_html": 1,
+    "failures": 0
+  },
+  "verification": {
+    "unresolved_same_country_html_links": [],
+    "rewritten_local_html_links": 0,
+    "complete": true
+  }
+}
