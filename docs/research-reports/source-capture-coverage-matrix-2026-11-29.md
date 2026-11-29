@@ -10,7 +10,7 @@
 |---|---:|---:|---:|---:|---|
 | DE | Index 52 (36 DE + 16 DEx) | Sites anchors 52 (36 DE + 16 DEx) | Neglected 14 | 4 | All 52 Sites descriptions transcribed with raw HTML blocks; 51 contain narrative text and DEx-16 has no substantive narrative; DE-03 owner form/PDF remains separate |
 | JP | Index 26 | Sites 26 | — | 4 | Paired capture; equal row counts, source-level completeness audit still needed |
-| KR | Index 26 | Sites 26 | — | 4 | Paired capture; equal row counts, source-level completeness audit still needed |
+| KR | Index 26 | Sites 26 (KR-01–13, KR-15–27) | Complete 26-record Sites narrative extraction | 4 | All 26 descriptions transcribed with raw HTML blocks; KR-14 absent from source and not invented; existing non-verbatim summaries retained separately |
 | MY | Index 18 (1 ◎, 4 □, 13 △) | Sites 5 (MY-01, -02, -05, -06, -07) | — | 3 | Five forms match all 1 ◎ + 4 □ records; 13 △ entries have no forms. Sites editor note says six, but five render (one-count discrepancy) |
 | TN2A | Final Index 49 | Sites 49 | Preliminary HTML 62 | 5 | Final pair code-aligned; preliminary HTML exposes 62 vs 81 declared; linked DOCX remains unavailable |
 | TN2F | Final Index 44 | Sites 44 | Preliminary 2019: 68; 2020 copy: 68 | Cross-reference Index 6; description subset 6 | Final pair captured; preliminary versions kept separate; 24 △ records remain preliminary-only |
@@ -176,3 +176,8 @@ The original TN3A preliminary DOCX is preserved byte-for-byte (106,297 bytes; SH
 ## DE Sites-DE complete description transcription — 29 November 2026
 
 All 52 existing DE Sites historical records have now been enriched from the archived Sites-DE HTML. The source contains 36 DE anchors and 16 DEx anchors; all 52 codes match the existing record set with no duplicates, omissions or extras. 51 records contain narrative text; DEx-16 has no substantive narrative, but its complete source block is preserved. Each record now includes raw_description, source line HTML, description paragraph HTML and complete source block HTML. Existing historical IDs, source order, Index cross-reference IDs and source-section classifications were retained. See `data/historical-records/de/sites-de-extraction-report.md`.
+
+
+## Korea Stage 3a complete description transcription — 29 November 2026
+
+All 26 existing Korea Sites records have been enriched from the archived combined Stage 3a HTML. The source contains KR-01–13 and KR-15–27; KR-14 is absent. All 26 anchors match existing records with no duplicates, omissions or extras. All 26 have narrative text. The original source description blocks, line HTML and paragraph HTML are now preserved alongside the earlier non-verbatim summaries. See `data/historical-records/kr/sites-kr-extraction-report.md`.
