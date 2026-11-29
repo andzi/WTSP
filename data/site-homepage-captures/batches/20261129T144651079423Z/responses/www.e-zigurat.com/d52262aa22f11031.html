@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="theme-color" content="#ffffff">
+
+    <title>ZIGURAT | La Escuela Online del Sector AECO</title>
+
+    <meta name="description" content="ZIGURAT es la escuela internacional online para el sector AECO, especializada en BIM, IA, transformación digital, sostenibilidad y liderazgo de proyectos."/>
+    <link rel="stylesheet" href="https://pdcc.gdpr.es/pdcc.min.css">
+<script nonce="zwamAWIoqz4SPEArluQz6Q==" charset="utf-8" src="https://pdcc.gdpr.es/pdcc.min.js"></script>
+<script nonce="zwamAWIoqz4SPEArluQz6Q==" type="application/javascript">
+    if (window.PDCookieConsent) {
+    PDCookieConsent.config({
+        "brand": {
+            "dev": false,
+            "name": "Rgpd.3-0advocats.com",
+            "url": "https://3-0advocats.com"
+        },
+        "consentDays": 365,
+        "cookiePolicyLink": "https://www.e-zigurat.com/es/politica-de-cookies-zigurat/",
+        "hideModalIn": ["https://www.e-zigurat.com/es/politica-de-cookies-zigurat/", "https://www.e-zigurat.com/es/politica-de-cookies-zigurat/"],
+        "styles": {
+            "primaryButton": {
+                "bgColor": "#43CF96",
+                "txtColor": "#000000"
+            },
+            "secondaryButton": {
+                "bgColor": "#322F44",
+                "txtColor": "#F5FFF8"
+            }
+        }
+    });
+
+    PDCookieConsent.blockList([
+        {
+            "domain": "youtube",
+            "name": "YouTube",
+            "actived": true,
+            "editable": false,
+            "visible": false
+        },
+        {
+            "domain": "recaptcha",
+            "name": "Google reCAPTCHA",
+            "actived": true,
+            "editable": false,
+            "visible": false
+        },
+        {
+            "domain": "vimeo",
+            "name": "Vimeo",
+            "actived": true,
+            "editable": false,
+            "visible": false
+        },
+        {
+            "domain": "cloudflare",
+            "name": "CDN Zigurat",
+            "actived": true,
+            "editable": false,
+            "visible": false
+        },
+        {
+            "domain": "hubspot",
+            "name": "CDN Zigurat",
+            "actived": true,
+            "editable": false,
+            "visible": false
+        },
+        {
+            "domain": "e-zigurat",
+            "name": "CDN Zigurat",
+            "actived": true,
+            "editable": false,
+            "visible": false
+        },
+        {
+            "domain": "googletagmanager",
+            "name": "Cookies Analíticas"
+        },
+        {
+            "contain": "googletagmanager",
+            "name": "Cookies Analíticas"
+        },
+        {
+            "domain": "analytics",
+            "name": "Cookies Analíticas"
+        },
+        {
+            "contain": "analytics",
+            "name": "Cookies Analíticas"
+        },
+        {
+            "domain": "facebook",
+            "name": "Cookies de publicidad"
+        },
+        {
+            "contain": "facebook",
+            "name": "Cookies de publicidad"
+        },
+        {
+            "contain": "licdn",
+            "name": "Cookies de publicidad"
+        },
+        {
+            "contain": "linkedin",
+            "name": "Cookies de publicidad"
+        },
+        {
+            "contain": "hsadspixel",
+            "name": "Cookies de publicidad"
+        }
+    ]);
+    }
+    
+    window.ziguratConsentDays = 365;
+window.ziguratConsentClockSkewSeconds = 5;
+// Runs in the head, before HubSpot embeds and GTM. No personal form values enter dataLayer.
+(function () {
+    const fields = ['utm_campaign', 'utm_medium', 'utm_source', 'utm_content'];
+    const forms = new Map();
+    const instances = new WeakMap();
+    const seenConversions = new Set();
+    const formContainers = new Map();
+    const containerSelector = '#hsform, [data-hubspot-form]';
+    const formIdPattern = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i;
+    // Use the server's tolerance; absent or invalid configuration keeps future dates denied.
+    const clockSkewSeconds = Number.isInteger(window.ziguratConsentClockSkewSeconds)
+        && window.ziguratConsentClockSkewSeconds >= 0 ? window.ziguratConsentClockSkewSeconds : 0;
+    let lastConsent = '';
+
+    function readCookie(name) {
+        try {
+            const value = document.cookie.split('; ').find(part => part.startsWith(name + '='));
+            return value ? JSON.parse(decodeURIComponent(value.slice(name.length + 1))) : null;
+        }
+        catch { return null; }
+    }
+
+    function allows(cookie, domain) {
+        if (!cookie || typeof cookie.accepted !== 'boolean' || !Number.isInteger(cookie.decidedAt)
+            || !Array.isArray(cookie.blockList)) return false;
+        const age = Math.floor(Date.now() / 1000) - cookie.decidedAt;
+        const days = cookie.config?.consentDays ?? window.ziguratConsentDays;
+        if (!Number.isInteger(days) || days < 1 || days > 730) return false;
+        if (cookie.decidedAt <= 0 || age < -clockSkewSeconds || age >= Math.min(days, window.ziguratConsentDays) * 86400) return false;
+        let found = false;
+        for (const item of cookie.blockList) {
+            if (!item || typeof item !== 'object' || Array.isArray(item)) return false;
+            if (item.domain === domain || item.contain === domain) {
+                if (item.actived !== true) return false;
+                found = true;
+            }
+        }
+        return found;
+    }
+
+    function consent() {
+        const cookie = readCookie('pd_cc');
+        return { analytics: allows(cookie, 'analytics'), advertising: allows(cookie, 'facebook') };
+    }
+
+    function clean(value) {
+        // URLSearchParams already separates query fields; decoded delimiters belong to the value.
+        return typeof value === 'string' ? value.trim().slice(0, 500) : '';
+    }
+
+    function parseUtm(source) {
+        if (!source || typeof source !== 'object') return null;
+        const result = {};
+        fields.forEach(field => { const value = clean(source[field]); if (value) result[field] = value; });
+        return Object.keys(result).length ? result : null;
+    }
+
+    function landingUtm() {
+        // Discard an accidentally concatenated campaign before decoding legitimate %3F/%26 values.
+        const query = window.location.search.slice(1).split(/\?utm_[a-z0-9_]+=/i, 1)[0];
+        const params = new URLSearchParams(query);
+        const values = {};
+        fields.forEach(field => { values[field] = params.get(field); });
+        const current = parseUtm(values);
+        if (current) return current;
+        try {
+            const saved = JSON.parse(sessionStorage.getItem('zigurat_url_utm'));
+            return saved?.path === window.location.pathname ? parseUtm(saved.utm) : null;
+        } catch { return null; }
+    }
+
+    const landing = landingUtm();
+    // Preserve the existing page-scoped context, without extending pre-consent storage across pages.
+    if (landing) {
+        try { sessionStorage.setItem('zigurat_url_utm', JSON.stringify({ path: window.location.pathname, utm: landing })); }
+        catch { /* Storage may be unavailable. The current URL remains the source. */ }
+    }
+
+    function activeUtm() {
+        const state = consent();
+        return landing || ((state.analytics || state.advertising) ? parseUtm(readCookie('zigurat_utm')) : null);
+    }
+
+    function populate(form) {
+        const utm = activeUtm();
+        if (!utm) return;
+        // A partial new campaign never borrows missing values from the previous campaign cookie.
+        fields.forEach(field => {
+            if (!utm[field]) return; // Keep the form's configured defaults for missing fields.
+            form.querySelectorAll(`input[name="${field}"], textarea[name="${field}"]`).forEach(input => {
+                if (input.value === utm[field]) return;
+                input.value = utm[field];
+                input.dispatchEvent(new Event('input', { bubbles: true }));
+                input.dispatchEvent(new Event('change', { bubbles: true }));
+            });
+        });
+    }
+
+    function syncConsent() {
+        const state = consent();
+        const signature = JSON.stringify(state);
+        if (signature === lastConsent) return;
+        const initialDecision = lastConsent === '';
+        lastConsent = signature;
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: 'zigurat_consent_state', zigurat_consent: state });
+        // Changes in either direction must reach loaded tags on restored / foregrounded pages.
+        // Only the initial full grant stays with the GTM bootstrap, after its regional default.
+        if (!initialDecision || !state.analytics || !state.advertising) {
+            window.gtag('consent', 'update', {
+                analytics_storage: state.analytics ? 'granted' : 'denied',
+                ad_storage: state.advertising ? 'granted' : 'denied',
+                ad_user_data: state.advertising ? 'granted' : 'denied',
+                ad_personalization: state.advertising ? 'granted' : 'denied'
+            });
+        }
+        if ((state.analytics || state.advertising) && landing) {
+            const expiry = new Date(Date.now() + window.ziguratConsentDays * 86400000).toUTCString();
+            const value = encodeURIComponent(JSON.stringify(landing));
+            const suffix = `; path=/; expires=${expiry}; SameSite=Strict${location.protocol === 'https:' ? '; Secure' : ''}`;
+            try {
+                if (!readCookie('zigurat_utm_first')) document.cookie = `zigurat_utm_first=${value}${suffix}`;
+                document.cookie = `zigurat_utm=${value}${suffix}`;
+            } catch { /* A blocked cookie must not stop form initialization. */ }
+        }
+        forms.forEach(records => records.forEach(record => populate(record.form)));
+        window.dispatchEvent(new CustomEvent('zigurat:consent', { detail: state }));
+    }
+
+    function ready(node) {
+        const container = node.closest(containerSelector);
+        if (!container) return;
+        container.dataset.ziguratReady = 'true';
+        const timer = formContainers.get(container);
+        if (timer) clearTimeout(timer);
+        formContainers.set(container, null);
+        container.querySelector('[data-form-load-error]')?.remove();
+    }
+
+    function watchContainers(root) {
+        const containers = [...(root.querySelectorAll?.(containerSelector) || [])];
+        if (root.matches?.(containerSelector)) containers.push(root);
+        containers.forEach(container => {
+            if (formContainers.has(container)) return;
+            const timer = setTimeout(() => {
+                if (!container.isConnected || container.dataset.ziguratReady) return;
+                const language = document.documentElement.lang.split('-')[0];
+                const text = {
+                    es: 'El formulario está tardando en cargar. Puedes recargar la página para volver a intentarlo.',
+                    en: 'The form is taking a while to load. You can reload the page to try again.',
+                    pt: 'O formulário está a demorar a carregar. Pode recarregar a página para tentar novamente.'
+                };
+                const error = document.createElement('p');
+                error.dataset.formLoadError = 'true';
+                error.setAttribute('role', 'status');
+                error.textContent = text[language] || text.en;
+                container.appendChild(error);
+            }, 20000);
+            formContainers.set(container, timer);
+        });
+    }
+
+    function pruneForms() {
+        forms.forEach((records, id) => {
+            records.forEach(record => {
+                if (!record.form.isConnected) {
+                    record.form.removeEventListener('submit', record.submit, true);
+                    instances.delete(record.form);
+                    records.delete(record);
+                }
+            });
+            if (!records.size) forms.delete(id);
+        });
+        formContainers.forEach((timer, container) => {
+            if (container.isConnected) {
+                const hasInstance = [...forms.values()].some(records => [...records].some(record => container.contains(record.form)));
+                if (!container.dataset.ziguratReady || hasInstance) return;
+                delete container.dataset.ziguratReady;
+            }
+            if (timer) clearTimeout(timer);
+            formContainers.delete(container);
+        });
+        watchContainers(document);
+    }
+
+    function register(form, suppliedId) {
+        const id = suppliedId || form.dataset.formId;
+        if (!formIdPattern.test(id || '')) return;
+        const previous = instances.get(form);
+        if (previous?.form === form) {
+            populate(form);
+            if (form.tagName === 'FORM' && form.querySelector('input, select, textarea, button')) ready(form);
+            window.dispatchEvent(new CustomEvent('zigurat:form-ready', { detail: { form } }));
+            return;
+        }
+        const record = { form, emitted: false, pending: false,
+            submit: () => { record.emitted = false; record.pending = true; populate(form); } };
+        instances.set(form, record);
+        if (!forms.has(id)) forms.set(id, new Set());
+        forms.get(id).add(record);
+        if (form.tagName === 'FORM' && form.querySelector('input, select, textarea, button')) ready(form);
+        form.addEventListener('submit', record.submit, true);
+        populate(form);
+        window.dispatchEvent(new CustomEvent('zigurat:form-ready', { detail: { form } }));
+    }
+
+    function scan(root) {
+        watchContainers(root);
+        if (root.matches?.('form[data-form-id]')) register(root);
+        root.querySelectorAll?.('form[data-form-id]').forEach(form => register(form));
+        const errors = [...(root.querySelectorAll?.('.hs_error_rollup') || [])];
+        if (root.matches?.('.hs_error_rollup')) errors.push(root);
+        errors.forEach(error => {
+            error.setAttribute('role', 'alert');
+            error.setAttribute('aria-live', 'polite');
+        });
+    }
+
+    function trustedMessage(event) {
+        if (event.origin === window.location.origin && event.source === window) return true;
+        if (!/^https:\/\/(?:[a-z0-9-]+\.)?hsforms\.com$/.test(event.origin)) return false;
+        return Array.from(document.querySelectorAll('iframe')).some(frame => {
+            try { return frame.contentWindow === event.source && new URL(frame.src).origin === event.origin; }
+            catch { return false; }
+        });
+    }
+
+    window.addEventListener('message', event => {
+        const data = event.data;
+        if (!data || typeof data !== 'object' || data.type !== 'hsFormCallback' || !trustedMessage(event)) return;
+        const id = data.id || data.data?.formGuid;
+        if (!formIdPattern.test(id || '')) return;
+        pruneForms();
+        scan(document);
+        const frame = Array.from(document.querySelectorAll('iframe')).find(item => item.contentWindow === event.source);
+        if (frame && data.eventName === 'onFormReady') {
+            register(frame, id);
+            ready(frame);
+        }
+        const records = [...(forms.get(id) || [])];
+        if (!records.length) return;
+        if (data.eventName === 'onFormReady') records.forEach(record => { populate(record.form); ready(record.form); });
+        if (data.eventName === 'onFormFailedValidation') {
+            records.forEach(record => window.dispatchEvent(new CustomEvent('zigurat:form-invalid', { detail: { form: record.form } })));
+        }
+        // onFormSubmit is an attempt; only onFormSubmitted confirms the persisted submission.
+        if (data.eventName !== 'onFormSubmitted') return;
+        const rawConversion = data.data?.conversionId;
+        const conversion = typeof rawConversion === 'string' && formIdPattern.test(rawConversion) ? rawConversion : null;
+        const pending = records.filter(record => record.pending);
+        const record = pending.length === 1 ? pending[0] : records.length === 1 ? records[0] : null;
+        // With repeated form GUIDs, a legacy callback without an instance/conversion ID is ambiguous.
+        if (!conversion && !record) return;
+        const key = conversion ? `${id}:${conversion}` : null;
+        if (key ? seenConversions.has(key) : record.emitted) return;
+        if (key) seenConversions.add(key);
+        if (record) { record.emitted = true; record.pending = false; }
+        window.dataLayer.push({
+            event: 'zigurat_form_success', form_id: id, conversion_id: conversion,
+            page_path: window.location.pathname, language: document.documentElement.lang,
+            zigurat_consent: consent()
+        });
+    });
+
+    // Stable contract for GTM templates, independent of translated CMP labels. Landing only, never old cookies.
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('consent', 'default', {
+        analytics_storage: 'denied', ad_storage: 'denied',
+        ad_user_data: 'denied', ad_personalization: 'denied'
+    });
+    window.dataLayer.push({ zigurat_landing: { page_location: window.location.href, utm: landing } });
+    window.ziguratMeasurement = { consent, populate, scan };
+    syncConsent();
+    // The CMP writes a cookie then reloads; there is no documented pdcc:accept event.
+    // Re-read on page entry and foregrounding; never synthesize a provider event or patch its reload.
+    window.addEventListener('pageshow', syncConsent);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) syncConsent(); });
+    function initializeForms() {
+        scan(document);
+        const observer = new MutationObserver(records => {
+            pruneForms();
+            records.forEach(record => record.addedNodes.forEach(node => {
+                if (node.nodeType !== 1) return;
+                scan(node);
+                const form = node.closest('form[data-form-id]');
+                if (form) register(form);
+            }));
+        });
+        function observeForms() {
+            scan(document);
+            observer.observe(document.body, { childList: true, subtree: true });
+        }
+        observeForms();
+        window.addEventListener('pageshow', observeForms);
+        window.addEventListener('pagehide', () => {
+            observer.disconnect();
+            formContainers.forEach(timer => { if (timer) clearTimeout(timer); });
+            formContainers.clear();
+        });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initializeForms, { once: true });
+    else initializeForms();
+}());
+
+</script>
+
+
+    <link rel="shortcut icon" type="image/x-icon" href="https://www.e-zigurat.com/images/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://www.e-zigurat.com/apple-touch-icon.png">
+
+    <link rel="canonical" href="https://www.e-zigurat.com/es/" />
+
+    <link rel="alternate" hreflang="es" href="https://www.e-zigurat.com/es/" />
+            <link rel="alternate" hreflang="pt" href="https://www.e-zigurat.com/pt-br/" />
+            <link rel="alternate" hreflang="en" href="https://www.e-zigurat.com/en/" />
+            <link rel="alternate" hreflang="x-default" href="https://www.e-zigurat.com/en/" />
+    
+    <link rel="stylesheet" href="https://www.e-zigurat.com/css/fonts.css">
+    <link rel="preload" href="https://www.e-zigurat.com/fonts/Gantari/Gantari-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="https://www.e-zigurat.com/fonts/Gantari/Gantari-Bold.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="https://www.e-zigurat.com/fonts/Iconset/Iconset.woff2?ilfndr" as="font" type="font/woff2" crossorigin>
+
+    <meta property="og:site_name" content="ZIGURAT Institute of Technology">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://www.e-zigurat.com/es/">
+<meta property="og:title" content="ZIGURAT | La Escuela Online del Sector AECO">
+<meta property="og:description" content="ZIGURAT es la escuela internacional online para el sector AECO, especializada en BIM, IA, transformación digital, sostenibilidad y liderazgo de proyectos.">
+<meta property="og:image" content="https://www.e-zigurat.com/images/open-graph/zigurat-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta name="twitter:image" content="https://www.e-zigurat.com/images/open-graph/zigurat-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+
+                        <link rel="preload" href="https://www.e-zigurat.com/storage/7422/conversions/WEB_banner_mobile_rankings_ELMUNDO_768x768_ES-webp-768x768.webp" as="image" type="image/webp" media="(max-width: 767px)" fetchpriority="high">
+        <link rel="preload" href="https://www.e-zigurat.com/storage/7430/conversions/web_banner_rankings_ELMUNDO_1920_550_ES-(2)-webp-1920x360.webp" as="image" type="image/webp" media="(min-width: 768px)" fetchpriority="high">
+                <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.e-zigurat.com/es/#webpage","url":"https://www.e-zigurat.com/es/","name":"ZIGURAT | La Escuela Online del Sector AECO","inLanguage":"es","isPartOf":{"@id":"https://www.e-zigurat.com/es/#website"},"about":{"@id":"https://www.e-zigurat.com/es/#organization"},"mainEntity":{"@id":"https://www.e-zigurat.com/es/#organization"}},{"@type":"WebSite","@id":"https://www.e-zigurat.com/es/#website","url":"https://www.e-zigurat.com/es/","name":"ZIGURAT Institute of Technology","description":"Escuela Online de Arquitectura, Ingeniería y Tech Management","publisher":{"@id":"https://www.e-zigurat.com/es/#organization"},"inLanguage":"es"},{"@type":"CollegeOrUniversity","@id":"https://www.e-zigurat.com/es/#organization","name":"ZIGURAT Institute of Technology","alternateName":"ZIGURAT","url":"https://www.e-zigurat.com/es/","image":"https://www.e-zigurat.com/images/logo.svg","email":"info@e-zigurat.com","telephone":"+34-933-001-210","description":"Institución educativa especializada en formación online para profesionales de la arquitectura, la ingeniería, la construcción y la transformación digital. Ofrece másteres y posgrados en BIM Management, gestión de proyectos de la construcción, ingeniería estructural, instalaciones MEP, inteligencia artificial y tecnologías disruptivas.","foundingDate":"2001","slogan":"Transform Tomorrow Today","knowsLanguage":["es","en","pt-BR"],"address":{"@type":"PostalAddress","streetAddress":"Carrer dels Almogàvers, 66","postalCode":"08018","addressLocality":"Barcelona","addressRegion":"Cataluña","addressCountry":"ES"},"award":["Premio Francesc Santacana 2023 a la innovación en formación continua (IL3 - Universitat de Barcelona)","Nº1 en el Ranking de Másters Online de El Mundo, categoría Arquitectura (2025)","Nº1 en los Rankings de Financial Magazine en las categorías de Arquitectura, Medio Ambiente y Planificación Urbana durante tres años consecutivos (2023, 2024 y 2025)"],"contactPoint":[{"@type":"ContactPoint","telephone":"+34-933-001-210","email":"info@e-zigurat.com","contactType":"customer service","areaServed":"ES","availableLanguage":["Spanish","English","Portuguese"]},{"@type":"ContactPoint","telephone":"+34-910-60-61-29","contactType":"admissions","areaServed":"ES","availableLanguage":["Spanish","English","Portuguese"]},{"@type":"ContactPoint","telephone":"+44-203-76-90-296","contactType":"admissions","areaServed":"GB","availableLanguage":["English"]},{"@type":"ContactPoint","telephone":"+1-929-209-8292","contactType":"admissions","areaServed":"US","availableLanguage":["English"]},{"@type":"ContactPoint","telephone":"+55-61-4042-1251","contactType":"admissions","areaServed":"BR","availableLanguage":["Portuguese","Spanish","English"]}],"sameAs":["https://es.wikipedia.org/wiki/Zigurat_Institute","https://www.linkedin.com/school/ziguratinstitute/","https://www.instagram.com/ziguratinstitute/","https://www.facebook.com/zigurat.institute.of.technology/","https://www.youtube.com/@ZIGURATInstitute","https://es.trustpilot.com/review/e-zigurat.com"],"hasCredential":[{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"ISO 9001:2015 - Sistema de Gestión de la Calidad","url":"https://www.e-zigurat.com/storage/pdf/zigurat-iso-9001-2025-10-15-cast.pdf"},{"@type":"EducationalOccupationalCredential","credentialCategory":"degree","name":"Doble titulación con IL3 - Institut de Formació Contínua, Universitat de Barcelona"},{"@type":"EducationalOccupationalCredential","credentialCategory":"accreditation","recognizedBy":{"@type":"Organization","name":"CIOB","url":"https://www.ciob.org/about"}},{"@type":"EducationalOccupationalCredential","credentialCategory":"accreditation","recognizedBy":{"@type":"Organization","name":"Building Transformations","url":"https://www.buildingtransformations.org/"}},{"@type":"EducationalOccupationalCredential","credentialCategory":"accreditation","recognizedBy":{"@type":"Organization","name":"University of Derby","url":"https://www.derby.ac.uk/"}}]},{"@type":"ItemList","@id":"https://www.e-zigurat.com/es/#programs","name":"Escuela Online de Arquitectura, Ingeniería y Tech Management","numberOfItems":6,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"EducationalOccupationalProgram","name":"BIM Management","url":"https://www.e-zigurat.com/es/cursos/bim-management/","provider":{"@id":"https://www.e-zigurat.com/es/#organization"}}},{"@type":"ListItem","position":2,"item":{"@type":"EducationalOccupationalProgram","name":"Construction Management","url":"https://www.e-zigurat.com/es/cursos/construccion/","provider":{"@id":"https://www.e-zigurat.com/es/#organization"}}},{"@type":"ListItem","position":3,"item":{"@type":"EducationalOccupationalProgram","name":"Ingeniería de Estructuras","url":"https://www.e-zigurat.com/es/cursos/ingenieria-estructural/","provider":{"@id":"https://www.e-zigurat.com/es/#organization"}}},{"@type":"ListItem","position":4,"item":{"@type":"EducationalOccupationalProgram","name":"Ingeniería de Instalaciones MEP","url":"https://www.e-zigurat.com/es/cursos/instalaciones-mep/","provider":{"@id":"https://www.e-zigurat.com/es/#organization"}}},{"@type":"ListItem","position":5,"item":{"@type":"EducationalOccupationalProgram","name":"IA y Transformación Digital","url":"https://www.e-zigurat.com/es/cursos/ai-digital-transformation/","provider":{"@id":"https://www.e-zigurat.com/es/#organization"}}},{"@type":"ListItem","position":6,"item":{"@type":"EducationalOccupationalProgram","name":"Posgrados","url":"https://www.e-zigurat.com/es/cursos/arquitectura-ingenieria/","provider":{"@id":"https://www.e-zigurat.com/es/#organization"}}}]}]}</script>
+    <link rel="preload" as="style" href="https://www.e-zigurat.com/build/assets/app.dabff56b.css" nonce="zwamAWIoqz4SPEArluQz6Q==" /><link rel="modulepreload" href="https://www.e-zigurat.com/build/assets/app.ee052279.js" nonce="zwamAWIoqz4SPEArluQz6Q==" /><link rel="modulepreload" href="https://www.e-zigurat.com/build/assets/core.de9a7166.js" nonce="zwamAWIoqz4SPEArluQz6Q==" /><link rel="modulepreload" href="https://www.e-zigurat.com/build/assets/search.ba6183d7.js" nonce="zwamAWIoqz4SPEArluQz6Q==" /><link rel="stylesheet" href="https://www.e-zigurat.com/build/assets/app.dabff56b.css" nonce="zwamAWIoqz4SPEArluQz6Q==" /><script type="module" src="https://www.e-zigurat.com/build/assets/app.ee052279.js" nonce="zwamAWIoqz4SPEArluQz6Q=="></script><script type="module" src="https://www.e-zigurat.com/build/assets/search.ba6183d7.js" nonce="zwamAWIoqz4SPEArluQz6Q=="></script>        <link rel="modulepreload" href="https://www.e-zigurat.com/build/assets/hero.b3141dc6.js" nonce="zwamAWIoqz4SPEArluQz6Q==" /><link rel="modulepreload" href="https://www.e-zigurat.com/build/assets/core.de9a7166.js" nonce="zwamAWIoqz4SPEArluQz6Q==" /><link rel="modulepreload" href="https://www.e-zigurat.com/build/assets/navigation.191e9f3c.js" nonce="zwamAWIoqz4SPEArluQz6Q==" /><script type="module" src="https://www.e-zigurat.com/build/assets/hero.b3141dc6.js" nonce="zwamAWIoqz4SPEArluQz6Q=="></script>    <link rel="modulepreload" href="https://www.e-zigurat.com/build/assets/media.e3340f37.js" nonce="zwamAWIoqz4SPEArluQz6Q==" /><link rel="modulepreload" href="https://www.e-zigurat.com/build/assets/core.de9a7166.js" nonce="zwamAWIoqz4SPEArluQz6Q==" /><link rel="modulepreload" href="https://www.e-zigurat.com/build/assets/navigation.191e9f3c.js" nonce="zwamAWIoqz4SPEArluQz6Q==" /><script type="module" src="https://www.e-zigurat.com/build/assets/media.e3340f37.js" nonce="zwamAWIoqz4SPEArluQz6Q=="></script>    </head>
+<body>
+        <div id="sidebar" class="transition lg:hidden bg-tertiary z-20 fixed left-0 top-0 bottom-0 overflow-y-auto w-[calc(100vw-1rem)] max-w-[375px] text-white -translate-x-full duration-200 ease-linear flex flex-col">
+    <div class="flex justify-between items-center pl-4 pr-4 py-4">
+        <ul class="flex space-x-2 text-xs">
+            <li><a href="https://www.e-zigurat.com/es/" class="p-2">ES</a></li>
+            <li><a href="https://www.e-zigurat.com/en/" class="p-2">EN</a></li>
+            <li><a href="https://www.e-zigurat.com/pt-br/" class="p-2">PT</a></li>
+        </ul>
+        <button type="button" aria-label="Hide menu" class="p-1" data-toggle="sidebar">
+            <svg class="h-[1.275rem] w-[1.275rem]" viewBox="0 0 21 21" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><g transform="matrix(0.888925,0.888925,-1.06066,1.06066,-110.838,-229.632)"><path d="M214,56C214,55.448 213.465,55 212.807,55L193.193,55C192.535,55 192,55.448 192,56C192,56.552 192.535,57 193.193,57L212.807,57C213.465,57 214,56.552 214,56Z" class="fill-white" /></g><g transform="matrix(-0.888925,0.888925,1.06066,1.06066,131.272,-229.632)"><path d="M214,56C214,55.448 213.465,55 212.807,55L193.193,55C192.535,55 192,55.448 192,56C192,56.552 192.535,57 193.193,57L212.807,57C213.465,57 214,56.552 214,56Z" class="fill-white" /></g></svg>
+        </button>
+    </div>
+    <ul class="fs-sm overflow-y-auto">
+                <li class="nav-item group">
+            <a role="button" class="nav-link px-6 py-4 block relative caret">Másters</a>
+            <div class="max-h-0 group-[.active]:max-h-screen overflow-y-hidden"> 
+                <ul class="bg-tertiary-dark text-white">
+                    <li><a href="https://www.e-zigurat.com/es/nuestros-masteres/" class="block px-12 py-4">Másters</a></li>
+                                        <li><a href="https://www.e-zigurat.com/es/cursos/bim-management/" class="block px-12 py-4">BIM Management</a></li>
+                                        <li><a href="https://www.e-zigurat.com/es/cursos/construccion/" class="block px-12 py-4">Construction Management</a></li>
+                                        <li><a href="https://www.e-zigurat.com/es/cursos/ingenieria-estructural/" class="block px-12 py-4">Ingeniería de Estructuras</a></li>
+                                        <li><a href="https://www.e-zigurat.com/es/cursos/instalaciones-mep/" class="block px-12 py-4">Ingeniería de Instalaciones MEP</a></li>
+                                        <li><a href="https://www.e-zigurat.com/es/cursos/ai-digital-transformation/" class="block px-12 py-4">IA y Transformación Digital</a></li>
+                                    </ul>
+            </div>
+        </li>
+                                        <li class="nav-item"><a href="https://www.e-zigurat.com/es/cursos/arquitectura-ingenieria/" class="nav-link px-6 py-4 block">Posgrados</a></li>
+                            <li class="nav-item group">
+            <a role="button" class="nav-link px-6 py-4 block relative caret">Experiencia ZIGURAT</a>
+            <div class="max-h-0 group-[.active]:max-h-screen overflow-y-hidden">
+                <ul class="bg-tertiary-dark text-white">
+                    <li><a href="https://www.e-zigurat.com/es/metodologia-formacion-online/" class="block px-12 py-4">Metodología</a></li>
+                    <li><a href="https://www.e-zigurat.com/es/profesores/" class="block px-12 py-4">Equipo docente</a></li>
+                    <li><a href="https://www.e-zigurat.com/es/certificaciones-academicas/" class="block px-12 py-4">Certificaciones académicas</a></li>
+                </ul>
+            </div>
+        </li>
+        <li class="nav-item"><a href="https://www.e-zigurat.com/es/knowledge-hub/" class="nav-link px-6 py-4 block">Knowledge Hub</a></li>
+        <li class="nav-item group">
+            <a role="button" class="nav-link px-6 py-4 block relative caret">Actualidad</a>
+            <div class="max-h-0 group-[.active]:max-h-screen overflow-y-hidden">
+                <ul class="bg-tertiary-dark text-white">
+                                        <li><a href="https://www.e-zigurat.com/es/noticias-zigurat/" class="block px-12 py-4">Noticias</a></li>
+                                                            <li><a href="https://www.e-zigurat.com/es/blogs/" class="block px-12 py-4">Blog</a></li>
+                                        <li><a href="https://www.e-zigurat.com/es/eventos-de-ingenieria-y-arquitectura/" class="block px-12 py-4">Eventos</a></li>
+                </ul>
+            </div>
+        </li>
+        <li class="nav-item group">
+            <a role="button" class="nav-link px-6 py-4 block relative caret">Conócenos</a>
+            <div class="max-h-0 group-[.active]:max-h-screen overflow-y-hidden">
+                <ul class="bg-tertiary-dark text-white">
+                    <li><a href="https://www.e-zigurat.com/es/sobre-nosotros/" class="block px-12 py-4">Conócenos</a></li>
+                    <li><a href="https://www.e-zigurat.com/es/relaciones-institucionales/" class="block px-12 py-4">Relaciones Institucionales</a></li>
+                    <li><a href="https://www.e-zigurat.com/es/servicios-para-empresas-colaboraciones/" class="block px-12 py-4">Servicios para empresas</a></li>
+                    <li><a href="https://www.e-zigurat.com/es/employer-branding/" class="block px-12 py-4">Staff & Employer branding</a></li>
+                    <li><a href="https://www.e-zigurat.com/es/becas-ayuda-financiera/" class="block px-12 py-4">Ayudas Económicas</a></li>
+                    <li><a href="https://www.e-zigurat.com/es/contacto/" class="block px-12 py-4">Contáctanos</a></li>
+                </ul>
+            </div>
+        </li>
+        <li class="px-6 py-4">
+            <form method="get" action="https://www.e-zigurat.com/es/resultados/" class="relative flex items-center js-search-form">
+        <input type="hidden" name="_token" value="5ax41qucpwhCukRUzXOlf8MRFqTAop184lhrK4qM">
+        <input id="search-sidebar" type="text" name="search" autocomplete="off"
+                        class="js-search bg-transparent outline-none focus:ring-0 border-0 transition-colors
+                                    border-b border-b-white focus:border-b-white pr-8 pl-0 py-2 w-full text-white text-sm placeholder:text-white hidden peer
+                            "
+            maxlength="100"
+        >
+
+                    <div class="flex items-center py-2 border-b border-b-transparent shrink-0 cursor-pointer" data-toggle="search" data-target="#search-sidebar">
+                Buscar
+                <svg class="h-5 w-5 ml-3" width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M14.9536 14.9458L21 21M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+        
+        <button type="submit" for="search-sidebar" class="absolute shrink-0
+                            h-5 w-5 right-0 top-2 hidden peer-[:not(.hidden)]:block
+                    ">
+            <svg width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M14.9536 14.9458L21 21M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+    </form>
+        </li>
+    </ul>
+    <div class="px-5 pb-6 mt-6">
+        <ul class="fs-sm flex justify-center space-x-8 border-t border-t-white/50 pt-5">
+            <li><a href="https://www.e-zigurat.com/es/alumni/">Alumni</a></li>
+            <li><a href="https://www.e-zigurat.com/es/blogs/">Blog</a></li>
+            <li><a href="https://www.e-zigurat.com/es/servicios-para-empresas-colaboraciones/">Empresas</a></li>
+            <li><a href="https://www.e-zigurat.com/es/campus-online-y-ecosistema/">e-Campus</a></li>
+        </ul>
+    </div>
+</div>
+
+    <div id="wrapper" class="transition-transform">
+        <header id="header" class="bg-white lg:divide-y lg:divide-secondary/10 sticky lg:relative top-0 z-10 text-tertiary-dark">
+    <div id="topbar" class="hidden lg:block bg-white lg:relative lg:z-11">
+        <div class="container-fluid flex text-sm justify-end items-center h-[46px] space-x-12">
+            <ul class="flex space-x-6">
+                <li class="hover:text-menu-hover"><a href="https://www.e-zigurat.com/es/alumni/">Alumni</a></li>
+                <li class="hover:text-menu-hover"><a href="https://www.e-zigurat.com/es/blogs/">Blog</a></li>
+                <li class="hover:text-menu-hover"><a href="https://www.e-zigurat.com/es/servicios-para-empresas-colaboraciones/">Empresas</a></li>
+                <li class="hover:text-menu-hover"><a href="https://www.e-zigurat.com/es/campus-online-y-ecosistema/">e-Campus</a></li>
+            </ul>
+            <ul class="flex space-x-5 text-xs text-tertiary-dark">
+                <li><a href="https://www.e-zigurat.com/es/">ES</a></li>
+                <li><a href="https://www.e-zigurat.com/en/">EN</a></li>
+                <li><a href="https://www.e-zigurat.com/pt-br/">PT</a></li>
+            </ul>
+        </div>
+    </div>
+    <div id="navbar" class="top-0 bg-white w-full shadow z-10 h-[60px] lg:h-[104px] transition-[height]">
+        <div class="container-fluid relative flex items-center h-full">
+            <div class="flex items-center">
+                <button type="button" aria-label="Show menu" class="lg:hidden p-1" data-toggle="sidebar">
+                    <svg class="h-[1.063rem] w-[1.375rem]" viewBox="0 0 22 17" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g transform="matrix(1,0,0,1,-192,-54)"><g transform="matrix(1,0,0,1.5,0,-28.5)"><path d="M214,56C214,55.448 213.328,55 212.5,55L193.5,55C192.672,55 192,55.448 192,56C192,56.552 192.672,57 193.5,57L212.5,57C213.328,57 214,56.552 214,56Z" class="fill-tertiary"/></g><g transform="matrix(1,0,0,1.5,0,-14.5)"><path d="M214,56C214,55.448 213.328,55 212.5,55L193.5,55C192.672,55 192,55.448 192,56C192,56.552 192.672,57 193.5,57L212.5,57C213.328,57 214,56.552 214,56Z" class="fill-tertiary"/></g><g transform="matrix(1,0,0,1.5,0,-21.5)"><path d="M214,56C214,55.448 213.328,55 212.5,55L193.5,55C192.672,55 192,55.448 192,56C192,56.552 192.672,57 193.5,57L212.5,57C213.328,57 214,56.552 214,56Z" class="fill-tertiary"/></g></g></svg>
+                </button>
+            </div>
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 lg:translate-x-0 lg:translate-y-0 lg:static shrink-0 lg:mr-9 xl:mr-14">
+                <a href="https://www.e-zigurat.com/es/" class="block w-[132px] lg:w-[176px] xl:w-[225.6px]">
+                    <img src="https://www.e-zigurat.com/images/logo.svg" alt="ZIGURAT" class="navbar-brand" width="225.6" height="41" />
+                </a>
+            </div>
+            <div class="hidden lg:block lg:w-full">
+                <ul class="flex font-semibold space-x-5 xl:space-x-10 lg:justify-evenly xl:justify-start">
+                                                                    <li class="relative group menu-item hover:text-menu-hover">
+                            <a href="https://www.e-zigurat.com/es/nuestros-masteres/" class="block uppercase">Másters</a>
+                            <ul class="submenu">
+                                                                <li><a href="https://www.e-zigurat.com/es/cursos/bim-management/">BIM Management</a></li>
+                                                                <li><a href="https://www.e-zigurat.com/es/cursos/construccion/">Construction Management</a></li>
+                                                                <li><a href="https://www.e-zigurat.com/es/cursos/ingenieria-estructural/">Ingeniería de Estructuras</a></li>
+                                                                <li><a href="https://www.e-zigurat.com/es/cursos/instalaciones-mep/">Ingeniería de Instalaciones MEP</a></li>
+                                                                <li><a href="https://www.e-zigurat.com/es/cursos/ai-digital-transformation/">IA y Transformación Digital</a></li>
+                                                            </ul>
+                        </li>
+                                                                                                                <li class="menu-item hover:text-menu-hover"><a href="https://www.e-zigurat.com/es/cursos/arquitectura-ingenieria/" class="block uppercase">Posgrados</a></li>
+                                                                <li class="relative group menu-item hover:text-menu-hover">
+                        <a role="button" class="block uppercase cursor-default">
+                            Experiencia ZIGURAT                        </a>
+                        <ul class="submenu">
+                            <li><a href="https://www.e-zigurat.com/es/metodologia-formacion-online/">Metodología</a></li>
+                            <li><a href="https://www.e-zigurat.com/es/profesores/">Equipo docente</a></li>
+                            <li><a href="https://www.e-zigurat.com/es/certificaciones-academicas/">Certificaciones académicas</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item hover:text-menu-hover"><a href="https://www.e-zigurat.com/es/knowledge-hub/" class="block uppercase">Knowledge Hub</a></li>
+					<li class="relative group menu-item hover:text-menu-hover">
+                        <a role="button" class="block uppercase cursor-default">Actualidad</a>
+                        <ul class="submenu">
+                                                        <li><a href="https://www.e-zigurat.com/es/noticias-zigurat/">Noticias</a></li>
+                                                                                    <li><a href="https://www.e-zigurat.com/es/blogs/">Blog</a></li>
+                                                        <li><a href="https://www.e-zigurat.com/es/eventos-de-ingenieria-y-arquitectura/">Eventos</a></li>
+                        </ul>
+                    </li>
+                    <li class="relative group menu-item hover:text-menu-hover">
+                        <a role="button" class="block uppercase cursor-default">Conócenos</a>
+                        <ul class="submenu right-0 left-auto">
+                            <li><a href="https://www.e-zigurat.com/es/sobre-nosotros/">Quiénes somos</a></li>
+                            <li><a href="https://www.e-zigurat.com/es/relaciones-institucionales/">Relaciones Institucionales</a></li>
+                            <li><a href="https://www.e-zigurat.com/es/servicios-para-empresas-colaboraciones/">Servicios para empresas</a></li>
+                            <li><a href="https://www.e-zigurat.com/es/employer-branding/">Staff & Employer branding</a></li>
+                            <li><a href="https://www.e-zigurat.com/es/becas-ayuda-financiera/">Ayudas Económicas</a></li>
+                            <li><a href="https://www.e-zigurat.com/es/contacto/">Contáctanos</a></li>
+                        </ul>
+                    </li>
+                    <li class="flex justify-center items-center">
+                        <a role="button" data-toggle="search" data-target="#search-header" class="h-5 w-5 block">
+                            <svg width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M14.9536 14.9458L21 21M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div id="search-overlay" class="bg-white/90 fixed left-0 top-0 bottom-0 right-0 z-20 hidden lg:flex items-center justify-center transition-opacity invisible opacity-0">
+    <form method="get" action="https://www.e-zigurat.com/es/resultados/" class="relative flex items-center js-search-form">
+        <input type="hidden" name="_token" value="5ax41qucpwhCukRUzXOlf8MRFqTAop184lhrK4qM">
+        <input id="search-header" type="text" name="search" autocomplete="off"
+             placeholder="Buscar"             class="js-search bg-transparent outline-none focus:ring-0 border-0 transition-colors
+                                    border-b-2 border-b-tertiary-dark focus:border-b-tertiary-dark pl-20 text-[27px] text-tertiary-dark
+                            "
+            maxlength="100"
+        >
+
+        
+        <button type="submit" for="search-header" class="absolute shrink-0
+                            h-8 w-8 left-2 top-2 block
+                    ">
+            <svg width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M14.9536 14.9458L21 21M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+    </form>
+    <button type="button" aria-label="Hide search" class="p-1 absolute right-10 top-10" data-dismiss="search">
+        <svg class="h-6 w-6" viewBox="0 0 21 21" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><g transform="matrix(0.888925,0.888925,-1.06066,1.06066,-110.838,-229.632)"><path d="M214,56C214,55.448 213.465,55 212.807,55L193.193,55C192.535,55 192,55.448 192,56C192,56.552 192.535,57 193.193,57L212.807,57C213.465,57 214,56.552 214,56Z" class="fill-light" /></g><g transform="matrix(-0.888925,0.888925,1.06066,1.06066,131.272,-229.632)"><path d="M214,56C214,55.448 213.465,55 212.807,55L193.193,55C192.535,55 192,55.448 192,56C192,56.552 192.535,57 193.193,57L212.807,57C213.465,57 214,56.552 214,56Z" class="fill-light" /></g></svg>
+    </button>
+</div> 
+
+        
+        <main id="main-content" class="home-content">
+                    <section class="bg-tertiary-light text-tertiary-dark relative">
+        <div
+                    id="hero-slider"
+                class="swiper">
+            <div class="swiper-wrapper">
+                                                                    <div class="swiper-slide">
+                                                    <a href="https://www.e-zigurat.com/es/noticias/zigurat-no1-en-el-ranking-de-masters-de-el-mundo-el-mejor-master-bim/" aria-label="Abrir contenido destacado 1">
+                                                <picture>
+                            <source media="(min-width:768px)" srcset="https://www.e-zigurat.com/storage/7430/conversions/web_banner_rankings_ELMUNDO_1920_550_ES-(2)-webp-1920x360.webp" type="image/webp">
+                            <source media="(min-width:768px)" srcset="https://www.e-zigurat.com/storage/7430/conversions/web_banner_rankings_ELMUNDO_1920_550_ES-(2)-default-1920x360.jpg" type="image/png">
+                            <source srcset="https://www.e-zigurat.com/storage/7422/conversions/WEB_banner_mobile_rankings_ELMUNDO_768x768_ES-webp-768x768.webp" type="image/webp">
+                            <source srcset="https://www.e-zigurat.com/storage/7422/conversions/WEB_banner_mobile_rankings_ELMUNDO_768x768_ES-default-768x768.png" type="image/png">
+                            <img
+                                class="aspect-[768/768] md:aspect-[1920/360] w-full object-cover pointer-events-none select-none"
+                                src="https://www.e-zigurat.com/storage/7430/conversions/web_banner_rankings_ELMUNDO_1920_550_ES-(2)-default-1920x360.jpg"
+                                alt=""
+                                width="1920" height="360" fetchpriority="high">
+                        </picture>
+                                                    </a>
+                                            </div>
+                                                                                    <div class="swiper-slide">
+                                                    <a href="https://www.e-zigurat.com/es/master-diseno-y-calculo-estructural/" aria-label="Abrir contenido destacado 2">
+                                                <picture>
+                            <source media="(min-width:768px)" srcset="https://www.e-zigurat.com/storage/7020/conversions/WEB_banner_desktop_MEE_180325-webp-1920x360.webp" type="image/webp">
+                            <source media="(min-width:768px)" srcset="https://www.e-zigurat.com/storage/7020/conversions/WEB_banner_desktop_MEE_180325-default-1920x360.jpg" type="image/png">
+                            <source srcset="https://www.e-zigurat.com/storage/7021/conversions/WEB_banner_mobile_MEE_180325-webp-768x768.webp" type="image/webp">
+                            <source srcset="https://www.e-zigurat.com/storage/7021/conversions/WEB_banner_mobile_MEE_180325-default-768x768.jpg" type="image/png">
+                            <img
+                                class="aspect-[768/768] md:aspect-[1920/360] w-full object-cover pointer-events-none select-none"
+                                src="https://www.e-zigurat.com/storage/7020/conversions/WEB_banner_desktop_MEE_180325-default-1920x360.jpg"
+                                alt=""
+                                width="1920" height="360" fetchpriority="auto">
+                        </picture>
+                                                    </a>
+                                            </div>
+                                                                                    <div class="swiper-slide">
+                                                    <a href="https://www.e-zigurat.com/es/master-en-inteligencia-artificial-para-arquitectura-y-construccion/" aria-label="Abrir contenido destacado 3">
+                                                <picture>
+                            <source media="(min-width:768px)" srcset="https://www.e-zigurat.com/storage/6888/conversions/maic_es_desktop-webp-1920x360.webp" type="image/webp">
+                            <source media="(min-width:768px)" srcset="https://www.e-zigurat.com/storage/6888/conversions/maic_es_desktop-default-1920x360.jpg" type="image/png">
+                            <source srcset="https://www.e-zigurat.com/storage/6889/conversions/maic_es_mobile-webp-768x768.webp" type="image/webp">
+                            <source srcset="https://www.e-zigurat.com/storage/6889/conversions/maic_es_mobile-default-768x768.jpg" type="image/png">
+                            <img
+                                class="aspect-[768/768] md:aspect-[1920/360] w-full object-cover pointer-events-none select-none"
+                                src="https://www.e-zigurat.com/storage/6888/conversions/maic_es_desktop-default-1920x360.jpg"
+                                alt=""
+                                width="1920" height="360" fetchpriority="auto">
+                        </picture>
+                                                    </a>
+                                            </div>
+                                                                                    <div class="swiper-slide">
+                                                    <a href="https://www.e-zigurat.com/es/noticias/zigurat-recibe-primera-acreditacion-ciob-en-espana-master-ingenieria-civil/" aria-label="Abrir contenido destacado 4">
+                                                <picture>
+                            <source media="(min-width:768px)" srcset="https://www.e-zigurat.com/storage/6882/conversions/ciob_es_desktop-webp-1920x360.webp" type="image/webp">
+                            <source media="(min-width:768px)" srcset="https://www.e-zigurat.com/storage/6882/conversions/ciob_es_desktop-default-1920x360.jpg" type="image/png">
+                            <source srcset="https://www.e-zigurat.com/storage/6883/conversions/ciob_esp_mobile-webp-768x768.webp" type="image/webp">
+                            <source srcset="https://www.e-zigurat.com/storage/6883/conversions/ciob_esp_mobile-default-768x768.jpg" type="image/png">
+                            <img
+                                class="aspect-[768/768] md:aspect-[1920/360] w-full object-cover pointer-events-none select-none"
+                                src="https://www.e-zigurat.com/storage/6882/conversions/ciob_es_desktop-default-1920x360.jpg"
+                                alt=""
+                                width="1920" height="360" fetchpriority="auto">
+                        </picture>
+                                                    </a>
+                                            </div>
+                                            </div> 
+                                    <div class="swiper-button-prev top-1/2 left-3 md:left-5 -translate-y-1/2">
+                        <span class="icon icon-chevron_down text-4xl text-primary"></span>
+                    </div>
+                    <div class="swiper-button-next top-1/2 right-3 md:right-5 -translate-y-1/2">
+                        <span class="icon icon-chevron_down text-4xl text-primary"></span>
+                    </div>
+                            </div> 
+    </section>
+
+    <div class="bg-tertiary-dark text-white">
+        <div class="container-fluid bg-01 h-[98px] md:h-[256px] flex items-center">
+            <h5 class="text-sm leading-[1.286] md:text-[2rem] md:leading-[1.094] font-bold uppercase w-28 md:max-w-56">Transform Tomorrow Today</h5>
+        </div>
+    </div>
+
+    
+
+    <div class="bg-white pt-[38px] pb-[41px] md:pt-[102px] md:pb-[104px]">
+        <div class="container-fluid">
+            <div class="md:grid md:grid-cols-3 md:gap-8 mb-12 md:mb-16">
+                <div class="col-span-2 mb-8 md:mb-0 lg:pr-28">
+                    <h1 class="h2">Escuela Online de Arquitectura, Ingeniería y Tech Management</h1>
+                </div>
+                <div class="uppercase pl-12 pt-4 relative md:mt-3 text-sm tracking-[.016em]">
+                    <svg class="svg-quote" viewBox="0 0 24 20" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g transform="matrix(1,0,0,1,-4,-10)"><g><path d="M11,10L4,30L9,30L16,10L11,10" class="fill-tertiary-dark" /><g transform="matrix(1,0,0,1,12,0)"><path d="M11,10L4,30L9,30L16,10L11,10" class="fill-tertiary-dark"/></g></g></g></svg>
+                    DESCUBRE NUESTROS MÁSTERS EN BIM, INGENIERÍA ESTRUCTURAL Y TECNOLOGÍAS DISRUPTIVAS                </div>
+            </div>
+                        <div class="grid grid-cols-1 md:grid md:grid-cols-3 gap-3 md:gap-8">
+                                    <a href="https://www.e-zigurat.com/es/cursos/bim-management/" class="card clip-left bg-primary">
+        <h2 class="card-title">BIM Management</h2>
+    </a>
+                                    <a href="https://www.e-zigurat.com/es/cursos/construccion/" class="card clip-left bg-primary">
+        <h2 class="card-title">Construction Management</h2>
+    </a>
+                                    <a href="https://www.e-zigurat.com/es/cursos/ingenieria-estructural/" class="card clip-left bg-primary">
+        <h2 class="card-title">Ingeniería de Estructuras</h2>
+    </a>
+                                    <a href="https://www.e-zigurat.com/es/cursos/instalaciones-mep/" class="card clip-left bg-primary">
+        <h2 class="card-title">Ingeniería de Instalaciones MEP</h2>
+    </a>
+                                    <a href="https://www.e-zigurat.com/es/cursos/ai-digital-transformation/" class="card clip-left bg-secondary">
+        <h2 class="card-title">IA y Transformación Digital</h2>
+    </a>
+                                    <a href="https://www.e-zigurat.com/es/cursos/arquitectura-ingenieria/" class="card clip-left bg-primary">
+        <h2 class="card-title">Posgrados</h2>
+    </a>
+                            </div>
+                    </div>
+    </div>
+    <div class="bg-neutral-100 pt-[50px] pb-[52px] md:pt-[94px] md:pb-[111px]">
+        <div class="container-fluid">
+            <div class="md:grid md:grid-cols-2 md:gap-8 space-y-16 md:space-y-0">
+                <article class="flex flex-col">
+                    <a href="https://www.e-zigurat.com/es/metodologia-formacion-online/">
+                        <picture>
+                            <source media="(min-width:768px)" srcset="https://www.e-zigurat.com/images/home/metodologia/WEBP/desktop/metolodogia.webp" type="image/webp">
+                            <source media="(min-width:768px)" srcset="https://www.e-zigurat.com/images/home/metodologia/default/desktop/metolodogia.png" type="image/png">
+                            <source srcset="https://www.e-zigurat.com/images/home/metodologia/WEBP/movil/metolodogia.webp" type="image/webp">
+                            <source srcset="https://www.e-zigurat.com/images/home/metodologia/default/movil/metolodogia.png" type="image/png">
+                            <img class="w-full aspect-[622/358]" src="https://www.e-zigurat.com/images/home/metodologia/default/desktop/metolodogia.png" alt="Método ZIGURAT" width="622" height="358" loading="lazy" decoding="async">
+                        </picture>
+                    </a>
+                    <h2 class="h2 mt-5 md:mt-7"><a href="https://www.e-zigurat.com/es/metodologia-formacion-online/">Método ZIGURAT</a></h2>
+                    <div class="fs-lg-tight mt-4 md:mt-5">La metodología de ZIGURAT es 100% online e incluye materiales técnicos de alta calidad, experiencias colaborativas, proyectos reales, participación activa en las clases y en los trabajos en grupo.
+        ZIGURAT ofrece una educación realmente ‘hands-on’, que prepara a sus estudiantes a transformarse en expertos técnicos con una visión holística orientada al futuro de la industria.</div>
+                    <div class="pt-6 mt-auto">
+                        <a href="https://www.e-zigurat.com/es/metodologia-formacion-online/" class="text-primary text-sm">Saber más</a>
+                    </div>
+                </article>
+                <article class="flex flex-col">
+                    <a href="https://www.e-zigurat.com/es/alumni/" >
+                        <picture>
+                            <source media="(min-width:768px)" srcset="https://www.e-zigurat.com/images/home/alumni/webp/desktop/alumni.webp" type="image/webp">
+                            <source media="(min-width:768px)" srcset="https://www.e-zigurat.com/images/home/alumni/default/desktop/alumni.png" type="image/png">
+                            <source srcset="https://www.e-zigurat.com/images/home/alumni/webp/movil/alumni_mb.webp" type="image/webp">
+                            <source srcset="https://www.e-zigurat.com/images/home/alumni/default/movil/alumni_mb.png" type="image/png">
+                            <img class="w-full aspect-[622/358]" src="https://www.e-zigurat.com/images/home/alumni/default/desktop/alumni.png" alt="ZIGURAT Alumni" width="622" height="358" loading="lazy" decoding="async">
+                        </picture>
+                    </a>
+                    <h2 class="h2 mt-5 md:mt-7"><a href="https://www.e-zigurat.com/es/alumni/">ZIGURAT Alumni</a></h2>
+                    <div class="fs-lg-tight mt-4 md:mt-5">Como comunidad, nos une una experiencia educativa basada en el compromiso con la calidad, la valentía en el emprendimiento y la gestión del cambio. Juntos, apostamos por la colaboración, la mejora continua y el life long learning como herramientas indispensables para avanzar como sociedad.</div>
+                    <div class="pt-6 mt-auto">
+                        <a href="https://www.e-zigurat.com/es/alumni/" class="text-primary text-sm">Descubre más</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </div>
+    <div class="home-philosophy bg-primary text-white pt-[51px] pb-[49px] md:py-[102px] bg-03">
+        <div class="container-fluid">
+            <div class="md:grid md:grid-cols-2 md:gap-16">
+                <div>
+                    <picture>
+                        <source media="(min-width:768px)" srcset="https://www.e-zigurat.com/images/home/filosofia/WEBP/desktop/filosofia.webp" type="image/webp">
+                        <source media="(min-width:768px)" srcset="https://www.e-zigurat.com/images/home/filosofia/default/desktop/filosofia.png" type="image/png">
+                        <source srcset="https://www.e-zigurat.com/images/home/filosofia/WEBP/movil/filosofia.webp" type="image/webp">
+                        <source srcset="https://www.e-zigurat.com/images/home/filosofia/default/movil/filosofia.png" type="image/png">
+                        <img class="w-full aspect-[622/358]" src="https://www.e-zigurat.com/images/home/filosofia/default/desktop/filosofia.png" alt="Metodología ZIGURAT" width="622" height="358" loading="lazy" decoding="async">
+                    </picture>
+                </div>
+                <div class="md:flex md:flex-col md:justify-center mt-7 md:mt-0">
+                    <h2 class="h2"><a href="https://www.e-zigurat.com/es/employer-branding/">Transform Tomorrow Today: nuestra filosofía</a></h2>
+                    <div class="fs-lg mt-5 md:mt-7 space-y-5">
+                        <p>Desde nuestros inicios, enseñamos a nuestros alumnos a adoptar la disrupción para que transformen sus carreras profesionales y generen un impacto positivo en la sociedad y el planeta.
+        ZIGURAT fue la primera escuela online en ofrecer formación en tecnologías innovadoras a través de una experiencia práctica, altamente efectiva y valorada. Actualmente, seguimos liderando el camino educativo para reescribir las reglas de hoy y sentar las bases de todo lo que definirá el mañana.</p>
+                    </div>
+                    <div class="mt-8">
+                        <a href="https://www.e-zigurat.com/es/sobre-nosotros/" class="btn btn-white">Conócenos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="bg-white pt-[56px] pb-[86px] md:pt-[80px] md:pb-[112px]">
+        <div class="container-fluid">
+            <h2 class="h2 pb-2 border-b border-light">Actualidad</h2>
+            <div class="md:flex basis-1">
+                <div class="pt-10 md:pt-12 md:pr-4 md:w-1/3 md:flex md:flex-col">
+                    <h3 class="h3 mb-4">Blog</h3>
+                                        <article>
+                                                                        <a href="https://www.e-zigurat.com/es/blog/calculo-estructural-diseno-estructuras/" aria-label="Cálculo estructural: qué es y cómo se diseña una estructura" class="flex items-center justify-center w-full aspect-medium">
+                            <picture>
+                                <source media="(min-width:768px)" srcset="https://www.e-zigurat.com/storage/7351/conversions/Imagen-blog-Estructuras-pilar-obra-2-webp-414x217.webp" type="image/webp" width="386" height="217">
+                                <source media="(min-width:768px)" srcset="https://www.e-zigurat.com/storage/7351/conversions/Imagen-blog-Estructuras-pilar-obra-2-default-414x217.png" type="image/png" width="386" height="217">
+                                <source srcset="https://www.e-zigurat.com/storage/7351/conversions/Imagen-blog-Estructuras-pilar-obra-2-webp-336x166.webp" type="image/webp" width="295" height="166">
+                                <source srcset="https://www.e-zigurat.com/storage/7351/conversions/Imagen-blog-Estructuras-pilar-obra-2-default-336x166.png" type="image/png" width="295" height="166">
+                                <img class="w-full object-cover pointer-events-none select-none" src="https://www.e-zigurat.com/storage/7351/conversions/Imagen-blog-Estructuras-pilar-obra-2-webp-414x217.webp" alt="" width="386" height="217" loading="lazy" decoding="async">
+                            </picture>
+                        </a>
+                                                <header class="flex justify-between mt-5">
+                            <h4 class="h4">
+                                <a href="https://www.e-zigurat.com/es/blog/calculo-estructural-diseno-estructuras/">
+                                    Cálculo estructural: qué es y cómo se diseña una estructura
+                                </a>
+                            </h4>
+                            <time class="text-sm shrink-0 pl-4" datetime="2026-08-19" pubdate>
+                                19/08/2026
+                            </time>
+                        </header>
+                        <div class="text-sm mt-2 pr-6 md:pr-12">
+                            Antes de construir un edificio hay que responder a una cuestión fundamental: ¿cómo conseguirá su estructura soportar las cargas que recibe, transmitirlas hasta...
+                        </div>
+                    </article>
+                                        <div class="mt-auto pt-6 md:pt-6 md:pb-2">
+                        <a href="https://www.e-zigurat.com/es/blogs/" class="text-primary text-sm">Ver todas las entradas</a>
+                    </div>
+                </div>
+                <div class="pt-10 md:pt-12 md:px-4 md:w-1/3 md:border-l border-light md:flex md:flex-col">
+                    <h3 class="h3 mb-4">Eventos</h3>
+                                                                        <article class="flex border-t border-light py-5 pl-3">
+                                <time class="flex flex-col divide-y divide-light shrink-0 w-12 text-center" datetime="2026-11-30">
+                                    <span class="text-2xl font-bold leading-normal">30</span> <span class="uppercase">Nov</span>
+                                </time>
+                                <div class="pl-6">
+                                    <h4 class="text-lg leading-[1.167] font-bold">
+                                        <a href="https://www.e-zigurat.com/es/eventos-de-ingenieria-y-arquitectura/">
+                                            ON DEMAND | Big Data na prática: Como usar dados para melhorar custos, prazos e produtividade - IA Congress 2026
+                                        </a>
+                                    </h4>
+                                    <div class="text-sm mt-2 md:pr-12">
+                                        Neste trecho do ZIGURAT IA Congress 2026, o engenheiro de dados Allysson Ryan explica de maneira didática como...
+                                    </div>
+                                </div>
+                            </article>
+                                                    <article class="flex border-t border-light py-5 pl-3">
+                                <time class="flex flex-col divide-y divide-light shrink-0 w-12 text-center" datetime="2026-11-30">
+                                    <span class="text-2xl font-bold leading-normal">30</span> <span class="uppercase">Nov</span>
+                                </time>
+                                <div class="pl-6">
+                                    <h4 class="text-lg leading-[1.167] font-bold">
+                                        <a href="https://www.e-zigurat.com/es/eventos-de-ingenieria-y-arquitectura/">
+                                            ON DEMAND | Como o 5S e a Gestão Visual Otimizam Projetos do setor AECO
+                                        </a>
+                                    </h4>
+                                    <div class="text-sm mt-2 md:pr-12">
+                                        Descubra como os princípios do 5S e da Gestão Visual podem impactar a gestão dos seus projetos de arquitetura,...
+                                    </div>
+                                </div>
+                            </article>
+                                                    <article class="flex border-t border-light py-5 pl-3">
+                                <time class="flex flex-col divide-y divide-light shrink-0 w-12 text-center" datetime="2026-11-30">
+                                    <span class="text-2xl font-bold leading-normal">30</span> <span class="uppercase">Nov</span>
+                                </time>
+                                <div class="pl-6">
+                                    <h4 class="text-lg leading-[1.167] font-bold">
+                                        <a href="https://www.e-zigurat.com/es/eventos-de-ingenieria-y-arquitectura/">
+                                            ON DEMAND | Gestão da Informação, Automação e Coordenação de Projetos BIM com Construflow - Construweek 2025
+                                        </a>
+                                    </h4>
+                                    <div class="text-sm mt-2 md:pr-12">
+                                        Neste trecho da ZIGURAT Construweek 2025, a arquiteta Juliana Nieto, BIM Manager na Cury Construtora, fala sob...
+                                    </div>
+                                </div>
+                            </article>
+                                                                <div class="mt-auto pt-6 md:pt-6 md:pb-2">
+                        <a href="https://www.e-zigurat.com/es/eventos-de-ingenieria-y-arquitectura/" class="text-primary text-sm">Ver todos los eventos</a>
+                    </div>
+                </div>
+                <div class="pt-10 md:pt-12 md:pl-4 md:w-1/3 md:border-l border-light md:flex md:flex-col">
+                    <h3 class="h3 mb-4">Noticias</h3>
+                                        <article>
+                                                                        <a href="https://www.e-zigurat.com/es/noticias/zigurat-se-convierte-en-centro-de-formacion-autorizado-de-plannerly-y-amplia-las-ventajas-para-sus-estudiantes-de-bim/" aria-label="ZIGURAT se convierte en centro de formación autorizado de Plannerly y amplía las ventajas para sus estudiantes de BIM" class="flex items-center justify-center w-full aspect-medium">
+                            <picture>
+                                <source media="(min-width:768px)" srcset="https://www.e-zigurat.com/storage/7477/conversions/Alianza-BIM-ZIGURAT-Plannerly-webp-414x217.webp" type="image/webp" width="414" height="207">
+                                <source media="(min-width:768px)" srcset="https://www.e-zigurat.com/storage/7477/conversions/Alianza-BIM-ZIGURAT-Plannerly-default-414x217.png" type="image/png" width="414" height="207">
+                                <source srcset="https://www.e-zigurat.com/storage/7477/conversions/Alianza-BIM-ZIGURAT-Plannerly-webp-336x166.webp" type="image/webp" width="332" height="166">
+                                <source srcset="https://www.e-zigurat.com/storage/7477/conversions/Alianza-BIM-ZIGURAT-Plannerly-default-336x166.png" type="image/png" width="332" height="166">
+                                <img class="w-full object-cover pointer-events-none select-none" src="https://www.e-zigurat.com/storage/7477/conversions/Alianza-BIM-ZIGURAT-Plannerly-webp-414x217.webp" alt="" width="414" height="207" loading="lazy" decoding="async">
+                            </picture>
+                        </a>
+                                                <header class="flex justify-between mt-5">
+                            <h4 class="h4">
+                                <a href="https://www.e-zigurat.com/es/noticias/zigurat-se-convierte-en-centro-de-formacion-autorizado-de-plannerly-y-amplia-las-ventajas-para-sus-estudiantes-de-bim/">
+                                    ZIGURAT se convierte en centro de formación autorizado de Plannerly y amplía las ventajas para sus estudiantes de BIM
+                                </a>
+                            </h4>
+                            <time class="text-sm shrink-0 pl-4" datetime="2026-10-29" pubdate>
+                                29/10/2026
+                            </time>
+                        </header>
+                        <div class="text-sm mt-2 pr-6 md:pr-12">
+                            ZIGURAT se convierte en centro de formación autorizado de Plannerly. El acuerdo ofrecerá al alumnado de sus másteres BIM en español, inglés y portugués acceso a...
+                        </div>
+                    </article>
+                                        <div class="mt-auto pt-6 md:pt-6 md:pb-2">
+                        <a href="https://www.e-zigurat.com/es/noticias-zigurat/" class="text-primary text-sm">Ver todas las noticias</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+            <div class="bg-neutral-100">
+            <div class="container-fluid relative pt-[56px] pb-[86px] md:pt-[80px] md:pb-[112px] lg:pt-44 lg:pb-32">
+                <svg class="hidden lg:block w-[103px] h-[198px] absolute top-0 right-0 z-1" viewBox="0 0 60 114" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><g transform="matrix(1,0,0,1,-362,-244)"><g><path d="M409,276L373,358L386,358L422,276L409,276Z" class="fill-primary"></path><g transform="matrix(1,0,0,1,-11,-32)"><path d="M409,276L373,358L386,358L422,276L409,276Z" class="fill-secondary"></path></g></g></g></svg>
+                <h2 class="h2 pb-2 lg:pb-10 border-b border-light">ZIGURAT en los medios</h2>
+                <div class="swiper mt-10" id="media-articles">
+                    <div class="swiper-wrapper">
+                                                    <div class="swiper-slide">
+                                <article class="relative pl-12 pt-4">
+                                    <svg class="svg-quote" viewBox="0 0 24 20" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g transform="matrix(1,0,0,1,-4,-10)"><g><path d="M11,10L4,30L9,30L16,10L11,10" class="fill-tertiary-dark"></path><g transform="matrix(1,0,0,1,12,0)"><path d="M11,10L4,30L9,30L16,10L11,10" class="fill-tertiary-dark"></path></g></g></g></svg>
+                                    <div class="text-sm uppercase tracking-[.016em]">
+                                        El 90% del alumnado de ZIGURAT logra mejorar su trayectoria laboral y tener las herramientas y conocimientos necesarios para afrontar con seguridad los retos presentes y futuros del sector.
+                                    </div>
+                                                                                                                    <div class="block mt-5">
+                                            <picture>
+                                                <source srcset="https://www.e-zigurat.com/storage/4161/conversions/4-webp-246x58.webp" type="image/webp">
+                                                <source srcset="https://www.e-zigurat.com/storage/4161/conversions/4-default-246x58.png" type="image/png">
+                                                <img class="block" src="https://www.e-zigurat.com/storage/4161/conversions/4-webp-246x58.webp" alt="" width="246" height="125" loading="lazy" decoding="async" aria-hidden="true">
+                                            </picture>
+                                        </div>
+                                                                                                                <a
+                                                                                            href="https://www.eleconomista.es/branded-content/noticias/12279209/05/23/pau-f-aldom-zigurat-la-construccion-sostenible-generara-65-millones-de-empleos-para-2030.html" target="_blank"
+                                                                                        class="inline-block mt-4 text-primary text-sm">
+                                            Leer más                                        </a>
+                                                                    </article>
+                            </div>
+                                                    <div class="swiper-slide">
+                                <article class="relative pl-12 pt-4">
+                                    <svg class="svg-quote" viewBox="0 0 24 20" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g transform="matrix(1,0,0,1,-4,-10)"><g><path d="M11,10L4,30L9,30L16,10L11,10" class="fill-tertiary-dark"></path><g transform="matrix(1,0,0,1,12,0)"><path d="M11,10L4,30L9,30L16,10L11,10" class="fill-tertiary-dark"></path></g></g></g></svg>
+                                    <div class="text-sm uppercase tracking-[.016em]">
+                                        Con el máster en BIM Management y el máster BIM Management en Ingeniería Civil y GIS de ZIGURAT es posible dominar los fundamentos del BIM en un año de forma innovadora, colaborativa, online y con los softwares más punteros del mercado.
+                                    </div>
+                                                                                                                    <div class="block mt-5">
+                                            <picture>
+                                                <source srcset="https://www.e-zigurat.com/storage/4143/conversions/2-webp-246x58.webp" type="image/webp">
+                                                <source srcset="https://www.e-zigurat.com/storage/4143/conversions/2-default-246x58.png" type="image/png">
+                                                <img class="block" src="https://www.e-zigurat.com/storage/4143/conversions/2-webp-246x58.webp" alt="" width="246" height="58" loading="lazy" decoding="async" aria-hidden="true">
+                                            </picture>
+                                        </div>
+                                                                                                                <a
+                                                                                            href="https://www.lavanguardia.com/vida/20230615/9037278/tres-profesiones-transformaran-construccion-manana-brl.html" target="_blank"
+                                                                                        class="inline-block mt-4 text-primary text-sm">
+                                            Leer más                                        </a>
+                                                                    </article>
+                            </div>
+                                                    <div class="swiper-slide">
+                                <article class="relative pl-12 pt-4">
+                                    <svg class="svg-quote" viewBox="0 0 24 20" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g transform="matrix(1,0,0,1,-4,-10)"><g><path d="M11,10L4,30L9,30L16,10L11,10" class="fill-tertiary-dark"></path><g transform="matrix(1,0,0,1,12,0)"><path d="M11,10L4,30L9,30L16,10L11,10" class="fill-tertiary-dark"></path></g></g></g></svg>
+                                    <div class="text-sm uppercase tracking-[.016em]">
+                                        El objetivo de ZIGURAT es inspirar y acelerar el potencial de alumnos y profesores en las áreas de arquitectura, ingeniería y tecnologías disruptivas.
+                                    </div>
+                                                                                                                    <div class="block mt-5">
+                                            <picture>
+                                                <source srcset="https://www.e-zigurat.com/storage/4147/conversions/1-webp-246x58.webp" type="image/webp">
+                                                <source srcset="https://www.e-zigurat.com/storage/4147/conversions/1-default-246x58.png" type="image/png">
+                                                <img class="block" src="https://www.e-zigurat.com/storage/4147/conversions/1-webp-246x58.webp" alt="" width="246" height="58" loading="lazy" decoding="async" aria-hidden="true">
+                                            </picture>
+                                        </div>
+                                                                                                                <a
+                                                                                            href="https://cadenaser.com/cataluna/2023/05/31/zigurat-gana-el-premio-a-la-innovacion-en-la-formacion-continua-otorgado-por-el-il3-universitat-de-barcelona-sercat/" target="_blank"
+                                                                                        class="inline-block mt-4 text-primary text-sm">
+                                            Leer más                                        </a>
+                                                                    </article>
+                            </div>
+                                                    <div class="swiper-slide">
+                                <article class="relative pl-12 pt-4">
+                                    <svg class="svg-quote" viewBox="0 0 24 20" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g transform="matrix(1,0,0,1,-4,-10)"><g><path d="M11,10L4,30L9,30L16,10L11,10" class="fill-tertiary-dark"></path><g transform="matrix(1,0,0,1,12,0)"><path d="M11,10L4,30L9,30L16,10L11,10" class="fill-tertiary-dark"></path></g></g></g></svg>
+                                    <div class="text-sm uppercase tracking-[.016em]">
+                                        Con el Máster en Construcción Sostenible y Circular de ZIGURAT, los profesionales adquieren las habilidades necesarias para responder a las demandas del sector a partir del diseño regenerativo y estrategias de reutilización de materiales.
+                                    </div>
+                                                                                                                    <div class="block mt-5">
+                                            <picture>
+                                                <source srcset="https://www.e-zigurat.com/storage/4144/conversions/3-webp-246x58.webp" type="image/webp">
+                                                <source srcset="https://www.e-zigurat.com/storage/4144/conversions/3-default-246x58.png" type="image/png">
+                                                <img class="block" src="https://www.e-zigurat.com/storage/4144/conversions/3-webp-246x58.webp" alt="" width="246" height="58" loading="lazy" decoding="async" aria-hidden="true">
+                                            </picture>
+                                        </div>
+                                                                                                                <a
+                                                                                            href="https://www.e-zigurat.com/es/noticias/arquitectura-viva-master-en-construccion-sostenible-y-circular/"
+                                                                                        class="inline-block mt-4 text-primary text-sm">
+                                            Leer más                                        </a>
+                                                                    </article>
+                            </div>
+                                                    <div class="swiper-slide">
+                                <article class="relative pl-12 pt-4">
+                                    <svg class="svg-quote" viewBox="0 0 24 20" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g transform="matrix(1,0,0,1,-4,-10)"><g><path d="M11,10L4,30L9,30L16,10L11,10" class="fill-tertiary-dark"></path><g transform="matrix(1,0,0,1,12,0)"><path d="M11,10L4,30L9,30L16,10L11,10" class="fill-tertiary-dark"></path></g></g></g></svg>
+                                    <div class="text-sm uppercase tracking-[.016em]">
+                                        El Posgrado en Diseño y Construcción con Madera de ZIGURAT enseña todo lo indispensable para dominar el diseño de edificios en madera y saber emplear este tipo de material en cualquier tipo de proyecto.
+                                    </div>
+                                                                                                                    <div class="block mt-5">
+                                            <picture>
+                                                <source srcset="https://www.e-zigurat.com/storage/4169/conversions/5-webp-246x58.webp" type="image/webp">
+                                                <source srcset="https://www.e-zigurat.com/storage/4169/conversions/5-default-246x58.png" type="image/png">
+                                                <img class="block" src="https://www.e-zigurat.com/storage/4169/conversions/5-webp-246x58.webp" alt="" width="246" height="31" loading="lazy" decoding="async" aria-hidden="true">
+                                            </picture>
+                                        </div>
+                                                                                                                <a
+                                                                                            href="https://www.proarquitectura.es/la-madera-la-nueva-tendencia-constructiva-en-espana/" target="_blank"
+                                                                                        class="inline-block mt-4 text-primary text-sm">
+                                            Leer más                                        </a>
+                                                                    </article>
+                            </div>
+                                                    <div class="swiper-slide">
+                                <article class="relative pl-12 pt-4">
+                                    <svg class="svg-quote" viewBox="0 0 24 20" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g transform="matrix(1,0,0,1,-4,-10)"><g><path d="M11,10L4,30L9,30L16,10L11,10" class="fill-tertiary-dark"></path><g transform="matrix(1,0,0,1,12,0)"><path d="M11,10L4,30L9,30L16,10L11,10" class="fill-tertiary-dark"></path></g></g></g></svg>
+                                    <div class="text-sm uppercase tracking-[.016em]">
+                                        ZIGURAT se ha consolidado como una de las principales instituciones educativas y escuela de arquitectura online de referencia para la formación de arquitectos en línea.
+                                    </div>
+                                                                                                                    <div class="block mt-5">
+                                            <picture>
+                                                <source srcset="https://www.e-zigurat.com/storage/4207/conversions/6-webp-246x58.webp" type="image/webp">
+                                                <source srcset="https://www.e-zigurat.com/storage/4207/conversions/6-default-246x58.png" type="image/png">
+                                                <img class="block" src="https://www.e-zigurat.com/storage/4207/conversions/6-webp-246x58.webp" alt="" width="246" height="82" loading="lazy" decoding="async" aria-hidden="true">
+                                            </picture>
+                                        </div>
+                                                                                                                <a
+                                                                                            href="https://www.mundoposgrado.com/zigurat-escuela-de-arquitectura-online/" target="_blank"
+                                                                                        class="inline-block mt-4 text-primary text-sm">
+                                            Leer más                                        </a>
+                                                                    </article>
+                            </div>
+                                            </div> 
+                    <div class="swiper-button-prev top-1/2 left-0 -translate-y-1/2">
+                        <span class="icon icon-chevron_down text-[2rem] text-tertiary-dark"></span>
+                    </div>
+                    <div class="swiper-button-next top-1/2 right-0 -translate-y-1/2">
+                        <span class="icon icon-chevron_down text-[2rem] text-tertiary-dark"></span>
+                    </div>
+                </div> 
+            </div>
+        </div>
+        
+    <div class="bg-cover bg-no-repeat bg-center bg-section-services">
+    <div class="max-w-[960px] px-[50px] pt-[50px] pb-[68px] md:pt-[110px] md:pb-[110px] mx-auto">
+        <div class="bg-neutral-100 text-center px-7 py-8 md:pt-16 md:pb-14">
+                        <h2 class="text-xl leading-[1.25] md:text-[2rem] md:leading-[1.094] font-bold">
+                Servicios para empresas
+            </h2>
+            <div class="text-sm md:text-lg leading-normal md:leading-tight mt-4 md:mt-5 mx-auto max-w-[640px]">
+                Impulsa la competitividad de tu empresa con ZIGURAT. Estamos especializados en transferir conocimiento y tecnología punta a entidades públicas y privadas, ayudándoles a aumentar su productividad, capacidad de innovación y crecimiento sostenible.
+            </div>
+            <a href="https://www.e-zigurat.com/es/servicios-para-empresas-colaboraciones/" class="btn btn-primary inline-block mt-7 md:mt-8">Impulsa el potencial de tu empresa</a>
+        </div>
+    </div>
+</div>
+    
+        </main>
+
+        <footer class="bg-tertiary-dark text-light text-sm relative">
+            <svg class="h-8 w-10 md:h-12 md:w-[60px] absolute left-1/2 -translate-x-1/2 -top-[1.375rem] md:-top-8 pointer-events-none" viewBox="0 0 75 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g transform="matrix(-0.898218,-0.43955,-0.43955,0.898218,17.3346,14.3741)"><path d="M-15.445,-13.449L5.217,-13.449L-3.114,3.575L-23.776,3.576L-15.445,-13.449Z" class="fill-secondary"/></g><g transform="matrix(0,-1,-1,0,51.3341,4.739)"><path d="M-14.215,-4.345L4.739,-4.345L-4.343,14.215L-23.298,14.215L-14.215,-4.345Z" class="fill-primary"/></g><g transform="matrix(1,0,0,1,37.119,40.698)"><path d="M0,-0.35L-18.559,-9.432L-18.559,-9.453L-37.119,-18.954L-37.119,0.001L-18.559,9.501L-18.559,9.522L0,18.604L0,-0.35Z" class="fill-secondary"/></g><g transform="matrix(1,0,0,1,55.6786,49.801)"><path d="M0,-18.556L0,-18.535L-18.559,-9.453L-18.559,9.501L0,0.419L0,0.398L18.559,-9.102L18.559,-28.057L0,-18.556Z" class="fill-primary"/></g></svg>
+    
+    <div class="container-fluid pt-[72px] pb-[36px] md:pt-[107px] md:pb-[49px]">
+        <div class="md:grid md:grid-cols-4 md:gap-5">
+            <div class="collapsable group md:order-1">
+                <div class="text-base text-white font-bold mb-5 relative caret after:md:hidden after:right-0 cursor-pointer md:cursor-auto">Contacto</div>
+                <div class="hidden md:block group-[.show]:block">
+                    <ul class="space-y-3 pb-12 md:pb-0">
+                        <li>
+                            <a href="mailto:info@e-zigurat.com" class="inline-flex items-center">
+                                <span class="icon icon-envelop text-2xl self-start"></span>
+                                <div class="ml-3 py-1">info@e-zigurat.com</div>
+                            </a>
+                        </li>
+                        <li>
+                            <div class="inline-flex items-center">
+                                <span class="icon icon-location text-2xl self-start"></span>
+                                <div class="ml-3 py-1">
+                                    <span class="uppercase">Barcelona</span><br />
+                                    Almogàvers 66. 08018 Barcelona <br />
+                                    (+34) 93 300 12 10
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="inline-flex items-center">
+                                <span class="icon icon-phone text-2xl self-start"></span>
+                                <div class="ml-3 py-1">
+                                    <span class="uppercase">MADRID</span><br />
+                                    (+34) 91 060 61 29
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="inline-flex items-center">
+                                <span class="icon icon-phone text-2xl self-start"></span>
+                                <div class="ml-3 py-1">
+                                    <span class="uppercase">LONDON</span><br />
+                                    (+44) 203 76 90 296
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="inline-flex items-center">
+                                <span class="icon icon-phone text-2xl self-start"></span>
+                                <div class="ml-3 py-1">
+                                    <span class="uppercase">New York</span><br />
+                                    (+1) 929 209 8292
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="inline-flex items-center">
+                                <span class="icon icon-phone text-2xl self-start"></span>
+                                <div class="ml-3 py-1">
+                                    <span class="uppercase">Brasilia</span><br />
+                                    +(55) 61-4042-1251
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class=" md:order-4">
+                <div class="collapsable group">
+                    <div class="text-base text-white font-bold mb-5 relative caret after:md:hidden after:right-0 cursor-pointer md:cursor-auto">Acreditaciones académicas</div>
+                    <div class="hidden md:block group-[.show]:block">
+                        <div class="pb-12 md:pb-0">
+                            <img src="https://www.e-zigurat.com/images/logo_IL3.svg" alt="Institut de formació contínua" width="1016" height="137" class="block shrink-0 w-[274px] h-[38px] pointer-events-none select-none" loading="lazy" decoding="async" />
+                        </div>
+                    </div>
+                </div>
+                <div class="collapsable group">
+                    <div class="text-base text-white font-bold mb-5 md:mb-10 md:mt-12 relative caret after:md:hidden after:right-0 cursor-pointer md:cursor-auto">Escuela oficial</div>
+                    <div class="hidden md:block group-[.show]:block">
+                        <div class="pb-12 md:pb-0 pt-5 md:pt-0">
+                            <ul class="flex flex-col space-y-10">
+                                <li>
+                                    <img src="https://www.e-zigurat.com/images/autodesk.svg" alt="Autodesk" width="116" height="12" class="block shrink-0 pointer-events-none select-none" loading="lazy" decoding="async" />
+                                </li>
+                                <li>
+                                    <img src="https://www.e-zigurat.com/images/bentley.svg" alt="Bentley" width="96" height="24" class="block shrink-0 pointer-events-none select-none" loading="lazy" decoding="async" />
+                                </li>
+                                <li>
+                                    <img src="https://www.e-zigurat.com/images/cype@2x-min.png" alt="CYPE" width="38" height="35" class="block shrink-0 pointer-events-none select-none" loading="lazy" decoding="async" />
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class=" md:order-2">
+                                <div class="collapsable group">
+                    <div class="text-base text-white font-bold mb-5 relative caret after:md:hidden after:right-0 cursor-pointer md:cursor-auto">Másteres ZIGURAT</div>
+                    <div class="hidden md:block group-[.show]:block">
+                        <ul class="space-y-4 pb-12 md:pb-0">
+                                                        <li><a href="https://www.e-zigurat.com/es/cursos/bim-management/">BIM Management</a></li>
+                                                        <li><a href="https://www.e-zigurat.com/es/cursos/construccion/">Construction Management</a></li>
+                                                        <li><a href="https://www.e-zigurat.com/es/cursos/ingenieria-estructural/">Ingeniería de Estructuras</a></li>
+                                                        <li><a href="https://www.e-zigurat.com/es/cursos/instalaciones-mep/">Ingeniería de Instalaciones MEP</a></li>
+                                                        <li><a href="https://www.e-zigurat.com/es/cursos/ai-digital-transformation/">IA y Transformación Digital</a></li>
+                                                    </ul>
+                    </div>
+                </div>
+                                                <div class="collapsable group">
+                    <div class="text-base text-white font-bold mb-5 md:mt-8 relative caret after:md:hidden after:right-0 cursor-pointer md:cursor-auto">Posgrados ZIGURAT</div>
+                    <div class="hidden md:block group-[.show]:block">
+                        <ul class="space-y-4 pb-12 md:pb-0">
+                                                        <li><a href="https://www.e-zigurat.com/es/cursos/arquitectura-ingenieria/">Posgrados</a></li>
+                                                    </ul>
+                    </div>
+                </div>
+                            </div>
+            <div class=" md:order-3">
+                <div class="collapsable group">
+                    <div class="text-base text-white font-bold mb-5 relative caret after:md:hidden after:right-0 cursor-pointer md:cursor-auto">Sobre ZIGURAT</div>
+                    <div class="hidden md:block group-[.show]:block">
+                        <ul class="space-y-4 pb-12 md:pb-0">
+                            <li><a href="https://www.e-zigurat.com/es/noticias-zigurat/">Noticias</a></li>
+                            <li><a href="https://www.e-zigurat.com/es/blogs/">Blog</a></li>
+                            <li><a href="https://www.e-zigurat.com/es/eventos-de-ingenieria-y-arquitectura/">Agenda</a></li>
+                            <li><a href="https://www.bimcommunity.com/" target="_blank" rel="noopener noreferrer">BIMCommunity</a></li>
+                            <li><a href="https://www.e-zigurat.com/es/employer-branding/">Sobre ZIGURAT</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="collapsable group">
+                    <div class="text-base text-white font-bold mb-5 md:mt-8 relative caret after:md:hidden after:right-0 cursor-pointer md:cursor-auto">Síguenos</div>
+                    <div class="hidden md:block group-[.show]:block">
+                        <ul class="flex space-x-3 pb-8 md:pb-0">
+                            <li>
+                                <a href="https://www.facebook.com/zigurat.institute.of.technology/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                                    <span class="icon icon-facebook text-2xl" aria-hidden="true"></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.youtube.com/channel/UCDKYw69mGeCumd6sishMJCw" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                                    <svg aria-hidden="true" width="24" height="24" viewBox="0 0 37 28" fill="none" class="mt-1" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M15.2076 19.8157V8.52707L25.0194 14.1907L15.2076 19.8157ZM32.6865 0.71875H4.27857C3.25675 0.71875 2.27677 1.12467 1.55424 1.84721C0.831698 2.56975 0.425781 3.54972 0.425781 4.57154V23.8355C0.425781 24.8573 0.831698 25.8373 1.55424 26.5598C2.27677 27.2824 3.25675 27.6883 4.27857 27.6883H32.6865C33.7083 27.6883 34.6883 27.2824 35.4108 26.5598C36.1333 25.8373 36.5393 24.8573 36.5393 23.8355V4.57154C36.5393 3.54972 36.1333 2.56975 35.4108 1.84721C34.6883 1.12467 33.7083 0.71875 32.6865 0.71875Z" fill="currentColor"></path>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.linkedin.com/school/ziguratglobalinstitute/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                    <span class="icon icon-linkedin text-2xl" aria-hidden="true"></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.instagram.com/ziguratinstitute/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                                    <span class="icon icon-instagram text-2xl" aria-hidden="true"></span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center justify-between mt-12">
+            <div>
+                <ul class="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-4">
+                    <li><a href="https://www.e-zigurat.com/es/aviso-legal/">Aviso Legal</a></li>
+                    <li><a href="https://www.e-zigurat.com/es/politica-de-privacidad/">Política de Privacidad</a></li>
+                    <li><a href="https://www.e-zigurat.com/es/politica-de-cookies-zigurat/">Política de Cookies</a></li>
+                    <li><a href="https://www.e-zigurat.com/storage/pdf/politica-de-calidad.pdf" target="_blank">Política de Calidad</a></li>
+                    <li><a href="#" class="pdcc-open-modal">Panel Cookies</a></li>
+                    <li><a href="https://www.e-zigurat.com/es/formulario-de-denuncias/">Canal Ético</a></li>
+                </ul>
+            </div>
+            <a class="flex items-center" href="https://www.e-zigurat.com/storage/pdf/zigurat-iso-9001-2025-10-15-cast.pdf" target="_blank">
+                <div class="text-right">Certificate <span class="block md:hidden"></span>ISO 9001</div>
+                <picture>
+                    <img class="ml-4 block w-[3.875rem] h-[6.75rem] pointer-events-none select-none" src="https://www.e-zigurat.com/images/applus_iso_9001.webp" alt="ZIGURAT" width="62" height="108" loading="lazy" decoding="async">
+                </picture>
+            </a>
+        </div>
+        <div class="mt-6">
+            <img src="https://www.e-zigurat.com/images/logos/LOGO ACCIÖ GENE.png" alt="ACCIÓ integrat" width="1760" height="405" class="block h-auto w-[220px] md:w-[420px] -ml-[15px] md:-ml-[30px] pointer-events-none select-none" loading="lazy" decoding="async" />
+        </div>
+    </div>
+</footer>
+
+            </div>
+    
+        <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" nonce="zwamAWIoqz4SPEArluQz6Q==" data-cf-beacon='{"version":"2024.11.0","token":"3a849c9bd32949ba9624d6b2d9270677","spa":2}' crossorigin="anonymous"></script>
+<script nonce="zwamAWIoqz4SPEArluQz6Q==">(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.nonce='zwamAWIoqz4SPEArluQz6Q==';d.innerHTML="window.__CF$cv$params={r:'a622677cdf57f34c',t:'MTc5NTk2MzYxMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a622677cdf57f34c',a=document.createElement('script');a.nonce='zwamAWIoqz4SPEArluQz6Q==';a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

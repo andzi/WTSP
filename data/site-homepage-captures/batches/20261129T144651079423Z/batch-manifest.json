@@ -1,0 +1,313 @@
+{
+  "batch_id": "20261129T144651079423Z",
+  "created_utc": "2026-11-29T14:47:42.838901+00:00",
+  "cursor_start": 390,
+  "cursor_end": 400,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.e-zigurat.com/",
+      "final_url": "https://www.e-zigurat.com/es/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 106989,
+      "sha256": "d32a0d12d0bee767f1d31796cc55cf8ebe9f6c9c65b1a55410eada22e33f459e",
+      "attempts": 1,
+      "batch_id": "20261129T144651079423Z",
+      "target_index": 390,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-57",
+          "source_code": "TN3C-57",
+          "site_name_raw": "Zigurat - Global Institute of Technology",
+          "site_url_raw": "https://www.e-zigurat.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 106989,
+      "response_sha256": "d32a0d12d0bee767f1d31796cc55cf8ebe9f6c9c65b1a55410eada22e33f459e",
+      "secret_redactions": [],
+      "archive_byte_count": 106989,
+      "archive_sha256": "d32a0d12d0bee767f1d31796cc55cf8ebe9f6c9c65b1a55410eada22e33f459e",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144651079423Z/responses/www.e-zigurat.com/d52262aa22f11031.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.earsandeyes.com/en/",
+      "status": "network_error",
+      "error": "<urlopen error timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T144651079423Z",
+      "target_index": 391,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-30",
+          "source_code": "DE-30",
+          "site_name_raw": "EARSandEYES - Creating New Grounds",
+          "site_url_raw": "https://www.earsandeyes.com/en/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.edrawsoft.com/",
+      "final_url": "https://www.edrawsoft.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 396974,
+      "sha256": "75d1260965c5a8cde789e0a1648532985c8b33b01574191d457f8439d8d97185",
+      "attempts": 1,
+      "batch_id": "20261129T144651079423Z",
+      "target_index": 392,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-55",
+          "source_code": "TN3D-55",
+          "site_name_raw": "Edraw",
+          "site_url_raw": "https://www.edrawsoft.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 396974,
+      "response_sha256": "75d1260965c5a8cde789e0a1648532985c8b33b01574191d457f8439d8d97185",
+      "secret_redactions": [],
+      "archive_byte_count": 396974,
+      "archive_sha256": "75d1260965c5a8cde789e0a1648532985c8b33b01574191d457f8439d8d97185",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144651079423Z/responses/www.edrawsoft.com/082df35c4486858e.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.edwdebono.com/",
+      "final_url": "https://www.devilsdenphilly.com/",
+      "http_status": 301,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently",
+      "error_body_byte_count": 167,
+      "error_body_sha256": "446a6087825fa73eadb045e5a2e9e2adf7df241b571228187728191d961dda1f",
+      "attempts": 1,
+      "batch_id": "20261129T144651079423Z",
+      "target_index": 393,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-88",
+          "source_code": "TN3A2-88",
+          "site_name_raw": "University of Malta : De Bono Institute (The Edward de Bono Institute for Creative Thinking and Innovation)",
+          "site_url_raw": "https://www.edwdebono.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.edx.org/",
+      "final_url": "https://www.edx.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 14:00:41 GMT",
+      "etag": null,
+      "byte_count": 2473314,
+      "sha256": "341888b0f940c3a7730356b8a6ed04b2549e489553fb37188f98ae7b0721c8fe",
+      "attempts": 1,
+      "batch_id": "20261129T144651079423Z",
+      "target_index": 394,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-09",
+          "source_code": "TN3C-09",
+          "site_name_raw": "edX (a part of 2U)",
+          "site_url_raw": "https://www.edx.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-13",
+          "source_code": "TN3D-13",
+          "site_name_raw": "edX (a part of 2U)",
+          "site_url_raw": "https://www.edx.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 2473314,
+      "response_sha256": "341888b0f940c3a7730356b8a6ed04b2549e489553fb37188f98ae7b0721c8fe",
+      "secret_redactions": [],
+      "archive_byte_count": 2473314,
+      "archive_sha256": "341888b0f940c3a7730356b8a6ed04b2549e489553fb37188f98ae7b0721c8fe",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144651079423Z/responses/www.edx.org/125a32b62590e194.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.efmd.org/",
+      "final_url": "https://www.efmd.org/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 52,
+      "error_body_sha256": "889403e5cfbb7981f7a26aced0d7492524e5397d6996f7fccd67562d2a4a71a3",
+      "attempts": 1,
+      "batch_id": "20261129T144651079423Z",
+      "target_index": 395,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-56",
+          "source_code": "TN3A2-56",
+          "site_name_raw": "EFMD",
+          "site_url_raw": "https://www.efmd.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.einstein1.net/",
+      "final_url": "https://www.einstein1.net/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 256950,
+      "sha256": "fc10eefe0fa6fb2f897bef69d80ee05012790eac1ec94bdf75f720390f495072",
+      "attempts": 1,
+      "batch_id": "20261129T144651079423Z",
+      "target_index": 396,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-18",
+          "source_code": "DE-18",
+          "site_name_raw": "Einstein1 Digitalen Gründerzentrums",
+          "site_url_raw": "https://www.einstein1.net/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ],
+      "response_byte_count": 256950,
+      "response_sha256": "fc10eefe0fa6fb2f897bef69d80ee05012790eac1ec94bdf75f720390f495072",
+      "secret_redactions": [],
+      "archive_byte_count": 256950,
+      "archive_sha256": "fc10eefe0fa6fb2f897bef69d80ee05012790eac1ec94bdf75f720390f495072",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144651079423Z/responses/www.einstein1.net/d578796550b0596b.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.eisenhower.me/",
+      "final_url": "https://www.eisenhower.me/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 29178,
+      "sha256": "1599e4d2a66959d40657eb308bcb33fa4b797890478aa9f5384a868649173b0d",
+      "attempts": 1,
+      "batch_id": "20261129T144651079423Z",
+      "target_index": 397,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-104",
+          "source_code": "TN3D-104",
+          "site_name_raw": "Eisenhower",
+          "site_url_raw": "https://www.eisenhower.me/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 29178,
+      "response_sha256": "1599e4d2a66959d40657eb308bcb33fa4b797890478aa9f5384a868649173b0d",
+      "secret_redactions": [],
+      "archive_byte_count": 29178,
+      "archive_sha256": "1599e4d2a66959d40657eb308bcb33fa4b797890478aa9f5384a868649173b0d",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144651079423Z/responses/www.eisenhower.me/111fa7addab53d98.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.elementaryip.com/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T144651079423Z",
+      "target_index": 398,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-48",
+          "source_code": "TN3E-48",
+          "site_name_raw": "Elementary IP",
+          "site_url_raw": "https://www.elementaryip.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.ema.europa.eu/",
+      "final_url": "https://www.ema.europa.eu/en/homepage",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 11:20:08 GMT",
+      "etag": "W/\"1795951208-gzip\"",
+      "byte_count": 93331,
+      "sha256": "f4ba5edfa2dec2002dc0a2ec1cad6854160642c74c459058e783f4e6fb9a2c28",
+      "attempts": 1,
+      "batch_id": "20261129T144651079423Z",
+      "target_index": 399,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-99",
+          "source_code": "TN3D-99",
+          "site_name_raw": "EMA (European Medicines Agency)",
+          "site_url_raw": "https://www.ema.europa.eu/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 93331,
+      "response_sha256": "f4ba5edfa2dec2002dc0a2ec1cad6854160642c74c459058e783f4e6fb9a2c28",
+      "secret_redactions": [],
+      "archive_byte_count": 93331,
+      "archive_sha256": "f4ba5edfa2dec2002dc0a2ec1cad6854160642c74c459058e783f4e6fb9a2c28",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144651079423Z/responses/www.ema.europa.eu/6bd78bf7dfcaa94c.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
