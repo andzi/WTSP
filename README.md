@@ -31,6 +31,8 @@ This repository is an independent working project informed by the original WTSP.
 - [Observations from historical WTSP catalog indexes](docs/historical-catalog-observations.md)
 - [Two-layer data model](docs/two-layer-data-model.md)
 - [Original WTSP source corpus inventory and acquisition plan](docs/source-corpus-inventory.md)
+- [Corrected WTSP catalog-record and source-capture coverage report](reports/wtsp-catalog-record-coverage-2026-11-29.md)
+- [WTSP listed-site homepage capture queue summary](data/research-queues/homepage-capture-queue-summary.json)
 - [Japan index import quality report](docs/research-reports/jp-index-import-quality-2026-11-29.md)
 - [TN2A preliminary import quality report](docs/research-reports/tn2a-preliminary-import-quality-2026-11-29.md)
 - [TN2A final import quality report](docs/research-reports/tn2a-final-import-quality-2026-11-29.md)
