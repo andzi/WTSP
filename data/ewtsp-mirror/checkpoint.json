@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "http://www.isassymposium.org/isas2019_winter/ENS_proceedings_isaswinter2019.pdf",
-    "http://www.alicavusoglu.av.tr/wp-content/uploads/2015/04/patentlekazan.pdf",
-    "http://iats17.firat.edu.tr/images/Proceedings2/Chapter-8.pdf",
-    "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
-    "http://trafik.gov.tr/kurumlar/trafik.gov.tr/06-Yayinlar/Sempozyum/KTGS/2015_Bildiriler1.pdf",
-    "https://www.roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
-    "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
-    "https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
-    "https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
-    "http://www.ifip.org/WG54/OTSMNetworkOfProblemsForRepresentingAndAnalyzingProblem.pdf",
     "https://www.seeport.at/wp-content/uploads/2019/08/Sergei-Ikovenko_Design-for-Patentability_P%C3%B6rtschach_2019-09.pdf",
     "https://publik.tuwien.ac.at/files/PubDat_219534.pdf",
     "https://www.incite.at/upload/pdf/cvs/Dell_Michael_CV.pdf",
@@ -1689,6 +1679,7 @@
     "http://gebrc.nccu.edu.tw/proceedings/APDSI/2004/pdf/119.pdf",
     "http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf",
     "http://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf",
+    "http://iats17.firat.edu.tr/images/Proceedings2/Chapter-8.pdf",
     "http://ijergs.org/files/documents/INNOVATION32.pdf",
     "http://img.shinhan.com/cib/ko/data/FSB_0606_10.pdf",
     "http://ir.lib.ctu.edu.tw/bitstream/310909700/6318/3/paper1.pdf",
@@ -1712,18 +1703,22 @@
     "http://sites.cjcu.edu.tw/wSiteFile/File/C0200/1611041456023%E5%AA%92%E9%AB%94%E7%B3%BB%E9%99%B3%E7%82%AB%E5%8A%A9%E5%8A%A9%E7%90%86%E6%95%99%E6%8E%88.pptx",
     "http://somim.org.mx/memorias/memorias2009/pdfs/A1/A1_19.pdf",
     "http://sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf",
+    "http://trafik.gov.tr/kurumlar/trafik.gov.tr/06-Yayinlar/Sempozyum/KTGS/2015_Bildiriler1.pdf",
     "http://www.abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf",
     "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
+    "http://www.alicavusoglu.av.tr/wp-content/uploads/2015/04/patentlekazan.pdf",
     "http://www.bosd.ir/book-summary/TRIZ.pdf",
     "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
     "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
     "http://www.eng.uwaterloo.ca/~jzelek/teaching/syde361/TRIZ40.pdf",
     "http://www.feu.edu.tw/adms/aao/aao95/jfeu/26/2604/260411.pdf",
     "http://www.hu.ac.th/conference/conference2019/proceedings2019/FullText/01%20-%20%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%20-%20%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B8%B2%E0%B8%A2/G9-He/1-025He-NO%20(%E0%B8%AA%E0%B8%A1%E0%B8%84%E0%B9%80%E0%B8%93%20%20%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%87)%20726-735.pdf",
+    "http://www.ifip.org/WG54/OTSMNetworkOfProblemsForRepresentingAndAnalyzingProblem.pdf",
     "http://www.ijitee.org/wp-content/uploads/papers/v9i7/G5701059720.pdf",
     "http://www.improve2011.it/Full_Paper/88.pdf",
     "http://www.inzynieriakreatywnosci.put.poznan.pl/prace/TMC_Matrix_13.pdf",
     "http://www.irbnet.de/daten/iconda/CIB15607.pdf",
+    "http://www.isassymposium.org/isas2019_winter/ENS_proceedings_isaswinter2019.pdf",
     "http://www.laccei.org/LACCEI2005-Cartagena/Presentations/Tutorial_LeonRovira.pdf",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/%EF%BF%BD",
@@ -1735,6 +1730,7 @@
     "http://www.set-science.com/manage/uploads/ISASWINTER-2019(ENS)_0084/SETSCI_ISASWINTER-2019(ENS)_0084_0018.pdf",
     "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
     "http://www.singep.org.br/4singep/resultado/684.pdf",
+    "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
     "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
     "https://50years.acs.org.au/content/dam/acs/50-years/journals/jrpit/JRPIT46.4.287.pdf",
     "https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
@@ -1757,6 +1753,7 @@
     "https://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
     "https://matriz.org/wp-content/uploads/2020/10/MATRIZ-Online-Forum-2020-Report-VS.pdf",
     "https://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1",
+    "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
     "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
     "https://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
     "https://pdfs.semanticscholar.org/b826/758092ae24fd2edff3cfd56077280d8c8af5.pdf",
@@ -1765,6 +1762,8 @@
     "https://prism.ucalgary.ca/bitstream/handle/1880/107674/Maris%20Stoletove%20-%20Inventive%20Problem%20Solving%20OERs%20-%20from%20Students%20to%20Students.pdf?sequence=1&isAllowed=y",
     "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC122016/jrc122016_c4lll_annex_ii.pdf",
     "https://publications.tno.nl/publication/34616147/nZhUls/heemels-2007-boderc.pdf",
+    "https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
+    "https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
     "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
     "https://repositorio.unesp.br/bitstream/handle/11449/139271/000865344.pdf?sequence=1&isAllowed=y",
     "https://repub.eur.nl/pub/78752/Proefschrift-Reitsma-final-version.pdf",
@@ -2473,6 +2472,7 @@
     "https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
     "https://www.redalyc.org/pdf/810/81049426012.pdf",
     "https://www.redalyc.org/pdf/816/81629469012.pdf",
+    "https://www.roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
     "https://www.seecore.org/d/20071106p.pdf",
     "https://www.stou.ac.th/Schools/sst/main/KM/KM%20Post/56/EcoECD.pdf",
     "https://www.thersa.org/globalassets/triz-rsa.pptx.pdf",
@@ -11228,6 +11228,54 @@
       "last_modified": "Thu, 23 Nov 2023 19:10:52 GMT",
       "etag": "\"1a41facabb1e5895569f35e3c8a9ce5f\"",
       "kind": "asset"
+    },
+    "http://www.isassymposium.org/isas2019_winter/ENS_proceedings_isaswinter2019.pdf": {
+      "url": "http://www.isassymposium.org/isas2019_winter/ENS_proceedings_isaswinter2019.pdf",
+      "final_url": "http://www.isassymposium.org/isas2019_winter/ENS_proceedings_isaswinter2019.pdf",
+      "path": "eWTSP/_linked-assets/www.isassymposium.org/isas2019_winter/ENS_proceedings_isaswinter2019.pdf",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 12217,
+      "sha256": "d614c87d1e936f7254ff9f50a890dd2529a8c1a84950297ea10b3db6c5ee54e4",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
+    },
+    "http://www.alicavusoglu.av.tr/wp-content/uploads/2015/04/patentlekazan.pdf": {
+      "url": "http://www.alicavusoglu.av.tr/wp-content/uploads/2015/04/patentlekazan.pdf",
+      "final_url": "http://www.alicavusoglu.av.tr/wp-content/uploads/2015/04/patentlekazan.pdf",
+      "path": "eWTSP/_linked-assets/www.alicavusoglu.av.tr/wp-content/uploads/2015/04/patentlekazan.pdf",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 12169,
+      "sha256": "5b063247f1a4168d5fa82dab84b344980563747a7c2a221278b6b501c4b9ffe1",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
+    },
+    "http://trafik.gov.tr/kurumlar/trafik.gov.tr/06-Yayinlar/Sempozyum/KTGS/2015_Bildiriler1.pdf": {
+      "url": "http://trafik.gov.tr/kurumlar/trafik.gov.tr/06-Yayinlar/Sempozyum/KTGS/2015_Bildiriler1.pdf",
+      "final_url": "https://trafik.gov.tr/kurumlar/trafik.gov.tr/06-Yayinlar/Sempozyum/KTGS/2015_Bildiriler1.pdf",
+      "path": "eWTSP/_linked-assets/trafik.gov.tr/kurumlar/trafik.gov.tr/06-Yayinlar/Sempozyum/KTGS/2015_Bildiriler1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 48708436,
+      "sha256": "8d418743edbed82de8c63c072775ed4e54e9e89de6604d5ad58c1f10609f1746",
+      "last_modified": "Tue, 14 May 2019 12:59:30 GMT",
+      "etag": "\"aa554cde54ad51:0\"",
+      "kind": "asset"
+    },
+    "http://www.ifip.org/WG54/OTSMNetworkOfProblemsForRepresentingAndAnalyzingProblem.pdf": {
+      "url": "http://www.ifip.org/WG54/OTSMNetworkOfProblemsForRepresentingAndAnalyzingProblem.pdf",
+      "final_url": "https://www.ifip.org/WG54/OTSMNetworkOfProblemsForRepresentingAndAnalyzingProblem.pdf",
+      "path": "eWTSP/_linked-assets/www.ifip.org/WG54/OTSMNetworkOfProblemsForRepresentingAndAnalyzingProblem.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 637793,
+      "sha256": "ffb39b6814cc6e7ede1411f9346c1d410e54eab1f41b9a45d895d51d7990ac55",
+      "last_modified": "Mon, 22 Oct 2007 09:59:57 GMT",
+      "etag": "\"9bb61-43d11f260a140\"",
+      "kind": "asset"
     }
   },
   "failures": [
@@ -11594,15 +11642,39 @@
     {
       "url": "http://earsiv.cankaya.edu.tr:8080/xmlui/bitstream/handle/20.500.12416/4741/%C3%87elebi%20Yaz%C4%B1c%C4%B1o%C4%9Flu%2C%20N.%20Mine.pdf?sequence=1&isAllowed=y",
       "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "http://iats17.firat.edu.tr/images/Proceedings2/Chapter-8.pdf",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T16:06:02.442204+00:00",
+  "updated_utc": "2026-11-29T16:08:11.368437+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 433,
-    "captures": 729,
-    "failures": 91
+    "remaining": 423,
+    "captures": 733,
+    "failures": 97
   },
   "failure_retry_passes": 0
 }
