@@ -1,0 +1,336 @@
+{
+  "batch_id": "20261129T145511642183Z",
+  "created_utc": "2026-11-29T14:56:02.048568+00:00",
+  "cursor_start": 620,
+  "cursor_end": 630,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.spartasystems.com/",
+      "final_url": "https://www.honeywell.com/us/en/process-automation-technology/solutions/trackwise",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": "Wed, 25 Nov 2026 19:15:08 GMT",
+      "etag": "\"69096-6611ea52a7c77-gzip\"",
+      "byte_count": 434938,
+      "sha256": "8601fb61ef9ddf4b452752f276fc2e35d347adcb63c51a6606486ee1b32ae232",
+      "attempts": 1,
+      "batch_id": "20261129T145511642183Z",
+      "target_index": 620,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-82",
+          "source_code": "TN3D-82",
+          "site_name_raw": "Honeywell : Sparta Systems",
+          "site_url_raw": "https://www.spartasystems.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 434938,
+      "response_sha256": "8601fb61ef9ddf4b452752f276fc2e35d347adcb63c51a6606486ee1b32ae232",
+      "secret_redactions": [],
+      "archive_byte_count": 434938,
+      "archive_sha256": "8601fb61ef9ddf4b452752f276fc2e35d347adcb63c51a6606486ee1b32ae232",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145511642183Z/responses/www.honeywell.com/790b64c97909284b.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.spiedigitallibrary.org/",
+      "status": "network_error",
+      "error": "The read operation timed out",
+      "attempts": 2,
+      "batch_id": "20261129T145511642183Z",
+      "target_index": 621,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:051",
+          "source_code": "",
+          "site_name_raw": "SPIE (International Society for Optics and Photonics) Digital Library",
+          "site_url_raw": "https://www.spiedigitallibrary.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.springer.com/",
+      "final_url": "https://link.springer.com/brands/springer?error=cookies_not_supported&code=47c55e09-1c86-4fda-84bd-f138cd417373",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"ae6233b74ced96563301e239bf228661\"",
+      "byte_count": 271540,
+      "sha256": "06a6f8b1b9d374b4e79a902524f4643bbb15ae3facd5ae18f3a29902f73bee93",
+      "attempts": 1,
+      "batch_id": "20261129T145511642183Z",
+      "target_index": 622,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-06",
+          "source_code": "DE-06",
+          "site_name_raw": "Springer",
+          "site_url_raw": "https://www.springer.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-09",
+          "source_code": "TN3D-09",
+          "site_name_raw": "Springer ： Springer Link",
+          "site_url_raw": "https://www.springer.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 271540,
+      "response_sha256": "06a6f8b1b9d374b4e79a902524f4643bbb15ae3facd5ae18f3a29902f73bee93",
+      "secret_redactions": [],
+      "archive_byte_count": 271540,
+      "archive_sha256": "06a6f8b1b9d374b4e79a902524f4643bbb15ae3facd5ae18f3a29902f73bee93",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145511642183Z/responses/link.springer.com/a558e88d4ea803fd.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.sri.com/",
+      "final_url": "https://www.sri.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 206970,
+      "sha256": "f001bc9e597be22a8dff9ce1016430c581243f58f1877439ff5daf495adee2dc",
+      "attempts": 1,
+      "batch_id": "20261129T145511642183Z",
+      "target_index": 623,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-71",
+          "source_code": "TN3C-71",
+          "site_name_raw": "SRI International",
+          "site_url_raw": "https://www.sri.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 206970,
+      "response_sha256": "f001bc9e597be22a8dff9ce1016430c581243f58f1877439ff5daf495adee2dc",
+      "secret_redactions": [],
+      "archive_byte_count": 206970,
+      "archive_sha256": "f001bc9e597be22a8dff9ce1016430c581243f58f1877439ff5daf495adee2dc",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145511642183Z/responses/www.sri.com/83f25d651040d983.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.ssi.org.tw/",
+      "final_url": "https://www.ssi.org.tw/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 7323,
+      "sha256": "4d1b6e6796e54791640d1113c555173aa55891ca86614600dc9b0800724d136b",
+      "attempts": 1,
+      "batch_id": "20261129T145511642183Z",
+      "target_index": 624,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-03",
+          "source_code": "TW-03",
+          "site_name_raw": "SSI (The Society of Systematic Innovation)",
+          "site_url_raw": "https://www.ssi.org.tw/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-tw-Taiwan-230716.html"
+        }
+      ],
+      "response_byte_count": 7323,
+      "response_sha256": "4d1b6e6796e54791640d1113c555173aa55891ca86614600dc9b0800724d136b",
+      "secret_redactions": [],
+      "archive_byte_count": 7323,
+      "archive_sha256": "4d1b6e6796e54791640d1113c555173aa55891ca86614600dc9b0800724d136b",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145511642183Z/responses/www.ssi.org.tw/a4933aea1c1dd3b2.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.standardsmedia.com/",
+      "final_url": "https://www.standardsmedia.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 250844,
+      "sha256": "dcc04fb221c09eeef55ba019992c542209e20f3e80e01bae4ae88f0b55b67866",
+      "attempts": 1,
+      "batch_id": "20261129T145511642183Z",
+      "target_index": 625,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DEx-12",
+          "source_code": "DEx-12",
+          "site_name_raw": "standardsmedia.com (Infotech Standards India Pvt. Ltd.)",
+          "site_url_raw": "https://www.standardsmedia.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ],
+      "response_byte_count": 250844,
+      "response_sha256": "dcc04fb221c09eeef55ba019992c542209e20f3e80e01bae4ae88f0b55b67866",
+      "secret_redactions": [],
+      "archive_byte_count": 250844,
+      "archive_sha256": "dcc04fb221c09eeef55ba019992c542209e20f3e80e01bae4ae88f0b55b67866",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145511642183Z/responses/www.standardsmedia.com/dc7a7a01463d052f.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.start2think.com/",
+      "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=start2think.com",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5735,
+      "error_body_sha256": "9aa86531ab0eb35bd9ca703c7327cd4bd194d05bfca771a80bb0bd700b90c298",
+      "attempts": 1,
+      "batch_id": "20261129T145511642183Z",
+      "target_index": 626,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-34",
+          "source_code": "TN3A2-34",
+          "site_name_raw": "ASIT (Advanced Systematic Inventive Thinking)",
+          "site_url_raw": "https://www.start2think.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.strategicmanagementinsight.com/",
+      "final_url": "https://strategicmanagementinsight.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": "\"433-1795771179;;;\"",
+      "byte_count": 94023,
+      "sha256": "f0ea02edfeab8cd2dd4e5c6c93881e2fb2416bc0b15203c3403ba233f7dcecb1",
+      "attempts": 1,
+      "batch_id": "20261129T145511642183Z",
+      "target_index": 627,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-35",
+          "source_code": "TN3D-35",
+          "site_name_raw": "SM (Strategic Management) Insight -- by Ovidijus Jurevicius",
+          "site_url_raw": "https://www.strategicmanagementinsight.com",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 94023,
+      "response_sha256": "f0ea02edfeab8cd2dd4e5c6c93881e2fb2416bc0b15203c3403ba233f7dcecb1",
+      "secret_redactions": [],
+      "archive_byte_count": 94023,
+      "archive_sha256": "f0ea02edfeab8cd2dd4e5c6c93881e2fb2416bc0b15203c3403ba233f7dcecb1",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145511642183Z/responses/strategicmanagementinsight.com/bef43a2079359aa6.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.su.org/university",
+      "final_url": "https://www.su.org/university",
+      "http_status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "status": "http_error",
+      "error": "HTTP Error 404: Not Found",
+      "error_body_byte_count": 71332,
+      "error_body_sha256": "b510bacff8d41ea30f8b69468af7860f6d6d1ff298a4d88f656deb2a17e8cbc9",
+      "attempts": 1,
+      "batch_id": "20261129T145511642183Z",
+      "target_index": 628,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-49",
+          "source_code": "TN3A2-49",
+          "site_name_raw": "Singularity Group : Singularity University",
+          "site_url_raw": "https://www.su.org/university",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.synnovating.com/",
+      "final_url": "https://www.synnovating.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": "W/\"bfd914e15fc1f5217509ed1dfa1abd7c\"",
+      "byte_count": 438713,
+      "sha256": "77a33a659393add4e4b7f636ac548646d816095c29f039208c8d927a32068243",
+      "attempts": 1,
+      "batch_id": "20261129T145511642183Z",
+      "target_index": 629,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:55",
+          "source_code": "",
+          "site_name_raw": "Synnovating",
+          "site_url_raw": "https://www.synnovating.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:55",
+          "source_code": "",
+          "site_name_raw": "Synnovating",
+          "site_url_raw": "https://www.synnovating.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 438713,
+      "response_sha256": "77a33a659393add4e4b7f636ac548646d816095c29f039208c8d927a32068243",
+      "secret_redactions": [],
+      "archive_byte_count": 438713,
+      "archive_sha256": "77a33a659393add4e4b7f636ac548646d816095c29f039208c8d927a32068243",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145511642183Z/responses/www.synnovating.com/2c34e6e6f40f89f5.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
