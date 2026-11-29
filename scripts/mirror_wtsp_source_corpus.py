@@ -31,8 +31,8 @@ PROJECT_INDEX = "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-
 SOURCE_DOCS = "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-SourceDocuments.html"
 USER_AGENT = "WTSP-ArchiveBot/2.0 (research preservation; https://github.com/andzi/WTSP)"
 BATCH_SIZE = max(1, min(int(os.getenv("WTSP_BATCH_SIZE", "25")), 100))
-TIMEOUT = int(os.getenv("WTSP_TIMEOUT_SECONDS", "30"))
-MAX_BYTES = int(os.getenv("WTSP_MAX_RESPONSE_BYTES", str(100 * 1024 * 1024)))
+TIMEOUT = int(os.getenv("WTSP_TIMEOUT_SECONDS", "60"))
+MAX_BYTES = int(os.getenv("WTSP_MAX_RESPONSE_BYTES", str(1024 * 1024 * 1024)))
 MAX_RETRIES = 3
 STAMP = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
 BATCH_ID = STAMP
@@ -60,7 +60,9 @@ def normalize(url):
         if p.scheme.lower() not in ("http", "https") or not p.netloc:
             return None
         # Quote literal spaces/control characters while preserving existing escapes.
-        path = quote(p.path or "/", safe="/%:@!$&'()*+,;=-._~")
+        raw_path = re.sub(r"%(?![0-9A-Fa-f]{2})", "%25", p.path or "/")
+        path = quote(raw_path, safe="/%:@!        path = quote(p.path or "/", safe="/%:@!$&'()*+,;=-._~")
+'()*+,;=-._~")
         query = quote(p.query, safe="=&?/:@!$'()*+,;%-._~")
         return urlunsplit((p.scheme.lower(), p.netloc.lower(), path, query, ""))
     except Exception:
