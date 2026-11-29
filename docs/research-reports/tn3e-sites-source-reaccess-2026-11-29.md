@@ -6,7 +6,7 @@
 **Source:** [Sites-TN3E.html](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html)  
 **Source author/editor:** Toru Nakagawa  
 **Page version:** posted 19 Sep 2019; updated 31 Dec 2019, 2 May 2020 and 18 May 2022  
-**Status:** Companion source successfully re-accessed and registered; structured row capture and comparison remain pending.
+**Status:** Companion source successfully re-accessed and registered; all 63 code-labelled records now have structured metadata, but narrative capture remains non-verbatim and partial.
 
 ## 1. Why this source matters
 
@@ -37,7 +37,7 @@ Registered the source as:
 - Source-register entry: S64
 - Source URL: the primary Sites-TN3E page linked above.
 
-The 63-code inventory is stored at `data/research-notes/tn3e-sites-code-inventory.jsonl`. Validation confirms 63 rows, 63 unique codes, exact sequential coverage TN3E-01–TN3E-63, and 13/13 existing targeted Index codes present. Each inventory row is explicitly marked `full_field_capture_status: pending`; this is not a full historical Index or Sites dataset. The existing 13-record TN3E targeted Index subset remains unchanged. No site descriptions were copied wholesale into the repository during this access check.
+The 63-record structured Sites dataset is stored at `data/historical-records/tn3e/sites-tn3e.jsonl`; the separate code inventory remains at `data/research-notes/tn3e-sites-code-inventory.jsonl`. The metadata dataset validates as 63 rows, 63 unique sequential codes and 13/13 targeted Index codes present. Description summaries are explicitly non-verbatim; the original description prose has not yet been transcribed. The 13-record TN3E Index subset remains unchanged.
 
 ## 4. Next steps
 
@@ -49,3 +49,8 @@ The 63-code inventory is stored at `data/research-notes/tn3e-sites-code-inventor
 6. Capture the TN3E-23 owner form as a separate attributed artifact/record if its complete structured fields can be transcribed without conflating them with the surrounding site narrative.
 
 This is a source re-access report, not a completed TN3E Index or Sites import and not a current evaluation of any listed website.
+
+
+## Structured metadata capture update (29 Nov 2026)
+
+All 63 code-labelled Sites records now have structured metadata. The 13-row targeted Index subset comparison finds 10 exact field matches and three differences: TN3E-33 and TN3E-53 have trailing-slash URL variants; TN3E-54 differs only in capitalization of the (a1) role label. The two pages are separate versions (Sites 18 May; Index 31 May), so no source value is overwritten. Narrative capture is still partial: 57 non-verbatim summaries, 6 without substantive description; all raw_description fields remain null. See [metadata capture and Index comparison](tn3e-sites-metadata-capture-and-index-comparison-2026-11-29.md).
