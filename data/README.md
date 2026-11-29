@@ -38,7 +38,7 @@ The source pages imply 50 records across their section counts, but only 49 rows 
 
 ## TN2A preliminary-to-final comparison
 
-- [TN2A preliminary-to-final comparison report](../docs/research-reports/tn2a-preliminary-final-comparison-2026-11-29.md) — 47 hostname matches between the 62 visible preliminary rows and 49 visible final index rows; 15 preliminary-only △ records; two later additions.
+- [TN2A preliminary-to-final comparison report](../docs/research-reports/tn2a-preliminary-final-comparison-2026-11-29.md) — 47 normalized-hostname matches between the 62 visible preliminary rows and 49 visible final Index rows; 15 visible preliminary-only △ records; two later additions. The 19 rows not exposed in preliminary HTML remain unclassified/unmatched pending DOCX acquisition.
 - `relationships/tn2a-preliminary-to-final-crosswalk.jsonl` — 47 explicit links from visible preliminary rows to final Index records, preserving grade/name/URL differences; matching strips URL scheme, `www` and embedded whitespace.
 
 ## TN3B cross-reference subset
