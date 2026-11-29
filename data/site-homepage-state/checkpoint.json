@@ -765,7 +765,7 @@
     "https://www.trizland.ru/",
     "https://www.wallstreetmojo.com/"
   ],
-  "cursor": 130,
+  "cursor": 140,
   "occurrences_by_url": {
     "https://etria.eu/portal/": [
       {
@@ -18723,9 +18723,9 @@
     "source_url_occurrences": 1062,
     "valid_unique_targets": 761,
     "rejected_occurrences": 64,
-    "captured_html_candidates": 87,
+    "captured_html_candidates": 93,
     "non_html_responses": 0,
-    "failures": 43,
+    "failures": 47,
     "redacted_response_bodies": 1,
     "redacted_token_occurrences": 1
   },
@@ -22183,9 +22183,293 @@
       "archive_path": "data/site-homepage-captures/batches/20261129T143353204430Z/responses/www.winwenger.com/822ad0171d109859.html",
       "homepage_root_path": true,
       "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.youtube.com/",
+      "final_url": "https://www.youtube.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 934133,
+      "sha256": "14ce800342b64212c5fc971c9aa7e912f69dc56ad9e973f5cb835f20a9c4e9c7",
+      "attempts": 1,
+      "batch_id": "20261129T143433751593Z",
+      "target_index": 130,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-03",
+          "source_code": "TN3B-03",
+          "site_name_raw": "YouTube",
+          "site_url_raw": "http://www.youtube.com/"
+        }
+      ],
+      "response_byte_count": 934133,
+      "response_sha256": "14ce800342b64212c5fc971c9aa7e912f69dc56ad9e973f5cb835f20a9c4e9c7",
+      "secret_redactions": [],
+      "archive_byte_count": 934133,
+      "archive_sha256": "14ce800342b64212c5fc971c9aa7e912f69dc56ad9e973f5cb835f20a9c4e9c7",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143433751593Z/responses/www.youtube.com/4671ca02d929289d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www7b.biglobe.ne.jp/~most/",
+      "final_url": "http://www7b.biglobe.ne.jp/~most/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Sun, 22 Sep 2024 10:22:54 GMT",
+      "etag": null,
+      "byte_count": 1010,
+      "sha256": "6d1a3243965c6f0b8427c630b8c8fd07f1cb18a223d56a55969079ed0bc845ec",
+      "attempts": 1,
+      "batch_id": "20261129T143433751593Z",
+      "target_index": 131,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-10",
+          "source_code": "JP-10",
+          "site_name_raw": "MOST LLC (Kazuya Yamaguchi)",
+          "site_url_raw": "http://www7b.biglobe.ne.jp/~most/"
+        }
+      ],
+      "response_byte_count": 1010,
+      "response_sha256": "6d1a3243965c6f0b8427c630b8c8fd07f1cb18a223d56a55969079ed0bc845ec",
+      "secret_redactions": [],
+      "archive_byte_count": 1010,
+      "archive_sha256": "6d1a3243965c6f0b8427c630b8c8fd07f1cb18a223d56a55969079ed0bc845ec",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143433751593Z/responses/www7b.biglobe.ne.jp/f104347ffbbeec93.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://zeoncon.com/",
+      "final_url": "https://www.zeoncon.com/ko",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Thu, 05 Nov 2026 16:34:27 GMT",
+      "etag": null,
+      "byte_count": 44036,
+      "sha256": "77bb8e71b5d63a4dff92f1ac908ebd1ca5bf9874100dbbc127e8d0920aafdd1e",
+      "attempts": 1,
+      "batch_id": "20261129T143433751593Z",
+      "target_index": 132,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-22",
+          "source_code": "KR-22",
+          "site_name_raw": "Zeon Consulting Inc.",
+          "site_url_raw": "http://zeoncon.com"
+        }
+      ],
+      "response_byte_count": 44036,
+      "response_sha256": "77bb8e71b5d63a4dff92f1ac908ebd1ca5bf9874100dbbc127e8d0920aafdd1e",
+      "secret_redactions": [],
+      "archive_byte_count": 44036,
+      "archive_sha256": "77bb8e71b5d63a4dff92f1ac908ebd1ca5bf9874100dbbc127e8d0920aafdd1e",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143433751593Z/responses/www.zeoncon.com/99b5ad23725ed846.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://75toolsforcreativethinking.com/",
+      "final_url": "https://75toolsforcreativethinking.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Fri, 10 Apr 2026 10:36:09 GMT",
+      "etag": null,
+      "byte_count": 13477,
+      "sha256": "fff914c5e335202cab4c48e5722e04808ae3e0dd0a4efe3e03827083992a8643",
+      "attempts": 1,
+      "batch_id": "20261129T143433751593Z",
+      "target_index": 133,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-65",
+          "source_code": "TN3A2-65",
+          "site_name_raw": "75 Tools For Creative Thinking",
+          "site_url_raw": "https://75toolsforcreativethinking.com/"
+        }
+      ],
+      "response_byte_count": 13477,
+      "response_sha256": "fff914c5e335202cab4c48e5722e04808ae3e0dd0a4efe3e03827083992a8643",
+      "secret_redactions": [],
+      "archive_byte_count": 13477,
+      "archive_sha256": "fff914c5e335202cab4c48e5722e04808ae3e0dd0a4efe3e03827083992a8643",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143433751593Z/responses/75toolsforcreativethinking.com/59991e477b7447c0.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://activeops.com/",
+      "final_url": "https://activeops.com/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 52,
+      "error_body_sha256": "889403e5cfbb7981f7a26aced0d7492524e5397d6996f7fccd67562d2a4a71a3",
+      "attempts": 1,
+      "batch_id": "20261129T143433751593Z",
+      "target_index": 134,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-78",
+          "source_code": "TN3D-78",
+          "site_name_raw": "ActiveOps",
+          "site_url_raw": "https://activeops.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://amaniinstitute.org/",
+      "final_url": "https://amaniinstitute.org/",
+      "http_status": 522,
+      "content_type": "",
+      "status": "http_error",
+      "error": "HTTP Error 522: <none>",
+      "error_body_byte_count": 0,
+      "error_body_sha256": null,
+      "attempts": 1,
+      "batch_id": "20261129T143433751593Z",
+      "target_index": 135,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-61",
+          "source_code": "TN3C-61",
+          "site_name_raw": "Amani Institute",
+          "site_url_raw": "https://amaniinstitute.org/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://aom.org/",
+      "final_url": "https://www.aom.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 459999,
+      "sha256": "e13461cb087696a6d0f1ceb4c984cc15692cc970406968095f8f1ce26374256a",
+      "attempts": 1,
+      "batch_id": "20261129T143433751593Z",
+      "target_index": 136,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-28",
+          "source_code": "TN3D-28",
+          "site_name_raw": "AOM (Academy of Management)",
+          "site_url_raw": "https://aom.org/"
+        }
+      ],
+      "response_byte_count": 459999,
+      "response_sha256": "e13461cb087696a6d0f1ceb4c984cc15692cc970406968095f8f1ce26374256a",
+      "secret_redactions": [],
+      "archive_byte_count": 459999,
+      "archive_sha256": "e13461cb087696a6d0f1ceb4c984cc15692cc970406968095f8f1ce26374256a",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143433751593Z/responses/www.aom.org/eb19e63c8546b4d4.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://architizer.com/",
+      "final_url": "https://architizer.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5522,
+      "error_body_sha256": "643c32e723c850c156f9ce9e7fc4ddffd1b4a6b0288780e4d3fffe57f584b72e",
+      "attempts": 1,
+      "batch_id": "20261129T143433751593Z",
+      "target_index": 137,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-116",
+          "source_code": "TN3D-116",
+          "site_name_raw": "Architizer",
+          "site_url_raw": "https://architizer.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://asq.org/",
+      "final_url": "https://asq.org/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5494,
+      "error_body_sha256": "fc5e3fae2555edb7955854116b2fbad5fc9163f1b94af058709b5d8fb52394ff",
+      "attempts": 1,
+      "batch_id": "20261129T143433751593Z",
+      "target_index": 138,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-01",
+          "source_code": "TN3D-01",
+          "site_name_raw": "ASQ (American Society for Quality)",
+          "site_url_raw": "https://asq.org/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://atos.net/",
+      "final_url": "https://www.atos.ai/?utm_source=atos.net&utm_medium=301",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "\"k1k40p7hbj4pvc\"",
+      "byte_count": 220169,
+      "sha256": "5668fc7a12500bbd44f1ba1982c5fadd33537c94e6776d483308bb426c9c6bc0",
+      "attempts": 1,
+      "batch_id": "20261129T143433751593Z",
+      "target_index": 139,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-26",
+          "source_code": "TN3E-26",
+          "site_name_raw": "AtoS",
+          "site_url_raw": "https://atos.net/"
+        }
+      ],
+      "response_byte_count": 220169,
+      "response_sha256": "5668fc7a12500bbd44f1ba1982c5fadd33537c94e6776d483308bb426c9c6bc0",
+      "secret_redactions": [],
+      "archive_byte_count": 220169,
+      "archive_sha256": "5668fc7a12500bbd44f1ba1982c5fadd33537c94e6776d483308bb426c9c6bc0",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143433751593Z/responses/www.atos.ai/da55c825b6be01e1.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
     }
   ],
-  "updated_utc": "2026-11-29T14:34:31.089464+00:00",
-  "last_batch_id": "20261129T143353204430Z",
+  "updated_utc": "2026-11-29T14:34:59.883506+00:00",
+  "last_batch_id": "20261129T143433751593Z",
   "complete": false
 }
