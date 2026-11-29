@@ -72,3 +72,6 @@ This repository is an independent working project informed by the original WTSP.
 The official World Catalogs Top Page identifies the active catalog version as updated **17 August 2022**. The top page itself records an update on **2 April 2023**. Treat these as historical publication dates, not evidence that every listed website remains active or that the catalog has been maintained through the present.
 
 All new research must record its own verification date and distinguish current observations from historical source data.
+
+
+- **TN3D source-pair audit:** [re-access, count reconciliation and outstanding Index/Sites discrepancies](docs/research-reports/tn3d-source-pair-reaccess-and-count-audit-2026-11-29.md).
