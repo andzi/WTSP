@@ -12,7 +12,7 @@ HOST = "www.osaka-gu.ac.jp"
 BASE = "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/"
 COUNTRIES = {
     "JP": {"country": "Japan", "folder": "eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp", "files": ["Index-JP.html", "Sites-JP.html"]},
-    "CN": {"country": "China P.R.", "folder": "eWTSP-WorldCatalog-D-cn", "files": ["Index-CN.html", "Sites-CN.html"]},
+    "CN": {"country": "China P.R.", "folder": "eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn", "files": ["Index-CN.html", "Sites-CN.html"]},
     "MY": {"country": "Malaysia", "folder": "eWTSP-WorldCatalog-D-my", "files": ["Index-MY.html", "Sites-MY.html"]},
     "RUL": {"country": "Russia Region", "folder": "eWTSP-WorldCatalog-B-rul", "files": ["Index-RUL.html", "Sites-RUL.html"]},
     "UK": {"country": "United Kingdom", "folder": "eWTSP-WorldCatalog-A-uk", "files": ["Index-UK.html", "Sites-UK.html"]},
