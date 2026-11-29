@@ -70,6 +70,8 @@ This is a distinct, earlier source artifact. Do not merge its observations into 
 - This is preserved separately from the original 2019 B3-News page. A rendered-table comparison identifies a URL-scheme change for TN2F-04 (HTTP in the 2020 copy; HTTPS in the 2019 B3-News page).
 - No TN2F site codes are assigned in this copy. The companion DOCX and raw HTML binaries remain unacquired.
 
+- `relationships/tn2f-preliminary-to-final-crosswalk.jsonl` — 88 version-crosswalk links: each of the 44 preliminary rows in both the 2019 and 2020 source versions is paired with its later coded TN2F Index record by sequence, label and URL evidence. These links preserve differences; they do not merge historical records.
+
 ## TN2F full visible source pair
 
 - `historical-records/tn2f/index-tn2f.jsonl` — all 44 visible Index rows, TN2F-01 through TN2F-44, in source order.
