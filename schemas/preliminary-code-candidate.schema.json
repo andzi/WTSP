@@ -21,7 +21,7 @@
   "properties": {
     "relationship_id": {
       "type": "string",
-      "pattern": "^rel-tn3a-preliminary-mindtools-to-tn3a-04-candidate$"
+      "pattern": "^rel-[a-z0-9-]+$"
     },
     "relationship_type": {
       "const": "candidate_code_assignment_from_preliminary_record"
@@ -36,7 +36,8 @@
     },
     "target_external_code": {
       "type": "string",
-      "minLength": 1
+      "minLength": 1,
+      "pattern": "^TN[0-9A-Z]+-[0-9]+$"
     },
     "target_occurrence_id": {
       "type": "string",
