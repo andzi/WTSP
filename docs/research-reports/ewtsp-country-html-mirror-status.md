@@ -21,19 +21,19 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 
 ## Current batch
 
-- Country: Greece (GR)
+- Country: Japan (JP)
 - Batch size: 5
-- Captured HTML pages: 1
+- Captured HTML pages: 5
 - Remaining in this country queue: 0
 - Failures: 0
 - Unresolved same-country HTML links: 0
-- Skipped dead source links (404): 0
+- Skipped dead source links (404): 1
 - Complete: YES
 
 ## Source record
 
-- Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/
-- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Greece-230731.html
+- Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/
+- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Index-JP.html, https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Sites-JP.html
 
 ## Failed URLs
 
@@ -41,4 +41,4 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 
 ## Skipped dead source links (404)
 
-- None
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/World-A-TRIZSites-Catalogs.html — obsolete empty placeholder anchor; source returns 404
