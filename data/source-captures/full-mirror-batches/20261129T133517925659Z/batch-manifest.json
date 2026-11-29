@@ -1,0 +1,296 @@
+{
+  "batch_id": "20261129T133517925659Z",
+  "generated_utc": "2026-11-29T13:40:12.039651+00:00",
+  "scope": "WTSP eWTSP HTML pages recursively plus explicitly linked recognized assets; excludes third-party catalog-listed sites.",
+  "batch_size_limit": 25,
+  "processed": 25,
+  "pages": [],
+  "assets": [
+    {
+      "requested_url": "http://www.uv.mx/personal/ermeneses/files/2019/02/Clase10-TRIZ_parte1.pdf",
+      "final_url": "https://www.uv.mx/personal/ermeneses/files/2019/02/Clase10-TRIZ_parte1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 25 May 2020 05:40:13 GMT",
+      "etag": "\"630fa57fa552ec5e513b08329bf2f59d\"",
+      "byte_count": 1393602,
+      "sha256": "fb5c6d3398619d91fe52558456c3ac7ccdf2dc466ffdccf2073de8cd1a73e04b",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T133517925659Z/resources/www.uv.mx/3e3fa4645b28-Clase10-TRIZ_parte1.pdf",
+      "source_url": "http://www.uv.mx/personal/ermeneses/files/2019/02/Clase10-TRIZ_parte1.pdf",
+      "batch_id": "20261129T133517925659Z",
+      "status": "archived",
+      "valid_source_capture": true
+    },
+    {
+      "requested_url": "https://cimat.repositorioinstitucional.mx/jspui/bitstream/1008/94/2/TE%20195.pdf",
+      "final_url": "https://cimat.repositorioinstitucional.mx/jspui/bitstream/1008/94/2/TE%20195.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Tue, 15 Nov 2016 22:48:57 GMT",
+      "etag": null,
+      "byte_count": 817304,
+      "sha256": "a96b1a917ed9c2e26f2059a4441d10822b45743c27f103c3e1273c6d4b030df8",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T133517925659Z/resources/cimat.repositorioinstitucional.mx/a1d248890e47-TE-195.pdf",
+      "source_url": "https://cimat.repositorioinstitucional.mx/jspui/bitstream/1008/94/2/TE%20195.pdf",
+      "batch_id": "20261129T133517925659Z",
+      "status": "archived",
+      "valid_source_capture": true
+    },
+    {
+      "requested_url": "http://maestriaindustrial.itcelaya.edu.mx/wp-content/uploads/2017/05/asignaturas.pdf",
+      "final_url": "http://maestriaindustrial.itcelaya.edu.mx/wp-content/uploads/2017/05/asignaturas.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 04 May 2017 15:43:56 GMT",
+      "etag": "\"31b1b1-54eb4a3fe8700\"",
+      "byte_count": 3256753,
+      "sha256": "e099fe7528d02f9cb2c2822746009243b86871607ec931af55cd29d6ff796583",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T133517925659Z/resources/maestriaindustrial.itcelaya.edu.mx/05d6a23e9f0d-asignaturas.pdf",
+      "source_url": "http://maestriaindustrial.itcelaya.edu.mx/wp-content/uploads/2017/05/asignaturas.pdf",
+      "batch_id": "20261129T133517925659Z",
+      "status": "archived",
+      "valid_source_capture": true
+    },
+    {
+      "requested_url": "https://www.uaeh.edu.mx/investigacion/icbi/LI_SisIntDist/Virgilio_Lopez/Revista_Unam.pdf",
+      "final_url": "https://www.uaeh.edu.mx/investigacion/icbi/LI_SisIntDist/Virgilio_Lopez/Revista_Unam.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 21 Dec 2022 06:35:55 GMT",
+      "etag": null,
+      "byte_count": 6865535,
+      "sha256": "6e102110b8258ade39320e1d48bb597cbac7a5e9103adb6fdc1db2e27877f9b1",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T133517925659Z/resources/www.uaeh.edu.mx/94bcf48213f1-Revista_Unam.pdf",
+      "source_url": "https://www.uaeh.edu.mx/investigacion/icbi/LI_SisIntDist/Virgilio_Lopez/Revista_Unam.pdf",
+      "batch_id": "20261129T133517925659Z",
+      "status": "archived",
+      "valid_source_capture": true
+    },
+    {
+      "requested_url": "http://iaidres.org.mx/assets/gestion_de_desarrollo_empresarial_capitulo_4.pdf",
+      "final_url": "https://iaidres.org.mx/assets/gestion_de_desarrollo_empresarial_capitulo_4.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Sat, 24 Jan 2026 20:34:34 GMT",
+      "etag": "\"6c8113da708ddc1:0\"",
+      "byte_count": 27991089,
+      "sha256": "ca00176e1a86c1f3aed462ab00fd4919356f36960401e154f7d9d3aa47acf391",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T133517925659Z/resources/iaidres.org.mx/8c892b5b3d26-gestion_de_desarrollo_empresarial_capitulo_4.pdf",
+      "source_url": "http://iaidres.org.mx/assets/gestion_de_desarrollo_empresarial_capitulo_4.pdf",
+      "batch_id": "20261129T133517925659Z",
+      "status": "archived",
+      "valid_source_capture": true
+    },
+    {
+      "requested_url": "http://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
+      "final_url": "https://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"53386-CoBiYrsGDdT8cQPpxmxAMowW5h8\"",
+      "byte_count": 340870,
+      "sha256": "e7c09b96e2a5b75e9121722146dbbeec2f22be99325bfe052073455aca3ac446",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T133517925659Z/resources/openaccess.uoc.edu/c4a8379bdd61-Direcci-n-de-la-innovaci-n-Executive-_M-dulo-2_Gesti-n-operativa-de-la-innovaci-n.pdf",
+      "source_url": "http://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
+      "batch_id": "20261129T133517925659Z",
+      "status": "archived",
+      "valid_source_capture": true
+    },
+    {
+      "requested_url": "https://www.tdx.cat/bitstream/handle/10803/10384/chulvi.pdf?sequence=1&isAllowed=y",
+      "final_url": "https://www.tdx.cat/bitstream/handle/10803/10384/chulvi.pdf?sequence=1&isAllowed=y",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=ISO-8859-1",
+      "last_modified": "Sat, 10 Jun 2023 10:11:01 GMT",
+      "etag": null,
+      "byte_count": 8430308,
+      "sha256": "007ba291f394ec6403f8c3785ce724e06c55fdc2e5c35a1d6676d47fe00f3d8a",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T133517925659Z/resources/www.tdx.cat/ba1a9954bb15-chulvi.pdf",
+      "source_url": "https://www.tdx.cat/bitstream/handle/10803/10384/chulvi.pdf?sequence=1&isAllowed=y",
+      "batch_id": "20261129T133517925659Z",
+      "status": "archived",
+      "valid_source_capture": true
+    },
+    {
+      "requested_url": "http://dsp.tecnalia.com/bitstream/handle/11556/1006/jmse-08-00823.pdf?sequence=1&isAllowed=y",
+      "final_url": "https://dsp.tecnalia.com/server/api/core/bitstreams/aa755ba9-c437-402c-8d2a-2e090b2bf701/content",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "last_modified": "Thu, 22 Oct 2020 10:39:49 GMT",
+      "etag": "\"f370520da88095d2de5aaff80678f112\"",
+      "byte_count": 989302,
+      "sha256": "9bfb6171388db77319e09589af1192ec8eba43ea93717fe4caa83eb4ba34aef1",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T133517925659Z/resources/dsp.tecnalia.com/6ac7987e5f87-content.pdf",
+      "source_url": "http://dsp.tecnalia.com/bitstream/handle/11556/1006/jmse-08-00823.pdf?sequence=1&isAllowed=y",
+      "batch_id": "20261129T133517925659Z",
+      "status": "archived",
+      "valid_source_capture": true
+    }
+  ],
+  "failures": [
+    {
+      "requested_url": "http://dgpi.escatep.ipn.mx/images/pdf/Asignaturasf%20PDF/Innovacion%20empresarial/MFEB25%20Gesti%C2%A2n%20en%20PyMES%20para%20la%20innovaci%C2%A2n.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1147)>",
+      "batch_id": "20261129T133517925659Z"
+    },
+    {
+      "requested_url": "https://repositorio.tec.mx/bitstream/handle/11285/568542/GutierrezFranco_TesisMaestria.pdf?sequence=11",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "batch_id": "20261129T133517925659Z"
+    },
+    {
+      "requested_url": "https://fcav.uat.edu.mx/siaap/data/TMDE035%20Erick.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T133517925659Z"
+    },
+    {
+      "requested_url": "http://www.fcb.uanl.mx/nw/images/cv_english/Ricardo_Alberto_Gomez_Flores.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T133517925659Z"
+    },
+    {
+      "requested_url": "http://tigger.itc.mx/biblioteca/views/doc/Adquisicion2012.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T133517925659Z"
+    },
+    {
+      "requested_url": "http://www.itmatamoros.edu.mx/wp-content/uploads/PDF/Posgrado/MEMORIA_COLOQUIO_2011.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "batch_id": "20261129T133517925659Z"
+    },
+    {
+      "requested_url": "http://repositorio.udlap.mx/xmlui/bitstream/handle/123456789/13316/Manuscript.pdf?sequence=1&isAllowed=y",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 502,
+      "error": "HTTP Error 502: Bad Gateway",
+      "batch_id": "20261129T133517925659Z"
+    },
+    {
+      "requested_url": "https://www.fcca.umich.mx/doctorado/Descarga/Tesis/T6.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1147)>",
+      "batch_id": "20261129T133517925659Z"
+    },
+    {
+      "requested_url": "https://www.ai.org.mx/sites/default/files/04.el-papel-de-la-ingenieria-en-la-innovacion-y-en-la-ciencia-y-la-tecnologia.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T133517925659Z"
+    },
+    {
+      "requested_url": "http://amexcomp.mx/files/Castro-Rodriguez-LibroIHC-ISBN.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T133517925659Z"
+    },
+    {
+      "requested_url": "https://www.aeipro.com/files/selected_proceedings/2010/sp10_0233_0241.3018.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T133517925659Z"
+    },
+    {
+      "requested_url": "http://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T133517925659Z"
+    },
+    {
+      "requested_url": "http://di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>",
+      "batch_id": "20261129T133517925659Z"
+    },
+    {
+      "requested_url": "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T133517925659Z"
+    },
+    {
+      "requested_url": "https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "batch_id": "20261129T133517925659Z"
+    },
+    {
+      "requested_url": "https://addi.ehu.es/bitstream/10810/32540/1/ADDI_Article%20Ch%26%20A.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T133517925659Z"
+    },
+    {
+      "requested_url": "https://addi.ehu.eus/bitstream/handle/10810/34610/TESIS_VELEZ_GARDOQUI_ALEXANDER.pdf?sequence=1&isAllowed=y",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T133517925659Z"
+    }
+  ],
+  "remaining_queue_count": 891,
+  "cumulative_counts": {
+    "pages": 325,
+    "assets": 569,
+    "failures": 156
+  },
+  "unresolved_failures": 128,
+  "complete": false
+}
