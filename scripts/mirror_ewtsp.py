@@ -23,8 +23,10 @@ class Links(HTMLParser):
 def norm(u):
  p=urlsplit(u.strip())
  if p.scheme.lower() not in ("http","https") or not p.netloc:return None
- path=quote(p.path or "/",safe="/%:@!$&'()*+,;=-._~")
- query=quote(p.query,safe="=&?/:@!$'()*+,;%-._~")
+ raw_path=re.sub(r"%(?![0-9A-Fa-f]{2})","%25",p.path or "/")
+ raw_query=re.sub(r"%(?![0-9A-Fa-f]{2})","%25",p.query)
+ path=quote(raw_path,safe="/%:@!$&'()*+,;=-._~")
+ query=quote(raw_query,safe="=&?/:@!$'()*+,;%-._~")
  return urlunsplit((p.scheme.lower(),p.netloc.lower(),path,query,""))
 def branch(u):
  p=urlsplit(u); return p.netloc.lower() in {"www.osaka-gu.ac.jp","osaka-gu.ac.jp"} and p.path.startswith(urlsplit(ROOT).path)
