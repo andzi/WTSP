@@ -24,7 +24,9 @@ There is a separate grade-summary discrepancy: the top summary says 6 ◎ and 11
 
 The original 2019 preliminary survey page is a separate artifact: [eWTSP-News2019-Pre2F-USA-English-190327.html](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html). It explicitly lists 68 rows (6 ◎, 11 ○, 27 □, 24 △), with the 22 irrelevant/neglected results omitted. All 68 preliminary rows are now captured separately in `data/historical-records/tn2f/preliminary-2f-2019.jsonl`. No TN2F-## codes are assigned in this preliminary source; `original_site_code` is null for all 68 records.
 
-A domain-level comparison shows that all 44 later final Index rows have a hostname match in the preliminary dataset. Three final rows encounter repeated preliminary hostnames because the source separately lists SlideShare and IET under the IET URL, and GoodReads and Routledge under the Routledge URL. Preserve these as separate source observations. TN2F-04 differs only by URL scheme (HTTP in the later Index versus HTTPS in the preliminary page). This is a preliminary crosswalk, not an identity merge.
+A second rendering of the preliminary page is preserved as `data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl`. It is located in the TN2F catalog folder and reports a 2 May 2020 update. Its 68 rows are stored as a separate source observation. The rendered table differs from the 2019 B3-News page at TN2F preliminary row 4: the Ideation International URL is HTTP in the 2020 copy and HTTPS in the 2019 source. Raw HTML binaries and the companion DOCX have not been acquired.
+
+A domain-level comparison shows that all 44 later final Index rows have a hostname match in the 2019 preliminary dataset. Three final rows encounter repeated preliminary hostnames because the source separately lists SlideShare and IET under the IET URL, and GoodReads and Routledge under the Routledge URL. Preserve these as separate source observations. TN2F-04 differs by URL scheme between the preliminary and later final Index. This is a preliminary crosswalk, not an identity merge.
 
 ## 3. Captured final paired datasets
 
@@ -63,7 +65,8 @@ The 44 Sites records currently preserve the source metadata and mark prose/form 
 
 ## 6. Validation
 
-- Preliminary survey JSONL: 68 records; grade distribution 6 ◎, 11 ○, 27 □, 24 △; no original site codes assigned.
+- 2019 preliminary survey JSONL: 68 records; grade distribution 6 ◎, 11 ○, 27 □, 24 △; no original site codes assigned.
+- 2020 catalog-folder copy JSONL: 68 records; no original site codes assigned; TN2F preliminary row 4 URL scheme differs from 2019 source.
 - Index JSONL: 44 records; code sequence TN2F-01…TN2F-44; no duplicate site codes.
 - Sites JSONL: 44 records; code sequence TN2F-01…TN2F-44; no duplicate site codes.
 - Pair correspondence: 44/44 codes match in source order.
@@ -75,6 +78,8 @@ The 44 Sites records currently preserve the source metadata and mark prose/form 
 
 - [Index-TN2F.html](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html)
 - [Sites-TN2F.html](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Sites-TN2F.html)
+- [2019 preliminary 2F survey page](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html)
+- [2020 catalog-folder copy of preliminary 2F page](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html)
 - [World Source Documents register](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-SourceDocuments.html)
 
 ## 8. Remaining work
