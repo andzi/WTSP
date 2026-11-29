@@ -113,8 +113,8 @@ def extract_sites(html,url):
         })
     return out,dup
 
-index_url="https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-CreativeProblemSolve/Index-TN3C.html"
-sites_url="https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-CreativeProblemSolve/Sites-TN3C.html"
+index_url="https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+sites_url="https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html"
 idx,idxdup=extract_index(read(ROOT/"Index-TN3C.html"),index_url)
 sts,stsdup=extract_sites(read(ROOT/"Sites-TN3C.html"),sites_url)
 write_jsonl(OUT/"index-tn3c.jsonl",idx); write_jsonl(OUT/"sites-tn3c.jsonl",sts)
