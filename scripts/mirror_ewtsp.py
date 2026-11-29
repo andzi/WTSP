@@ -80,6 +80,17 @@ def rewrite(path,source,mapping):
 def main():
  site_urls=sitemap(); anchors=[ROOT+"index.html",ROOT+"eWTSP-index.html",ROOT+"eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html"]; seeds=sorted(set(site_urls+anchors)); s=json.loads(STATE.read_text()) if STATE.exists() else {"root":ROOT,"queue":seeds,"queued":seeds,"done":[],"records":{},"failures":[]}
  if s["root"]!=ROOT:raise RuntimeError("scope mismatch")
+ old_failures=s.get("failures",[]); normalized_failures=[]; changed_urls=False
+ for row in old_failures:
+  old=row.get("url"); new=norm(old) if old else old
+  if new!=old:changed_urls=True
+  if new:row["url"]=new
+  normalized_failures.append(row)
+ s["failures"]=normalized_failures
+ s["queue"]=[norm(x) or x for x in s.get("queue",[])]
+ s["queued"]=sorted(set(norm(x) or x for x in s.get("queued",[])))
+ s["done"]=sorted(set(norm(x) or x for x in s.get("done",[])))
+ if changed_urls:s["failure_retry_passes"]=0
  for u in seeds:
   if u not in s["queued"] and u not in s["done"]:s["queue"].append(u);s["queued"].append(u)
  q=deque(s["queue"]);queued=set(s["queued"]);done=set(s["done"]);processed=0
@@ -102,11 +113,12 @@ def main():
   except Exception as e:
    s["failures"].append({"url":u,"error":type(e).__name__+": "+str(e)})
    print("FAIL",u,str(e),flush=True)
- if not q and s["failures"] and not s.get("failure_retry_done"):
-  retry=[x["url"] for x in s["failures"] if x.get("url")]
+ passes=s.get("failure_retry_passes",0)
+ if not q and s["failures"] and passes<2:
+  retry=[norm(x["url"]) or x["url"] for x in s["failures"] if x.get("url")]
   for u in retry:
    if u not in q:q.append(u);done.discard(u)
-  s["failures"]=[];s["failure_retry_done"]=True
+  s["failures"]=[];s["failure_retry_passes"]=passes+1
  s["queue"]=list(q);s["queued"]=sorted(queued);s["done"]=sorted(done);s["sitemap_urls"]=site_urls;s["updated_utc"]=datetime.now(timezone.utc).isoformat()
  s["last_batch"]={"processed":processed,"remaining":len(q),"captures":len(s["records"]),"failures":len(s["failures"])};save(s)
  if q:print("BATCH_CONTINUE",s["last_batch"],flush=True);sys.exit(10)
