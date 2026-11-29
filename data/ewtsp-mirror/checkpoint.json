@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
-    "https://www.hkpc.org/images/stories/reports/AR0304.pdf",
-    "https://dspace.uii.ac.id/bitstream/handle/123456789/16579/06%20daftar%20pustaka.pdf?sequence=12&isAllowed=y",
-    "https://repository.telkomuniversity.ac.id/pustaka/files/147837/dp/perancangan-desain-alat-bantu-jongkok-pada-toilet-duduk-menggunakan-metode-integrasi-design-around-dan-theory-of-inventive-problem-solving-triz-.pdf",
-    "http://repository.ubaya.ac.id/4315/13/Aplikasi%20Metode%20TRIZ%20dalam%20Upaya%20Perbaikan%20Kualitas%20Layanan_2013.pdf",
-    "http://scholar.unand.ac.id/49015/32/04.%20Daftar%20Pustaka.pdf",
-    "http://digilib.uin-suka.ac.id/8079/1/BAB%20I%2C%20V%2C%20DAFTAR%20PUSTAKA.pdf",
-    "https://eprints.uns.ac.id/9139/1/80812207200909511.pdf",
-    "http://repository.unsada.ac.id/635/1/PENGEMBANGAN%20PRODUK%20GANTUNGAN%20KUNCI%20%20DENGAN%20METODE%20TRIZ%20UNTUK%20MENINGKATKAN%20PENJUALAN%20PRODUK.pdf",
-    "http://digilib.its.ac.id/public/ITS-Undergraduate-12645-Paper.pdf",
     "https://eprints.umm.ac.id/61839/1/pendahuluan.pdf",
     "https://repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih%20Sudharma%20Tjandra_Perancangan%20prototipe%20versi%20beta-p.pdf?sequence=1&isAllowed=y",
     "https://media.neliti.com/media/publications/188585-ID-penerapan-metode-5s-dan-perancangan-fasi.pdf",
@@ -1559,6 +1549,8 @@
     "http://contents.kocw.or.kr/document/wcu/2012/JunNam/LeeBongKee_04/02_6_TRIZ.pdf",
     "http://dgpi.escatep.ipn.mx/images/pdf/Asignaturasf%20PDF/Innovacion%20empresarial/MFEB25%20Gesti%C2%A2n%20en%20PyMES%20para%20la%20innovaci%C2%A2n.pdf",
     "http://di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf",
+    "http://digilib.its.ac.id/public/ITS-Undergraduate-12645-Paper.pdf",
+    "http://digilib.uin-suka.ac.id/8079/1/BAB%20I%2C%20V%2C%20DAFTAR%20PUSTAKA.pdf",
     "http://digital.csic.es/bitstream/10261/10212/1/AC111_1_Lozano%20Suaza.pdf?origin=publication_detail",
     "http://dl.ifip.org/db/conf/ifip5-4/cai2008/RegazzoniN08.pdf",
     "http://dl.lib.uom.lk/bitstream/handle/123/16638/TH4391-2.pdf?sequence=2&isAllowed=y",
@@ -1606,6 +1598,9 @@
     "http://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1",
     "http://repositorio.udlap.mx/xmlui/bitstream/handle/123456789/13316/Manuscript.pdf?sequence=1&isAllowed=y",
     "http://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
+    "http://repository.ubaya.ac.id/4315/13/Aplikasi%20Metode%20TRIZ%20dalam%20Upaya%20Perbaikan%20Kualitas%20Layanan_2013.pdf",
+    "http://repository.unsada.ac.id/635/1/PENGEMBANGAN%20PRODUK%20GANTUNGAN%20KUNCI%20%20DENGAN%20METODE%20TRIZ%20UNTUK%20MENINGKATKAN%20PENJUALAN%20PRODUK.pdf",
+    "http://scholar.unand.ac.id/49015/32/04.%20Daftar%20Pustaka.pdf",
     "http://search.shamaa.org/PDF/Articles/EGJfeau/JfeauVol32No4P2Y2016/jfeau_2016-v32-n4-p2_463-539.pdf",
     "http://sites.cjcu.edu.tw/wSiteFile/File/C0200/1611041456023%E5%AA%92%E9%AB%94%E7%B3%BB%E9%99%B3%E7%82%AB%E5%8A%A9%E5%8A%A9%E7%90%86%E6%95%99%E6%8E%88.pptx",
     "http://somim.org.mx/memorias/memorias2009/pdfs/A1/A1_19.pdf",
@@ -1621,6 +1616,7 @@
     "http://www.bosd.ir/book-summary/TRIZ.pdf",
     "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
     "http://www.cce.iisc.ernet.in/ihb-ad-2020.pdf",
+    "http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
     "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
     "http://www.eng.uwaterloo.ca/~jzelek/teaching/syde361/TRIZ40.pdf",
     "http://www.fcb.uanl.mx/nw/images/cv_english/Ricardo_Alberto_Gomez_Flores.pdf",
@@ -1681,9 +1677,11 @@
     "https://downloads.hindawi.com/journals/specialissues/523905.pdf",
     "https://dr.ntu.edu.sg/bitstream/10356/136715/2/user_requirementdriven_approach_incorporating_triz_and_qfd_for_designing_a_smart_vessel_alarm_system_to_reduce_alarm_fatigue.pdf",
     "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y",
+    "https://dspace.uii.ac.id/bitstream/handle/123456789/16579/06%20daftar%20pustaka.pdf?sequence=12&isAllowed=y",
     "https://dtk.tankonyvtar.hu/xmlui/bitstream/handle/123456789/7577/G3_02_fejlesztes_modszertani_ismeretek.pdf?sequence=1&isAllowed=y",
     "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y",
     "https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf",
+    "https://eprints.uns.ac.id/9139/1/80812207200909511.pdf",
     "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
     "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
     "https://europark.arp.pl/aktualnosci/innowacje-za-pomoca-triz-wprowadzenie/program_triz_5.06_v2-3.pdf",
@@ -1724,6 +1722,7 @@
     "https://repositorio.tec.mx/bitstream/handle/11285/568542/GutierrezFranco_TesisMaestria.pdf?sequence=11",
     "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
     "https://repositorio.unesp.br/bitstream/handle/11449/139271/000865344.pdf?sequence=1&isAllowed=y",
+    "https://repository.telkomuniversity.ac.id/pustaka/files/147837/dp/perancangan-desain-alat-bantu-jongkok-pada-toilet-duduk-menggunakan-metode-integrasi-design-around-dan-theory-of-inventive-problem-solving-triz-.pdf",
     "https://repub.eur.nl/pub/78752/Proefschrift-Reitsma-final-version.pdf",
     "https://research.tue.nl/files/93355511/633595.pdf",
     "https://research.utwente.nl/files/5363133/full_immersion.pdf",
@@ -1763,6 +1762,7 @@
     "https://www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf",
     "https://www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
     "https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
+    "https://www.hkpc.org/images/stories/reports/AR0304.pdf",
     "https://www.hqsc.govt.nz/assets/Primary-Care/PR/TRIZ-RNZCGP2019.pdf",
     "https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf",
     "https://www.iati.co.il/files/files/ITTN-Brochure-program-2020%20(002).pdf",
@@ -11984,6 +11984,54 @@
       "last_modified": "Mon, 09 Aug 2021 05:52:12 GMT",
       "etag": null,
       "kind": "asset"
+    },
+    "https://www.hkpc.org/images/stories/reports/AR0304.pdf": {
+      "url": "https://www.hkpc.org/images/stories/reports/AR0304.pdf",
+      "final_url": "https://www.hkpc.org/images/stories/reports/AR0304.pdf",
+      "path": "eWTSP/_linked-assets/www.hkpc.org/images/stories/reports/AR0304.pdf",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 212,
+      "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
+    },
+    "https://repository.telkomuniversity.ac.id/pustaka/files/147837/dp/perancangan-desain-alat-bantu-jongkok-pada-toilet-duduk-menggunakan-metode-integrasi-design-around-dan-theory-of-inventive-problem-solving-triz-.pdf": {
+      "url": "https://repository.telkomuniversity.ac.id/pustaka/files/147837/dp/perancangan-desain-alat-bantu-jongkok-pada-toilet-duduk-menggunakan-metode-integrasi-design-around-dan-theory-of-inventive-problem-solving-triz-.pdf",
+      "final_url": "https://repository.telkomuniversity.ac.id/open/index.php/download/flippingbook/eyJkb3dubG9hZCI6IjEiLCJkd24iOnsia25vd2xlZGdlX2l0ZW1faWQiOiIxNDc4MzciLCJtZW1iZXJfaWQiOiIiLCJuYW1lIjoiMTkuMDQuNDcwX2RwLnBkZiJ9LCJyZWFkb25seSI6IjEiLCJyZWFkIjp7Imtub3dsZWRnZV9pdGVtX2lkIjoiMTQ3ODM3IiwibWVtYmVyX2lkIjoiIiwibmFtZSI6IjE5LjA0LjQ3MF9kcC5wZGYifSwibmFtZSI6IjE5LjA0LjQ3MF9kcC5wZGYiLCJsaW5rIjoiXC9kYXRhXC9iYXRpa1wvc3ltZm9ueV9wcm9qZWN0c1wvYm9va1wvMTkuMDQuNDcwXC8xOS4wNC40NzBfZHAucGRmIn0=",
+      "path": "eWTSP/_linked-assets/repository.telkomuniversity.ac.id/pustaka/files/147837/dp/perancangan-desain-alat-bantu-jongkok-pada-toilet-duduk-menggunakan-metode-integrasi-design-around-dan-theory-of-inventive-problem-solving-triz-.pdf",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 35905,
+      "sha256": "f202fb397f5a579606d9e91850132c7872adad5c238aeefcc977de14a7f9bdeb",
+      "last_modified": "Sun, 29 Nov 2026 13:55:54 GMT",
+      "etag": null,
+      "kind": "asset"
+    },
+    "http://repository.ubaya.ac.id/4315/13/Aplikasi%20Metode%20TRIZ%20dalam%20Upaya%20Perbaikan%20Kualitas%20Layanan_2013.pdf": {
+      "url": "http://repository.ubaya.ac.id/4315/13/Aplikasi%20Metode%20TRIZ%20dalam%20Upaya%20Perbaikan%20Kualitas%20Layanan_2013.pdf",
+      "final_url": "https://repository.ubaya.ac.id//4315/13/Aplikasi%20Metode%20TRIZ%20dalam%20Upaya%20Perbaikan%20Kualitas%20Layanan_2013.pdf",
+      "path": "eWTSP/_linked-assets/repository.ubaya.ac.id/4315/13/Aplikasi Metode TRIZ dalam Upaya Perbaikan Kualitas Layanan_2013.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1917440,
+      "sha256": "b9f3ee6b356d7f136a91640d741b4900a75345980b445a162bb3e619ce7f12a3",
+      "last_modified": "Wed, 25 Oct 2017 06:21:13 GMT",
+      "etag": "dce645803f4e105d7a91894122395e6f",
+      "kind": "asset"
+    },
+    "http://scholar.unand.ac.id/49015/32/04.%20Daftar%20Pustaka.pdf": {
+      "url": "http://scholar.unand.ac.id/49015/32/04.%20Daftar%20Pustaka.pdf",
+      "final_url": "http://scholar.unand.ac.id/49015/32/04.%20Daftar%20Pustaka.pdf",
+      "path": "eWTSP/_linked-assets/scholar.unand.ac.id/49015/32/04. Daftar Pustaka.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 199304,
+      "sha256": "11cedf2a8c6eeb7a08abc597aca9ae0e477719014880ff8eb44213df1230a1ad",
+      "last_modified": "Mon, 29 Jul 2019 15:56:33 GMT",
+      "etag": "0c204982a8e65ba049e7893e370f6ce2",
+      "kind": "asset"
     }
   },
   "failures": [
@@ -12618,15 +12666,39 @@
     {
       "url": "https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
       "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    {
+      "url": "http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://dspace.uii.ac.id/bitstream/handle/123456789/16579/06%20daftar%20pustaka.pdf?sequence=12&isAllowed=y",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "http://digilib.uin-suka.ac.id/8079/1/BAB%20I%2C%20V%2C%20DAFTAR%20PUSTAKA.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://eprints.uns.ac.id/9139/1/80812207200909511.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "http://repository.unsada.ac.id/635/1/PENGEMBANGAN%20PRODUK%20GANTUNGAN%20KUNCI%20%20DENGAN%20METODE%20TRIZ%20UNTUK%20MENINGKATKAN%20PENJUALAN%20PRODUK.pdf",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "http://digilib.its.ac.id/public/ITS-Undergraduate-12645-Paper.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T16:15:59.753288+00:00",
+  "updated_utc": "2026-11-29T16:16:57.632599+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 303,
-    "captures": 792,
-    "failures": 158
+    "remaining": 293,
+    "captures": 796,
+    "failures": 164
   },
   "failure_retry_passes": 0
 }
