@@ -35,7 +35,7 @@ The original B3-News HTML page exposes **62 site rows** in its full rendered tab
 | － | 25 | 0 (explicitly omitted) |
 | **Total top-ranked** | **81** | **62** |
 
-There is an unresolved difference of **19 rows** between the stated 81 top-ranked sites and the 62 rows visible in the accessible HTML extraction. The accessible HTML itself does not expose the remaining 19 rows. The missing portion is exactly 1 □ and 18 △ relative to the declared grade totals. Do not invent the missing rows or treat the 62-row capture as a complete 81-row list. The original source page links to a DOCX containing the original 106 search outputs; that exact link target is verified, but the file could not be downloaded.
+There is an unresolved difference of **19 rows** between the stated 81 top-ranked sites and the 62 rows visible in the accessible HTML extraction. The accessible HTML itself does not expose the remaining 19 rows. The missing portion is exactly 1 □ and 18 △ relative to the declared grade totals. Do not invent the missing rows or treat the 62-row capture as a complete 81-row list. The original source page links to a DOCX containing the original 106 search outputs; that exact link target is verified, but the file could not be downloaded. The missing preliminary □ row may be the same underlying record implied by the later final Index's 24 □ section header but absent from its 23 visible □ rows; this is a cross-source arithmetic hypothesis, not a verified identity.
 
 ## 3. Dataset structure and fidelity
 
