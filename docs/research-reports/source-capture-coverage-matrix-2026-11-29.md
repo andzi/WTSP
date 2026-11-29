@@ -17,7 +17,7 @@
 | TN3A | — | — | Preliminary targeted row 1 (no code) | 2 | Preliminary HTML and linked DOCX byte-preserved; one MindTools row captured without an original code; original coded TN3A Index/Sites pair remains unavailable |
 | TN3A2 | 95 visible Index rows | 96 Sites anchors | Complete visible Index/Sites extraction | 4 | Original Index + Sites HTML and linked DOCX preserved; 95/96 codes match; Sites-only TN3A2-07; Index declares 194 search results but evaluation subtotals sum to 170 |
 | TN3B | 97 visible Index rows | 99 Sites anchors | Complete visible Index/Sites extraction | 4 | Original Index + Sites HTML and linked DOCX preserved; 97/99 codes match; Sites-only TN3B-09 and TN3B-15; declared 194 search results vs 189 evaluation subtotal |
-| TN3C | — | — | Targeted Index subset 18; description subset 2 | 3 | Original Index + Sites HTML pair and linked DOCX byte-preserved; structured records remain targeted subsets |
+| TN3C | 99 visible Index rows | 99 Sites anchors | Complete visible Index/Sites extraction | 4 | Original Index + Sites HTML and linked DOCX preserved; 99/99 codes match; declared 194 search results vs 206 evaluation subtotal (12 excess) |
 | TN3D | — | — | Targeted Index subset 7; description subset 5 | 3 | Original Index + Sites HTML pair and linked DOCX byte-preserved; structured records remain targeted subsets |
 | TN3E | Index 63 | Sites 63 | Targeted cross-reference subset 13; full code pair 63 | 5 | Original Index + Sites HTML pair and linked DOCX byte-preserved; 63 Index and 63 Sites historical records structured separately; 48/63 field-level matches and 15 source differences; narrative fidelity remains partial |
 | TW | Index 33 (11 World + 22 △) | Sites 11 | — | 2 | Eleven forms match the 11 World Catalog entries; 22 △ entries have no forms. Other source versions claim 12+22 and 11+19; TW-48 form body prints TW-15 |
@@ -140,3 +140,8 @@ The full visible TN3A2 source pair is now transcribed into `data/historical-reco
 ## TN3B complete visible source-pair extraction — 29 November 2026
 
 The full visible TN3B source pair is transcribed into `data/historical-records/tn3b/index-tn3b.jsonl` (97 rows) and `sites-tn3b.jsonl` (99 anchors). All 97 Index codes match Sites anchors; TN3B-09 and TN3B-15 appear only in Sites. The Index declares 194 Yahoo search results while its evaluation subtotals add to 189; the 5-count difference remains unresolved. Raw row/block HTML is preserved. See `data/historical-records/tn3b/extraction-report.md`.
+
+
+## TN3C complete visible source-pair extraction — 29 November 2026
+
+The full visible TN3C source pair is transcribed into `data/historical-records/tn3c/index-tn3c.jsonl` (99 rows) and `sites-tn3c.jsonl` (99 anchors). All 99 codes match. The Index declares 194 Yahoo search results while its displayed evaluation subtotals add to 206; the 12-count excess remains unresolved. Raw row/block HTML is preserved. See `data/historical-records/tn3c/extraction-report.md`.
