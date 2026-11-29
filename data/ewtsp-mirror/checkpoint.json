@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://repositorio.so.ucr.ac.cr/programas_ciencias_naturales/Ingenieria%20Industrial/2014/I%20CICLO%202014/II-0803%20Dise%C3%B1o%20e%20Ingenier%C3%ADa%20de%20Productos.docx",
-    "http://orton.catie.ac.cr/repdoc/A5203e/A5203e.pdf",
-    "https://servicios.cfia.or.cr/CFIAMAIL/Archivos/Taller%20CIEMI%202_IBXUwMO1ak.pdf",
-    "http://funica.org.ni/index/images/pdf/Convocatoria%20Premio%202017%20mayo.pdf",
-    "https://www.ucn.edu.ni/wp-content/uploads/2021/04/Evgeny-Zolotarev-dissertation-2020-11-07.pdf",
-    "https://www.fst-usmba.ac.ma/framework/uploads/2019/04/Avis-de-soutenance-NABDI.pdf",
-    "https://ensa.uit.ac.ma/icoa2019/Technical_Program.pdf",
-    "https://kenanaonline.com/files/0021/21678/%D8%AD%D9%84%20%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%A8%D8%AF%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%AA%D8%B1%D9%8A%D8%B2.doc",
-    "https://bu.edu.eg/portal/uploads/Education/Methodology/2204/publications/Al-Azab%20Mohammad%20Al-Azab%20Zahran_dr%20(4).docx",
-    "https://remotevoicetechnologies.com/publications/Publications_2011_to_2018/25_AER_2018_Criteria_for_HE_Jakovljevic.pdf",
     "http://erepository.uonbi.ac.ke/bitstream/handle/11295/86473/Ogot_Systematic%20creativity%20methods%20in%20engineering%20education%20a%20learning%20styles%20perspective.pdf?sequence=2",
     "http://erepository.uoeld.ac.ke/bitstream/handle/123456789/991/Bosire%20Thomas.pdf?sequence=1&isAllowed=y",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eFig-LarryBall-2.jpg",
@@ -1540,6 +1530,7 @@
     "http://elearning.kocw.net/document/wcu/2012/JunNam/LeeBongKee_04/02_5_TRIZ.pdf",
     "http://eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene%20Dathe_final%20print.pdf",
     "http://fcm.esn.ac.lk/images/downloads/Faculty-Prospectus-2018.pdf",
+    "http://funica.org.ni/index/images/pdf/Convocatoria%20Premio%202017%20mayo.pdf",
     "http://gebrc.nccu.edu.tw/proceedings/APDSI/2004/pdf/119.pdf",
     "http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf",
     "http://hkqaa.org/cmsimg/Training/M513_08(1).pdf",
@@ -1571,6 +1562,7 @@
     "http://oktatas.ch.bme.hu/oktatas/konyvek/fizkem/Biomimetikus/irodalom/Biomimetics%20-%20its%20practice%20and%20theory.pdf",
     "http://openaccess.ogu.edu.tr:8080/xmlui/bitstream/handle/11684/481/10065344.pdf?sequence=1&isAllowed=y",
     "http://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
+    "http://orton.catie.ac.cr/repdoc/A5203e/A5203e.pdf",
     "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf",
     "http://publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
     "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
@@ -1650,6 +1642,7 @@
     "https://afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf",
     "https://bibliotecadigital.ipb.pt/bitstream/10198/12827/1/PO11.pdf",
     "https://bibliotecadigital.univalle.edu.co/bitstream/handle/10893/5499/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf?sequence=1&isAllowed=y",
+    "https://bu.edu.eg/portal/uploads/Education/Methodology/2204/publications/Al-Azab%20Mohammad%20Al-Azab%20Zahran_dr%20(4).docx",
     "https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
     "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
     "https://cimat.repositorioinstitucional.mx/jspui/bitstream/1008/94/2/TE%20195.pdf",
@@ -1671,6 +1664,7 @@
     "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y",
     "https://e-library.toyota.co.id/e-lib/repository/Lean-Six-Sigma-Approaches-in-Manufacturing-Services-and-Production.pdf",
     "https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf",
+    "https://ensa.uit.ac.ma/icoa2019/Technical_Program.pdf",
     "https://eprints.umm.ac.id/61839/1/pendahuluan.pdf",
     "https://eprints.uns.ac.id/9139/1/80812207200909511.pdf",
     "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
@@ -1690,6 +1684,7 @@
     "https://industri.fatek.unpatti.ac.id/wp-content/uploads/2019/03/202-Product-Design-and-Development-Karl-T.-Ulrich-Steven-D.-Eppinger-Edisi-6-2015.pdf",
     "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
     "https://innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf",
+    "https://kenanaonline.com/files/0021/21678/%D8%AD%D9%84%20%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%A8%D8%AF%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%AA%D8%B1%D9%8A%D8%B2.doc",
     "https://lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf",
     "https://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
     "https://matriz.org/wp-content/uploads/2020/10/MATRIZ-Online-Forum-2020-Report-VS.pdf",
@@ -1711,8 +1706,10 @@
     "https://publik.tuwien.ac.at/files/PubDat_219534.pdf",
     "https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
     "https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
+    "https://remotevoicetechnologies.com/publications/Publications_2011_to_2018/25_AER_2018_Criteria_for_HE_Jakovljevic.pdf",
     "https://repositorio.ipl.pt/bitstream/10400.21/11172/1/Design_AAbreu.pdf",
     "https://repositorio.iscte-iul.pt/bitstream/10071/19758/1/PhD_Hugo_Mesquita_Fernandes.pdf",
+    "https://repositorio.so.ucr.ac.cr/programas_ciencias_naturales/Ingenieria%20Industrial/2014/I%20CICLO%202014/II-0803%20Dise%C3%B1o%20e%20Ingenier%C3%ADa%20de%20Productos.docx",
     "https://repositorio.tec.mx/bitstream/handle/11285/568542/GutierrezFranco_TesisMaestria.pdf?sequence=11",
     "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
     "https://repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf?sequence=1&isAllowed=y",
@@ -1730,6 +1727,7 @@
     "https://rosetta.vn/triz/wp-content/uploads/sites/8/2019/01/Genrich_Altshuller_Father_of_TRIZ.pdf",
     "https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
     "https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
+    "https://servicios.cfia.or.cr/CFIAMAIL/Archivos/Taller%20CIEMI%202_IBXUwMO1ak.pdf",
     "https://socius.rc.iseg.ulisboa.pt/cv_membros/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
     "https://tfc20.eu/wp-content/uploads/TFC2020_PAPERS/pro_papers_TFC2020.zip",
     "https://theses.lib.polyu.edu.hk/bitstream/200/9681/1/991022168758603411.pdf",
@@ -1759,6 +1757,7 @@
     "https://www.esc-engineering.com/documentazione/Applicazione%20metodo%20TRIZ%20alla%20progettazione%20-%20esempio.pdf",
     "https://www.fcca.umich.mx/doctorado/Descarga/Tesis/T6.pdf",
     "https://www.fie.undef.edu.ar/ceptm/wp-content/uploads/2021/08/manualTrizLicRequena.pdf",
+    "https://www.fst-usmba.ac.ma/framework/uploads/2019/04/Avis-de-soutenance-NABDI.pdf",
     "https://www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf",
     "https://www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
     "https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
@@ -2475,6 +2474,7 @@
     "https://www.tdx.cat/bitstream/handle/10803/10384/chulvi.pdf?sequence=1&isAllowed=y",
     "https://www.thersa.org/globalassets/triz-rsa.pptx.pdf",
     "https://www.uaeh.edu.mx/investigacion/icbi/LI_SisIntDist/Virgilio_Lopez/Revista_Unam.pdf",
+    "https://www.ucn.edu.ni/wp-content/uploads/2021/04/Evgeny-Zolotarev-dissertation-2020-11-07.pdf",
     "https://www.uv.mx/apps/afbgcursos/Antologia%20PC%202017/Documentos/Morales,%20M.%20(2016)%20TRIZ%20%20Resumen.pdf",
     "https://www.venturecenter.co.in/pdfs/NCLISeminarSeries-6.pdf",
     "https://www.wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf",
@@ -12116,6 +12116,54 @@
       "last_modified": "Tue, 30 Jun 2020 12:53:37 GMT",
       "etag": "\"35c39-5a94ca9f51a73\"",
       "kind": "asset"
+    },
+    "https://www.fst-usmba.ac.ma/framework/uploads/2019/04/Avis-de-soutenance-NABDI.pdf": {
+      "url": "https://www.fst-usmba.ac.ma/framework/uploads/2019/04/Avis-de-soutenance-NABDI.pdf",
+      "final_url": "https://www.fst-usmba.ac.ma/framework/uploads/2019/04/Avis-de-soutenance-NABDI.pdf",
+      "path": "eWTSP/_linked-assets/www.fst-usmba.ac.ma/framework/uploads/2019/04/Avis-de-soutenance-NABDI.pdf",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 12194,
+      "sha256": "ccd56723c4955fa67151faa5e6a4a94824c54a37378d159c11a34349172cb3cb",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
+    },
+    "https://kenanaonline.com/files/0021/21678/%D8%AD%D9%84%20%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%A8%D8%AF%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%AA%D8%B1%D9%8A%D8%B2.doc": {
+      "url": "https://kenanaonline.com/files/0021/21678/%D8%AD%D9%84%20%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%A8%D8%AF%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%AA%D8%B1%D9%8A%D8%B2.doc",
+      "final_url": "https://kenanaonline.com/files/0021/21678/%D8%AD%D9%84%20%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%A8%D8%AF%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%AA%D8%B1%D9%8A%D8%B2.doc",
+      "path": "eWTSP/_linked-assets/kenanaonline.com/files/0021/21678/حل المشكلات الابداعية تريز.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "bytes": 249939,
+      "sha256": "ebac808df1b5f59a219cca7829a69ea13d8a0453eb747e57b5250e9f163f36db",
+      "last_modified": "Thu, 06 Jan 2011 13:56:28 GMT",
+      "etag": null,
+      "kind": "asset"
+    },
+    "https://bu.edu.eg/portal/uploads/Education/Methodology/2204/publications/Al-Azab%20Mohammad%20Al-Azab%20Zahran_dr%20(4).docx": {
+      "url": "https://bu.edu.eg/portal/uploads/Education/Methodology/2204/publications/Al-Azab%20Mohammad%20Al-Azab%20Zahran_dr%20(4).docx",
+      "final_url": "https://bu.edu.eg/portal/uploads/Education/Methodology/2204/publications/Al-Azab%20Mohammad%20Al-Azab%20Zahran_dr%20(4).docx",
+      "path": "eWTSP/_linked-assets/bu.edu.eg/portal/uploads/Education/Methodology/2204/publications/Al-Azab Mohammad Al-Azab Zahran_dr (4).docx",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "bytes": 2496062,
+      "sha256": "8b819d0f1af651b21a8fcb4f45d4838fb4ba4d073654b82c65475e1737f3d290",
+      "last_modified": "Thu, 11 Jun 2015 20:48:51 GMT",
+      "etag": null,
+      "kind": "asset"
+    },
+    "https://remotevoicetechnologies.com/publications/Publications_2011_to_2018/25_AER_2018_Criteria_for_HE_Jakovljevic.pdf": {
+      "url": "https://remotevoicetechnologies.com/publications/Publications_2011_to_2018/25_AER_2018_Criteria_for_HE_Jakovljevic.pdf",
+      "final_url": "https://remotevoicetechnologies.com/publications/Publications_2011_to_2018/25_AER_2018_Criteria_for_HE_Jakovljevic.pdf",
+      "path": "eWTSP/_linked-assets/remotevoicetechnologies.com/publications/Publications_2011_to_2018/25_AER_2018_Criteria_for_HE_Jakovljevic.pdf",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 12260,
+      "sha256": "014ed99ad8294a52eeae6abe5659f04c7458a839e031f90072fbd89d52e6df2c",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
     }
   },
   "failures": [
@@ -12826,15 +12874,39 @@
     {
       "url": "http://revistaderecho.um.edu.uy/wp-content/uploads/2012/12/Rodr%C3%83%C2%ADguez-Arana-Etica-politica-y-urbanismo.pdf",
       "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://repositorio.so.ucr.ac.cr/programas_ciencias_naturales/Ingenieria%20Industrial/2014/I%20CICLO%202014/II-0803%20Dise%C3%B1o%20e%20Ingenier%C3%ADa%20de%20Productos.docx",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://orton.catie.ac.cr/repdoc/A5203e/A5203e.pdf",
+      "error": "HTTPError: HTTP Error 522: <none>"
+    },
+    {
+      "url": "https://servicios.cfia.or.cr/CFIAMAIL/Archivos/Taller%20CIEMI%202_IBXUwMO1ak.pdf",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "http://funica.org.ni/index/images/pdf/Convocatoria%20Premio%202017%20mayo.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://www.ucn.edu.ni/wp-content/uploads/2021/04/Evgeny-Zolotarev-dissertation-2020-11-07.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://ensa.uit.ac.ma/icoa2019/Technical_Program.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T16:18:16.017439+00:00",
+  "updated_utc": "2026-11-29T16:20:24.876324+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 273,
-    "captures": 803,
-    "failures": 177
+    "remaining": 263,
+    "captures": 807,
+    "failures": 183
   },
   "failure_retry_passes": 0
 }
