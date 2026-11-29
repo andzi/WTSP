@@ -1,6 +1,7 @@
 name: Archive remaining TN3 source pages
 
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
