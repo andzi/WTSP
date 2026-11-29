@@ -177,3 +177,6 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - No Taiwan site code appears in the published A1, A2 or A2P pages inspected. A1 is dated Aug 2021; A2 Dec 2020; A2P Aug 2021.
 - The A3 World TRIZ Sites Extended Index for □ is explicitly marked under construction. Therefore the captured Taiwan Stage 3a manuscript is not evidenced as integrated into the published A World Catalog components; unpublished or later integration files remain possible.
 - [Taiwan Stage 3a quality report](../docs/research-reports/tw-stage3a-import-quality-2026-11-29.md) includes the integration check.
+
+
+- `research-notes/tw-stage3a-count-reconciliation.jsonl` — four source-specific count claims for the Taiwan manuscript (July 2023 note, 4 Feb 2024 LinkedIn announcement, visible Stage 3a Index table, and 2024 unfinished-manuscript index). The LinkedIn article is source S53. Counts remain distinct and unnormalized.
