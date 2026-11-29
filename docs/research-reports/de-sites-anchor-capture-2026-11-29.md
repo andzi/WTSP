@@ -48,3 +48,10 @@ No current website verification, canonical identity merge, or new evaluation has
 1. Capture the DE-03 owner form and close introduction as separately attributed structured evidence, retaining the already registered HTML/PDF artifacts and their partial status.
 2. Consider a concise editorial summary layer for selected DE records, separately from historical raw records and within source-use limits.
 3. Proceed with the next full source-pair priority: TN3B/C/D/E Index imports, or revisit the sequence if new source evidence changes priority.
+
+
+## 6. DE-03 owner form — structured fields captured
+
+A separate one-record dataset, `data/historical-records/de/de03-owner-form-2022.jsonl`, now captures the structured fields of the owner-contributed WTSP Standard Form embedded under DE-03. It preserves the form's site name, two URLs, location/language, roles, owner evaluation, application phases, application field, methods, writer and form date. The writer is Michael Orloff; the form date is 26 Dec 2022.
+
+The long-form introduction is not copied into this record. The linked close introduction remains separately registered as HTML and PDF artifacts; the PDF binary has not been downloaded or checksummed. The form capture is marked `transcribed_unverified` pending comparison with an archived original page/binary.
