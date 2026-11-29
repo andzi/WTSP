@@ -1,38 +1,33 @@
 {
   "country_code": "RUL",
   "country": "Russia Region",
-  "folder_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog-B-rul/",
-  "queue": [],
+  "folder_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/",
+  "queue": [
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html"
+  ],
   "queued": [
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog-B-rul/Index-RUL.html",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog-B-rul/Sites-RUL.html"
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html"
   ],
-  "done": [
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog-B-rul/Index-RUL.html",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog-B-rul/Sites-RUL.html"
-  ],
+  "done": [],
   "records": {},
-  "failures": [
-    {
-      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog-B-rul/Index-RUL.html",
-      "error": "ValueError: redirected outside the country folder: https://www.ogu.ac.jp/404.html"
-    },
-    {
-      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog-B-rul/Sites-RUL.html",
-      "error": "ValueError: redirected outside the country folder: https://www.ogu.ac.jp/404.html"
-    }
-  ],
+  "failures": [],
   "skipped_links": [],
-  "updated_utc": "2026-11-29T21:25:24.407223+00:00",
-  "last_batch": {
-    "processed": 2,
-    "remaining": 0,
-    "captured_html": 0,
-    "failures": 2
-  },
-  "verification": {
-    "unresolved_same_country_html_links": [],
-    "rewritten_local_html_links": 0,
-    "complete": false
-  }
+  "prior_attempts": [
+    {
+      "folder_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog-B-rul/",
+      "failures": [
+        {
+          "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog-B-rul/Index-RUL.html",
+          "error": "ValueError: redirected outside the country folder: https://www.ogu.ac.jp/404.html"
+        },
+        {
+          "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog-B-rul/Sites-RUL.html",
+          "error": "ValueError: redirected outside the country folder: https://www.ogu.ac.jp/404.html"
+        }
+      ],
+      "reason": "Initial path mapping used incorrect folder suffix; corrected after following official WTSP SiteIntro link."
+    }
+  ]
 }
