@@ -231,3 +231,7 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - `historical-records/tn3a2/cross-referenced-index-records.jsonl` contains two targeted captures: TN3A2-14 (Skills You Need) and TN3A2-22 (Mind Tools), both relevant to UK Index external-code references.
 - The source TN3A2 Index lists 194 sites; only TN3A2-14 is imported at this stage. This is not a full TN3A2 dataset.
 - [TN3A2-14 targeted capture report](../docs/research-reports/tn3a2-14-targeted-capture-2026-11-29.md).
+
+
+- `relationships/mindtools-alias-candidate-2022.jsonl` — source-explicit cross-reference cluster for MindTools codes TN3A-04, TN3A2-22, TN3B-34 and TN3D-43. It is a strong same-site candidate, not a canonical merge; three target case records remain uncaptured.
+- [MindTools cross-catalog identity candidate report](../docs/research-reports/mindtools-cross-catalog-identity-candidate-2026-11-29.md).
