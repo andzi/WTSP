@@ -699,7 +699,7 @@
     "https://yawlfoundation.org/",
     "https://zh.wikipedia.org/"
   ],
-  "cursor": 50,
+  "cursor": 60,
   "occurrences_by_url": {
     "https://etria.eu/portal/": [
       {
@@ -17451,9 +17451,9 @@
     "source_url_occurrences": 992,
     "valid_unique_targets": 695,
     "rejected_occurrences": 62,
-    "captured_html_candidates": 28,
+    "captured_html_candidates": 35,
     "non_html_responses": 0,
-    "failures": 22
+    "failures": 25
   },
   "results": [
     {
@@ -18674,9 +18674,262 @@
           "site_url_raw": "http://synecticsworld.com"
         }
       ]
+    },
+    {
+      "requested_url": "http://theblog.adobe.com/",
+      "final_url": "http://theblog.adobe.com/",
+      "http_status": 500,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 500: Domain Not Found",
+      "error_body_byte_count": 279,
+      "error_body_sha256": "12f420d79600f86a6e71f8f4246cd9b9deae9c2489c6c1a886ccc11c09fa83c2",
+      "attempts": 2,
+      "batch_id": "20261129T142148541669Z",
+      "target_index": 50,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-51",
+          "source_code": "TN3B-51",
+          "site_name_raw": "Adobe Blog",
+          "site_url_raw": "http://theblog.adobe.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://thinkjarcollective.com/",
+      "final_url": "https://thinkjarcollective.com/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"659473a9706248d4ca250c1290eea441\"",
+      "byte_count": 685966,
+      "sha256": "f020fb728183d61cac0c293304041874446b9bd8d0759c490bbfff6b81cbb842",
+      "attempts": 1,
+      "batch_id": "20261129T142148541669Z",
+      "target_index": 51,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-41",
+          "source_code": "TN3B-41",
+          "site_name_raw": "Think Jar Collective",
+          "site_url_raw": "http://thinkjarcollective.com/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142148541669Z/responses/thinkjarcollective.com/b75ae855fc796374.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://triz-akademie.de/",
+      "final_url": "https://triz-akademie.de/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 14:08:07 GMT",
+      "etag": null,
+      "byte_count": 154885,
+      "sha256": "9755f3c613a1c6054123401a1e7b7cb17dfa81640e077c294d6ff02e410c7151",
+      "attempts": 1,
+      "batch_id": "20261129T142148541669Z",
+      "target_index": 52,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-15",
+          "source_code": "DE-15",
+          "site_name_raw": "TRIZ Akademie",
+          "site_url_raw": "http://triz-akademie.de/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142148541669Z/responses/triz-akademie.de/66129d991fb395dd.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://triz-journal.com/",
+      "final_url": "http://triz-journal.com/",
+      "http_status": 522,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 522: <none>",
+      "error_body_byte_count": 7249,
+      "error_body_sha256": "da185b6fe86c1701a147f2f81b380a956e27a172cbc8a2a21f5eaa6fe14a9368",
+      "attempts": 1,
+      "batch_id": "20261129T142148541669Z",
+      "target_index": 53,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-07",
+          "source_code": "TN3B-07",
+          "site_name_raw": "The TRIZ Journal",
+          "site_url_raw": "http://triz-journal.com"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://triz-solver.com/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T142148541669Z",
+      "target_index": 54,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-20",
+          "source_code": "KR-20",
+          "site_name_raw": "TRIZ Solver",
+          "site_url_raw": "http://triz-solver.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://trizcenter.co.kr/",
+      "final_url": "http://trizcenter.co.kr/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 18518,
+      "sha256": "93162286a73bf1038b031d1a055163f7688d7182afd72cfee80e3cde05889470",
+      "attempts": 1,
+      "batch_id": "20261129T142148541669Z",
+      "target_index": 55,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-18",
+          "source_code": "KR-18",
+          "site_name_raw": "TRIZ Center",
+          "site_url_raw": "http://trizcenter.co.kr/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142148541669Z/responses/trizcenter.co.kr/8de7aa674b51d92f.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://trizcenter.co.kr/eng/",
+      "final_url": "http://trizcenter.co.kr/eng/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 21683,
+      "sha256": "bdf1da2d3b6dba74598ef4a99f092d9475dbb12983e915554bce26d8e52cc4ea",
+      "attempts": 1,
+      "batch_id": "20261129T142148541669Z",
+      "target_index": 56,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-18",
+          "source_code": "KR-18",
+          "site_name_raw": "TRIZ Center",
+          "site_url_raw": "http://trizcenter.co.kr/eng/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142148541669Z/responses/trizcenter.co.kr/9c7278d9e2dbfca4.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.amazon.com/",
+      "final_url": "https://www.amazon.com/",
+      "http_status": 200,
+      "content_type": "",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 3149799,
+      "sha256": "856c928fdb0e40b107b81d0cad27755d17f4708a78eace794f129243ff242c40",
+      "attempts": 1,
+      "batch_id": "20261129T142148541669Z",
+      "target_index": 57,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-06",
+          "source_code": "TN3B-06",
+          "site_name_raw": "Amazon",
+          "site_url_raw": "http://www.amazon.com/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142148541669Z/responses/www.amazon.com/ace452550c1adce3.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.asia-learning.com/",
+      "final_url": "https://www.asia-learning.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=BIG5",
+      "last_modified": "Sun, 29 Nov 2026 14:22:17 GMT",
+      "etag": null,
+      "byte_count": 63403,
+      "sha256": "37d082ce29659ae398b2d6a1e7a56fecf20ffe14e2cfdc3ca6d1f214dc0a6e93",
+      "attempts": 1,
+      "batch_id": "20261129T142148541669Z",
+      "target_index": 58,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-26",
+          "source_code": "TW-26",
+          "site_name_raw": "Asia Learning.com",
+          "site_url_raw": "http://www.asia-learning.com/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142148541669Z/responses/www.asia-learning.com/272f603e823ce6d2.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.australiancurriculum.edu.au/",
+      "final_url": "https://www.australiancurriculum.edu.au/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": "Sat, 28 Nov 2026 17:57:05 GMT",
+      "etag": "\"14544-66159e79bb81a\"",
+      "byte_count": 83268,
+      "sha256": "0e0c0973a1b90733761fa236f25e49898b90005e763cafb2ee2be0288982b3c7",
+      "attempts": 1,
+      "batch_id": "20261129T142148541669Z",
+      "target_index": 59,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-76",
+          "source_code": "TN3B-76",
+          "site_name_raw": "Australian Curriculum （The Australian Curriculum）",
+          "site_url_raw": "http://www.australiancurriculum.edu.au/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142148541669Z/responses/www.australiancurriculum.edu.au/08f412abf5d9ebff.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
     }
   ],
-  "updated_utc": "2026-11-29T14:21:45.253705+00:00",
-  "last_batch_id": "20261129T142058173526Z",
+  "updated_utc": "2026-11-29T14:22:17.909281+00:00",
+  "last_batch_id": "20261129T142148541669Z",
   "complete": false
 }
