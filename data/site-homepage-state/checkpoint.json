@@ -699,7 +699,7 @@
     "https://yawlfoundation.org/",
     "https://zh.wikipedia.org/"
   ],
-  "cursor": 20,
+  "cursor": 30,
   "occurrences_by_url": {
     "https://etria.eu/portal/": [
       {
@@ -17451,9 +17451,9 @@
     "source_url_occurrences": 992,
     "valid_unique_targets": 695,
     "rejected_occurrences": 62,
-    "captured_html_candidates": 14,
+    "captured_html_candidates": 19,
     "non_html_responses": 0,
-    "failures": 6
+    "failures": 11
   },
   "results": [
     {
@@ -17953,9 +17953,249 @@
       "archive_path": "data/site-homepage-captures/batches/20261129T141831695567Z/responses/i3pm.org/9a8f8da129008e2b.html",
       "homepage_root_path": true,
       "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://idea-marathon.net/",
+      "final_url": "https://www.idea-marathon.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 179367,
+      "sha256": "551d7dc68bc607c4574476167c0db88925dbeaee15ffa0c1e608cb1cefb2108a",
+      "attempts": 1,
+      "batch_id": "20261129T141945380537Z",
+      "target_index": 20,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-36",
+          "source_code": "JP-36",
+          "site_name_raw": "Idea Marathon Institute (Takeo Higuchi)",
+          "site_url_raw": "http://idea-marathon.net/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141945380537Z/responses/www.idea-marathon.com/60984f815151f3ff.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://idea-sandbox.com/",
+      "final_url": "https://idea-sandbox.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 14:16:32 GMT",
+      "etag": null,
+      "byte_count": 109820,
+      "sha256": "541cc3da9661241b6287258cd60b4a1f816a3aeff831ef88f19041f9b80bf593",
+      "attempts": 1,
+      "batch_id": "20261129T141945380537Z",
+      "target_index": 21,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-98",
+          "source_code": "TN3B-98",
+          "site_name_raw": "Idea Sandbox",
+          "site_url_raw": "http://idea-sandbox.com"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141945380537Z/responses/idea-sandbox.com/e442bbfa6a8fa854.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://iegx.com/",
+      "final_url": "http://iegx.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 13027,
+      "sha256": "48df8fae8270b7553423bf4204350edb6aeda9282a047416a5027e227fc76b6f",
+      "attempts": 1,
+      "batch_id": "20261129T141945380537Z",
+      "target_index": 22,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DEx-08",
+          "source_code": "DEx-08",
+          "site_name_raw": "IEG (Innovation Excellence Growth)",
+          "site_url_raw": "http://iegx.com/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141945380537Z/responses/iegx.com/f58af27757207915.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://innovationmanagement.se/",
+      "final_url": "https://innovationmanagement.se/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sat, 28 Nov 2026 20:06:31 GMT",
+      "etag": null,
+      "byte_count": 239101,
+      "sha256": "6254ab82bef62c90675c7b489a957898f3b0afd95e669d448a4bd1d2c951fc5c",
+      "attempts": 1,
+      "batch_id": "20261129T141945380537Z",
+      "target_index": 23,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-36",
+          "source_code": "TN3B-36",
+          "site_name_raw": "Innovation Management",
+          "site_url_raw": "http://innovationmanagement.se/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141945380537Z/responses/innovationmanagement.se/bfc97c978eb0b3e3.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://ir.lib.ctu.edu.tw/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T141945380537Z",
+      "target_index": 24,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-16",
+          "source_code": "TW-16",
+          "site_name_raw": "CTU (Chienkuo Technology University) : IR (Institutional Repository)",
+          "site_url_raw": "http://ir.lib.ctu.edu.tw/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://ir.lib.kuas.edu.tw/",
+      "status": "network_error",
+      "error": "<urlopen error timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T141945380537Z",
+      "target_index": 25,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-13",
+          "source_code": "TW-13",
+          "site_name_raw": "KUS (National Kaohsiung University of Applied Sciences) : IR (Institutional Repository)",
+          "site_url_raw": "http://ir.lib.kuas.edu.tw/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://irep.ntu.ac.uk/",
+      "final_url": "https://ntu-repository.worktribe.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5578,
+      "error_body_sha256": "e18669a3d2dfdf2b85e968849c4e80f6635ceff9c0a628a4421f840598fcbdcb",
+      "attempts": 1,
+      "batch_id": "20261129T141945380537Z",
+      "target_index": 26,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-28",
+          "source_code": "UK-28",
+          "site_name_raw": "Nottingham Trent University: IRep (Institutional Repository)",
+          "site_url_raw": "http://irep.ntu.ac.uk/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://ischool.or.jp/global/",
+      "final_url": "https://ischool.or.jp:443/global/",
+      "http_status": 404,
+      "content_type": "text/html;charset=utf-8",
+      "status": "http_error",
+      "error": "HTTP Error 404: Not Found",
+      "error_body_byte_count": 25436,
+      "error_body_sha256": "7be6e2f4ed79b722bee9bde002de1c22a464852d28fb735a5125c815db0beb23",
+      "attempts": 1,
+      "batch_id": "20261129T141945380537Z",
+      "target_index": 27,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-59",
+          "source_code": "JP-59",
+          "site_name_raw": "i.school (The University of Tokyo, Faculty of Engineering)",
+          "site_url_raw": "http://ischool.or.jp/global/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://jo.dyu.edu.tw/",
+      "final_url": "http://jo.dyu.edu.tw/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Fri, 18 Jun 2021 09:12:44 GMT",
+      "etag": "\"18d3-5c506ba0445fa\"",
+      "byte_count": 6355,
+      "sha256": "7d9284db844e75f7046585a6afe6737b391a73ca483e2940c72a37cd7848c210",
+      "attempts": 1,
+      "batch_id": "20261129T141945380537Z",
+      "target_index": 28,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-18",
+          "source_code": "TW-18",
+          "site_name_raw": "DYU (Da-Yeh University) : Journal",
+          "site_url_raw": "http://jo.dyu.edu.tw/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141945380537Z/responses/jo.dyu.edu.tw/40d697fa10003fa7.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://journals.sagepub.com/",
+      "final_url": "https://journals.sagepub.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5592,
+      "error_body_sha256": "10a1f88fffca7d9cfdf8cf2558241ced9c5eac898d71eed65245a2edf0673994",
+      "attempts": 1,
+      "batch_id": "20261129T141945380537Z",
+      "target_index": 29,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-26",
+          "source_code": "TN3B-26",
+          "site_name_raw": "SAGE Journals",
+          "site_url_raw": "http://journals.sagepub.com/"
+        }
+      ]
     }
   ],
-  "updated_utc": "2026-11-29T14:19:41.885944+00:00",
-  "last_batch_id": "20261129T141831695567Z",
+  "updated_utc": "2026-11-29T14:20:38.467402+00:00",
+  "last_batch_id": "20261129T141945380537Z",
   "complete": false
 }
