@@ -1,0 +1,293 @@
+{
+  "batch_id": "20261129T143622887460Z",
+  "created_utc": "2026-11-29T14:37:12.666051+00:00",
+  "cursor_start": 160,
+  "cursor_end": 170,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://corporatefinanceinstitute.com/",
+      "final_url": "https://corporatefinanceinstitute.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 542745,
+      "sha256": "cde88a725996b2412b339b1f3a784a46e6bde87a29736d987cc0372e315bc19e",
+      "attempts": 1,
+      "batch_id": "20261129T143622887460Z",
+      "target_index": 160,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-06",
+          "source_code": "TN3D-06",
+          "site_name_raw": "CFI (Corporate Finance Institute)",
+          "site_url_raw": "https://corporatefinanceinstitute.com"
+        }
+      ],
+      "response_byte_count": 542745,
+      "response_sha256": "cde88a725996b2412b339b1f3a784a46e6bde87a29736d987cc0372e315bc19e",
+      "secret_redactions": [],
+      "archive_byte_count": 542745,
+      "archive_sha256": "cde88a725996b2412b339b1f3a784a46e6bde87a29736d987cc0372e315bc19e",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143622887460Z/responses/corporatefinanceinstitute.com/273e00cd4715cfba.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://courses.lumenlearning.com/",
+      "final_url": "https://courses.lumenlearning.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 20267,
+      "sha256": "b81fe195b9aa000466db5afefb5531f734ef0c2ee7daa31a6cb07b8e5c7a4bb0",
+      "attempts": 1,
+      "batch_id": "20261129T143622887460Z",
+      "target_index": 161,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-27",
+          "source_code": "TN3A2-27",
+          "site_name_raw": "College Success (Lumen Learning）",
+          "site_url_raw": "https://courses.lumenlearning.com/"
+        }
+      ],
+      "response_byte_count": 20267,
+      "response_sha256": "b81fe195b9aa000466db5afefb5531f734ef0c2ee7daa31a6cb07b8e5c7a4bb0",
+      "secret_redactions": [],
+      "archive_byte_count": 20267,
+      "archive_sha256": "b81fe195b9aa000466db5afefb5531f734ef0c2ee7daa31a6cb07b8e5c7a4bb0",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143622887460Z/responses/courses.lumenlearning.com/c3e77ca4f1832ef2.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://creatingminds.org/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T143622887460Z",
+      "target_index": 162,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-32",
+          "source_code": "TN3A2-32",
+          "site_name_raw": "Creating Minds (Creating Minds Org.)",
+          "site_url_raw": "https://creatingminds.org/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://creativecorporateculture.com/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T143622887460Z",
+      "target_index": 163,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-75",
+          "source_code": "TN3A2-75",
+          "site_name_raw": "World of Digits - Blog",
+          "site_url_raw": "https://creativecorporateculture.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://creativethinking.net/",
+      "status": "network_error",
+      "error": "<urlopen error timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T143622887460Z",
+      "target_index": 164,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-18",
+          "source_code": "TN3A2-18",
+          "site_name_raw": "Creative Thinking (by Michael Michalko)",
+          "site_url_raw": "https://creativethinking.net/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://deacom.com/",
+      "final_url": "https://www.ecisolutions.com/products/deacom-erp-software/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 539315,
+      "sha256": "a4a666083659dd76eaca0ea8dbc1e613d697367f202d8df81880edfe9914e96d",
+      "attempts": 1,
+      "batch_id": "20261129T143622887460Z",
+      "target_index": 165,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-33",
+          "source_code": "TN3D-33",
+          "site_name_raw": "Deacom",
+          "site_url_raw": "https://deacom.com/"
+        }
+      ],
+      "response_byte_count": 539315,
+      "response_sha256": "a4a666083659dd76eaca0ea8dbc1e613d697367f202d8df81880edfe9914e96d",
+      "secret_redactions": [],
+      "archive_byte_count": 539315,
+      "archive_sha256": "a4a666083659dd76eaca0ea8dbc1e613d697367f202d8df81880edfe9914e96d",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143622887460Z/responses/www.ecisolutions.com/89336300a0f425ce.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://designinnovationmanagement.com/",
+      "final_url": "https://designinnovationmanagement.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 7259,
+      "sha256": "aa709a622319d9ec76913926b471dfcb0c2b1c9d95d6f7a3feb9b8efa5acc2bc",
+      "attempts": 1,
+      "batch_id": "20261129T143622887460Z",
+      "target_index": 166,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-48",
+          "source_code": "TN3C-48",
+          "site_name_raw": "ADIM (Academy for Design Innovation Management)",
+          "site_url_raw": "https://designinnovationmanagement.com/"
+        }
+      ],
+      "response_byte_count": 7259,
+      "response_sha256": "aa709a622319d9ec76913926b471dfcb0c2b1c9d95d6f7a3feb9b8efa5acc2bc",
+      "secret_redactions": [],
+      "archive_byte_count": 7259,
+      "archive_sha256": "aa709a622319d9ec76913926b471dfcb0c2b1c9d95d6f7a3feb9b8efa5acc2bc",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143622887460Z/responses/designinnovationmanagement.com/d31520a4947d6ed9.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://designthinking.ideo.com/",
+      "final_url": "https://designthinking.ideo.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Mon, 17 Aug 2026 23:13:35 GMT",
+      "etag": null,
+      "byte_count": 81327,
+      "sha256": "0cb0d7897a05f4608e561edf7608d57b069b5c089046397ba425a54222904e99",
+      "attempts": 1,
+      "batch_id": "20261129T143622887460Z",
+      "target_index": 167,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-04",
+          "source_code": "TN3A2-04",
+          "site_name_raw": "IDEO Design Thinking",
+          "site_url_raw": "https://designthinking.ideo.com/"
+        }
+      ],
+      "response_byte_count": 81327,
+      "response_sha256": "0cb0d7897a05f4608e561edf7608d57b069b5c089046397ba425a54222904e99",
+      "secret_redactions": [],
+      "archive_byte_count": 81327,
+      "archive_sha256": "0cb0d7897a05f4608e561edf7608d57b069b5c089046397ba425a54222904e99",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143622887460Z/responses/designthinking.ideo.com/059c4e9a538e0c62.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://dl.acm.org/",
+      "final_url": "https://dl.acm.org/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5561,
+      "error_body_sha256": "5ea5da195a7e14bcb31e7375a45f2f0963648bf7df318bd69bac2079432e3079",
+      "attempts": 1,
+      "batch_id": "20261129T143622887460Z",
+      "target_index": 168,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-15",
+          "source_code": "TN2F-15",
+          "site_name_raw": "ACM (Association for Computing Machinery) Digital Library",
+          "site_url_raw": "https://dl.acm.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:15",
+          "source_code": "",
+          "site_name_raw": "ACM (Association for Computing Machinery) Digital Library",
+          "site_url_raw": "https://dl.acm.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:15",
+          "source_code": "",
+          "site_name_raw": "ACM (Association for Computing Machinery) Digital Library",
+          "site_url_raw": "https://dl.acm.org/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://doist.com/",
+      "final_url": "https://www.todoist.com/about-us",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "\"fmFtpbYXv9WDbZwvY9Hp6Vhoy-K7rn-xuRXmFLJDvgc\"",
+      "byte_count": 768591,
+      "sha256": "7e616da5b617bfd5836d9c2f63d1e9e95868cbe2bbae7fb1b915e614b243be07",
+      "attempts": 1,
+      "batch_id": "20261129T143622887460Z",
+      "target_index": 169,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-26",
+          "source_code": "TN3A2-26",
+          "site_name_raw": "Ambition & Balance (Doist)",
+          "site_url_raw": "https://doist.com/"
+        }
+      ],
+      "response_byte_count": 768591,
+      "response_sha256": "7e616da5b617bfd5836d9c2f63d1e9e95868cbe2bbae7fb1b915e614b243be07",
+      "secret_redactions": [],
+      "archive_byte_count": 768591,
+      "archive_sha256": "7e616da5b617bfd5836d9c2f63d1e9e95868cbe2bbae7fb1b915e614b243be07",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143622887460Z/responses/www.todoist.com/70e2ae8184f622fd.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    }
+  ]
+}
