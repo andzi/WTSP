@@ -103,10 +103,11 @@ def build_state():
         if not normalized:
             rejected.append({"reason": reason, "occurrence": row})
             continue
-        grouped.setdefault(normalized, []).append(row)
+        grouped.setdefault(normalized, []).append(project_occurrence(row))
+    write_compact_json(TARGET_INDEX_FILE, grouped)
     queue = sorted(grouped)
     return {
-        "schema_version": 2,
+        "schema_version": 3,
         "scope": "Unique strictly valid HTTP(S) URL targets extracted from historical WTSP Index/preliminary rows; each target retains every source occurrence. Raw historical URLs remain unchanged in occurrence records.",
         "created_utc": datetime.now(timezone.utc).isoformat(),
         "queue": queue,
