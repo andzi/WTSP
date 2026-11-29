@@ -78,13 +78,13 @@ TN2F-10 is labeled SlideShare but carries `https://www.theiet.org/` in both page
 
 This comparison is based on the rendered source text captured in this session. A complete machine-diff of original HTML files is not available because raw HTML binaries and companion DOCX files have not been acquired.
 
-## 5. Description coverage and fidelity
+## 6. Description coverage and fidelity
 
 The Sites page editor's note (3 August 2019) explicitly says that site descriptions were not documented well because the survey prioritized covering more sites. Some entries do contain prose or later forms, notably TN2F-04, TN2F-06, TN2F-07, TN2F-11, TN2F-12, TN2F-15 and TN2F-29.
 
 The 44 Sites records currently preserve the source metadata and mark prose/form transcription as incomplete. No editorial paraphrase is presented as verbatim historical description. Further description capture should proceed by site anchor and preserve author/date attribution.
 
-## 6. Validation
+## 7. Validation
 
 - 2019 preliminary survey JSONL: 68 records; grade distribution 6 ◎, 11 ○, 27 □, 24 △; no original site codes assigned.
 - 2020 catalog-folder copy JSONL: 68 records; no original site codes assigned; TN2F preliminary row 4 URL scheme differs from 2019 source.
@@ -95,7 +95,7 @@ The 44 Sites records currently preserve the source metadata and mark prose/form 
 - The six prior targeted cross-reference records and relationships were not overwritten.
 - The 24 △ candidates are captured in the separate 2019 preliminary survey dataset; they are not part of the later 44-row paired World Catalog tables.
 
-## 7. Sources
+## 8. Sources
 
 - [Index-TN2F.html](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html)
 - [Sites-TN2F.html](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Sites-TN2F.html)
@@ -103,7 +103,7 @@ The 44 Sites records currently preserve the source metadata and mark prose/form 
 - [2020 catalog-folder copy of preliminary 2F page](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html)
 - [World Source Documents register](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-SourceDocuments.html)
 
-## 8. Remaining work
+## 9. Remaining work
 
 1. Complete transcription of the narrative descriptions and the TN2F-06/TN2F-29 forms, within source-use limits and with attribution.
 2. Obtain and checksum the companion DOCX source if accessible.
