@@ -368,3 +368,17 @@ The original World Source Documents register lists both CN (Runhua Tan) and RUL 
 - Source artifacts: S85–S88 (CN) and S89–S93 (RUL) in `sources/source-register.md`; response hashes, sizes and exact archive paths are in `data/source-artifacts.jsonl`.
 
 These are historical catalog records only. Current homepage status is tracked separately in the listed-site capture register.
+
+
+## TN3A final Index/Sites pair — recovered (29 Nov 2026)
+
+A final World WTSP Catalog pair for **TN3A — Creative Thinking Methods** is present in the original site archive and is now imported. The earlier matrix statement that no final pair had been identified was incorrect; it confused the preliminary May 2019 survey/DOCX with the later posted catalog Index/Sites pages.
+
+- [Index-TN3A.html](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html): 20 visible rows, TN3A-01 through TN3A-20.
+- [Sites-TN3A.html](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Sites-TN3A.html): 20 visible anchors; exact 20/20 code match.
+- Raw responses: [Index capture](../data/source-captures/full-mirror-batches/20261129T120917831392Z/resources/www.osaka-gu.ac.jp/a34046314c68-Index-TN3A.html) and [Sites capture](../data/source-captures/full-mirror-batches/20261129T120917831392Z/resources/www.osaka-gu.ac.jp/c50210f2683b-Sites-TN3A.html).
+- Structured records: `data/historical-records/tn3a/index-tn3a.jsonl` and `sites-tn3a.jsonl`; source artifacts S94–S95.
+
+The Index editor note reports 117 preliminary search results, with 1 ◎, 4 ○, 15 □, 3 △, 45 － after visiting and 40 quick-evaluated － entries not shown. The World Catalog includes ◎/○/□. The 20 final rows preserve individual composite/uncertain grade strings exactly. The 9-site arithmetic discrepancy (117 versus 68 evaluated plus 40 quick-evaluated) remains unresolved; no missing sites are invented.
+
+The earlier preliminary MindTools observation is now linked to the recovered final record TN3A-04 by exact site name and hyperlink target. TN3A-04 also carries the source note “See TN3D-43”. The preliminary record remains separately preserved; the new final Index row supplies the missing original code.
