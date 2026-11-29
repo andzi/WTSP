@@ -25,6 +25,9 @@ The index transcription preserves source codes, source order, historical grades,
 
 The preliminary page declares 81 top-ranked sites but only 62 rows are visible in the accessible HTML extraction. The 19-row difference is unresolved. The linked DOCX is registered but was not retrievable; no binary or checksum is archived.
 
+- The original B3-News preliminary page is separately registered as source artifact `src-tn2a-pre2a-b3-html-2019` and source-register entry S35. It is distinct from the catalog-folder copy used for the current 62-row transcription; a complete row-by-row comparison between the two HTML copies remains pending.
+- The linked DOCX `SearchTRIZ-Yahoo-World-inEnglish-190315A.docx` has a verified URL but remains unacquired; no binary or checksum is archived.
+
 ## TN2A final source pair
 
 - `historical-records/tn2a/index-tn2a.jsonl` — 49 visible final index rows, including raw composite historical evaluation notation.
