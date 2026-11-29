@@ -241,3 +241,6 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 
 
 **TN3C targeted subset update (2026-11-29):** The TN3C Index subset now contains 18 records: two earlier targeted records plus 16 records added from the UK Index audit (TN3C-22, -20, -21, -52, -63, -80, -81, -85, -68, -76, -101, -73, -45, -113, -117, -108). This remains a partial TN3C import. The registered ogjc host timed out; the same Index page on www.osaka-gu.ac.jp was accessible and used.
+
+
+**TN3D targeted subset update (2026-11-29):** The TN3D Index subset now contains seven records: five earlier targeted captures plus TN3D-04 (Project Smart) and TN3D-43 (MindTools) added from the UK Index audit. TN3D-43's source note includes TN3A2-22 and TN3B-34. This remains a partial TN3D import.
