@@ -1,0 +1,215 @@
+#!/usr/bin/env python3
+"""Country-scoped, HTML-only WTSP mirror. One country per workflow run."""
+import hashlib, json, os, re, sys
+from collections import deque
+from datetime import datetime, timezone
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit, urlunsplit, unquote, quote
+from urllib.request import Request, urlopen
+
+HOST = "www.osaka-gu.ac.jp"
+BASE = "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/"
+COUNTRIES = {
+    "JP": {"country": "Japan", "folder": "eWTSP-WorldCatalog-D-jp", "files": ["Index-JP.html", "Sites-JP.html"]},
+    "CN": {"country": "China P.R.", "folder": "eWTSP-WorldCatalog-D-cn", "files": ["Index-CN.html", "Sites-CN.html"]},
+    "MY": {"country": "Malaysia", "folder": "eWTSP-WorldCatalog-D-my", "files": ["Index-MY.html", "Sites-MY.html"]},
+    "RUL": {"country": "Russia Region", "folder": "eWTSP-WorldCatalog-B-rul", "files": ["Index-RUL.html", "Sites-RUL.html"]},
+    "UK": {"country": "United Kingdom", "folder": "eWTSP-WorldCatalog-A-uk", "files": ["Index-UK.html", "Sites-UK.html"]},
+    "DE": {"country": "Germany", "folder": "eWTSP-WorldCatalog-A-de", "files": ["Index-DE.html", "Sites-DE.html"]},
+}
+OUT = Path("eWTSP-html")
+STATE_DIR = Path("data/ewtsp-html-mirror")
+REPORT = Path("docs/research-reports/ewtsp-country-html-mirror-status.md")
+BATCH = max(1, min(int(os.getenv("EWTSP_HTML_BATCH_SIZE", "5")), 10))
+
+class HTMLLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.hrefs = []
+    def handle_starttag(self, tag, attrs):
+        for key, value in attrs:
+            if key and value and key.lower() == "href":
+                self.hrefs.append(value.strip())
+
+def normalize(url):
+    p = urlsplit(url.strip())
+    if p.scheme.lower() not in ("http", "https") or not p.netloc:
+        return None
+    if p.fragment:
+        p = p._replace(fragment="")
+    path = re.sub(r"%(?![0-9A-Fa-f]{2})", "%25", p.path or "/")
+    path = quote(path, safe="/%:@!$&'()*+,;=-._~")
+    return urlunsplit((p.scheme.lower(), p.netloc.lower(), path, p.query, ""))
+
+def same_country(url, folder_path):
+    p = urlsplit(url)
+    return (p.netloc.lower() in {HOST, "ogjc.osaka-gu.ac.jp", "www.ogjc.osaka-gu.ac.jp"}
+            and p.path.startswith(folder_path))
+
+def fetch_html(url, folder_path):
+    req = Request(url, headers={"User-Agent": "WTSP-country-HTML-mirror/1.0"})
+    with urlopen(req, timeout=40) as response:
+        final = normalize(response.geturl())
+        ctype = response.headers.get("Content-Type", "").lower()
+        if not same_country(final, folder_path):
+            raise ValueError("redirected outside the country folder: " + str(final))
+        if "html" not in ctype and not urlsplit(final).path.lower().endswith((".html", ".htm")):
+            raise ValueError("not HTML: " + ctype)
+        body = response.read(20 * 1024 * 1024 + 1)
+        if len(body) > 20 * 1024 * 1024:
+            raise ValueError("HTML response exceeds 20 MiB safety limit")
+        if "html" not in ctype and not body.lstrip()[:40].lower().startswith((b"<!doctype html", b"<html")):
+            raise ValueError("response is not an HTML document")
+        return body, {"final_url": final, "content_type": ctype, "status": response.status,
+                      "last_modified": response.headers.get("Last-Modified")}
+
+def local_path(url, folder_path):
+    p = urlsplit(url)
+    rel = unquote(p.path[len(folder_path):]).lstrip("/")
+    if not rel:
+        rel = "index.html"
+    dest = OUT / Path(urlsplit(BASE).path.lstrip("/")) / Path(folder_path[len(urlsplit(BASE).path):]) / rel
+    if OUT.resolve() not in dest.resolve().parents:
+        raise ValueError("unsafe output path")
+    return dest
+
+def main():
+    code = os.getenv("EWTSP_COUNTRY", "JP").upper()
+    if code not in COUNTRIES:
+        raise SystemExit("Unknown country code: " + code)
+    cfg = COUNTRIES[code]
+    folder_path = urlsplit(BASE).path + cfg["folder"] + "/"
+    folder_url = "https://" + HOST + folder_path
+    seeds = [normalize(folder_url + name) for name in cfg["files"]]
+    state_path = STATE_DIR / (code + ".json")
+    state_path.parent.mkdir(parents=True, exist_ok=True)
+    state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {
+        "country_code": code, "country": cfg["country"], "folder_url": folder_url,
+        "queue": seeds[:], "queued": seeds[:], "done": [], "records": {}, "failures": []
+    }
+    if state["country_code"] != code or state["folder_url"] != folder_url:
+        raise SystemExit("Country checkpoint scope mismatch")
+    queue = deque(state.get("queue", []))
+    queued, done = set(state.get("queued", [])), set(state.get("done", []))
+    processed = 0
+    while queue and processed < BATCH:
+        url = queue.popleft()
+        if url in done:
+            continue
+        processed += 1
+        done.add(url)
+        try:
+            body, meta = fetch_html(url, folder_path)
+            target = local_path(url, folder_path)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(body)
+            state["records"][url] = {
+                "url": url, "final_url": meta["final_url"], "path": target.as_posix(),
+                "status": meta["status"], "content_type": meta["content_type"],
+                "bytes": len(body), "sha256": hashlib.sha256(body).hexdigest(),
+                "last_modified": meta["last_modified"]
+            }
+            parser = HTMLLinks()
+            parser.feed(body.decode("utf-8", errors="replace"))
+            for href in parser.hrefs:
+                if not href or href.startswith(("#", "mailto:", "javascript:", "data:", "tel:")):
+                    continue
+                candidate = normalize(urljoin(meta["final_url"], href))
+                if (candidate and same_country(candidate, folder_path)
+                    and urlsplit(candidate).path.lower().endswith((".html", ".htm"))
+                    and candidate not in queued and candidate not in done):
+                    queue.append(candidate)
+                    queued.add(candidate)
+            print("HTML_CAPTURE", code, url, target.as_posix(), len(body), flush=True)
+        except Exception as exc:
+            state["failures"].append({"url": url, "error": type(exc).__name__ + ": " + str(exc)})
+            print("HTML_FAIL", code, url, str(exc), flush=True)
+
+    mapping = {url: Path(row["path"]) for url, row in state["records"].items()}
+    rewritten = 0
+    unresolved = set()
+    for source_url, row in state["records"].items():
+        path = Path(row["path"])
+        try:
+            html = path.read_text(encoding="utf-8")
+        except Exception:
+            continue
+        def replace(match):
+            nonlocal rewritten
+            raw = match.group(3).strip()
+            if not raw or raw.startswith(("#", "mailto:", "javascript:", "data:", "tel:")):
+                return match.group(0)
+            target_url = normalize(urljoin(source_url, raw))
+            target = mapping.get(target_url)
+            if target is None:
+                return match.group(0)
+            rel = Path(os.path.relpath(target.as_posix(), path.parent.as_posix())).as_posix()
+            parts = urlsplit(raw)
+            if parts.query:
+                rel += "?" + parts.query
+            if parts.fragment:
+                rel += "#" + parts.fragment
+            rewritten += 1
+            return match.group(1) + match.group(2) + quote(rel, safe="/%:@!$&'()*+,;=-._~?#") + match.group(2)
+        updated = re.sub(r'(?is)(\bhref\s*=\s*)(["\'])(.*?)\2', replace, html)
+        if updated != html:
+            path.write_text(updated, encoding="utf-8")
+        parser = HTMLLinks()
+        parser.feed(updated)
+        for href in parser.hrefs:
+            if not href or href.startswith(("#", "mailto:", "javascript:", "data:", "tel:")):
+                continue
+            target_url = normalize(urljoin(source_url, href))
+            if target_url and same_country(target_url, folder_path) and urlsplit(target_url).path.lower().endswith((".html", ".htm")) and target_url not in mapping:
+                unresolved.add((source_url, target_url))
+
+    state["queue"] = list(queue)
+    state["queued"] = sorted(queued)
+    state["done"] = sorted(done)
+    state["updated_utc"] = datetime.now(timezone.utc).isoformat()
+    state["last_batch"] = {"processed": processed, "remaining": len(queue),
+                           "captured_html": len(state["records"]), "failures": len(state["failures"])}
+    state["verification"] = {"unresolved_same_country_html_links": [list(x) for x in sorted(unresolved)],
+                             "rewritten_local_html_links": rewritten,
+                             "complete": not queue and not state["failures"] and not unresolved}
+    state_path.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    all_states = []
+    for p in sorted(STATE_DIR.glob("*.json")):
+        try:
+            all_states.append(json.loads(p.read_text(encoding="utf-8")))
+        except Exception:
+            pass
+    lines = ["# WTSP country HTML mirror — status", "",
+             "Scope: HTML pages only, one country folder per run; no PDFs, office files, images, media, scripts, stylesheets, or third-party websites.",
+             "Source folder structure and filenames are preserved under eWTSP-html/. Existing broad mirror/checkpoint is intentionally not used.",
+             "", "| Country | HTML pages captured | Queue remaining | Failures | Unresolved local HTML links | Complete |",
+             "|---|---:|---:|---:|---:|---|"]
+    for item in all_states:
+        v = item.get("verification", {})
+        lines.append("| {} ({}) | {} | {} | {} | {} | {} |".format(
+            item.get("country"), item.get("country_code"), len(item.get("records", {})),
+            len(item.get("queue", [])), len(item.get("failures", [])),
+            len(v.get("unresolved_same_country_html_links", [])), "YES" if v.get("complete") else "NO"))
+    lines += ["", "## Current batch", "", "- Country: {} ({})".format(cfg["country"], code),
+              "- Batch size: {}".format(BATCH),
+              "- Captured HTML pages: {}".format(len(state["records"])),
+              "- Remaining in this country queue: {}".format(len(queue)),
+              "- Failures: {}".format(len(state["failures"])),
+              "- Unresolved same-country HTML links: {}".format(len(unresolved)),
+              "- Complete: {}".format("YES" if state["verification"]["complete"] else "NO"), "",
+              "## Source record", "",
+              "- Country folder: " + folder_url,
+              "- Seed pages: " + ", ".join(seeds), "",
+              "## Failed URLs", ""]
+    lines += ["- {} — {}".format(x["url"], x["error"]) for x in state["failures"]] or ["- None"]
+    REPORT.parent.mkdir(parents=True, exist_ok=True)
+    REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print("BATCH_RESULT", json.dumps(state["last_batch"]), flush=True)
+    if queue:
+        sys.exit(10)
+    sys.exit(0 if state["verification"]["complete"] else 1)
+
+if __name__ == "__main__":
+    main()
