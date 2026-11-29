@@ -1,0 +1,112 @@
+name: Capture websites listed in WTSP (site-level, checkpointed)
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: Number of distinct validated URL targets per durable batch
+        required: false
+        default: "10"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/capture_wtsp_listed_homepages.py"
+      - ".github/workflows/capture-wtsp-listed-homepages.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wtsp-listed-site-homepage-capture
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Validate capture worker
+        run: python -m py_compile scripts/capture_wtsp_listed_homepages.py
+
+      - name: Capture websites in small durable batches
+        shell: bash
+        env:
+          WTSP_SITE_BATCH_SIZE: ${{ inputs.batch_size || '10' }}
+          WTSP_SITE_TIMEOUT_SECONDS: "20"
+          WTSP_SITE_MAX_BYTES: "26214400"
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          batch=0
+          while true; do
+            batch=$((batch + 1))
+            echo "::group::Listed-site homepage batch ${batch}"
+            set +e
+            python scripts/capture_wtsp_listed_homepages.py
+            code=$?
+            set -e
+            echo "::endgroup::"
+
+            if [ "$code" -ne 0 ] && [ "$code" -ne 10 ]; then
+              echo "Capture worker failed with exit code $code"
+              exit "$code"
+            fi
+
+            git add data/site-homepage-captures/ data/site-homepage-state/
+            if ! git diff --cached --quiet; then
+              git commit -m "Archive WTSP-listed website batch ${batch}"
+            fi
+
+            pushed=0
+            for attempt in 1 2 3; do
+              git pull --rebase origin main || {
+                echo "Rebase failed; stop to avoid overwriting concurrent work."
+                exit 1
+              }
+              if git push origin HEAD:main; then
+                pushed=1
+                break
+              fi
+              echo "Push attempt ${attempt} failed; retrying."
+              sleep $((attempt * 10))
+            done
+            if [ "$pushed" -ne 1 ]; then
+              echo "Could not persist the completed batch."
+              exit 1
+            fi
+
+            if [ "$code" -eq 0 ]; then
+              break
+            fi
+          done
+
+      - name: Report final site-level checkpoint
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          p = pathlib.Path("data/site-homepage-state/checkpoint.json")
+          if not p.exists():
+              print("No site-level checkpoint exists.")
+              raise SystemExit(1)
+          s = json.loads(p.read_text(encoding="utf-8"))
+          print(json.dumps({
+              "cursor": s.get("cursor"),
+              "total_targets": len(s.get("queue", [])),
+              "complete": s.get("complete"),
+              "counts": s.get("counts"),
+              "rejected_url_occurrences": len(s.get("rejected_url_occurrences", [])),
+              "failed_capture_events": sum(1 for x in s.get("results", []) if x.get("status") in {"network_error", "http_error", "unexpected_error", "response_too_large", "failed_capture", "http_non_success"}),
+          }, indent=2))
+          PY
