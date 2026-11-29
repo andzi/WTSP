@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://www.jocpr.com/articles/cutting-tools-evaluation-model-based-on-triz-and-ahpfce.pdf",
-    "http://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
-    "https://www.djsce.ac.in/Common/Uploads/TabbedContentTemplate/272_VTBiodata_Prof%20Ravikant%20Hattale_02082021.pdf",
-    "https://gateway.edu.in/gsb/pdf/MOI.pdf",
-    "https://www.imtex.in/pdf/2021/imtex_connect_2021_retrospect.pdf",
-    "http://sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf",
-    "http://www.nits.ac.in/departments/mech/syllabus/Course_MTech_CAD_CAM_and_Automation.pdf",
-    "http://www.cce.iisc.ernet.in/ihb-ad-2020.pdf",
-    "http://www.scielo.org.mx/pdf/iit/v11n2/v11n2a10.pdf",
-    "http://acacia.org.mx/busqueda/pdf/10_17_matriz_de_contradicciones.pdf",
     "http://www.uv.mx/personal/ermeneses/files/2019/02/TRIZ-contradicciones.pdf",
     "http://www.uv.mx/personal/ermeneses/files/2019/02/Clase10-TRIZ_parte1.pdf",
     "http://dgpi.escatep.ipn.mx/images/pdf/Asignaturasf%20PDF/Innovacion%20empresarial/MFEB25%20Gesti%C2%A2n%20en%20PyMES%20para%20la%20innovaci%C2%A2n.pdf",
@@ -1636,6 +1626,7 @@
   ],
   "done": [
     "http://acacia.org.mx/busqueda/pdf/01-081_Edgardo_C__rdova_L__pez.pdf",
+    "http://acacia.org.mx/busqueda/pdf/10_17_matriz_de_contradicciones.pdf",
     "http://acikerisim.uludag.edu.tr/bitstream/11452/1522/1/497209.pdf",
     "http://aissmscoe.com/wp-content/uploads/2017/04/SHW-new-Faculty-Profiles-for-college-Website-1.pdf",
     "http://biotriz.be/data/documents/BioTRIZ_Biomimetic-Design.pdf",
@@ -1667,6 +1658,7 @@
     "http://max-meijer.com/wp-content/uploads/2017/01/CV-Max-Meijer-.pdf",
     "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
     "http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+    "http://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
     "http://openaccess.ogu.edu.tr:8080/xmlui/bitstream/handle/11684/481/10065344.pdf?sequence=1&isAllowed=y",
     "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf",
     "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
@@ -1676,6 +1668,7 @@
     "http://search.shamaa.org/PDF/Articles/EGJfeau/JfeauVol32No4P2Y2016/jfeau_2016-v32-n4-p2_463-539.pdf",
     "http://sites.cjcu.edu.tw/wSiteFile/File/C0200/1611041456023%E5%AA%92%E9%AB%94%E7%B3%BB%E9%99%B3%E7%82%AB%E5%8A%A9%E5%8A%A9%E7%90%86%E6%95%99%E6%8E%88.pptx",
     "http://somim.org.mx/memorias/memorias2009/pdfs/A1/A1_19.pdf",
+    "http://sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf",
     "http://sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf",
     "http://trafik.gov.tr/kurumlar/trafik.gov.tr/06-Yayinlar/Sempozyum/KTGS/2015_Bildiriler1.pdf",
     "http://www.abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf",
@@ -1684,6 +1677,7 @@
     "http://www.ask-force.org/web/Delft-Hygroscop/Vincent-Systematic-Technology-2002.pdf",
     "http://www.bosd.ir/book-summary/TRIZ.pdf",
     "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
+    "http://www.cce.iisc.ernet.in/ihb-ad-2020.pdf",
     "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
     "http://www.eng.uwaterloo.ca/~jzelek/teaching/syde361/TRIZ40.pdf",
     "http://www.feu.edu.tw/adms/aao/aao95/jfeu/26/2604/260411.pdf",
@@ -1699,6 +1693,7 @@
     "http://www.irbnet.de/daten/iconda/CIB15607.pdf",
     "http://www.isassymposium.org/isas2019_winter/ENS_proceedings_isaswinter2019.pdf",
     "http://www.laccei.org/LACCEI2005-Cartagena/Presentations/Tutorial_LeonRovira.pdf",
+    "http://www.nits.ac.in/departments/mech/syllabus/Course_MTech_CAD_CAM_and_Automation.pdf",
     "http://www.odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/%EF%BF%BD",
@@ -1707,6 +1702,7 @@
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html",
     "http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
     "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
+    "http://www.scielo.org.mx/pdf/iit/v11n2/v11n2a10.pdf",
     "http://www.set-science.com/manage/uploads/ISASWINTER-2019(ENS)_0084/SETSCI_ISASWINTER-2019(ENS)_0084_0018.pdf",
     "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
     "http://www.singep.org.br/4singep/resultado/684.pdf",
@@ -1732,6 +1728,7 @@
     "https://fhi.nl/app/uploads/sites/64/2018/11/Using-TRIZ-for-Systematic-Reliability-Engineering-Erik-Veninga-V2i.pdf",
     "https://findresearcher.sdu.dk:8443/ws/files/118932532/1_s2.0_S2212827116001955_main.pdf",
     "https://flore.unifi.it/retrieve/handle/2158/436257/15520/4.pdf",
+    "https://gateway.edu.in/gsb/pdf/MOI.pdf",
     "https://gianlluisribechini.com/docs/A3SIR.pdf",
     "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
     "https://iem.csu.edu.tw/wSite/public/Attachment/f1532930073669.pdf",
@@ -1776,6 +1773,7 @@
     "https://www.atlantis-press.com/article/25854154.pdf",
     "https://www.bioin.or.kr/InnoDS/data/upload/policy_rep/1271828055946.pdf",
     "https://www.coep.org.in/sites/default/files/txt,%20pdf,%20docx,%20odt,%20doc,%20wps,%20ppt,%20pptx,%20rar,%20tar,%20jpeg,%20gif,%20xlr,%20xlsx,%20zip/2Day_TRIZ_Brochure_15_16Dec2017_Final_draft.pdf",
+    "https://www.djsce.ac.in/Common/Uploads/TabbedContentTemplate/272_VTBiodata_Prof%20Ravikant%20Hattale_02082021.pdf",
     "https://www.en.kku.ac.th/web/wp-content/uploads/204%20%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%B4%E0%B8%94%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AA%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%B0triz.pdf",
     "https://www.esc-engineering.com/documentazione/Applicazione%20metodo%20TRIZ%20alla%20progettazione%20-%20esempio.pdf",
     "https://www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf",
@@ -1784,8 +1782,10 @@
     "https://www.iati.co.il/files/files/ITTN-Brochure-program-2020%20(002).pdf",
     "https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
     "https://www.imi.nu/userfiles/imi.nu/files/Towards%20a%20science%20of%20ideas%20august%202018.pdf",
+    "https://www.imtex.in/pdf/2021/imtex_connect_2021_retrospect.pdf",
     "https://www.incite.at/upload/pdf/cvs/Dell_Michael_CV.pdf",
     "https://www.inf.ufpr.br/andrey/publicacoes/trizartigo.pdf",
+    "https://www.jocpr.com/articles/cutting-tools-evaluation-model-based-on-triz-and-ahpfce.pdf",
     "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
     "https://www.koreascience.or.kr/article/JAKO201428764978393.pdf",
     "https://www.ktu.edu.in/data/projects/ACECOLLEGE/Implementing%20the%20Theory%20of%20Problem%20Solving%20Methodology%20in%20Developing%20Innovative%20Products.pdf?=uWTI23gGiCWBGCam8u8IwC7sszxmNMDJ3FOYIvXCI16L4Kt4e5PmZLbRsqJkLZpXaOv9Dh03nuDC7l8TvIMPJ7KRCKlZHnUu6MZ5j6zF9TkG98deWV%2BU%2B9dcIA4Jhh6zeEDEHHCtx6NXQUtHvFh7zKwnuSI5OHWPZEmDgAQN2gc%3D",
@@ -11468,6 +11468,54 @@
       "last_modified": null,
       "etag": null,
       "kind": "asset"
+    },
+    "https://www.jocpr.com/articles/cutting-tools-evaluation-model-based-on-triz-and-ahpfce.pdf": {
+      "url": "https://www.jocpr.com/articles/cutting-tools-evaluation-model-based-on-triz-and-ahpfce.pdf",
+      "final_url": "https://www.jocpr.com/articles/cutting-tools-evaluation-model-based-on-triz-and-ahpfce.pdf",
+      "path": "eWTSP/_linked-assets/www.jocpr.com/articles/cutting-tools-evaluation-model-based-on-triz-and-ahpfce.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1010266,
+      "sha256": "e08f3a2e2e28b0d263bbb02d89c29a32eb6e47461d54e9df25e498947c2c8542",
+      "last_modified": "Mon, 29 Apr 2024 06:13:49 GMT",
+      "etag": "\"f6a5a-617362826c048\"",
+      "kind": "asset"
+    },
+    "https://gateway.edu.in/gsb/pdf/MOI.pdf": {
+      "url": "https://gateway.edu.in/gsb/pdf/MOI.pdf",
+      "final_url": "https://gateway.edu.in/",
+      "path": "eWTSP/_linked-assets/gateway.edu.in/gsb/pdf/MOI.pdf",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 249633,
+      "sha256": "423f1cd6c04c6309f3daa709d04474561c4ca2c3600c74457e6b97f47c305bee",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
+    },
+    "http://www.scielo.org.mx/pdf/iit/v11n2/v11n2a10.pdf": {
+      "url": "http://www.scielo.org.mx/pdf/iit/v11n2/v11n2a10.pdf",
+      "final_url": "https://www.scielo.org.mx/pdf/iit/v11n2/v11n2a10.pdf",
+      "path": "eWTSP/_linked-assets/www.scielo.org.mx/pdf/iit/v11n2/v11n2a10.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 188095,
+      "sha256": "1bef6246ced08795c00cf3cf5b6870762e121f69bc13a3dc764359dbc0032c49",
+      "last_modified": "Wed, 29 Oct 2025 16:41:15 GMT",
+      "etag": "\"2debf-6424ecd0f895b\"",
+      "kind": "asset"
+    },
+    "http://acacia.org.mx/busqueda/pdf/10_17_matriz_de_contradicciones.pdf": {
+      "url": "http://acacia.org.mx/busqueda/pdf/10_17_matriz_de_contradicciones.pdf",
+      "final_url": "https://acacia.org.mx/busqueda/pdf/10_17_matriz_de_contradicciones.pdf",
+      "path": "eWTSP/_linked-assets/acacia.org.mx/busqueda/pdf/10_17_matriz_de_contradicciones.pdf",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 12066,
+      "sha256": "ccc5e283d884ad6ca37200cd95407891f8062fe84cb7ae96dfb0ac62b6902d4b",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
     }
   },
   "failures": [
@@ -11914,15 +11962,39 @@
     {
       "url": "https://www.coep.org.in/sites/default/files/txt,%20pdf,%20docx,%20odt,%20doc,%20wps,%20ppt,%20pptx,%20rar,%20tar,%20jpeg,%20gif,%20xlr,%20xlsx,%20zip/2Day_TRIZ_Brochure_15_16Dec2017_Final_draft.pdf",
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.coep.org.in'. (_ssl.c:1147)>"
+    },
+    {
+      "url": "http://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'nopr.niscair.res.in'. (_ssl.c:1147)>"
+    },
+    {
+      "url": "https://www.djsce.ac.in/Common/Uploads/TabbedContentTemplate/272_VTBiodata_Prof%20Ravikant%20Hattale_02082021.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.imtex.in/pdf/2021/imtex_connect_2021_retrospect.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "http://sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://www.nits.ac.in/departments/mech/syllabus/Course_MTech_CAD_CAM_and_Automation.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://www.cce.iisc.ernet.in/ihb-ad-2020.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T16:09:49.321064+00:00",
+  "updated_utc": "2026-11-29T16:10:03.125665+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 393,
-    "captures": 749,
-    "failures": 111
+    "remaining": 383,
+    "captures": 753,
+    "failures": 117
   },
   "failure_retry_passes": 0
 }
