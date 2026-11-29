@@ -100,6 +100,11 @@ def main():
   except Exception as e:
    s["failures"].append({"url":u,"error":type(e).__name__+": "+str(e)})
    print("FAIL",u,str(e),flush=True)
+ if not q and s["failures"] and not s.get("failure_retry_done"):
+  retry=[x["url"] for x in s["failures"] if x.get("url")]
+  for u in retry:
+   if u not in q:q.append(u);done.discard(u)
+  s["failures"]=[];s["failure_retry_done"]=True
  s["queue"]=list(q);s["queued"]=sorted(queued);s["done"]=sorted(done);s["sitemap_urls"]=site_urls;s["updated_utc"]=datetime.now(timezone.utc).isoformat()
  s["last_batch"]={"processed":processed,"remaining":len(q),"captures":len(s["records"]),"failures":len(s["failures"])};save(s)
  if q:print("BATCH_CONTINUE",s["last_batch"],flush=True);sys.exit(10)
