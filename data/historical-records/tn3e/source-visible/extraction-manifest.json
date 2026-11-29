@@ -1,0 +1,32 @@
+{
+  "team_case_code": "TN3E",
+  "capture_timestamp_utc": "2026-11-29T04:30:32.353697+00:00",
+  "source_artifacts": [
+    "src-tn3e-index-primary-html-2022",
+    "src-tn3e-sites-primary-html-2022"
+  ],
+  "index_visible_rows": 62,
+  "sites_visible_anchors": 63,
+  "index_duplicate_codes": [],
+  "sites_duplicate_codes": [],
+  "codes_only_in_index": [],
+  "codes_only_in_sites": [
+    "TN3E-20"
+  ],
+  "matching_codes": 62,
+  "existing_index_record_codes_not_in_visible_source": [
+    "TN3E-20"
+  ],
+  "existing_sites_record_codes_not_in_visible_source": [],
+  "index_declared_search_result_total": 186,
+  "index_declared_top_sites_used": 96,
+  "index_declared_evaluation_counts": {
+    "◎": 5,
+    "○": 18,
+    "□": 37,
+    "△": 15,
+    "irrelevant_or_neglected": 17
+  },
+  "index_declared_evaluation_sum": 92,
+  "note": "The declared 186 Yahoo search results, top-96 selection, and evaluation subtotal 92 are distinct source claims. This extraction captures visible Index rows and Sites anchors only; it does not invent unshown records."
+}
