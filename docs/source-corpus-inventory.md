@@ -120,9 +120,11 @@ The source artifact manifest should capture:
 
 The final Index-TN2A.html and Sites-TN2A.html pages have been found through the published A1 index's explicit site-code links. The 49 visible index rows and 49 site-description anchors are captured separately. The source declares 6 ◎, 15 ○, 24 □, 3 neglected and 2 later-inserted entries (50 total), but only 49 rows are visible; one □ row remains unresolved. Six site records contain narrative text; the Sites page editor note says descriptions were not documented well because survey coverage was prioritized. See [TN2A final import quality report](research-reports/tn2a-final-import-quality-2026-11-29.md).
 
-## TN2F cross-reference subset
+## TN2F full visible source pair
 
-Six TN2F records referenced by TN3B/TN3C/TN3D/TN3E have been captured from both TN2F Index and Sites pages. The TN2F source has a 6◎/11○ summary versus 7◎/10○ visible table discrepancy, and TN2F-10 is labeled SlideShare while its printed URL is the IET domain. See the TN2F cross-reference report. Full TN2F import remains pending.
+All 44 visible Index rows and 44 matching Sites anchors (TN2F-01 through TN2F-44) have been transcribed into separate historical datasets. The 68-site aggregate includes 24 △ country-worthy candidates that are not displayed in the paired ◎/○/□ World Catalog tables. The visible table sections contain 7 ◎, 10 ○ and 27 □ (44 total), while the top summary says 6 ◎ and 11 ○; both source statements are preserved. Narrative/form transcription and a complete raw-HTML field diff remain partial. See [TN2F full visible-pair import quality report](research-reports/tn2f-full-import-quality-2026-11-29.md).
+
+The earlier six-record TN2F cross-reference subset remains preserved as a separate research product. TN2F-10 is labeled SlideShare but carries the IET domain; TN2F-11 is labeled GoodReads but carries the Routledge domain. These are source anomalies, not corrected URLs.
 
 ## TN3C/TN3D/TN3E cross-reference subsets
 
@@ -148,10 +150,10 @@ Acquire and validate source materials in this order:
 Capture the full source-document register and all its linked artifact metadata. It is the map of the corpus.
 
 ### Priority 2 — Representative complete pairs
-Acquire at least one full Index + Sites description pair from:
-- a country team (JP or MY);
-- a TRIZ survey case (TN2A or TN2F);
-- an Around-TRIZ survey case (TN3B or TN3D).
+The Japan pair (26/26 rows and anchors) and the TN2F visible pair (44/44 rows and anchors) are now transcribed at the HTML metadata level. Continue with:
+- complete narrative/form transcription for TN2F;
+- an Around-TRIZ survey case (TN3B or TN3D);
+- binary DOCX/XLSX acquisition and checksum comparison where source links permit.
 
 This tests whether fields, anchors, codes, descriptions and role classifications are consistent across source types.
 
