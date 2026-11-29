@@ -70,12 +70,13 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 | Kenya (4th-round survey) (S4-H-KENYA) | 1 | 0 | 0 | 0 | YES |
 | Morocco (4th-round survey) (S4-H-MOROCCO) | 1 | 0 | 0 | 0 | YES |
 | South Africa (4th-round survey) (S4-H-SOUTHAFRICA) | 1 | 0 | 0 | 0 | YES |
+| Arabic Language (4th-round survey) (S4-L-ARABICLANGUAGE) | 1 | 0 | 0 | 0 | YES |
 | Taiwan (TW) | 1 | 0 | 0 | 0 | YES |
 | United Kingdom (UK) | 3 | 0 | 0 | 0 | YES |
 
 ## Current batch
 
-- Country: South Africa (4th-round survey) (S4-H-SOUTHAFRICA)
+- Country: Arabic Language (4th-round survey) (S4-L-ARABICLANGUAGE)
 - Batch size: 5
 - Captured HTML pages: 1
 - Remaining in this country queue: 0
@@ -87,7 +88,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 ## Source record
 
 - Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/
-- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-SouthAfrica-211114.html
+- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-ArabicLanguage-210708.html
 
 ## Failed URLs
 
