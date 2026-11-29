@@ -104,3 +104,12 @@ Those seven records are a cross-reference subset, not a complete TN3D import. Pr
 - WTSP project index's May 2022 TN3D revision summary: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html
 
 This is a historical source re-access and count audit. It is not a full data import or a current assessment of the listed websites.
+
+
+## 8. Clarification: the 140-row World Catalog total
+
+A fresh line-by-line recheck of the rendered Index resolves an ambiguity in the earlier wording. The simplified statement “140 sites (evaluated as ◎○□)” is consistent with the three World Catalog table sections: 16 records in the ◎ section, 38 in the ○ section, and 86 in the □ section. The composite evaluation rows (◎○, ○□ and □△) are included within those section totals; they are not extra records. Thus 16 + 38 + 86 = 140. The seven rows in the separate deleted table are outside that 140-row displayed World Catalog set.
+
+This does not resolve the distinct 223-vs-217 survey-stage gap. The 223 value is the stated Yahoo Japan search-result count; 217 is the sum of the initial grade allocations and also the sum of the interim grade allocations. The 140 value is the interim ◎/○/□ World Catalog subset. These are three different measures and must not be conflated.
+
+**Evidence checked:** Index lines 19–29 (223 and initial grades), 96–115 (interim grades), 130–136 (140-site simplified statement), 141–142 (◎ section heading), 160–162 (○ section heading), 211–213 (□ section heading), and the separate deleted-record table near the end of the page. Source: [TN3D Index](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html).
