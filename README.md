@@ -36,6 +36,7 @@ This repository is an independent working project informed by the original WTSP.
 - [WTSP homepage URL manual-review queue](data/research-queues/homepage-url-manual-review.jsonl)
 - [WTSP homepage target-to-source occurrence index](data/site-homepage-state/target-index.json)
 - [WTSP homepage capture occurrences — part 3 (CN/RUL/X1BZ/X2TL)](data/research-queues/homepage-capture-occurrences-part3.json)
+- [WTSP homepage capture occurrences — part 4 (final TN3A Index)](data/research-queues/homepage-capture-occurrences-part4.json)
 - [X1BZ/X2TL SIG source-pair import quality report](docs/research-reports/sig-x1bz-x2tl-import-quality-2026-11-29.md)
 - [CN country-team Index/Sites extraction report](data/historical-records/cn/extraction-report.md)
 - [RUL Russian-language Index/Sites extraction report](data/historical-records/rul/extraction-report.md)
