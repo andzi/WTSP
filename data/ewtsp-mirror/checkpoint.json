@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "http://lipas.uwasa.fi/~tepa/Soderlin.pdf",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-kr-Korea-180919.doc",
-    "http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf",
-    "http://img.shinhan.com/cib/ko/data/FSB_0606_10.pdf",
-    "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf",
-    "http://contents.kocw.or.kr/document/wcu/2012/JunNam/LeeBongKee_04/02_6_TRIZ.pdf",
-    "http://elearning.kocw.net/document/wcu/2012/JunNam/LeeBongKee_04/02_5_TRIZ.pdf",
-    "https://www.bioin.or.kr/InnoDS/data/upload/policy_rep/1271828055946.pdf",
-    "https://www.koreascience.or.kr/article/JAKO201428764978393.pdf",
-    "http://jksqm.jatsxml.org/upload/pdf/jksqm-46-2-259.pdf",
     "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
     "http://isdl.cau.ac.kr/education.data/creative.design/Lecture8.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.auric.or.kr/",
@@ -1746,13 +1736,20 @@
   ],
   "done": [
     "http://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.baztech-2d77869d-c08b-4bd8-a744-cf36afd6080a/c/Karendal_theory_org_zarz_1-2018.pdf",
+    "http://contents.kocw.or.kr/document/wcu/2012/JunNam/LeeBongKee_04/02_6_TRIZ.pdf",
     "http://dl.ifip.org/db/conf/ifip5-4/cai2008/RegazzoniN08.pdf",
+    "http://elearning.kocw.net/document/wcu/2012/JunNam/LeeBongKee_04/02_5_TRIZ.pdf",
     "http://eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene%20Dathe_final%20print.pdf",
+    "http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf",
     "http://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf",
+    "http://img.shinhan.com/cib/ko/data/FSB_0606_10.pdf",
     "http://irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
     "http://jamme.acmsse.h2.pl/papers_vol31_2/31243.pdf",
+    "http://jksqm.jatsxml.org/upload/pdf/jksqm-46-2-259.pdf",
+    "http://lipas.uwasa.fi/~tepa/Soderlin.pdf",
     "http://max-meijer.com/wp-content/uploads/2017/01/CV-Max-Meijer-.pdf",
     "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
+    "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf",
     "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
     "http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
     "http://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
@@ -1799,11 +1796,13 @@
     "https://www.agileforinnovation.com/wp-content/uploads/2015/03/Systematic-Innovation-@-Agile-for-Innovation_2015.pdf",
     "https://www.arma.org.au/wp-content/uploads/2017/03/innovative-design-guidebook-for-game-changers.pdf",
     "https://www.atlantis-press.com/article/25854154.pdf",
+    "https://www.bioin.or.kr/InnoDS/data/upload/policy_rep/1271828055946.pdf",
     "https://www.esc-engineering.com/documentazione/Applicazione%20metodo%20TRIZ%20alla%20progettazione%20-%20esempio.pdf",
     "https://www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf",
     "https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
     "https://www.imi.nu/userfiles/imi.nu/files/Towards%20a%20science%20of%20ideas%20august%202018.pdf",
     "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
+    "https://www.koreascience.or.kr/article/JAKO201428764978393.pdf",
     "https://www.ogu.ac.jp/assets/css/add_style.css",
     "https://www.ogu.ac.jp/assets/css/style.css",
     "https://www.ogu.ac.jp/assets/img/common/apple-touch-icon.png",
@@ -2256,6 +2255,7 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-B-ru-Russia-Engl-180918.doc",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-cn-China-EnglRusJap-180924.doc",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-cn-China-TrChineseRussian-180925.doc",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-kr-Korea-180919.doc",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-kr-Korea-Engl-180919.doc",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-tw-Taiwan-EnglRusJap-180925.doc",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-E-au-Australia-180918.doc",
@@ -10784,6 +10784,78 @@
       "last_modified": "Tue, 11 Jun 2019 07:23:02 GMT",
       "etag": null,
       "kind": "asset"
+    },
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-kr-Korea-180919.doc": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-kr-Korea-180919.doc",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-kr-Korea-180919.doc",
+      "path": "eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-kr-Korea-180919.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "bytes": 411136,
+      "sha256": "72013aadf0600575b696740b851b36f31a68457452d47f5785ebc7f2418bcc45",
+      "last_modified": "Fri, 21 Sep 2018 16:50:32 GMT",
+      "etag": "\"64600-5766470090600\"",
+      "kind": "asset"
+    },
+    "http://img.shinhan.com/cib/ko/data/FSB_0606_10.pdf": {
+      "url": "http://img.shinhan.com/cib/ko/data/FSB_0606_10.pdf",
+      "final_url": "http://img.shinhan.com/cib/ko/data/FSB_0606_10.pdf",
+      "path": "eWTSP/_linked-assets/img.shinhan.com/cib/ko/data/FSB_0606_10.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 309894,
+      "sha256": "ed5f87a8dd15328ff8cb3e0773473ed0d65538cfbe07a4ac865b62d2cb10fd93",
+      "last_modified": "Tue, 01 Apr 2008 02:08:42 GMT",
+      "etag": "\"4ba86-449c63f591e80\"",
+      "kind": "asset"
+    },
+    "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf": {
+      "url": "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf",
+      "final_url": "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf",
+      "path": "eWTSP/_linked-assets/oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1297038,
+      "sha256": "81c6705d84b022ef47ff960174950ef697e4c183017a4b2477d197419b413fe3",
+      "last_modified": "Wed, 13 May 2020 15:30:26 GMT",
+      "etag": "\"13ca8e-5a589426ab550\"",
+      "kind": "asset"
+    },
+    "http://contents.kocw.or.kr/document/wcu/2012/JunNam/LeeBongKee_04/02_6_TRIZ.pdf": {
+      "url": "http://contents.kocw.or.kr/document/wcu/2012/JunNam/LeeBongKee_04/02_6_TRIZ.pdf",
+      "final_url": "http://contents.kocw.or.kr/document/wcu/2012/JunNam/LeeBongKee_04/02_6_TRIZ.pdf",
+      "path": "eWTSP/_linked-assets/contents.kocw.or.kr/document/wcu/2012/JunNam/LeeBongKee_04/02_6_TRIZ.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 452296,
+      "sha256": "8531ea672c08168eae5da057c7f65e348e2563d2ea430ba4f07a2cccc7f10721",
+      "last_modified": "Mon, 20 Aug 2012 05:01:01 GMT",
+      "etag": "\"83e677cb907ecd1:0\"",
+      "kind": "asset"
+    },
+    "http://elearning.kocw.net/document/wcu/2012/JunNam/LeeBongKee_04/02_5_TRIZ.pdf": {
+      "url": "http://elearning.kocw.net/document/wcu/2012/JunNam/LeeBongKee_04/02_5_TRIZ.pdf",
+      "final_url": "http://elearning.kocw.net/document/wcu/2012/JunNam/LeeBongKee_04/02_5_TRIZ.pdf",
+      "path": "eWTSP/_linked-assets/elearning.kocw.net/document/wcu/2012/JunNam/LeeBongKee_04/02_5_TRIZ.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 893172,
+      "sha256": "d3e3f43f1830cc9ca5c3ae0eb1ba84f0e5bfe72cd6bc398a4e28d8efbe8d74d5",
+      "last_modified": "Mon, 20 Aug 2012 05:01:03 GMT",
+      "etag": "\"21c57bcc907ecd1:0\"",
+      "kind": "asset"
+    },
+    "https://www.bioin.or.kr/InnoDS/data/upload/policy_rep/1271828055946.pdf": {
+      "url": "https://www.bioin.or.kr/InnoDS/data/upload/policy_rep/1271828055946.pdf",
+      "final_url": "https://www.bioin.or.kr/InnoDS/data/upload/policy_rep/1271828055946.pdf",
+      "path": "eWTSP/_linked-assets/www.bioin.or.kr/InnoDS/data/upload/policy_rep/1271828055946.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "bytes": 8764504,
+      "sha256": "070b4168e7049e9c1fc01afd79b3b12194c301b3bc9c3a6f5eccd0101a7d2010",
+      "last_modified": "Fri, 20 May 2022 11:52:24 GMT",
+      "etag": "W/\"8764504-1653047544000\"",
+      "kind": "asset"
     }
   },
   "failures": [
@@ -11018,15 +11090,31 @@
     {
       "url": "https://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1",
       "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://lipas.uwasa.fi/~tepa/Soderlin.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://www.koreascience.or.kr/article/JAKO201428764978393.pdf",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "http://jksqm.jatsxml.org/upload/pdf/jksqm-46-2-259.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T15:54:42.209233+00:00",
+  "updated_utc": "2026-11-29T15:55:55.370759+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 503,
-    "captures": 692,
-    "failures": 58
+    "remaining": 493,
+    "captures": 698,
+    "failures": 62
   },
   "failure_retry_passes": 0
 }
