@@ -1,0 +1,116 @@
+name: Archive all remaining registered WTSP HTML sources
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/archive-remaining-html-sources.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wtsp-remaining-html-source-archive
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Download every registered HTML source not yet byte-archived
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib, json, re
+          from datetime import datetime, timezone
+          from pathlib import Path
+          from urllib.parse import urlparse
+          from urllib.request import Request, urlopen
+
+          registry_path = Path("data/source-artifacts.jsonl")
+          records = [json.loads(line) for line in registry_path.read_text(encoding="utf-8").splitlines() if line.strip()]
+          pending = {}
+          for row in records:
+              url = row.get("source_url")
+              if row.get("format") != "html" or not url or row.get("raw_archive"):
+                  continue
+              pending.setdefault(url, []).append(row)
+
+          now = datetime.now().astimezone()
+          stamp = now.astimezone(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+          root = Path("data/source-captures/unarchived-html") / stamp
+          root.mkdir(parents=True, exist_ok=False)
+          manifest = {
+              "capture_timestamp_local": now.isoformat(),
+              "capture_timestamp_utc": stamp,
+              "capture_method": "byte-preserving HTTP response-body download; no HTML rewriting",
+              "selection": "All unique source_url values in data/source-artifacts.jsonl where format=html and raw_archive is absent at workflow start.",
+              "files": [],
+              "failures": []
+          }
+
+          for url, linked_rows in pending.items():
+              row = linked_rows[0]
+              team = re.sub(r"[^A-Za-z0-9._-]+", "-", str(row.get("team_case_code") or "MISC"))
+              artifact_id = str(row.get("source_artifact_id") or "unregistered")
+              filename = Path(row.get("original_filename") or urlparse(url).path.rsplit("/", 1)[-1] or "source.html").name
+              rel = Path(team) / artifact_id / filename
+              target = root / rel
+              try:
+                  req = Request(url, headers={"User-Agent": "WTSP-source-archive/1.0"})
+                  with urlopen(req, timeout=60) as response:
+                      body = response.read()
+                      info = {
+                          "artifact_ids": [x.get("source_artifact_id") for x in linked_rows],
+                          "requested_url": url,
+                          "final_url": response.geturl(),
+                          "http_status": response.status,
+                          "content_type": response.headers.get("Content-Type"),
+                          "last_modified": response.headers.get("Last-Modified"),
+                          "etag": response.headers.get("ETag"),
+                          "byte_count": len(body),
+                          "sha256": hashlib.sha256(body).hexdigest(),
+                          "path": str(root / rel)
+                      }
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  target.write_bytes(body)
+                  manifest["files"].append(info)
+                  raw_meta = {
+                      "path": info["path"],
+                      "capture_timestamp_utc": stamp,
+                      "http_status": info["http_status"],
+                      "byte_count": info["byte_count"],
+                      "sha256": info["sha256"],
+                      "etag": info["etag"],
+                      "last_modified": info["last_modified"]
+                  }
+                  for linked in linked_rows:
+                      linked["raw_archive"] = raw_meta
+                  print(f'OK {info["path"]}: {len(body)} bytes sha256={info["sha256"]}')
+              except Exception as exc:
+                  failure = {"artifact_ids": [x.get("source_artifact_id") for x in linked_rows],
+                             "requested_url": url, "error_type": type(exc).__name__, "error": str(exc)}
+                  manifest["failures"].append(failure)
+                  print(f'FAILED {url}: {type(exc).__name__}: {exc}')
+
+          (root / "capture-manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+          registry_path.write_text("".join(json.dumps(x, ensure_ascii=False) + "\\n" for x in records), encoding="utf-8")
+          print(f"Archived {len(manifest['files'])} unique HTML source URLs; failures={len(manifest['failures'])}; linked artifact IDs={sum(len(x['artifact_ids']) for x in manifest['files'])}")
+
+          PY
+      - name: Commit raw captures and artifact metadata
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/source-captures/unarchived-html/ data/source-artifacts.jsonl
+          git commit -m "Archive remaining registered WTSP HTML sources" || echo "No archive changes to commit"
+          git pull --rebase origin main
+          git push
