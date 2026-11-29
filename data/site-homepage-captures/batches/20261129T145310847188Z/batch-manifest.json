@@ -1,0 +1,358 @@
+{
+  "batch_id": "20261129T145310847188Z",
+  "created_utc": "2026-11-29T14:53:39.878555+00:00",
+  "cursor_start": 540,
+  "cursor_end": 550,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.nokia.com/",
+      "final_url": "https://www.nokia.com/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 367,
+      "error_body_sha256": "df2fcde348d89bdd40e013e65a3094666f48994c6999fff17eedd3cb230804b0",
+      "attempts": 1,
+      "batch_id": "20261129T145310847188Z",
+      "target_index": 540,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-91",
+          "source_code": "TN3C-91",
+          "site_name_raw": "Nokia",
+          "site_url_raw": "https://www.nokia.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.novaces.com/",
+      "final_url": "https://www.novaces.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 14:53:11 GMT",
+      "etag": null,
+      "byte_count": 302398,
+      "sha256": "b18f4d0fa2226dba2b0a8581d3294dea926c1c77111551b35a99383c5dcf8f5a",
+      "attempts": 1,
+      "batch_id": "20261129T145310847188Z",
+      "target_index": 541,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-27",
+          "source_code": "TN2F-27",
+          "site_name_raw": "Novaces.com",
+          "site_url_raw": "https://www.novaces.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:27",
+          "source_code": "",
+          "site_name_raw": "Novaces.com",
+          "site_url_raw": "https://www.novaces.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:27",
+          "source_code": "",
+          "site_name_raw": "Novaces.com",
+          "site_url_raw": "https://www.novaces.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 302398,
+      "response_sha256": "b18f4d0fa2226dba2b0a8581d3294dea926c1c77111551b35a99383c5dcf8f5a",
+      "secret_redactions": [],
+      "archive_byte_count": 302398,
+      "archive_sha256": "b18f4d0fa2226dba2b0a8581d3294dea926c1c77111551b35a99383c5dcf8f5a",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145310847188Z/responses/www.novaces.com/5e809cf90badce4f.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.npd-solutions.com/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.npd-solutions.com'. (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T145310847188Z",
+      "target_index": 542,
+      "source_occurrence_count": 4,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:056",
+          "source_code": "",
+          "site_name_raw": "NPD Solutions",
+          "site_url_raw": "https://www.npd-solutions.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-24",
+          "source_code": "TN2F-24",
+          "site_name_raw": "NPD Solutions (New Product Development Consulting Service)",
+          "site_url_raw": "https://www.npd-solutions.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:24",
+          "source_code": "",
+          "site_name_raw": "NPD Solutions (New Product Development Consulting Service)",
+          "site_url_raw": "https://www.npd-solutions.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:24",
+          "source_code": "",
+          "site_name_raw": "NPD Solutions (New Product Development Consulting Service)",
+          "site_url_raw": "https://www.npd-solutions.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.oecd.org/",
+      "final_url": "https://www.oecd.org/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5541,
+      "error_body_sha256": "49d8d704e6c80b7f7a923e312b5b77143b89abeb042b4004376747fb6c70a6b7",
+      "attempts": 1,
+      "batch_id": "20261129T145310847188Z",
+      "target_index": 543,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-06",
+          "source_code": "TN3C-06",
+          "site_name_raw": "OECD (The Organisation for Economic Co-operation and Development)",
+          "site_url_raw": "https://www.oecd.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-24",
+          "source_code": "TN3E-24",
+          "site_name_raw": "OECD (The Organisation for Economic Co-operation and Development)",
+          "site_url_raw": "https://www.oecd.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.open-jim.org/",
+      "final_url": "https://www.open-jim.org/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 11969,
+      "sha256": "22e06a054a4a9b2e55a7abd87ffb6849285399b7107b33dd0a7639149170b438",
+      "attempts": 1,
+      "batch_id": "20261129T145310847188Z",
+      "target_index": 544,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-58",
+          "source_code": "TN3C-58",
+          "site_name_raw": "JIM (Journal of Innovation Management)",
+          "site_url_raw": "https://www.open-jim.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 11969,
+      "response_sha256": "22e06a054a4a9b2e55a7abd87ffb6849285399b7107b33dd0a7639149170b438",
+      "secret_redactions": [],
+      "archive_byte_count": 11969,
+      "archive_sha256": "22e06a054a4a9b2e55a7abd87ffb6849285399b7107b33dd0a7639149170b438",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145310847188Z/responses/www.open-jim.org/a0fae53958951e86.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.openbadgeacademy.com/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "attempts": 2,
+      "batch_id": "20261129T145310847188Z",
+      "target_index": 545,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:061",
+          "source_code": "",
+          "site_name_raw": "Open Badge Academy",
+          "site_url_raw": "https://www.openbadgeacademy.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.opencolleges.edu.au/informed/",
+      "final_url": "https://www.opencolleges.edu.au/blogs/articles",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"sfr:computation:v2:5d9842a2b4a236a152d5158c13bd713a477a8253a31c8b1c91c24ca9b32e5547:2f046413675bdeed87cf0027eee2145c\"",
+      "byte_count": 206755,
+      "sha256": "0a7d1d2b63adb70daa6e8549fcbfe1cf70014749228db74250e3e13fcdb2ff30",
+      "attempts": 1,
+      "batch_id": "20261129T145310847188Z",
+      "target_index": 546,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-69",
+          "source_code": "TN3A2-69",
+          "site_name_raw": "InformED (Open Colleges Australia)",
+          "site_url_raw": "https://www.opencolleges.edu.au/informed/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 206755,
+      "response_sha256": "0a7d1d2b63adb70daa6e8549fcbfe1cf70014749228db74250e3e13fcdb2ff30",
+      "secret_redactions": [],
+      "archive_byte_count": 206755,
+      "archive_sha256": "0a7d1d2b63adb70daa6e8549fcbfe1cf70014749228db74250e3e13fcdb2ff30",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145310847188Z/responses/www.opencolleges.edu.au/22fcbc2443f2138c.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.opensourcetriz.com/",
+      "final_url": "https://www.opensourcetriz.com/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 52,
+      "error_body_sha256": "889403e5cfbb7981f7a26aced0d7492524e5397d6996f7fccd67562d2a4a71a3",
+      "attempts": 1,
+      "batch_id": "20261129T145310847188Z",
+      "target_index": 547,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-06",
+          "source_code": "TN2F-06",
+          "site_name_raw": "TRIZ Power Tools (OpenSourceTRIZ.com)",
+          "site_url_raw": "https://www.opensourcetriz.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:06",
+          "source_code": "",
+          "site_name_raw": "TRIZ Power Tools (OpenSourceTRIZ.com)",
+          "site_url_raw": "https://www.opensourcetriz.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:06",
+          "source_code": "",
+          "site_name_raw": "TRIZ Power Tools (OpenSourceTRIZ.com)",
+          "site_url_raw": "https://www.opensourcetriz.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.oracle.com/",
+      "final_url": "https://www.oracle.com/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 3988,
+      "error_body_sha256": "fb9f12533192c1fd6ed1c171299ee991bfda0ec80b59305905a86872350cd763",
+      "attempts": 1,
+      "batch_id": "20261129T145310847188Z",
+      "target_index": 548,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-44",
+          "source_code": "TN3C-44",
+          "site_name_raw": "ORACLE",
+          "site_url_raw": "https://www.oracle.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Sun, 27 Sep 2026 03:10:08 GMT",
+      "etag": "\"3113a-65c6e49686400\"",
+      "byte_count": 201018,
+      "sha256": "e33afd6ef664c1c06421c1ff590671fc94119a4184951cbf623be0db5c4e1bf2",
+      "attempts": 1,
+      "batch_id": "20261129T145310847188Z",
+      "target_index": 549,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-08",
+          "source_code": "TN3B-08",
+          "site_name_raw": "TRIZ Home Page in Japan",
+          "site_url_raw": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/Index-TN3B.html"
+        }
+      ],
+      "response_byte_count": 201018,
+      "response_sha256": "e33afd6ef664c1c06421c1ff590671fc94119a4184951cbf623be0db5c4e1bf2",
+      "secret_redactions": [],
+      "archive_byte_count": 201018,
+      "archive_sha256": "e33afd6ef664c1c06421c1ff590671fc94119a4184951cbf623be0db5c4e1bf2",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145310847188Z/responses/www.osaka-gu.ac.jp/9b8c4b2357cdbd48.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    }
+  ]
+}
