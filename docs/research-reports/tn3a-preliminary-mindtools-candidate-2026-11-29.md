@@ -41,4 +41,4 @@ The earlier statement that the original coded TN3A Index record had not been rec
 The preliminary no-code MindTools observation is now linked to the final TN3A-04 record by a separate confirmed relationship:
 `data/relationships/tn3a-preliminary-mindtools-to-tn3a-04-confirmed.jsonl`.
 
-The preliminary record itself remains unchanged as a no-code historical observation. The former candidate relationship file is retained as a record of the earlier evidence state; it is not overwritten. The 117 / 68 / 40 / 9 count discrepancy in the preliminary search remains unresolved.
+The preliminary record itself remains unchanged as a no-code historical observation. The former candidate relationship file is retained as a record of the earlier evidence state; it is not overwritten. The 117 / 68 / 40 / 9 count discrepancy in the preliminary search remains unresolved. See the [final TN3A Index/Sites extraction report](../../data/historical-records/tn3a/extraction-report.md) for the row-level evidence and code reconciliation.
