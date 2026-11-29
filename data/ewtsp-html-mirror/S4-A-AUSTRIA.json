@@ -1,0 +1,38 @@
+{
+  "country_code": "S4-A-AUSTRIA",
+  "country": "Austria (4th-round survey)",
+  "folder_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/",
+  "queue": [],
+  "queued": [
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Austria-210727.html"
+  ],
+  "done": [
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Austria-210727.html"
+  ],
+  "records": {
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Austria-210727.html": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Austria-210727.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Austria-210727.html",
+      "path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Austria-210727.html",
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 57594,
+      "sha256": "47e969a0003463088f58d771cb4faaa4c3985244efbef1a1cbb006a46823b82a",
+      "last_modified": "Mon, 16 Aug 2021 10:12:39 GMT"
+    }
+  },
+  "failures": [],
+  "skipped_links": [],
+  "updated_utc": "2026-11-29T22:28:30.171460+00:00",
+  "last_batch": {
+    "processed": 1,
+    "remaining": 0,
+    "captured_html": 1,
+    "failures": 0
+  },
+  "verification": {
+    "unresolved_same_country_html_links": [],
+    "rewritten_local_html_links": 0,
+    "complete": true
+  }
+}

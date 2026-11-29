@@ -18,6 +18,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 | MENA Arabic Region (MENA) | 1 | 0 | 0 | 0 | YES |
 | Malaysia (MY) | 3 | 0 | 0 | 0 | YES |
 | Russia Region (RUL) | 3 | 0 | 0 | 0 | YES |
+| Austria (4th-round survey) (S4-A-AUSTRIA) | 1 | 0 | 0 | 0 | YES |
 | Belgium (4th-round survey) (S4-A-BELGIUM) | 1 | 0 | 0 | 0 | YES |
 | Denmark (4th-round survey) (S4-A-DENMARK) | 1 | 0 | 0 | 0 | YES |
 | France (4th-round survey) (S4-A-FRANCE) | 1 | 0 | 0 | 0 | YES |
@@ -26,7 +27,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 
 ## Current batch
 
-- Country: Greece (GR)
+- Country: Austria (4th-round survey) (S4-A-AUSTRIA)
 - Batch size: 5
 - Captured HTML pages: 1
 - Remaining in this country queue: 0
@@ -37,8 +38,8 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 
 ## Source record
 
-- Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/
-- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Greece-230731.html
+- Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/
+- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Austria-210727.html
 
 ## Failed URLs
 
