@@ -56,6 +56,15 @@ This is a targeted subset, not a complete TN3B import.
 
 This is a targeted subset, not complete imports of these survey cases. Some description fields are partial because full-page retrieval timed out.
 
+## TN2F cross-reference subset
+
+- historical-records/tn2f/cross-referenced-index-records.jsonl — six TN2F index records referenced by TN3B/TN3C/TN3D/TN3E.
+- historical-records/tn2f/cross-referenced-site-descriptions.jsonl — six matching TN2F site-description records.
+- relationships/tn3bcde-tn2f-cross-references.jsonl — six explicit historical cross-reference relationships.
+- TN3B/TN3C/TN3D/TN3E–TN2F cross-reference report: ../docs/research-reports/tn3bcde-tn2f-cross-reference-capture-2026-11-29.md.
+
+This is a targeted subset, not a complete TN2F import.
+
 ## Pilot: Japan (JP-01)
 
 The pilot uses the historical Japan team index and site-description pages:
