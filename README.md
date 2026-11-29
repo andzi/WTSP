@@ -67,6 +67,7 @@ This repository is an independent working project informed by the original WTSP.
 - [MindTools cross-catalog identity candidate](docs/research-reports/mindtools-cross-catalog-identity-candidate-2026-11-29.md)
 - [Source-capture coverage matrix](docs/research-reports/source-capture-coverage-matrix-2026-11-29.md)
 - [Full byte-preserving mirror operation and completion criteria](docs/research-reports/full-mirror-operation-2026-11-29.md)
+- [Nakagawa TRIZ sitemap — English URL compass (2017)](docs/research-reports/nakagawa-triz-sitemap-english-url-compass-2017.md)
 - [Failed mirror run recovery assessment](docs/research-reports/mirror-run-recovery-assessment-2026-11-29.md)
 - [TN3B–TN3E Index source re-access and count reconciliation](docs/research-reports/tn3bcde-index-source-reaccess-2026-11-29.md)
 - [TN3D Index and Sites source-pair re-access and count audit](docs/research-reports/tn3d-source-pair-reaccess-and-count-audit-2026-11-29.md)
