@@ -1,0 +1,78 @@
+# TN2F full visible Index/Sites import — capture and quality report
+
+**Capture timestamp:** 2026-11-29T02:18:40+02:00  
+**Source survey:** Toru Nakagawa, TRIZ in USA, English (TN2F)  
+**Original publication:** 28 July 2019  
+**Index source update:** 22 August 2021  
+**Sites source update:** 1 August 2022  
+**Status:** Full visible table metadata captured; narrative-description transcription remains partial.
+
+## 1. Scope clarification: 68 is not the paired-page row count
+
+The Index page says that 68 sites were rearranged after omitting 22 irrelevant/neglected sites from 91 search results. Its top summary allocates those 68 as 6 ◎, 11 ○, 27 □ and 24 △.
+
+The actual paired World Catalog table sections on both Index and Sites pages contain:
+- 7 ◎ rows (TN2F-01 to TN2F-07)
+- 10 ○ rows (TN2F-08 to TN2F-17)
+- 27 □ rows (TN2F-18 to TN2F-44)
+
+Thus the paired Index/Sites pages contain **44 visible site records**, all in the ◎/○/□ World Catalog sections. The 24 △ country-worthy sites account for the difference between 44 and the page's aggregate 68-site count; they are not shown as rows in these paired World Catalog tables. Do not expect 68 anchors in Sites-TN2F.html.
+
+There is a separate grade-summary discrepancy: the top summary says 6 ◎ and 11 ○, while the visible sections show 7 ◎ and 10 ○. Both distributions have 17 ◎/○ sites; the 27 □ and 24 △ counts are unchanged. Preserve both source statements. The visible table's actual row count is 44.
+
+## 2. Captured datasets
+
+- `data/historical-records/tn2f/index-tn2f.jsonl`: 44 Index rows, TN2F-01 through TN2F-44, in source order.
+- `data/historical-records/tn2f/sites-tn2f.jsonl`: 44 matching Sites anchors, TN2F-01 through TN2F-44, in source order.
+- The previous six-record cross-reference subsets remain unchanged:
+  - `cross-referenced-index-records.jsonl`
+  - `cross-referenced-site-descriptions.jsonl`
+  - six directional relationships remain a distinct cross-reference dataset.
+
+The new pair is separate from the targeted subset so that the original scope and earlier work remain auditable.
+
+## 3. Source-level differences observed
+
+The paired pages should not be flattened into one record. Confirmed differences in the rendered source include:
+
+| Site code | Index observation | Sites observation |
+|---|---|---|
+| TN2F-03 | Role list shows knowledge sharing | Adds term dictionaries |
+| TN2F-11 | Role list shows knowledge sharing | Adds social networks |
+| TN2F-12 | Role list shows knowledge sharing | Adds social networks |
+| TN2F-14 | Name “Springer : SpringerLink” | Name “SpringerLink” |
+| TN2F-17 | Location label is normal | Rendered Sites text contains “Locaion” |
+| TN2F-29 | Evaluation string “○←□” | Later form records “〇 ←□” and explains correction from □ to 〇 |
+| TN2F-36 | Role list omits multimedia presenter | Sites row adds multimedia presenters |
+
+TN2F-10 is labeled SlideShare but carries `https://www.theiet.org/` in both pages. TN2F-11 is labeled GoodReads but carries `https://www.routledge.com/` in both pages. Preserve both name/URL mismatches as source observations, not corrections.
+
+This comparison is based on the rendered source text captured in this session. A complete machine-diff of original HTML files is not available because raw HTML binaries and companion DOCX files have not been acquired.
+
+## 4. Description coverage and fidelity
+
+The Sites page editor's note (3 August 2019) explicitly says that site descriptions were not documented well because the survey prioritized covering more sites. Some entries do contain prose or later forms, notably TN2F-04, TN2F-06, TN2F-07, TN2F-11, TN2F-12, TN2F-15 and TN2F-29.
+
+The 44 Sites records currently preserve the source metadata and mark prose/form transcription as incomplete. No editorial paraphrase is presented as verbatim historical description. Further description capture should proceed by site anchor and preserve author/date attribution.
+
+## 5. Validation
+
+- Index JSONL: 44 records; code sequence TN2F-01…TN2F-44; no duplicate site codes.
+- Sites JSONL: 44 records; code sequence TN2F-01…TN2F-44; no duplicate site codes.
+- Pair correspondence: 44/44 codes match in source order.
+- Source artifacts: Index and Sites remain separate manifest entries (S30/S31).
+- The six prior targeted cross-reference records and relationships were not overwritten.
+- The 24 △ sites are not fabricated or backfilled; they remain outside the visible paired table and require a separate source if the project later needs those country-worthy candidates.
+
+## 6. Sources
+
+- [Index-TN2F.html](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html)
+- [Sites-TN2F.html](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Sites-TN2F.html)
+- [World Source Documents register](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-SourceDocuments.html)
+
+## 7. Remaining work
+
+1. Complete transcription of the narrative descriptions and the TN2F-06/TN2F-29 forms, within source-use limits and with attribution.
+2. Obtain and checksum the companion DOCX source if accessible.
+3. Run a full independent field-by-field comparison from raw HTML snapshots when acquired.
+4. If the 24 △ candidates are needed, locate their separate source listing; do not infer them from the 44 World Catalog rows.
