@@ -356,3 +356,15 @@ Structured historical observations are stored separately:
 The X1BZ business-oriented SIG is mapped to C as an Around-TRIZ extension because the official Source Documents register groups SIG contributions as mostly Around-TRIZ; this is a project mapping, not a claim that the source page printed an explicit A/C label. X2TL rows retain their source category (`TRIZ` or `Around TRIZ`) and are mapped to A or C respectively. The X2TL Index page states that its seven selected entries were not yet included in the World WTSP Catalogs as of 23 May 2020.
 
 The X1BZ and X2TL source observations are not merged with existing TN2A, TN3B, TN3A2, TN3D or RUL records. Their source codes, grades, descriptions and cross-reference relationships remain separate. The X2TL Sites page editor explicitly says its file is only structurally prepared and that roles and introductions still need enhancement; the transcription preserves that limitation.
+
+
+## CN and RUL country-team source pairs — captured and transcribed (29 Nov 2026)
+
+The original World Source Documents register lists both CN (Runhua Tan) and RUL (Michael Orloff) as country/team contributions. Their Index/Sites pairs are now byte-preserved, registered and transcribed.
+
+- **CN:** 15 Index rows and 15 Sites anchors; all 15 codes match. CN-01 and CN-04 have detailed standard-form descriptions; 13 others are brief records. The Index note states that the 13 entries without detailed descriptions were originally graded ○ and tentatively re-evaluated to □. Preserve the current Index grades and that historical note separately. Two source-location copies of the CN submitted manuscript have different byte counts and SHA-256 values; both are registered as separate artifacts.
+- **RUL:** 40 Index rows and 40 Sites anchors; all 40 codes match. The Index and Sites headers say “35 Selected Sites”, but 40 coded rows/anchors are visibly present. All 40 are retained. The Index editor notes that Roles were not filled in the original manuscript and were tentatively filled for ◎/○ entries. Original July 2019 source, August 2020 revision and later outputs-location copy are all preserved as separate artifacts.
+- Structured records: `data/historical-records/cn/` and `data/historical-records/rul/`; each contains separate Index and Sites JSONL datasets plus an extraction report.
+- Source artifacts: S85–S88 (CN) and S89–S93 (RUL) in `sources/source-register.md`; response hashes, sizes and exact archive paths are in `data/source-artifacts.jsonl`.
+
+These are historical catalog records only. Current homepage status is tracked separately in the listed-site capture register.
