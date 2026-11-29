@@ -19,7 +19,7 @@
 | TN3B | — | — | Targeted Index subset 10; description subset 4 | 2 | Targeted only; full Index/Sites pair not imported |
 | TN3C | — | — | Targeted Index subset 18; description subset 2 | 2 | Targeted only; full Index/Sites pair not imported |
 | TN3D | — | — | Targeted Index subset 7; description subset 5 | 2 | Targeted only; full Index/Sites pair not imported |
-| TN3E | — | — | Targeted Index subset 13; description subset 1 | 2 | Targeted only; full Index/Sites pair not imported |
+| TN3E | — | — | Targeted Index subset 13; description subset 1 | 2 | Targeted only; primary Index reopened; browser-readable rendering exposes only 60 rows and omits the △ list; full import blocked pending authoritative complete source acquisition (see TN3E visibility audit) |
 | TW | Index 33 (11 World + 22 △) | Sites 11 | — | 2 | Eleven forms match the 11 World Catalog entries; 22 △ entries have no forms. Other source versions claim 12+22 and 11+19; TW-48 form body prints TW-15 |
 | UK | Local Index 29 | Sites 29 | External-code occurrences 50; 49 resolved | 3 | Local pair code-aligned; 49/50 external occurrences resolve to 48 unique historical records |
 
@@ -45,7 +45,7 @@
 ## 4. Recommended next capture order
 
 1. **DE Sites description fidelity:** if needed, add separately attributed concise summaries for selected records; do not treat the 52-row anchor map as a full prose transcription.
-2. **Full TN3B/C/D/E Index imports:** replace targeted-only coverage with complete, source-verified case imports while preserving current targeted files and their provenance.
+2. **TN3E source recovery, then full TN3B/C/D Index imports:** TN3E's accessible rendering is incomplete against its own section counts; recover the companion DOCX or a complete authoritative rendering before importing. Then replace targeted-only TN3B/C/D coverage with complete, source-verified imports while preserving existing targeted files and provenance.
 3. **TN3A2 full Index import:** the source lists 194 sites; only two targeted records are currently captured.
 4. **TN3A original coded Index recovery:** inspect the registered DOCX if it becomes accessible; the preliminary no-code MindTools candidate is captured, but TN3A-04 remains unresolved.
 5. **JP/KR source-to-record audits:** verify row-by-row alignment, source dates, and field completeness.
@@ -64,3 +64,7 @@ See the [DE Sites-DE source discovery report](de-sites-source-discovery-2026-11-
 ## TN3B–TN3E Index source re-access checkpoint
 
 The primary WTSP HTML Index pages are now reachable for TN3B, TN3C, TN3D and TN3E; TN3C/D/E required switching from the registered ogjc host to the corresponding www host. Full row-level imports remain pending. The source pages expose count arithmetic differences (TN3B: 172 stated vs 171 interim grade total; TN3C: 207 vs 206; TN3D: 223 preliminary vs 217 interim grades, of which 140 are ◎/○/□; TN3E: 95 visited/used vs 92 interim grade total). See [TN3B–TN3E Index source re-access report](tn3bcde-index-source-reaccess-2026-11-29.md).
+
+## TN3E rendered-row visibility audit
+
+The primary TN3E Index is reachable, but the browser-readable rendering exposes 60 rows, omits the separate △ list, and disagrees with several section totals (including 95/96/92 source claims). No full Index dataset has been created; the existing 13-record targeted subset remains unchanged. See [TN3E Index rendered-row visibility audit](tn3e-index-rendered-row-visibility-audit-2026-11-29.md).
