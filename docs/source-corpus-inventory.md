@@ -305,3 +305,8 @@ The targeted TN3B Index subset now contains ten records: four previously capture
 ### TN3C cross-reference subset update (2026-11-29)
 
 The targeted TN3C Index subset now contains 18 records: two earlier captures plus 16 records added from the UK Index audit. Four records (TN3C-22, -21, -63 and -101) have evaluation-history differences versus the UK Index. The registered ogjc host timed out; the same Index page on the www.osaka-gu.ac.jp host was opened successfully. Full TN3C import remains pending; see the [UK cross-catalog resolution report](research-reports/uk-index-cross-catalog-resolution-2026-11-29.md).
+
+
+### TN3D cross-reference subset update (2026-11-29)
+
+The targeted TN3D Index subset now contains seven records, including TN3D-04 (Project Smart) and TN3D-43 (MindTools) added from the UK Index audit. TN3D-43's current source note includes TN3A2-22 and TN3B-34; the older UK Index points to TN3A-04 and TN3B-34. The TN3D import remains partial. See the [UK cross-catalog resolution report](research-reports/uk-index-cross-catalog-resolution-2026-11-29.md).
