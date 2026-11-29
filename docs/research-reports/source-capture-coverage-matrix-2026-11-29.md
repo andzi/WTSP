@@ -19,7 +19,7 @@
 | TN3B | — | — | Targeted Index subset 10; description subset 4 | 2 | Targeted only; full Index/Sites pair not imported |
 | TN3C | — | — | Targeted Index subset 18; description subset 2 | 2 | Targeted only; full Index/Sites pair not imported |
 | TN3D | — | — | Targeted Index subset 7; description subset 5 | 2 | Targeted only; full Index/Sites pair not imported |
-| TN3E | — | — | Targeted Index subset 13; description subset 1 | 2 | Targeted only; primary Index reopened; browser-readable rendering exposes only 60 rows and omits the △ list; full import blocked pending authoritative complete source acquisition (see TN3E visibility audit) |
+| TN3E | — | — | Targeted Index subset 13; description subset 1 | 3 | Targeted Index subset only; primary Index rendering is incomplete, but companion Sites page opens and exposes coded records through TN3E-63; full row-by-row Index/Sites reconciliation pending (see both TN3E source reports) |
 | TW | Index 33 (11 World + 22 △) | Sites 11 | — | 2 | Eleven forms match the 11 World Catalog entries; 22 △ entries have no forms. Other source versions claim 12+22 and 11+19; TW-48 form body prints TW-15 |
 | UK | Local Index 29 | Sites 29 | External-code occurrences 50; 49 resolved | 3 | Local pair code-aligned; 49/50 external occurrences resolve to 48 unique historical records |
 
@@ -68,3 +68,8 @@ The primary WTSP HTML Index pages are now reachable for TN3B, TN3C, TN3D and TN3
 ## TN3E rendered-row visibility audit
 
 The primary TN3E Index is reachable, but the browser-readable rendering exposes 60 rows, omits the separate △ list, and disagrees with several section totals (including 95/96/92 source claims). No full Index dataset has been created; the existing 13-record targeted subset remains unchanged. See [TN3E Index rendered-row visibility audit](tn3e-index-rendered-row-visibility-audit-2026-11-29.md).
+
+
+## TN3E companion Sites source re-access
+
+The primary Sites-TN3E page is now reachable and registered as S64 / `src-tn3e-sites-html-2022`. It is dated 18 May 2022, while Index-TN3E is dated 31 May 2022. It states that it basically corresponds to the Index and exposes coded records through TN3E-63, including historical description text, evaluation changes and owner-form material. This is complementary evidence, not yet a complete structured import; the 95/96/92 source count discrepancies remain open. See [TN3E Sites companion-source re-access](tn3e-sites-source-reaccess-2026-11-29.md).
