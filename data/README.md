@@ -401,5 +401,12 @@ See [the dated extraction log](../logs/2026-11-29.md) for the capture references
 - `source-captures/unarchived-binary/20261129T040029Z/` preserves five additional DOCX/PDF response bodies byte-for-byte; all five requests returned HTTP 200.
 - The previously inaccessible TN2A preliminary DOCX and TN3A preliminary DOCX were successfully retrieved in this batch.
 - The DE-03 owner-introduction PDF and two Korea WTSP project PDFs are also preserved as original binaries.
-- The artifact register now has 61 unique records, 58 with raw archive references. The only remaining non-archived non-HTML item is the LinkedIn announcement page; two TN3D ogjc mirror aliases are separately marked as failed while their primary-host equivalents are archived.
+- The artifact register now has 61 unique records, 59 with raw archive references. The Taiwan LinkedIn announcement page is also preserved as a raw HTML response. The only records without raw bytes are two TN3D ogjc mirror aliases marked as failed while their primary-host equivalents are archived.
 - See [remaining DOCX/PDF source archive report](../docs/research-reports/remaining-docx-pdf-source-archive-2026-11-29.md).
+
+
+## Taiwan LinkedIn announcement raw capture (29 November 2026)
+
+- The public Taiwan Stage 3a announcement page is preserved byte-for-byte at `source-captures/unarchived-html/20261129T040157Z/TW/src-tw-stage3a-linkedin-announcement-2024/`.
+- The response returned HTTP 200, `text/html`, 197,628 bytes; SHA-256 is `c4058203cea2931b6a64b5a3b5d15c7ac0189ba493fd53027f3657a46da7c244`.
+- Repository-wide integrity check: all 61 raw archive paths (including two duplicate manuscript copies) exist in the Git tree and their byte sizes match the registered metadata.
