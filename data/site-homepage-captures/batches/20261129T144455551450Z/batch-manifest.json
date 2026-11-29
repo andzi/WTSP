@@ -1,0 +1,372 @@
+{
+  "batch_id": "20261129T144455551450Z",
+  "created_utc": "2026-11-29T14:45:04.414644+00:00",
+  "cursor_start": 330,
+  "cursor_end": 340,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.arcturus7.com/",
+      "final_url": "https://www.arcturus7.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 130299,
+      "sha256": "a2856b4e7f51a49982ab978ac8ef0a47a59cace8c8c9e7ba4c0c6baf4c402dcd",
+      "attempts": 1,
+      "batch_id": "20261129T144455551450Z",
+      "target_index": 330,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-22",
+          "source_code": "UK-22",
+          "site_name_raw": "PMM (Product Management Methodology) : Arcturus7",
+          "site_url_raw": "https://www.arcturus7.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html"
+        }
+      ],
+      "response_byte_count": 130299,
+      "response_sha256": "a2856b4e7f51a49982ab978ac8ef0a47a59cace8c8c9e7ba4c0c6baf4c402dcd",
+      "secret_redactions": [],
+      "archive_byte_count": 130299,
+      "archive_sha256": "a2856b4e7f51a49982ab978ac8ef0a47a59cace8c8c9e7ba4c0c6baf4c402dcd",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144455551450Z/responses/www.arcturus7.com/afb06f9cdbea651a.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.asa3.org/ASA/",
+      "final_url": "https://www.asa3.org/ASA/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Wed, 18 Aug 2010 18:46:16 GMT",
+      "etag": null,
+      "byte_count": 24780,
+      "sha256": "a7eeeea3a557805ef59159d72fdb94ca437b70cd2a7c1ee3420038b65c3448e4",
+      "attempts": 1,
+      "batch_id": "20261129T144455551450Z",
+      "target_index": 331,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-05",
+          "source_code": "TN3A2-05",
+          "site_name_raw": "ASA (The American Science Affiliation)",
+          "site_url_raw": "https://www.asa3.org/ASA/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 24780,
+      "response_sha256": "a7eeeea3a557805ef59159d72fdb94ca437b70cd2a7c1ee3420038b65c3448e4",
+      "secret_redactions": [],
+      "archive_byte_count": 24780,
+      "archive_sha256": "a7eeeea3a557805ef59159d72fdb94ca437b70cd2a7c1ee3420038b65c3448e4",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144455551450Z/responses/www.asa3.org/89dfb71cb77d8497.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.asahi-kasei.co.jp/",
+      "final_url": "https://www.asahi-kasei.com/jp",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Thu, 26 Nov 2026 00:39:32 GMT",
+      "etag": null,
+      "byte_count": 44138,
+      "sha256": "cf90335795de93be30dd985806ab30a67854daedafb7583815677ba059663025",
+      "attempts": 1,
+      "batch_id": "20261129T144455551450Z",
+      "target_index": 332,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/preliminary-country-worthy-candidates-2019.jsonl",
+          "historical_record_id": "src-tn3e-preliminary-html-2019:row:02",
+          "source_code": "",
+          "site_name_raw": "Asahi KASEI",
+          "site_url_raw": "https://www.asahi-kasei.co.jp/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre3E-Patent-190919.html"
+        }
+      ],
+      "response_byte_count": 44138,
+      "response_sha256": "cf90335795de93be30dd985806ab30a67854daedafb7583815677ba059663025",
+      "secret_redactions": [],
+      "archive_byte_count": 44138,
+      "archive_sha256": "cf90335795de93be30dd985806ab30a67854daedafb7583815677ba059663025",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144455551450Z/responses/www.asahi-kasei.com/ae5e732bbfb83a20.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.asit.info/",
+      "final_url": "https://asit.info/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 119447,
+      "sha256": "36c47c89a8d5384bc39cfcee1faad12c1cd689d2637d048dc63f51f18efa7521",
+      "attempts": 1,
+      "batch_id": "20261129T144455551450Z",
+      "target_index": 333,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-49",
+          "source_code": "TN3B-49",
+          "site_name_raw": "ASIT(Advanced Systematic Inventive Thinking) - Méthode de créativité",
+          "site_url_raw": "https://www.asit.info/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/Index-TN3B.html"
+        }
+      ],
+      "response_byte_count": 119447,
+      "response_sha256": "36c47c89a8d5384bc39cfcee1faad12c1cd689d2637d048dc63f51f18efa7521",
+      "secret_redactions": [],
+      "archive_byte_count": 119447,
+      "archive_sha256": "36c47c89a8d5384bc39cfcee1faad12c1cd689d2637d048dc63f51f18efa7521",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144455551450Z/responses/asit.info/de80ef383ca4eaf5.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.ask-flip.com/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T144455551450Z",
+      "target_index": 334,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-20",
+          "source_code": "DE-20",
+          "site_name_raw": "FLIP (Florence Innovation Project)",
+          "site_url_raw": "https://www.ask-flip.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.asme.org/",
+      "final_url": "https://www.asme.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 171646,
+      "sha256": "089a4b3994f526186e2067428a271f18f6cadb437552eaafed4f1a6972a79cdf",
+      "attempts": 1,
+      "batch_id": "20261129T144455551450Z",
+      "target_index": 335,
+      "source_occurrence_count": 4,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:049",
+          "source_code": "",
+          "site_name_raw": "ASME (The American Society of Mechanical Engineers)",
+          "site_url_raw": "https://www.asme.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:64",
+          "source_code": "",
+          "site_name_raw": "ASME (The American Society of Mechanical Engineers)",
+          "site_url_raw": "https://www.asme.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:64",
+          "source_code": "",
+          "site_name_raw": "ASME (The American Society of Mechanical Engineers)",
+          "site_url_raw": "https://www.asme.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-15",
+          "source_code": "TN3D-15",
+          "site_name_raw": "ASME (The American Society of Mechanical Engineers)",
+          "site_url_raw": "https://www.asme.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 171646,
+      "response_sha256": "089a4b3994f526186e2067428a271f18f6cadb437552eaafed4f1a6972a79cdf",
+      "secret_redactions": [],
+      "archive_byte_count": 171646,
+      "archive_sha256": "089a4b3994f526186e2067428a271f18f6cadb437552eaafed4f1a6972a79cdf",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144455551450Z/responses/www.asme.org/3f8843ad66e4f6e4.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.aspentech.com/",
+      "final_url": "https://www.aspentech.com/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 367,
+      "error_body_sha256": "30a4be5387a31a7de3e44dd322edfe780cf1153391b61fb01c3b344f8f15cdcd",
+      "attempts": 1,
+      "batch_id": "20261129T144455551450Z",
+      "target_index": 336,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-106",
+          "source_code": "TN3D-106",
+          "site_name_raw": "AspenTech (Aspen Technology, Inc.)",
+          "site_url_raw": "https://www.aspentech.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.atlantis-press.com/",
+      "final_url": "https://www.atlantis-press.com/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 17677,
+      "sha256": "048fa66db1f27c66a2d9940e2943bbd0120f0771b9faeb9a063aa60b70e7b8eb",
+      "attempts": 1,
+      "batch_id": "20261129T144455551450Z",
+      "target_index": 337,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DEx-02",
+          "source_code": "DEx-02",
+          "site_name_raw": "Springer Nature : Atlantis Press",
+          "site_url_raw": "https://www.atlantis-press.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:59",
+          "source_code": "",
+          "site_name_raw": "Atlantis Press",
+          "site_url_raw": "https://www.atlantis-press.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:59",
+          "source_code": "",
+          "site_name_raw": "Atlantis Press",
+          "site_url_raw": "https://www.atlantis-press.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 17677,
+      "response_sha256": "048fa66db1f27c66a2d9940e2943bbd0120f0771b9faeb9a063aa60b70e7b8eb",
+      "secret_redactions": [],
+      "archive_byte_count": 17677,
+      "archive_sha256": "048fa66db1f27c66a2d9940e2943bbd0120f0771b9faeb9a063aa60b70e7b8eb",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144455551450Z/responses/www.atlantis-press.com/153826a0f97c4a36.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.australiancurriculum.edu.au/",
+      "final_url": "https://www.australiancurriculum.edu.au/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": "Sat, 28 Nov 2026 17:57:05 GMT",
+      "etag": "\"14544-66159e79bb81a\"",
+      "byte_count": 83268,
+      "sha256": "0e0c0973a1b90733761fa236f25e49898b90005e763cafb2ee2be0288982b3c7",
+      "attempts": 1,
+      "batch_id": "20261129T144455551450Z",
+      "target_index": 338,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-13",
+          "source_code": "TN3A2-13",
+          "site_name_raw": "Australian Curriculum （The Australian Curriculum）",
+          "site_url_raw": "https://www.australiancurriculum.edu.au/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 83268,
+      "response_sha256": "0e0c0973a1b90733761fa236f25e49898b90005e763cafb2ee2be0288982b3c7",
+      "secret_redactions": [],
+      "archive_byte_count": 83268,
+      "archive_sha256": "0e0c0973a1b90733761fa236f25e49898b90005e763cafb2ee2be0288982b3c7",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144455551450Z/responses/www.australiancurriculum.edu.au/642b075ecb23ac5e.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.basicknowledge101.com/",
+      "final_url": "https://www.basicknowledge101.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12097,
+      "sha256": "0e9f4b4e84c0c69a1cb17b992e4da231a0c4de33aea4c7c183534e700fd6be33",
+      "attempts": 1,
+      "batch_id": "20261129T144455551450Z",
+      "target_index": 339,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-15",
+          "source_code": "TN3A2-15",
+          "site_name_raw": "BK101 (Basic Knowledge 101) (Howard Polley)",
+          "site_url_raw": "https://www.basicknowledge101.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 12097,
+      "response_sha256": "0e9f4b4e84c0c69a1cb17b992e4da231a0c4de33aea4c7c183534e700fd6be33",
+      "secret_redactions": [],
+      "archive_byte_count": 12097,
+      "archive_sha256": "0e9f4b4e84c0c69a1cb17b992e4da231a0c4de33aea4c7c183534e700fd6be33",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144455551450Z/responses/www.basicknowledge101.com/fd3a7ce96bf2e282.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
