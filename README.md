@@ -31,6 +31,7 @@ This repository is an independent working project informed by the original WTSP.
 - [Japan index import quality report](docs/research-reports/jp-index-import-quality-2026-11-29.md)
 - [TN2A preliminary import quality report](docs/research-reports/tn2a-preliminary-import-quality-2026-11-29.md)
 - [TN2A final import quality report](docs/research-reports/tn2a-final-import-quality-2026-11-29.md)
+- [TN2A preliminary-to-final comparison report](docs/research-reports/tn2a-preliminary-final-comparison-2026-11-29.md)
 - [JSON Schemas](schemas/)
 - [Pilot historical and current data](data/README.md)
 - [Source register](sources/source-register.md)
