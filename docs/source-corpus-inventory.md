@@ -276,15 +276,15 @@ The Germany manuscript's separate neglected-sites table contains 14 visible rows
 
 ## UK TRIZ and Around-TRIZ source pair — Stage 4b (2022)
 
-The published Index-UK page has 79 table rows: 29 UK-coded entries (15 TRIZ, 14 Around-TRIZ) plus 50 rows carrying external TN2A/TN2F/TN3 codes. The 29 local UK records and their 29 Sites-UK descriptions are captured separately. The external-code rows are cross-catalog references and remain pending a separate relationship capture; they are not merged into UK identities.
+The published Index-UK page has 79 table rows: 29 UK-coded entries (15 TRIZ, 14 Around-TRIZ) plus 50 rows carrying external TN2A/TN2F/TN3 codes. The 29 local UK records and their 29 Sites-UK descriptions are captured separately. The external-code rows are captured separately as cross-catalog occurrences; they are not merged into UK identities.
 
 Index-UK was updated 16 Dec 2022; Sites-UK footer says 2 Mar 2022. Several evaluation/role differences between the components are preserved. See [UK Stage 4b capture report](research-reports/uk-stage4b-source-pair-capture-2026-11-29.md).
 
 
-The 50 external-code rows in published Index-UK are now captured separately in `data/relationships/uk-index-cross-catalog-occurrences-2022.jsonl` (9 TRIZ and 41 Around-TRIZ). These are cross-catalog occurrences, not new UK site entities; repeated rows and original TN2A/TN2F/TN3 codes are preserved. Identity resolution and linkage to captured source records remain a separate step. See [the cross-catalog occurrence report](research-reports/uk-index-cross-catalog-occurrences-2026-11-29.md).
+The 50 external-code rows in published Index-UK are now captured separately in `data/relationships/uk-index-cross-catalog-occurrences-2022.jsonl` (9 TRIZ and 41 Around-TRIZ). These are cross-catalog occurrences, not new UK site entities; repeated rows and original TN2A/TN2F/TN3 codes are preserved. Exact-code resolution now links 49 of 50 occurrences to 48 unique captured records; TN3A-04 remains unresolved. See [the cross-catalog occurrence report](research-reports/uk-index-cross-catalog-occurrences-2026-11-29.md).
 
 
-The 50 external UK Index occurrences have been resolved against the historical records currently captured in the repository. Twelve occurrences map to 11 unique records (eight TN2A codes, one TN2F code appearing twice, one TN3D code and one TN3B code); 38 remain unresolved because the relevant TN3 cases are only partially captured or not yet captured. Exact-code matches only; no canonical identity merges. See [UK cross-catalog resolution report](research-reports/uk-index-cross-catalog-resolution-2026-11-29.md).
+The 50 external UK Index occurrences have been resolved against the historical records currently captured in the repository. Forty-nine occurrences map to 48 unique records; only TN3A-04 remains unresolved because its TN3A source record is not captured. Exact-code matches only; no canonical identity merges. See [UK cross-catalog resolution report](research-reports/uk-index-cross-catalog-resolution-2026-11-29.md).
 
 
 ## TN3A2 Creative Think Method — targeted cross-reference capture
@@ -294,7 +294,7 @@ The TN3A2 World Index (194 sites; latest update 31 May 2022) has two targeted re
 
 ## MindTools cross-catalog identity candidate
 
-UK Index-UK and the TN3A2 Index explicitly cross-reference MindTools codes TN3A-04, TN3A2-22, TN3B-34 and TN3D-43. Their names and mindtools.com URLs match. This is recorded as a strong same-site candidate only; TN3A-04, TN3B-34 and TN3D-43 target records remain uncaptured and no canonical identity merge is assigned. See [candidate analysis](research-reports/mindtools-cross-catalog-identity-candidate-2026-11-29.md).
+UK Index-UK and the TN3A2 Index explicitly cross-reference MindTools codes TN3A-04, TN3A2-22, TN3B-34 and TN3D-43. Their names and mindtools.com URLs match. This is recorded as a strong same-site candidate only; TN3B-34 and TN3D-43 now have targeted captured records; TN3A-04 remains uncaptured. No canonical identity merge is assigned. See [candidate analysis](research-reports/mindtools-cross-catalog-identity-candidate-2026-11-29.md).
 
 
 ### TN3B cross-reference subset update (2026-11-29)
