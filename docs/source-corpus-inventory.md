@@ -330,3 +330,8 @@ The repository-wide case/file coverage snapshot is maintained in [Source-capture
 ## MY and TW Sites subset reconciliation
 
 The MY and TW Sites page counts are description-form subsets of their Index pages, not simple missing-row gaps. MY's five forms correspond to its one ◎ and four □ records; the 13 △ entries have no forms, although the editor note says six top entries (one-count discrepancy). TW's 11 forms match its 11 World Catalog entries; 22 △ Country Catalog entries have no forms. Other TW source versions report 12+22 and 11+19, and the TW-48 form body prints TW-15. See [MY/TW reconciliation report](research-reports/my-tw-sites-subset-reconciliation-2026-11-29.md).
+
+
+## Germany Sites-DE source discovery
+
+A separate Sites-DE page is verified and registered (S63). Its editor note states that it contains descriptions for DE-01–36 and DEx-01–16 (52 codes), matching the 52-row DE Index dataset. The page has not yet been transcribed into a Sites JSONL. See [DE Sites-DE source discovery](research-reports/de-sites-source-discovery-2026-11-29.md).
