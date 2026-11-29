@@ -1,22 +1,23 @@
 {
   "generated_on": "2026-11-29",
-  "snapshot_utc": "2026-11-29T14:34:31.089464+00:00",
+  "snapshot_utc": "2026-11-29T14:43:01.954436+00:00",
   "queue_parts": [
     "data/research-queues/homepage-capture-occurrences-part1.json",
     "data/research-queues/homepage-capture-occurrences-part2.json",
-    "data/research-queues/homepage-capture-occurrences-part3.json"
+    "data/research-queues/homepage-capture-occurrences-part3.json",
+    "data/research-queues/homepage-capture-occurrences-part4.json"
   ],
-  "source_url_occurrences": 1062,
-  "valid_unique_targets": 761,
-  "valid_occurrences": 998,
-  "duplicate_valid_occurrences": 237,
+  "source_url_occurrences": 1082,
+  "valid_unique_targets": 773,
+  "valid_occurrences": 1018,
+  "duplicate_valid_occurrences": 245,
   "rejected_url_occurrences": 64,
   "capture_checkpoint": {
-    "processed_targets": 130,
-    "total_targets": 761,
-    "remaining_targets": 631,
-    "captured_html_candidates": 87,
-    "failures": 43,
+    "processed_targets": 290,
+    "total_targets": 773,
+    "remaining_targets": 483,
+    "captured_html_candidates": 202,
+    "failures": 88,
     "non_html_responses": 0,
     "redacted_response_bodies": 1,
     "redacted_token_occurrences": 1
