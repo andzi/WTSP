@@ -1,0 +1,350 @@
+{
+  "batch_id": "20261129T144848899540Z",
+  "created_utc": "2026-11-29T14:49:00.942372+00:00",
+  "cursor_start": 440,
+  "cursor_end": 450,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.i-sim.org/rev/index.html",
+      "final_url": "https://www.i-sim.org/rev/index.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 7296,
+      "sha256": "5f2fe5e8f014554fd24a347b1ebcb57ca1b616a8d8671c87ba88a3a09ad954fd",
+      "attempts": 1,
+      "batch_id": "20261129T144848899540Z",
+      "target_index": 440,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-01",
+          "source_code": "TW-01",
+          "site_name_raw": "I-SIM (The International Society of Innovation Methods)",
+          "site_url_raw": "https://www.i-sim.org/rev/index.html",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-tw-Taiwan-230716.html"
+        }
+      ],
+      "response_byte_count": 7296,
+      "response_sha256": "5f2fe5e8f014554fd24a347b1ebcb57ca1b616a8d8671c87ba88a3a09ad954fd",
+      "secret_redactions": [],
+      "archive_byte_count": 7296,
+      "archive_sha256": "5f2fe5e8f014554fd24a347b1ebcb57ca1b616a8d8671c87ba88a3a09ad954fd",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144848899540Z/responses/www.i-sim.org/f59bb967603368d3.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.iam-media.com/",
+      "final_url": "https://www.iam-media.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 120795,
+      "sha256": "f32a382039f57af983a34427b7e978c308ab752dbe233edf93b1d65a70a55e25",
+      "attempts": 1,
+      "batch_id": "20261129T144848899540Z",
+      "target_index": 441,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-11",
+          "source_code": "TN3E-11",
+          "site_name_raw": "IAM",
+          "site_url_raw": "https://www.iam-media.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 120795,
+      "response_sha256": "f32a382039f57af983a34427b7e978c308ab752dbe233edf93b1d65a70a55e25",
+      "secret_redactions": [],
+      "archive_byte_count": 120795,
+      "archive_sha256": "f32a382039f57af983a34427b7e978c308ab752dbe233edf93b1d65a70a55e25",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144848899540Z/responses/www.iam-media.com/0290b141ac3e0387.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.ic.gc.ca/",
+      "final_url": "https://www.ic.gc.ca/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Thu, 28 Dec 2023 15:17:21 GMT",
+      "etag": "\"fe9-60d936976a240\"",
+      "byte_count": 4073,
+      "sha256": "004e5a53c05dd78f0fe504e16d8f5201a32229913ebf3793256b98951f14380b",
+      "attempts": 1,
+      "batch_id": "20261129T144848899540Z",
+      "target_index": 442,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-31",
+          "source_code": "TN3E-31",
+          "site_name_raw": "Government of Canada : ISED (Innovation, Science and Economic Development)",
+          "site_url_raw": "https://www.ic.gc.ca/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 4073,
+      "response_sha256": "004e5a53c05dd78f0fe504e16d8f5201a32229913ebf3793256b98951f14380b",
+      "secret_redactions": [],
+      "archive_byte_count": 4073,
+      "archive_sha256": "004e5a53c05dd78f0fe504e16d8f5201a32229913ebf3793256b98951f14380b",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144848899540Z/responses/www.ic.gc.ca/ba50445cbb5f991d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.ice.org.uk/",
+      "final_url": "https://www.ice.org.uk/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5660,
+      "error_body_sha256": "dd013a9a037f46c32d8f64e73f89635098ecc59e187c888911b389b835039d62",
+      "attempts": 1,
+      "batch_id": "20261129T144848899540Z",
+      "target_index": 443,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-25",
+          "source_code": "UK-25",
+          "site_name_raw": "ICE (Institution of Civil Engineers)",
+          "site_url_raw": "https://www.ice.org.uk/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.ideaconnection.com/",
+      "final_url": "https://www.ideaconnection.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5444,
+      "error_body_sha256": "1ae644955dc20ff2af5bd8dee9d08391dd5fecc2372118807e5d3864d4d76d3e",
+      "attempts": 1,
+      "batch_id": "20261129T144848899540Z",
+      "target_index": 444,
+      "source_occurrence_count": 4,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-31",
+          "source_code": "TN2F-31",
+          "site_name_raw": "Idea Connection",
+          "site_url_raw": "https://www.ideaconnection.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:31",
+          "source_code": "",
+          "site_name_raw": "Idea Connection",
+          "site_url_raw": "https://www.ideaconnection.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:31",
+          "source_code": "",
+          "site_name_raw": "Idea Connection",
+          "site_url_raw": "https://www.ideaconnection.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-17",
+          "source_code": "TN3A2-17",
+          "site_name_raw": "Idea Connection (by Planbox)",
+          "site_url_raw": "https://www.ideaconnection.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.ideatovalue.com/",
+      "final_url": "https://www.ideatovalue.com/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 52,
+      "error_body_sha256": "889403e5cfbb7981f7a26aced0d7492524e5397d6996f7fccd67562d2a4a71a3",
+      "attempts": 1,
+      "batch_id": "20261129T144848899540Z",
+      "target_index": 445,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-20",
+          "source_code": "TN3C-20",
+          "site_name_raw": "Idea to Value (Edited by Nick Skillicorn)",
+          "site_url_raw": "https://www.ideatovalue.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.ideou.com/",
+      "final_url": "https://www.ideou.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"sfr:computation:v2:1ceb6bf5e19ca4aac876857f6496c6a3f0d3c11bdb7958ff61920c5ed0e54358:8fcb4069ee39d6c9e774fc42eab119bd\"",
+      "byte_count": 2919828,
+      "sha256": "9e2221d10bfd3f43b2b51d3795ab84c826f988c4e40893166d4fbd7a5b91e2da",
+      "attempts": 1,
+      "batch_id": "20261129T144848899540Z",
+      "target_index": 446,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-29",
+          "source_code": "TN3A2-29",
+          "site_name_raw": "IDEO : IDEO U (IDEO University)",
+          "site_url_raw": "https://www.ideou.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 2919828,
+      "response_sha256": "9e2221d10bfd3f43b2b51d3795ab84c826f988c4e40893166d4fbd7a5b91e2da",
+      "secret_redactions": [],
+      "archive_byte_count": 2919828,
+      "archive_sha256": "9e2221d10bfd3f43b2b51d3795ab84c826f988c4e40893166d4fbd7a5b91e2da",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144848899540Z/responses/www.ideou.com/0052846eb4a93bfb.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.iese.edu/",
+      "final_url": "https://www.iese.edu/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 257082,
+      "sha256": "cace753b71c86e2edbc5d35f2a45cb98d3e0311453b971eb7ee70a8dc7b8e94a",
+      "attempts": 1,
+      "batch_id": "20261129T144848899540Z",
+      "target_index": 447,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-11",
+          "source_code": "TN3C-11",
+          "site_name_raw": "University of Navarra ： IESE Business School",
+          "site_url_raw": "https://www.iese.edu",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 257082,
+      "response_sha256": "cace753b71c86e2edbc5d35f2a45cb98d3e0311453b971eb7ee70a8dc7b8e94a",
+      "secret_redactions": [],
+      "archive_byte_count": 257082,
+      "archive_sha256": "cace753b71c86e2edbc5d35f2a45cb98d3e0311453b971eb7ee70a8dc7b8e94a",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144848899540Z/responses/www.iese.edu/d6eb1dee8bc7877d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.ifm.eng.cam.ac.uk/",
+      "final_url": "https://www.ifm.eng.cam.ac.uk/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 23212,
+      "sha256": "627a6584f68e0dc23f1e23f15781c61082c5063b6dc70f78b63c0123cb58236a",
+      "attempts": 1,
+      "batch_id": "20261129T144848899540Z",
+      "target_index": 448,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-80",
+          "source_code": "TN3C-80",
+          "site_name_raw": "University of Cambridge : IfM (Institute for Manufacturing)",
+          "site_url_raw": "https://www.ifm.eng.cam.ac.uk/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 23212,
+      "response_sha256": "627a6584f68e0dc23f1e23f15781c61082c5063b6dc70f78b63c0123cb58236a",
+      "secret_redactions": [],
+      "archive_byte_count": 23212,
+      "archive_sha256": "627a6584f68e0dc23f1e23f15781c61082c5063b6dc70f78b63c0123cb58236a",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144848899540Z/responses/www.ifm.eng.cam.ac.uk/21ce9f98ffe2103b.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.ige.ch/",
+      "final_url": "https://www.ige.ch/de/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 89738,
+      "sha256": "cde9660518a05977cca4624f281407d64df9095eab771b06cbede8f98a4494ae",
+      "attempts": 1,
+      "batch_id": "20261129T144848899540Z",
+      "target_index": 449,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-07",
+          "source_code": "TN3E-07",
+          "site_name_raw": "IPI (Swiss Federal Institute of Intellectual Property) | IGE",
+          "site_url_raw": "https://www.ige.ch/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 89738,
+      "response_sha256": "cde9660518a05977cca4624f281407d64df9095eab771b06cbede8f98a4494ae",
+      "secret_redactions": [],
+      "archive_byte_count": 89738,
+      "archive_sha256": "cde9660518a05977cca4624f281407d64df9095eab771b06cbede8f98a4494ae",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144848899540Z/responses/www.ige.ch/8d0d2b991389499e.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
