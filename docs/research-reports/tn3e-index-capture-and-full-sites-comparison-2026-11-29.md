@@ -69,3 +69,8 @@ The Index page says 186 search results, top 96 used, 95 visited/evaluated, and a
 4. Keep the two historical components separate in normalized records, and add current website verification only as a distinct modern layer.
 
 This is a historical source reconstruction, not a current evaluation of any listed website.
+
+
+## Preliminary survey source cross-check
+
+The 19 Sep 2019 preliminary HTML is a separate earlier source. It visibly lists 13 △ rows and one △－ row, although the heading says 14 △; it states 17 － records without listing them individually. These candidates are stored separately and remain uncoded. The exact attached DOCX URL has not yet been recovered. This does not change the 63-row Index/Sites comparison or resolve the 95/96/92 aggregate discrepancy.
