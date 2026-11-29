@@ -286,12 +286,26 @@ def main():
         info["source_url"] = url
         info["batch_id"] = BATCH_ID
 
+        final_path = unquote(urlsplit(final).path).lower().rstrip("/")
+        if "html" in ctype.lower() and final_path.endswith(("/404.html", "/404.htm")):
+            # Preserve the returned bytes, but do not count a university 404 page
+            # returned with HTTP 200 as a successful WTSP page or linked asset.
+            info["status"] = "http_200_not_found_html"
+            info["response_classification"] = "http_200_not_found_html"
+            info["valid_source_capture"] = False
+            batch_failures.append(info)
+            batch_events.append(info)
+            print("NOT_FOUND", url, "redirected to", final, flush=True)
+            continue
+
         if is_file:
             info["status"] = info.get("status", "archived")
+            info["valid_source_capture"] = True
             batch_assets.append(info)
             batch_events.append(info)
         elif is_wtsp_page(final) or "html" in ctype.lower() or body.lstrip()[:100].lower().startswith((b"<!doctype html", b"<html")):
             info["status"] = info.get("status", "archived")
+            info["valid_source_capture"] = True
             batch_pages.append(info)
             batch_events.append(info)
             parser = Links()
