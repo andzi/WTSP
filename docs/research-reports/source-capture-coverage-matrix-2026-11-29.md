@@ -2,7 +2,7 @@
 
 **Snapshot:** 2026-11-29  
 **Repository:** `andzi/WTSP`, branch `main`  
-**Scope:** Historical-record JSONL files present in the repository tree, source-artifact manifest and source register. Counts are file-row counts, not unique canonical sites.
+**Scope:** Historical-record JSONL files present in the repository tree, source-artifact manifest and source register. Counts are file-row counts, not unique canonical sites. Source-artifact counts are registered manifest entries, not proof that every linked binary was downloaded or inspected.
 
 ## 1. Coverage by case
 
