@@ -21,7 +21,7 @@ Resolved codes: TN2A-04, TN2A-47, TN2A-09, TN2A-33, TN2A-08, TN2A-17, TN2A-35, T
 
 - TN2A and TN2F are represented by complete final Index captures in this repository; the referenced codes listed above resolve exactly.
 - TN3B, TN3C, TN3D and TN3E are represented only by targeted cross-reference subsets, not complete case imports. Codes absent from those subsets remain unresolved; absence from a targeted subset does not prove that the original WTSP case never contained the code.
-- TN3A2-14 and TN3A2-22 have now been captured as targeted records; TN3A2-14 resolves exactly. The full TN3A2 index (194 sites) is still not imported. TN3A-04 remains unresolved as an exact coded TN3A record. A preliminary TN3A MindTools row without a code has now been captured and linked as a candidate by exact name and URL; it is not treated as an original code assignment.
+- TN3A2-14 and TN3A2-22 have now been captured as targeted records; TN3A2-14 resolves exactly. The full TN3A2 index (194 sites) is still not imported. TN3A-04 was unresolved at the time of this earlier snapshot; the final TN3A Index/Sites pair has since been recovered and the code now resolves. A preliminary TN3A MindTools row without a code has now been captured and linked as a candidate by exact name and URL; it is not treated as an original code assignment.
 
 ## 3. Resolution rules
 
@@ -37,7 +37,7 @@ Machine-readable results are in `data/relationships/uk-index-cross-catalog-resol
 
 ## 4. MindTools identity candidate (not merged)
 
-A strong same-site candidate cluster links TN3A-04, TN3A2-22, TN3B-34 and TN3D-43. The source rows use the MindTools name and mindtools.com domain, and their notes explicitly cross-reference one another. TN3A2-22, TN3B-34 and TN3D-43 have targeted captured records. A preliminary TN3A MindTools row without a code is also captured and linked as a candidate to TN3A-04; the original coded TN3A-04 record remains unresolved. This is recorded as an editorial identity hypothesis only; no canonical site ID or merge is assigned. See [MindTools identity candidate report](mindtools-cross-catalog-identity-candidate-2026-11-29.md).
+A strong same-site candidate cluster links TN3A-04, TN3A2-22, TN3B-34 and TN3D-43. The source rows use the MindTools name and mindtools.com domain, and their notes explicitly cross-reference one another. TN3A2-22, TN3B-34 and TN3D-43 have targeted captured records. A preliminary TN3A MindTools row without a code is also captured and linked as a candidate to TN3A-04; the final coded TN3A-04 record has since been recovered. This is recorded as an editorial identity hypothesis only; no canonical site ID or merge is assigned. See [MindTools identity candidate report](mindtools-cross-catalog-identity-candidate-2026-11-29.md).
 
 
 ## 5. TN3B cross-reference records added
@@ -62,4 +62,11 @@ Twelve remaining TN3E codes were captured from Index-TN3E: TN3E-06, -11, -15, -1
 
 ## 9. TN3A preliminary MindTools source recovered
 
-The preliminary TN3A HTML page (14 May 2019) lists MindTools in its Important section with evaluation `○` and the same `https://www.mindtools.com/` URL as the later UK Index's TN3A-04 row. The preliminary row has no TN3A-04 code, so it is captured as a no-code historical record and linked through a separate candidate relationship. The exact-code resolution count remains 49/50; TN3A-04 is still the only unresolved coded occurrence. The page links to a detailed DOCX, but the viewer does not support it and direct download failed; the binary is registered but not captured. The page's stated 117 sites versus 68 visible rows + 40 omitted records (108) is an unresolved count discrepancy. See [the MindTools candidate report](mindtools-cross-catalog-identity-candidate-2026-11-29.md).
+The preliminary TN3A HTML page (14 May 2019) lists MindTools in its Important section with evaluation `○` and the same `https://www.mindtools.com/` URL as the later UK Index's TN3A-04 row. The preliminary row has no TN3A-04 code, so it is captured as a no-code historical record and linked through a separate candidate relationship. At the time of the original report the exact-code resolution count was 49/50; after final TN3A pair recovery it is 50/50. The page links to a detailed DOCX, but the viewer does not support it and direct download failed; the binary is registered but not captured. The page's stated 117 sites versus 68 visible rows + 40 omitted records (108) is an unresolved count discrepancy. See [the MindTools candidate report](mindtools-cross-catalog-identity-candidate-2026-11-29.md).
+
+
+## Correction — final TN3A pair recovered and UK TN3A-04 resolved (29 Nov 2026)
+
+The final [Index-TN3A](../../data/historical-records/tn3a/index-tn3a.jsonl) and [Sites-TN3A](../../data/historical-records/tn3a/sites-tn3a.jsonl) datasets now contain 20 matching records. The UK external occurrence `rel-uk-index-around-07` with code TN3A-04 is resolved to `src-tn3a-index-html-2019:row:TN3A-04` in the final TN3A Index. The UK cross-catalog resolution dataset has been updated accordingly.
+
+The earlier preliminary MindTools row remains a separate no-code historical observation; its link to TN3A-04 is recorded in `data/relationships/tn3a-preliminary-mindtools-to-tn3a-04-confirmed.jsonl`. This confirms the historical code linkage, not a canonical entity merge. The UK external-code occurrence set is now 50/50 resolved to 49 unique historical records.
