@@ -37,6 +37,15 @@ The source pages imply 50 records across their section counts, but only 49 rows 
 
 - [TN2A preliminary-to-final comparison report](../docs/research-reports/tn2a-preliminary-final-comparison-2026-11-29.md) — 47 hostname matches between the 62 visible preliminary rows and 49 visible final index rows; 15 preliminary-only △ records; two later additions.
 
+## TN3B cross-reference subset
+
+- historical-records/tn3b/cross-referenced-index-records.jsonl — four TN3B index rows explicitly referenced from TN2A.
+- historical-records/tn3b/cross-referenced-site-descriptions.jsonl — matching four TN3B site-description records.
+- relationships/tn2a-tn3b-cross-references.jsonl — four source-level cross-reference relationships; these are not automatic identity merges.
+- TN2A–TN3B cross-reference report: ../docs/research-reports/tn2a-tn3b-cross-reference-capture-2026-11-29.md.
+
+This is a targeted subset, not a complete TN3B import.
+
 ## Pilot: Japan (JP-01)
 
 The pilot uses the historical Japan team index and site-description pages:
