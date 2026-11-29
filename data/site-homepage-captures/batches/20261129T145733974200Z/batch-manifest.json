@@ -1,0 +1,322 @@
+{
+  "batch_id": "20261129T145733974200Z",
+  "created_utc": "2026-11-29T14:57:47.411652+00:00",
+  "cursor_start": 670,
+  "cursor_end": 680,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.valuebasedmanagement.net/",
+      "final_url": "https://www.valuebasedmanagement.net/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Mon, 20 Jul 2026 13:08:53 GMT",
+      "etag": "\"97db-6570a9babc406\"",
+      "byte_count": 38875,
+      "sha256": "ab6f1bfc07044df3f52db075ee25e7821af50df760620c6cab06bbcf1f451281",
+      "attempts": 1,
+      "batch_id": "20261129T145733974200Z",
+      "target_index": 670,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-05",
+          "source_code": "TN3D-05",
+          "site_name_raw": "Value Based Management.net",
+          "site_url_raw": "https://www.valuebasedmanagement.net/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 38875,
+      "response_sha256": "ab6f1bfc07044df3f52db075ee25e7821af50df760620c6cab06bbcf1f451281",
+      "secret_redactions": [],
+      "archive_byte_count": 38875,
+      "archive_sha256": "ab6f1bfc07044df3f52db075ee25e7821af50df760620c6cab06bbcf1f451281",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145733974200Z/responses/www.valuebasedmanagement.net/cc73ef8e48ca6ad0.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.vcodex.com/",
+      "final_url": "https://www.vcodex.com/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"31d1ac5080ee0cf790ea25093f6f8a0e\"",
+      "byte_count": 159776,
+      "sha256": "effae6a1cf805ec75fd7a53261e78241c2356081ed477a8d38c95402d0399d43",
+      "attempts": 1,
+      "batch_id": "20261129T145733974200Z",
+      "target_index": 671,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/preliminary-country-worthy-candidates-2019.jsonl",
+          "historical_record_id": "src-tn3e-preliminary-html-2019:row:10",
+          "source_code": "",
+          "site_name_raw": "Vcodex",
+          "site_url_raw": "https://www.vcodex.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre3E-Patent-190919.html"
+        }
+      ],
+      "response_byte_count": 159776,
+      "response_sha256": "effae6a1cf805ec75fd7a53261e78241c2356081ed477a8d38c95402d0399d43",
+      "secret_redactions": [],
+      "archive_byte_count": 159776,
+      "archive_sha256": "effae6a1cf805ec75fd7a53261e78241c2356081ed477a8d38c95402d0399d43",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145733974200Z/responses/www.vcodex.com/ccc38f408d833b47.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.vic.gov.au/",
+      "final_url": "https://www.vic.gov.au/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 171570,
+      "sha256": "1096ab2594291cc2640d4d8aa722deba3b7cb644eae03a9d73008bbe4e01729c",
+      "attempts": 1,
+      "batch_id": "20261129T145733974200Z",
+      "target_index": 672,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-77",
+          "source_code": "TN3C-77",
+          "site_name_raw": "Victorian Government, Australia",
+          "site_url_raw": "https://www.vic.gov.au/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 171570,
+      "response_sha256": "1096ab2594291cc2640d4d8aa722deba3b7cb644eae03a9d73008bbe4e01729c",
+      "secret_redactions": [],
+      "archive_byte_count": 171570,
+      "archive_sha256": "1096ab2594291cc2640d4d8aa722deba3b7cb644eae03a9d73008bbe4e01729c",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145733974200Z/responses/www.vic.gov.au/d52581baaf75c336.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.vidon.com/",
+      "final_url": "https://www.vidon.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 134402,
+      "sha256": "6c58c9ddd04929b4c03e353efeec831b903d36a4db01f7cf1af01eb4e14d87a2",
+      "attempts": 1,
+      "batch_id": "20261129T145733974200Z",
+      "target_index": 673,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/preliminary-country-worthy-candidates-2019.jsonl",
+          "historical_record_id": "src-tn3e-preliminary-html-2019:row:01",
+          "source_code": "",
+          "site_name_raw": "Vidon",
+          "site_url_raw": "https://www.vidon.com",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre3E-Patent-190919.html"
+        }
+      ],
+      "response_byte_count": 134402,
+      "response_sha256": "6c58c9ddd04929b4c03e353efeec831b903d36a4db01f7cf1af01eb4e14d87a2",
+      "secret_redactions": [],
+      "archive_byte_count": 134402,
+      "archive_sha256": "6c58c9ddd04929b4c03e353efeec831b903d36a4db01f7cf1af01eb4e14d87a2",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145733974200Z/responses/www.vidon.com/6d809655aa8ebeeb.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.viima.com/",
+      "final_url": "https://www.viima.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Mon, 09 Nov 2026 13:41:24 GMT",
+      "etag": null,
+      "byte_count": 185642,
+      "sha256": "2e428fd5ec864387e0490f7f951e11ba166b5383839ed268b90e2bf874d33335",
+      "attempts": 1,
+      "batch_id": "20261129T145733974200Z",
+      "target_index": 674,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-40",
+          "source_code": "TN3C-40",
+          "site_name_raw": "Viima",
+          "site_url_raw": "https://www.viima.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 185642,
+      "response_sha256": "2e428fd5ec864387e0490f7f951e11ba166b5383839ed268b90e2bf874d33335",
+      "secret_redactions": [],
+      "archive_byte_count": 185642,
+      "archive_sha256": "2e428fd5ec864387e0490f7f951e11ba166b5383839ed268b90e2bf874d33335",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145733974200Z/responses/www.viima.com/eb5ba07b77979921.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.virtuosolegal.com/",
+      "final_url": "https://virtuosolegal.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 165483,
+      "sha256": "e03a66bf785d61bf1c68a11e51f9c096a593e601f24302ac5bccfc9edd24984e",
+      "attempts": 1,
+      "batch_id": "20261129T145733974200Z",
+      "target_index": 675,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-45",
+          "source_code": "TN3E-45",
+          "site_name_raw": "Virtuoso Legal",
+          "site_url_raw": "https://www.virtuosolegal.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 165483,
+      "response_sha256": "e03a66bf785d61bf1c68a11e51f9c096a593e601f24302ac5bccfc9edd24984e",
+      "secret_redactions": [],
+      "archive_byte_count": 165483,
+      "archive_sha256": "e03a66bf785d61bf1c68a11e51f9c096a593e601f24302ac5bccfc9edd24984e",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145733974200Z/responses/virtuosolegal.com/d341b7c83eee264f.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.visiblethinkingpz.org/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T145733974200Z",
+      "target_index": 676,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-60",
+          "source_code": "TN3A2-60",
+          "site_name_raw": "HGSE (Harvard Graduate School of Education) : Project Zero : Visible Thinking",
+          "site_url_raw": "https://www.visiblethinkingpz.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.vlerick.com/",
+      "final_url": "https://www.vlerick.com/en/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "\"smc7w4ltwi9tsn\"",
+      "byte_count": 458776,
+      "sha256": "246a52a7b08e1e0b0d8a0c6c1bdf0bfb88a3795bdc8786e7639720cca636f60d",
+      "attempts": 1,
+      "batch_id": "20261129T145733974200Z",
+      "target_index": 677,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-83",
+          "source_code": "TN3C-83",
+          "site_name_raw": "Vlerick Business School",
+          "site_url_raw": "https://www.vlerick.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 458776,
+      "response_sha256": "246a52a7b08e1e0b0d8a0c6c1bdf0bfb88a3795bdc8786e7639720cca636f60d",
+      "secret_redactions": [],
+      "archive_byte_count": 458776,
+      "archive_sha256": "246a52a7b08e1e0b0d8a0c6c1bdf0bfb88a3795bdc8786e7639720cca636f60d",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145733974200Z/responses/www.vlerick.com/87735090f16bb6f3.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.wabisabilearning.com/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T145733974200Z",
+      "target_index": 678,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-83",
+          "source_code": "TN3A2-83",
+          "site_name_raw": "Wabisabi Learning",
+          "site_url_raw": "https://www.wabisabilearning.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.wavestone.com/",
+      "final_url": "https://www.wavestone.com/en/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 280082,
+      "sha256": "ce360249a770e640af9f026e478b303c863c7737e9329b32e538fc708448f427",
+      "attempts": 1,
+      "batch_id": "20261129T145733974200Z",
+      "target_index": 679,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-70",
+          "source_code": "TN3C-70",
+          "site_name_raw": "WaveStone",
+          "site_url_raw": "https://www.wavestone.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 280082,
+      "response_sha256": "ce360249a770e640af9f026e478b303c863c7737e9329b32e538fc708448f427",
+      "secret_redactions": [],
+      "archive_byte_count": 280082,
+      "archive_sha256": "ce360249a770e640af9f026e478b303c863c7737e9329b32e538fc708448f427",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145733974200Z/responses/www.wavestone.com/d4c249f3c0c70ad6.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
