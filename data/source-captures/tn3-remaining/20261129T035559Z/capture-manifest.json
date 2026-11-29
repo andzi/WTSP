@@ -1,0 +1,96 @@
+{
+  "capture_timestamp_local": "2026-11-29T03:55:59.543193+00:00",
+  "capture_timestamp_utc": "20261129T035559Z",
+  "contributor": "Toru Nakagawa",
+  "capture_method": "byte-preserving HTTP response-body download",
+  "files": [
+    {
+      "path": "data/source-captures/tn3-remaining/20261129T035559Z/TN3A2/Index-TN3A2.html",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Thu, 23 Mar 2023 05:13:27 GMT",
+      "etag": "\"24539-5f78a562eabc0\"",
+      "byte_count": 148793,
+      "sha256": "11fc4edaed131e64bf26b67762c11d2413819141f293aed1db7d97e19cd80775"
+    },
+    {
+      "path": "data/source-captures/tn3-remaining/20261129T035559Z/TN3A2/Sites-TN3A2.html",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Sites-TN3A2.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Sites-TN3A2.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Wed, 03 Aug 2022 14:15:38 GMT",
+      "etag": "\"27f6b-5e556ddff5680\"",
+      "byte_count": 163691,
+      "sha256": "1e10d249cc857fcb94afe39f667ea53f0600b7afeb5531df62d3d97aa50e7f0e"
+    },
+    {
+      "path": "data/source-captures/tn3-remaining/20261129T035559Z/TN3B/Index-TN3B.html",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/Index-TN3B.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/Index-TN3B.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Thu, 23 Mar 2023 05:13:27 GMT",
+      "etag": "\"2e70c-5f78a562eabc0\"",
+      "byte_count": 190220,
+      "sha256": "010cc10a3d309d10e92446f69fc001db3d15af583a4c325504f322bf8cbc5afb"
+    },
+    {
+      "path": "data/source-captures/tn3-remaining/20261129T035559Z/TN3B/Sites-TN3B.html",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/Sites-TN3B.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/Sites-TN3B.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Mon, 08 Aug 2022 09:51:01 GMT",
+      "etag": "\"3220d-5e5b7c0dc6b40\"",
+      "byte_count": 205325,
+      "sha256": "9731c23f203a6c5f299daaf303144ae75ddbdb7b336192558b3fbaffe15c8c19"
+    },
+    {
+      "path": "data/source-captures/tn3-remaining/20261129T035559Z/TN3C/Index-TN3C.html",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Thu, 23 Mar 2023 05:13:27 GMT",
+      "etag": "\"34149-5f78a562eabc0\"",
+      "byte_count": 213321,
+      "sha256": "7ff071c3c61f467f97c45e672bbf06db7c37d05191344d8c5d80c3a25934c38b"
+    },
+    {
+      "path": "data/source-captures/tn3-remaining/20261129T035559Z/TN3C/Sites-TN3C.html",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Mon, 08 Aug 2022 09:55:36 GMT",
+      "etag": "\"3a9fc-5e5b7d1409600\"",
+      "byte_count": 240124,
+      "sha256": "f7febc93015d13fc46e482d01f01ab9b4bb41aad08503284fa3fe12817a78fb9"
+    },
+    {
+      "path": "data/source-captures/tn3-remaining/20261129T035559Z/TN3E/Index-TN3E.html",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Thu, 23 Mar 2023 05:13:26 GMT",
+      "etag": "\"1cbaa-5f78a561f6980\"",
+      "byte_count": 117674,
+      "sha256": "7217c783a28d8161cb879dc231c86e4d42d253802171d8b4e436493dc00184d4"
+    },
+    {
+      "path": "data/source-captures/tn3-remaining/20261129T035559Z/TN3E/Sites-TN3E.html",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Tue, 31 May 2022 14:17:40 GMT",
+      "etag": "\"2ad56-5e04f6f6ce900\"",
+      "byte_count": 175446,
+      "sha256": "2b63e25f896f83555b63b9b80785d649fbc1ab7206da2f648f8dd0bd092cdd31"
+    }
+  ]
+}\n
