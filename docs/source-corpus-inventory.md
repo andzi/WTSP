@@ -120,6 +120,10 @@ The source artifact manifest should capture:
 
 The final Index-TN2A.html and Sites-TN2A.html pages have been found through the published A1 index's explicit site-code links. The 49 visible index rows and 49 site-description anchors are captured separately. The source declares 6 ◎, 15 ○, 24 □, 3 neglected and 2 later-inserted entries (50 total), but only 49 rows are visible; one □ row remains unresolved. Six site records contain narrative text; the Sites page editor note says descriptions were not documented well because survey coverage was prioritized. See [TN2A final import quality report](research-reports/tn2a-final-import-quality-2026-11-29.md).
 
+## TN3C/TN3D/TN3E cross-reference subsets
+
+Eight TN2A source references have been followed into TN3C, TN3D and TN3E: LinkedIn, Research Gate, Wikipedia, YouTube, Amazon, ScienceDirect, ToolsHero and NCBI. Eight Index records, eight Sites records and eight typed cross-reference relationships are captured. Several descriptions are partial because the full pages timed out; see the report for fidelity details.
+
 ## TN3B cross-reference subset
 
 The TN2A final index references TN3B-04 (SlideShare), TN3B-07 (The TRIZ Journal), TN3B-35 (SpringerLink) and TN3B-75 (Emerald Insight). These four records have been captured from both TN3B Index and Sites pages, with four source-level cross-reference relationships. This is a targeted subset only. See TN2A–TN3B cross-reference report (research-reports/tn2a-tn3b-cross-reference-capture-2026-11-29.md).
