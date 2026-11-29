@@ -214,3 +214,8 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - Published Index-UK.html contains 79 rows: the 29 local UK codes plus 50 external TN2A/TN2F/TN3-coded cross-reference rows. The 50 external rows are not merged into the local dataset; separate relationship capture remains pending.
 - Index-UK is updated 16 Dec 2022, while Sites-UK footer remains 2 Mar 2022. Evaluation/role differences (UK-01, UK-04/05, UK-20, UK-22) are preserved by component.
 - [UK Stage 4b source-pair report](../docs/research-reports/uk-stage4b-source-pair-capture-2026-11-29.md).
+
+
+- `relationships/uk-index-cross-catalog-occurrences-2022.jsonl` — 50 external-code row occurrences from Index-UK (9 TRIZ, 41 Around-TRIZ). These retain original TN2A/TN2F/TN3 codes and are not new UK site records or canonical identity merges.
+- `schemas/cross-catalog-occurrence.schema.json` validates this source-occurrence structure.
+- [UK Index cross-catalog occurrence report](../docs/research-reports/uk-index-cross-catalog-occurrences-2026-11-29.md).
