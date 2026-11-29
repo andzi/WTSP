@@ -1,0 +1,296 @@
+{
+  "batch_id": "20261129T144015398550Z",
+  "created_utc": "2026-11-29T14:41:52.710579+00:00",
+  "cursor_start": 240,
+  "cursor_end": 250,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://onlinelibrary.wiley.com/",
+      "final_url": "https://onlinelibrary.wiley.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5616,
+      "error_body_sha256": "3d286280cfb5491567d982b9deaf22d39635ac239b6a4fbc5b6a5f8b190cd70a",
+      "attempts": 1,
+      "batch_id": "20261129T144015398550Z",
+      "target_index": 240,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-29",
+          "source_code": "TN3C-29",
+          "site_name_raw": "Wiley Online Library",
+          "site_url_raw": "https://onlinelibrary.wiley.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://opentextbc.ca/",
+      "final_url": "https://opentextbc.ca/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 46298,
+      "sha256": "201cdee8cb383bf9cf1e05e0865faed000c274d7faab7139d9daa88a8f473ddf",
+      "attempts": 1,
+      "batch_id": "20261129T144015398550Z",
+      "target_index": 241,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-29",
+          "source_code": "TN3D-29",
+          "site_name_raw": "BC (British Columbia) Open Textbooks",
+          "site_url_raw": "https://opentextbc.ca/"
+        }
+      ],
+      "response_byte_count": 46298,
+      "response_sha256": "201cdee8cb383bf9cf1e05e0865faed000c274d7faab7139d9daa88a8f473ddf",
+      "secret_redactions": [],
+      "archive_byte_count": 46298,
+      "archive_sha256": "201cdee8cb383bf9cf1e05e0865faed000c274d7faab7139d9daa88a8f473ddf",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144015398550Z/responses/opentextbc.ca/d380f2b4db4f2261.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://opus.hs-offenburg.de/",
+      "final_url": "https://opus.hs-offenburg.de/home",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 11839,
+      "sha256": "6b0ed2515898409164903696d17b935b3353b4bbc15fdaaf62c0ab93fddbc4f0",
+      "attempts": 1,
+      "batch_id": "20261129T144015398550Z",
+      "target_index": 242,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-16",
+          "source_code": "DE-16",
+          "site_name_raw": "HSO (Offenburg University of Applied Sciences) : OPUS (Publication Server)",
+          "site_url_raw": "https://opus.hs-offenburg.de/"
+        }
+      ],
+      "response_byte_count": 11839,
+      "response_sha256": "6b0ed2515898409164903696d17b935b3353b4bbc15fdaaf62c0ab93fddbc4f0",
+      "secret_redactions": [],
+      "archive_byte_count": 11839,
+      "archive_sha256": "6b0ed2515898409164903696d17b935b3353b4bbc15fdaaf62c0ab93fddbc4f0",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144015398550Z/responses/opus.hs-offenburg.de/9a9265e95cc6c336.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://papers.ssrn.com/",
+      "final_url": "https://papers.ssrn.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 896798,
+      "error_body_sha256": "938d1753b73cf802265a2536de8395b5d64d2c2676cef8cd2cef07d4e0835f6b",
+      "attempts": 1,
+      "batch_id": "20261129T144015398550Z",
+      "target_index": 243,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-39",
+          "source_code": "TN2F-39",
+          "site_name_raw": "SSRN (Social Science Research Network) Papers",
+          "site_url_raw": "https://papers.ssrn.com/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:39",
+          "source_code": "",
+          "site_name_raw": "SSRN (Social Science Research Network) Papers",
+          "site_url_raw": "https://papers.ssrn.com/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:39",
+          "source_code": "",
+          "site_name_raw": "SSRN (Social Science Research Network) Papers",
+          "site_url_raw": "https://papers.ssrn.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://peacocklaw.com/i",
+      "final_url": "https://peacocklaw.com/patents/ice-cream-cone-shaped-candy-and-container-therefor-d490588/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 85226,
+      "sha256": "bcc68ba4fca278105d7b1d65e48f569a9c45d2c6e36d4b490d06cfb6d178e6ae",
+      "attempts": 1,
+      "batch_id": "20261129T144015398550Z",
+      "target_index": 244,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/preliminary-country-worthy-candidates-2019.jsonl",
+          "historical_record_id": "src-tn3e-preliminary-html-2019:row:08",
+          "source_code": "",
+          "site_name_raw": "Peacock Law P.C.",
+          "site_url_raw": "https://peacocklaw.com/i"
+        }
+      ],
+      "response_byte_count": 85226,
+      "response_sha256": "bcc68ba4fca278105d7b1d65e48f569a9c45d2c6e36d4b490d06cfb6d178e6ae",
+      "secret_redactions": [],
+      "archive_byte_count": 85226,
+      "archive_sha256": "bcc68ba4fca278105d7b1d65e48f569a9c45d2c6e36d4b490d06cfb6d178e6ae",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144015398550Z/responses/peacocklaw.com/a9eea40f65c7d65a.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://people.utm.my/",
+      "final_url": "https://people.utm.my/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 165649,
+      "sha256": "66d33ddd93caf7a30820f3dd1913aafd7ef358e4d80426e035395b077ee4c1c1",
+      "attempts": 1,
+      "batch_id": "20261129T144015398550Z",
+      "target_index": 245,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-09",
+          "source_code": "MY-09",
+          "site_name_raw": "UTM (Universiti Teknologi Malaysia) : People＠UTM",
+          "site_url_raw": "https://people.utm.my/"
+        }
+      ],
+      "response_byte_count": 165649,
+      "response_sha256": "66d33ddd93caf7a30820f3dd1913aafd7ef358e4d80426e035395b077ee4c1c1",
+      "secret_redactions": [],
+      "archive_byte_count": 165649,
+      "archive_sha256": "66d33ddd93caf7a30820f3dd1913aafd7ef358e4d80426e035395b077ee4c1c1",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144015398550Z/responses/people.utm.my/587702c6eec3e35c.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://play.google.com/",
+      "final_url": "https://play.google.com/store/games",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 3111073,
+      "sha256": "8d53997c56b4c542fe5d2f1d11ffbfdb309e63efc6180bbc276ee08a9b3fc18a",
+      "attempts": 1,
+      "batch_id": "20261129T144015398550Z",
+      "target_index": 246,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:039",
+          "source_code": "",
+          "site_name_raw": "Google Play",
+          "site_url_raw": "https://play.google.com/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-39",
+          "source_code": "TN2A-39",
+          "site_name_raw": "Google Play",
+          "site_url_raw": "https://play.google.com/"
+        }
+      ],
+      "response_byte_count": 3111073,
+      "response_sha256": "8d53997c56b4c542fe5d2f1d11ffbfdb309e63efc6180bbc276ee08a9b3fc18a",
+      "secret_redactions": [],
+      "archive_byte_count": 3111073,
+      "archive_sha256": "8d53997c56b4c542fe5d2f1d11ffbfdb309e63efc6180bbc276ee08a9b3fc18a",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144015398550Z/responses/play.google.com/2bf85a85d9e1f72f.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://pm4id.org/",
+      "status": "network_error",
+      "error": "<urlopen error timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T144015398550Z",
+      "target_index": 247,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-72",
+          "source_code": "TN3D-72",
+          "site_name_raw": "PM4ID (Project Management for Instructional Designers)",
+          "site_url_raw": "https://pm4id.org/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://pmp-practitioners.com/",
+      "final_url": "https://pmp-practitioners.com/",
+      "http_status": 521,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 521: <none>",
+      "error_body_byte_count": 7028,
+      "error_body_sha256": "cb76103debdf92430a971df4cefcaf500c07dc50497672e8788ccbed2fd74a88",
+      "attempts": 1,
+      "batch_id": "20261129T144015398550Z",
+      "target_index": 248,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-91",
+          "source_code": "TN3A2-91",
+          "site_name_raw": "PMP (Project Management Practitioners)",
+          "site_url_raw": "https://pmp-practitioners.com"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://podcasts.ox.ac.uk/",
+      "status": "network_error",
+      "error": "<urlopen error _ssl.c:1129: The handshake operation timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T144015398550Z",
+      "target_index": 249,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-29",
+          "source_code": "UK-29",
+          "site_name_raw": "University of Oxford: Podcasts",
+          "site_url_raw": "https://podcasts.ox.ac.uk/"
+        }
+      ]
+    }
+  ]
+}
