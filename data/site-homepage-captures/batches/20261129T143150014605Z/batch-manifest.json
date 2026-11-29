@@ -1,0 +1,351 @@
+{
+  "batch_id": "20261129T143150014605Z",
+  "created_utc": "2026-11-29T14:32:01.372939+00:00",
+  "cursor_start": 90,
+  "cursor_end": 100,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "http://www.mindtools.com/",
+      "final_url": "https://www.mindtools.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Tue, 06 Oct 2026 09:00:49 GMT",
+      "etag": null,
+      "byte_count": 120343,
+      "sha256": "d9051501d920b0d9e78e014ec31a2431f5af230c45b5ca6b9011e913c29afc95",
+      "attempts": 1,
+      "batch_id": "20261129T143150014605Z",
+      "target_index": 90,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-34",
+          "source_code": "TN3B-34",
+          "site_name_raw": "MindTools",
+          "site_url_raw": "http://www.mindtools.com"
+        }
+      ],
+      "response_byte_count": 120343,
+      "response_sha256": "d9051501d920b0d9e78e014ec31a2431f5af230c45b5ca6b9011e913c29afc95",
+      "secret_redactions": [],
+      "archive_byte_count": 120343,
+      "archive_sha256": "d9051501d920b0d9e78e014ec31a2431f5af230c45b5ca6b9011e913c29afc95",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143150014605Z/responses/www.mindtools.com/895763584fdbd436.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.modern-triz-academy.com/",
+      "final_url": "http://www.modern-triz-academy.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Tue, 18 Nov 2025 11:13:51 GMT",
+      "etag": "\"691c54ef-409\"",
+      "byte_count": 1033,
+      "sha256": "1406935d98ff1955870a59bd141a5ff729aea566256055cd8de3d80e192891ef",
+      "attempts": 1,
+      "batch_id": "20261129T143150014605Z",
+      "target_index": 91,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-03",
+          "source_code": "DE-03",
+          "site_name_raw": "Modern TRIZ Academy (Academy of Instrumental Modern TRIZ)",
+          "site_url_raw": "http://www.modern-triz-academy.com/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:011",
+          "source_code": "",
+          "site_name_raw": "Academy of Instrumental Modern TRIZ (AiMTRIZ)",
+          "site_url_raw": "http://www.modern-triz-academy.com/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-11",
+          "source_code": "TN2A-11",
+          "site_name_raw": "AiMTRIZ (Academy of Instrumental Modern TRIZ )",
+          "site_url_raw": "http://www.modern-triz-academy.com/"
+        }
+      ],
+      "response_byte_count": 1033,
+      "response_sha256": "1406935d98ff1955870a59bd141a5ff729aea566256055cd8de3d80e192891ef",
+      "secret_redactions": [],
+      "archive_byte_count": 1033,
+      "archive_sha256": "1406935d98ff1955870a59bd141a5ff729aea566256055cd8de3d80e192891ef",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143150014605Z/responses/www.modern-triz-academy.com/3e0944c7e6d25df1.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.mpc.gov.my/",
+      "final_url": "https://www.mpc.gov.my/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"1748760592\"",
+      "byte_count": 171916,
+      "sha256": "317579b87c9a4fc27114e8650888ddf9a46b7d43e90c4e202f062756661c1db2",
+      "attempts": 1,
+      "batch_id": "20261129T143150014605Z",
+      "target_index": 92,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-05",
+          "source_code": "MY-05",
+          "site_name_raw": "MPC (Malaysia Productivity Corporation)",
+          "site_url_raw": "http://www.mpc.gov.my/"
+        }
+      ],
+      "response_byte_count": 171916,
+      "response_sha256": "317579b87c9a4fc27114e8650888ddf9a46b7d43e90c4e202f062756661c1db2",
+      "secret_redactions": [
+        {
+          "type": "mapbox_access_token",
+          "byte_offset": 163223,
+          "byte_length": 92,
+          "replacement": "[REDACTED_MAPBOX_TOKEN]"
+        }
+      ],
+      "archive_byte_count": 171847,
+      "archive_sha256": "3fea39d5ed68fc2725ce37315702301da2daa23936fea6271a25d03a097e8c92",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143150014605Z/responses/www.mpc.gov.my/21679e91451e3e5b.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.naipo.com/",
+      "final_url": "https://www.naipo.com/?strEnc=zh-TW",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 42113,
+      "sha256": "ef8e065e5f86e77988db24d7deb42881ad45bfc91cd287fa7870a31b1fbd96e8",
+      "attempts": 1,
+      "batch_id": "20261129T143150014605Z",
+      "target_index": 93,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-28",
+          "source_code": "TW-28",
+          "site_name_raw": "NAIP (North American Intellectual Property News)",
+          "site_url_raw": "http://www.naipo.com/"
+        }
+      ],
+      "response_byte_count": 42113,
+      "response_sha256": "ef8e065e5f86e77988db24d7deb42881ad45bfc91cd287fa7870a31b1fbd96e8",
+      "secret_redactions": [],
+      "archive_byte_count": 42113,
+      "archive_sha256": "ef8e065e5f86e77988db24d7deb42881ad45bfc91cd287fa7870a31b1fbd96e8",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143150014605Z/responses/www.naipo.com/dc7668606d4732c5.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.ncbi.nlm.nih.gov/pmc/",
+      "final_url": "https://pmc.ncbi.nlm.nih.gov/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 67222,
+      "sha256": "0c9ddad5aff62611a64b4e42fc19a3c66dc2a5225b569c7cf6d3f1214c05e80e",
+      "attempts": 1,
+      "batch_id": "20261129T143150014605Z",
+      "target_index": 94,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-91",
+          "source_code": "TN3B-91",
+          "site_name_raw": "NCBI (National Center for Biotechnology Information) ： PMC (PubMed Central)",
+          "site_url_raw": "http://www.ncbi.nlm.nih.gov/pmc/"
+        }
+      ],
+      "response_byte_count": 67222,
+      "response_sha256": "0c9ddad5aff62611a64b4e42fc19a3c66dc2a5225b569c7cf6d3f1214c05e80e",
+      "secret_redactions": [],
+      "archive_byte_count": 67222,
+      "archive_sha256": "0c9ddad5aff62611a64b4e42fc19a3c66dc2a5225b569c7cf6d3f1214c05e80e",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143150014605Z/responses/pmc.ncbi.nlm.nih.gov/7094daee63883e43.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://www.nedo.go.jp/english/",
+      "final_url": "https://www.nedo.go.jp/english/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 17841,
+      "sha256": "a37b26195f4d8a440442b839e552cd5ea7b52bec889601858f0e7f85f269b554",
+      "attempts": 1,
+      "batch_id": "20261129T143150014605Z",
+      "target_index": 95,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-40",
+          "source_code": "JP-40",
+          "site_name_raw": "NEDO (New Energy and Industrial Technology Development Organization)",
+          "site_url_raw": "http://www.nedo.go.jp/english/"
+        }
+      ],
+      "response_byte_count": 17841,
+      "response_sha256": "a37b26195f4d8a440442b839e552cd5ea7b52bec889601858f0e7f85f269b554",
+      "secret_redactions": [],
+      "archive_byte_count": 17841,
+      "archive_sha256": "a37b26195f4d8a440442b839e552cd5ea7b52bec889601858f0e7f85f269b554",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143150014605Z/responses/www.nedo.go.jp/ccec8c7d4bc17005.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Sun, 27 Sep 2026 03:10:08 GMT",
+      "etag": "\"3113a-65c6e49686400\"",
+      "byte_count": 201018,
+      "sha256": "e33afd6ef664c1c06421c1ff590671fc94119a4184951cbf623be0db5c4e1bf2",
+      "attempts": 1,
+      "batch_id": "20261129T143150014605Z",
+      "target_index": 96,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-01",
+          "source_code": "JP-01",
+          "site_name_raw": "TRIZ Home Page in Japan (Toru Nakagawa)",
+          "site_url_raw": "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/"
+        }
+      ],
+      "response_byte_count": 201018,
+      "response_sha256": "e33afd6ef664c1c06421c1ff590671fc94119a4184951cbf623be0db5c4e1bf2",
+      "secret_redactions": [],
+      "archive_byte_count": 201018,
+      "archive_sha256": "e33afd6ef664c1c06421c1ff590671fc94119a4184951cbf623be0db5c4e1bf2",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143150014605Z/responses/www.osaka-gu.ac.jp/3d5d1d2f49343401.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Sun, 27 Sep 2026 04:20:02 GMT",
+      "etag": "\"53767-65c6f4363c080\"",
+      "byte_count": 341863,
+      "sha256": "a9620cfaa40541a32cd916c97cdf27f9785e9ea56b88cdc85f17be2f08311578",
+      "attempts": 1,
+      "batch_id": "20261129T143150014605Z",
+      "target_index": 97,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-01",
+          "source_code": "JP-01",
+          "site_name_raw": "TRIZ Home Page in Japan (Toru Nakagawa)",
+          "site_url_raw": "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/"
+        }
+      ],
+      "response_byte_count": 341863,
+      "response_sha256": "a9620cfaa40541a32cd916c97cdf27f9785e9ea56b88cdc85f17be2f08311578",
+      "secret_redactions": [],
+      "archive_byte_count": 341863,
+      "archive_sha256": "a9620cfaa40541a32cd916c97cdf27f9785e9ea56b88cdc85f17be2f08311578",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143150014605Z/responses/www.osaka-gu.ac.jp/6afa95c807ed657a.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/elinksref/eJapanTRIZ-CB/eJapanTRIZ-CB.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/elinksref/eJapanTRIZ-CB/eJapanTRIZ-CB.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Mon, 22 Feb 2010 14:04:46 GMT",
+      "etag": "\"ab79-48030ea633b80\"",
+      "byte_count": 43897,
+      "sha256": "e5c8720a52b7a21f3815cd523271e33271db591b38286c71f12d0ab2a1880d53",
+      "attempts": 1,
+      "batch_id": "20261129T143150014605Z",
+      "target_index": 98,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-02",
+          "source_code": "JP-02",
+          "site_name_raw": "(Former) Japan TRIZ CB ((Collaborative Board of TRIZ Promoters and Users in Japan)",
+          "site_url_raw": "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/elinksref/eJapanTRIZ-CB/eJapanTRIZ-CB.html"
+        }
+      ],
+      "response_byte_count": 43897,
+      "response_sha256": "e5c8720a52b7a21f3815cd523271e33271db591b38286c71f12d0ab2a1880d53",
+      "secret_redactions": [],
+      "archive_byte_count": 43897,
+      "archive_sha256": "e5c8720a52b7a21f3815cd523271e33271db591b38286c71f12d0ab2a1880d53",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143150014605Z/responses/www.osaka-gu.ac.jp/979111d9d28a9e99.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.proengineer-institute.com/",
+      "final_url": "https://www.proengineer-institute.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Fri, 27 Nov 2026 23:10:22 GMT",
+      "etag": "\"86c4-6614a2a1f662a\"",
+      "byte_count": 34500,
+      "sha256": "31651ac577329510b4d545a9af5c3bf4d70e6196b62f293e640d26efa27f794a",
+      "attempts": 1,
+      "batch_id": "20261129T143150014605Z",
+      "target_index": 99,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-16",
+          "source_code": "JP-16",
+          "site_name_raw": "Pro-Engineers (Shigeru Kasuya)",
+          "site_url_raw": "http://www.proengineer-institute.com/"
+        }
+      ],
+      "response_byte_count": 34500,
+      "response_sha256": "31651ac577329510b4d545a9af5c3bf4d70e6196b62f293e640d26efa27f794a",
+      "secret_redactions": [],
+      "archive_byte_count": 34500,
+      "archive_sha256": "31651ac577329510b4d545a9af5c3bf4d70e6196b62f293e640d26efa27f794a",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143150014605Z/responses/www.proengineer-institute.com/7ed3791af6f5e027.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
