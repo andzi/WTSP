@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="de" data-theme="neutral"><head><meta charSet="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><script>// Injected as-is into the static build's <head> (and the CMS preview, see ./preview.ts) before the consent manager's
+// scripts - runs standalone in the browser, so it must not reference anything outside this file (no imports).
+//
+// window.bergwerkConsent is the one interface page scripts use, whichever cookie banner the site has:
+//   has(name)          the visitor agreed to this service (false until the banner is ready)
+//   show()             opens the banner's settings (waits for the banner if it isn't ready yet)
+//   onChange(listener) runs once the banner is ready and after every change; returns the unsubscribe function
+//   connect(adapter)   called by the banner's adapter script: { has(name), show(), subscribe(notify) }
+(() => {
+  if (window.bergwerkConsent) {
+    return
+  }
+
+  const listeners = new Set()
+  let adapter = null
+  let showWhenReady = false
+
+  const run = (listener) => {
+    try {
+      listener()
+    } catch (error) {
+      console.error('[consent]', error)
+    }
+  }
+
+  const notify = () => listeners.forEach(run)
+
+  window.bergwerkConsent = {
+    has: (name) => {
+      try {
+        return Boolean(adapter?.has(name))
+      } catch {
+        return false
+      }
+    },
+    show: () => {
+      if (adapter) {
+        adapter.show()
+      } else {
+        showWhenReady = true
+      }
+    },
+    onChange: (listener) => {
+      listeners.add(listener)
+      if (adapter) {
+        run(listener)
+      }
+      return () => listeners.delete(listener)
+    },
+    connect: (next) => {
+      adapter = next
+      next.subscribe?.(notify)
+      notify()
+      if (showWhenReady) {
+        showWhenReady = false
+        next.show()
+      }
+    }
+  }
+
+  // Links to "#datenschutz-einstellungen" (e.g. in the footer) open the banner's settings
+  document.addEventListener('click', (event) => {
+    const target = event.target instanceof Element ? event.target : null
+
+    if (!target?.closest('a[href="#datenschutz-einstellungen"]')) {
+      return
+    }
+
+    event.preventDefault()
+    window.bergwerkConsent.show()
+  }, true)
+})()
+</script><script data-cmp-ab="1" data-cmp-host="a.delivery.consentmanager.net" data-cmp-cdn="cdn.consentmanager.net" data-cmp-codesrc="0" src="https://cdn.consentmanager.net/delivery/autoblocking/cdf8f69952127.js"></script><script data-vendors="{}">// Injected as-is into the page's <head> right after consentmanager.net's script (see ./provider.ts) - runs
+// standalone in the browser, so it must not reference anything outside this file (no imports, no module scope).
+// Connects consentmanager.net (window.__cmp) to window.bergwerkConsent (../runtime.js). Our service names map to
+// consentmanager's vendor IDs (data-vendors, e.g. {"google-maps":"s1104"}).
+(() => {
+  let vendors = {}
+
+  try {
+    vendors = JSON.parse(document.currentScript?.getAttribute('data-vendors') || '{}')
+  } catch {
+    vendors = {}
+  }
+
+  const cmp = () => (typeof window.__cmp === 'function' ? window.__cmp : null)
+
+  const connect = () => {
+    if (!cmp() || !window.bergwerkConsent) {
+      return false
+    }
+
+    window.bergwerkConsent.connect({
+      has: (name) => {
+        const vendor = vendors[name]
+        if (!vendor) {
+          return false
+        }
+        // Before the CMP has loaded there's no data yet: no consent
+        const data = cmp()?.('getCMPData')
+        return Boolean(data && data.vendorConsents && data.vendorConsents[vendor])
+      },
+      show: () => cmp()?.('showScreenAdvanced'),
+      subscribe: (notify) => {
+        // "consent" also fires when a choice from an earlier visit is found; "settings" once the CMP is set up
+        ;['init', 'settings', 'consent'].forEach((eventName) => {
+          cmp()?.('addEventListener', [eventName, () => notify(), false], null)
+        })
+        // In case the CMP had loaded before the listeners were added
+        window.addEventListener('load', () => notify(), { once: true })
+      }
+    })
+    return true
+  }
+
+  if (!connect()) {
+    window.addEventListener('load', connect, { once: true })
+  }
+})()
+</script><script data-container="GTM-PXT5LFK3">// Injected as-is into the static build's <head> (see ./provider.ts), standalone (no imports). Mode "Erst nach
+// Zustimmung laden": GTM's own snippet, but it only runs once the visitor agrees to "google-tag-manager" in the
+// site's cookie banner (window.bergwerkConsent). A withdrawal takes effect with the next page.
+(() => {
+  const container = document.currentScript?.getAttribute('data-container')
+  let loaded = false
+
+  window.bergwerkConsent?.onChange(() => {
+    if (loaded || !container || !window.bergwerkConsent.has('google-tag-manager')) {
+      return
+    }
+    loaded = true
+    window.dataLayer = window.dataLayer || []
+    window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' })
+    const loader = document.createElement('script')
+    loader.async = true
+    loader.src = `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(container)}`
+    document.head.append(loader)
+  })
+})()
+</script><title>Startseite | Carl Hanser Verlag</title><link rel="icon" href="/uploads/38c23364-3f78-4bd6-b3c2-ec95f4287369.png"/><link rel="alternate" type="application/rss+xml" title="Carl Hanser Verlag RSS" href="https://hanser.de/feed.xml"/><meta property="og:description" content="Der Carl Hanser Verlag GmbH &amp; Co. KG wurde 1928 von Carl Hanser in München gegründet. Informieren Sie sich über den Verlag, seine Geschichte und seine Bücher und Zeitschriften..."/><meta name="twitter:creator" content="Carl Hanser Verlag"/><meta name="twitter:description" content="Der Carl Hanser Verlag GmbH &amp; Co. KG wurde 1928 von Carl Hanser in München gegründet. Informieren Sie sich über den Verlag, seine Geschichte und seine Bücher und Zeitschriften..."/><meta name="description" content="Der Carl Hanser Verlag GmbH &amp; Co. KG wurde 1928 von Carl Hanser in München gegründet. Informieren Sie sich über den Verlag, seine Geschichte und seine Bücher und Zeitschriften."/><link rel="canonical" href="https://hanser.de/"/><meta property="og:title" content="Startseite"/><meta property="og:type" content="website"/><meta property="og:locale" content="de_DE"/><meta property="og:url" content="https://hanser.de/"/><meta name="twitter:card" content="summary"/><link rel="stylesheet" href="./assets/index-CkdrHf8K.css"/><style>.site-page{--hanser-text:#595959;--hanser-blau:#07518c;--hanser-linie:#a8a8a8;--hanser-flaeche:#f2f2f2;--hanser-nh-blau:#354e74;--hanser-sans:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;--hanser-inhalt:1362px;--hanser-spalte:898px}</style></head><body><div class="app-shell theme-default"><main class="site-page"><div class="graph-module g-108fdc1d" data-graph-scripts="[{&quot;key&quot;:&quot;108fdc1d-6b5f-5aa5-bec9-2d932459ddb5:3636bbbc-e3bf-5de4-bdc9-26b29ae181fd&quot;,&quot;values&quot;:{},&quot;refs&quot;:{&quot;toggle&quot;:{&quot;selector&quot;:&quot;.g-108fdc1d-8612d814&quot;,&quot;many&quot;:false},&quot;menu&quot;:{&quot;selector&quot;:&quot;.g-108fdc1d-a3c49c83&quot;,&quot;many&quot;:false}}}]"><style>.g-108fdc1d-8612d814{color:var(--hanser-text);width:28px;cursor:pointer;height:20px;background:linear-gradient(currentColor 0 0) top / 100% 2px no-repeat, linear-gradient(currentColor 0 0) center / 100% 2px no-repeat, linear-gradient(currentColor 0 0) bottom / 100% 2px no-repeat;flex-shrink:0}
+@container graph-module (min-width:768px){.g-108fdc1d-8612d814{display:none}}
+.g-108fdc1d-a3c49c83{margin:10px 0 0;display:var(--hanser-menu, flex);padding:0;list-style:none;flex-direction:column}
+@container graph-module (min-width:768px){.g-108fdc1d-a3c49c83{margin:0 0 0 -17px;display:flex;clip-path:inset(0 -100vw -100vh 17px);flex-wrap:wrap;flex-direction:row}}
+.g-108fdc1d-64463d56{width:auto;height:28px;display:block;max-width:none;object-fit:contain}
+@container graph-module (min-width:768px){.g-108fdc1d-64463d56{height:36px}}
+.g-108fdc1d-3271abf9{gap:16px;display:flex;align-items:center;justify-content:space-between}
+.g-108fdc1d-09cc9d61{width:100%;margin:0 auto;display:flex;padding:0 15px;max-width:calc(var(--hanser-inhalt) + 30px);box-sizing:border-box;padding-top:20px;flex-direction:column;padding-bottom:10px}
+@container graph-module (min-width:768px){.g-108fdc1d-09cc9d61{gap:4px;padding-top:30px;padding-bottom:6px}}
+.g-108fdc1d-6cb08262{color:var(--hanser-text);margin:0 0 50px;display:block;z-index:20;position:relative;font-size:16px;background:#ffffff;font-family:var(--hanser-sans);font-weight:300;line-height:24px;border-bottom:3px dotted var(--hanser-linie);letter-spacing:0.32px}
+.g-74556928-46d4b233{color:var(--hanser-text);display:block;padding:0;font-size:16px;background:transparent;text-align:left;font-family:var(--hanser-sans);font-weight:300;line-height:40px;white-space:nowrap;border-radius:0;letter-spacing:0.32px;text-transform:uppercase;text-align-last:left;text-decoration:none}
+.g-74556928-46d4b233:hover{color:var(--hanser-blau)}
+.g-74556928-46d4b233[aria-current="page"],.g-74556928-46d4b233:has([aria-current="page"]){color:var(--hanser-blau)}
+@container graph-module (min-width:768px){.g-74556928-46d4b233{line-height:25px}}
+.g-74556928-29620a59{margin:0;display:block;padding:0;position:relative;list-style:none}
+.g-74556928-29620a59:hover{--hanser-dropdown:block}
+@container graph-module (min-width:768px){.g-74556928-29620a59{padding:0 13px 0 17px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Ccircle cx='2' cy='2' r='2' fill='%23595959'/%3E%3C/svg%3E") no-repeat left center / 4px 4px}}
+.g-803da3cc-f07fe193{color:var(--hanser-text);display:block;padding:0 24px 0 16px;font-size:16px;background:transparent;text-align:left;font-family:var(--hanser-sans);font-weight:400;line-height:34px;white-space:nowrap;border-radius:0;letter-spacing:0.32px;text-align-last:left;text-decoration:none}
+.g-803da3cc-f07fe193:hover{color:var(--hanser-blau);background:#f8f9fa}
+@container graph-module (min-width:768px){.g-803da3cc-f07fe193{line-height:32px}}
+.g-803da3cc-3d3a99c7{color:var(--hanser-text);display:block;padding:0 24px 0 16px;font-size:16px;background:transparent;text-align:left;font-family:var(--hanser-sans);font-weight:400;line-height:34px;white-space:nowrap;border-radius:0;letter-spacing:0.32px;text-align-last:left;text-decoration:none}
+.g-803da3cc-3d3a99c7:hover{color:var(--hanser-blau);background:#f8f9fa}
+@container graph-module (min-width:768px){.g-803da3cc-3d3a99c7{line-height:32px}}
+.g-803da3cc-bd89dbcf{color:var(--hanser-text);display:block;padding:0 24px 0 16px;font-size:16px;background:transparent;text-align:left;font-family:var(--hanser-sans);font-weight:400;line-height:34px;white-space:nowrap;border-radius:0;letter-spacing:0.32px;text-align-last:left;text-decoration:none}
+.g-803da3cc-bd89dbcf:hover{color:var(--hanser-blau);background:#f8f9fa}
+@container graph-module (min-width:768px){.g-803da3cc-bd89dbcf{line-height:32px}}
+.g-803da3cc-1203bc26{color:var(--hanser-text);display:block;padding:0 24px 0 16px;font-size:16px;background:transparent;text-align:left;font-family:var(--hanser-sans);font-weight:400;line-height:34px;white-space:nowrap;border-radius:0;letter-spacing:0.32px;text-align-last:left;text-decoration:none}
+.g-803da3cc-1203bc26:hover{color:var(--hanser-blau);background:#f8f9fa}
+@container graph-module (min-width:768px){.g-803da3cc-1203bc26{line-height:32px}}
+.g-803da3cc-3b0dacab{color:var(--hanser-text);display:block;padding:0 24px 0 16px;font-size:16px;background:transparent;text-align:left;font-family:var(--hanser-sans);font-weight:400;line-height:34px;white-space:nowrap;border-radius:0;letter-spacing:0.32px;text-align-last:left;text-decoration:none}
+.g-803da3cc-3b0dacab:hover{color:var(--hanser-blau);background:#f8f9fa}
+@container graph-module (min-width:768px){.g-803da3cc-3b0dacab{line-height:32px}}
+.g-803da3cc-2fa4a85e{margin:0 0 8px;display:block;padding:0 0 0 16px;border-left:1px solid #e6e6e6}
+@container graph-module (min-width:768px){.g-803da3cc-2fa4a85e{top:100%;left:17px;border:1px solid rgb(0 0 0 / 0.15);margin:0;display:var(--hanser-dropdown, none);padding:8px 0;z-index:30;position:absolute;min-width:160px;background:#ffffff}}</style><script>(function(r){r["108fdc1d-6b5f-5aa5-bec9-2d932459ddb5:3636bbbc-e3bf-5de4-bdc9-26b29ae181fd"]=function (ctx) {
+"use strict";
+const root = ctx.root, onCleanup = ctx.onCleanup, __refs = ctx.refs;
+const __value = (name, fallback) => (ctx.values[name] !== undefined && ctx.values[name] !== null ? ctx.values[name] : fallback);
+const __number = (name, fallback) => { const value = Number(__value(name, fallback)); return Number.isFinite(value) ? value : fallback; };
+// Main menu: the hamburger opens and closes the menu on narrow screens; dropdowns open on keyboard focus and on a
+// click (touch) on their head, not only on hover. The graph's styles read the CSS variables set here:
+// --hanser-menu (display of the menu below 768px; without JavaScript it stays open) and --hanser-dropdown (display
+// of a dropdown from 768px).
+
+/** Hamburger button (narrow screens) */
+let toggle = __refs["toggle"]
+/** The menu list */
+let menu = __refs["menu"]
+
+const MENU = '--hanser-menu'
+const DROPDOWN = '--hanser-dropdown'
+
+function setMenu(open) {
+  root.style.setProperty(MENU, open ? 'flex' : 'none')
+  toggle.setAttribute('aria-expanded', String(open))
+  toggle.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen')
+}
+
+function itemOf(target) {
+  return target instanceof Element ? (target.closest('li') ) : null
+}
+
+function setDropdown(item, open) {
+  if (open) item.style.setProperty(DROPDOWN, 'block')
+  else item.style.removeProperty(DROPDOWN)
+  item.querySelector('a[href="#"]')?.setAttribute('aria-expanded', String(open))
+}
+
+function onToggle(event) {
+  if (event instanceof KeyboardEvent && event.key !== 'Enter' && event.key !== ' ') return
+  event.preventDefault()
+  setMenu(toggle.getAttribute('aria-expanded') !== 'true')
+}
+
+function onFocusIn(event) {
+  const item = itemOf(event.target)
+  if (item) setDropdown(item, true)
+}
+
+function onFocusOut(event) {
+  const item = itemOf(event.target)
+  if (item && !item.contains(event.relatedTarget )) setDropdown(item, false)
+}
+
+// Dropdown heads link to "#": open the dropdown instead of jumping to the top of the page
+function onClick(event) {
+  const link = event.target instanceof Element ? event.target.closest('a') : null
+  if (link?.getAttribute('href') !== '#') return
+  event.preventDefault()
+  const item = itemOf(link)
+  if (item) setDropdown(item, item.style.getPropertyValue(DROPDOWN) !== 'block')
+}
+
+function onKeyDown(event) {
+  const item = itemOf(event.target)
+  if (event.key === 'Escape' && item) setDropdown(item, false)
+}
+
+if (toggle && menu) {
+  toggle.setAttribute('role', 'button')
+  toggle.setAttribute('tabindex', '0')
+  setMenu(false)
+  // Unused sub item fields render as empty links without height: keep them out of the tab order
+  menu.querySelectorAll('a').forEach((link) => {
+    if (!link.textContent?.trim()) (link ).style.display = 'none'
+  })
+  menu.querySelectorAll('a[href="#"]').forEach((link) => {
+    link.setAttribute('aria-haspopup', 'true')
+    link.setAttribute('aria-expanded', 'false')
+  })
+  toggle.addEventListener('click', onToggle)
+  toggle.addEventListener('keydown', onToggle)
+  menu.addEventListener('focusin', onFocusIn)
+  menu.addEventListener('focusout', onFocusOut)
+  menu.addEventListener('click', onClick)
+  menu.addEventListener('keydown', onKeyDown)
+  onCleanup(() => {
+    toggle.removeEventListener('click', onToggle)
+    toggle.removeEventListener('keydown', onToggle)
+    menu.removeEventListener('focusin', onFocusIn)
+    menu.removeEventListener('focusout', onFocusOut)
+    menu.removeEventListener('click', onClick)
+    menu.removeEventListener('keydown', onKeyDown)
+    root.style.removeProperty(MENU)
+  })
+}
+};})(window.__bergwerkGraphScripts=window.__bergwerkGraphScripts||{});</script><header class="g-108fdc1d-6cb08262"><div class="g-108fdc1d-09cc9d61"><div class="g-108fdc1d-3271abf9"><a class="graph-image-link" href="/" aria-current="page"><img class="g-108fdc1d-64463d56" src="/uploads/2d80e88a-73a4-4ce6-9a12-cb6659b43ada.svg" alt="Carl Hanser Verlag"/></a><div class="g-108fdc1d-8612d814"></div></div><ul class="g-108fdc1d-a3c49c83"><li class="g-74556928-29620a59"><div class="graph-binding"><a class="text-center block g-74556928-46d4b233" href="#" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.0.link.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.0.link.label" class="block w-full">Literatur</span></a></div><div class="g-803da3cc-2fa4a85e"><div class="graph-binding"><a class="text-center block g-803da3cc-f07fe193" href="https://www.hanser-literaturverlage.de/" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.0.unterpunkt1.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.0.unterpunkt1.label" class="block w-full">HANSER</span></a></div><div class="graph-binding"><a class="text-center block g-803da3cc-3d3a99c7" href="https://www.hanser-literaturverlage.de/verlage/hanser-berlin" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.0.unterpunkt2.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.0.unterpunkt2.label" class="block w-full">HANSER BERLIN</span></a></div><div class="graph-binding"><a class="text-center block g-803da3cc-bd89dbcf" href="https://www.hanser-literaturverlage.de/verlage/hanserblau" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.0.unterpunkt3.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.0.unterpunkt3.label" class="block w-full">HANSERBLAU</span></a></div><div class="graph-binding"><a class="text-center block g-803da3cc-1203bc26" href="https://www.hanser-literaturverlage.de/verlage/zsolnay" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.0.unterpunkt4.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.0.unterpunkt4.label" class="block w-full">ZSOLNAY</span></a></div><div class="graph-binding"><a class="text-center block g-803da3cc-3b0dacab" href="#" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.0.unterpunkt5.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.0.unterpunkt5.label" class="block w-full"></span></a></div></div></li><li class="g-74556928-29620a59"><div class="graph-binding"><a class="text-center block g-74556928-46d4b233" href="https://www.hanser-literaturverlage.de/verlage/hanser-kinderbuch" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.1.link.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.1.link.label" class="block w-full">Kinder- und Jugendbuch</span></a></div></li><li class="g-74556928-29620a59"><div class="graph-binding"><a class="text-center block g-74556928-46d4b233" href="#" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.2.link.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.2.link.label" class="block w-full">Fachbuch</span></a></div><div class="g-803da3cc-2fa4a85e"><div class="graph-binding"><a class="text-center block g-803da3cc-f07fe193" href="https://www.hanser-fachbuch.de/" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.2.unterpunkt1.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.2.unterpunkt1.label" class="block w-full">HANSER Fachbuch</span></a></div><div class="graph-binding"><a class="text-center block g-803da3cc-3d3a99c7" href="https://www.hanserpublications.com/default.aspx" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.2.unterpunkt2.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.2.unterpunkt2.label" class="block w-full">HANSER Publications</span></a></div><div class="graph-binding"><a class="text-center block g-803da3cc-bd89dbcf" href="#" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.2.unterpunkt3.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.2.unterpunkt3.label" class="block w-full"></span></a></div><div class="graph-binding"><a class="text-center block g-803da3cc-1203bc26" href="#" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.2.unterpunkt4.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.2.unterpunkt4.label" class="block w-full"></span></a></div><div class="graph-binding"><a class="text-center block g-803da3cc-3b0dacab" href="#" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.2.unterpunkt5.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.2.unterpunkt5.label" class="block w-full"></span></a></div></div></li><li class="g-74556928-29620a59"><div class="graph-binding"><a class="text-center block g-74556928-46d4b233" href="#" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.3.link.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.3.link.label" class="block w-full">Fachzeitschriften</span></a></div><div class="g-803da3cc-2fa4a85e"><div class="graph-binding"><a class="text-center block g-803da3cc-f07fe193" href="https://www.hanser-automotive.de/" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.3.unterpunkt1.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.3.unterpunkt1.label" class="block w-full">HANSER automotive</span></a></div><div class="graph-binding"><a class="text-center block g-803da3cc-3d3a99c7" href="https://www.form-werkzeug.de/" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.3.unterpunkt2.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.3.unterpunkt2.label" class="block w-full">FORM+Werkzeug</span></a></div><div class="graph-binding"><a class="text-center block g-803da3cc-bd89dbcf" href="https://www.kunststoffe.de/" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.3.unterpunkt3.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.3.unterpunkt3.label" class="block w-full">Kunststoffe/Plastics Insights</span></a></div><div class="graph-binding"><a class="text-center block g-803da3cc-1203bc26" href="https://www.qz-online.de/" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.3.unterpunkt4.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.3.unterpunkt4.label" class="block w-full">QZ Qualität und Zuverlässigkeit</span></a></div><div class="graph-binding"><a class="text-center block g-803da3cc-3b0dacab" href="https://www.werkstatt-betrieb.de/" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.3.unterpunkt5.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.3.unterpunkt5.label" class="block w-full">WB Werkstatt + Betrieb</span></a></div></div></li><li class="g-74556928-29620a59"><div class="graph-binding"><a class="text-center block g-74556928-46d4b233" href="#" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.4.link.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.4.link.label" class="block w-full">Specials</span></a></div><div class="g-803da3cc-2fa4a85e"><div class="graph-binding"><a class="text-center block g-803da3cc-f07fe193" href="https://www.hanser-fachbuch.de/eLearning/" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.4.unterpunkt1.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.4.unterpunkt1.label" class="block w-full">HANSER eCampus</span></a></div><div class="graph-binding"><a class="text-center block g-803da3cc-3d3a99c7" href="https://plastics.ai/" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.4.unterpunkt2.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.4.unterpunkt2.label" class="block w-full">plastics.ai</span></a></div><div class="graph-binding"><a class="text-center block g-803da3cc-bd89dbcf" href="https://qualitymanagement.ai/" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.4.unterpunkt3.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.4.unterpunkt3.label" class="block w-full">QualityManagement.ai</span></a></div><div class="graph-binding"><a class="text-center block g-803da3cc-1203bc26" href="#" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.4.unterpunkt4.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.4.unterpunkt4.label" class="block w-full"></span></a></div><div class="graph-binding"><a class="text-center block g-803da3cc-3b0dacab" href="#" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.4.unterpunkt5.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.4.unterpunkt5.label" class="block w-full"></span></a></div></div></li><li class="g-74556928-29620a59"><div class="graph-binding"><a class="text-center block g-74556928-46d4b233" href="https://karriere.hanser.de/" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.5.link.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.5.link.label" class="block w-full">Karriere</span></a></div></li><li class="g-74556928-29620a59"><div class="graph-binding"><a class="text-center block g-74556928-46d4b233" href="/nachhaltigkeit" style="--item-button-color:#bf4f00" data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.6.link.href"><span data-cms-field-id="536f9632-1437-5808-83e4-03062405a67a.inputs.navigation.6.link.label" class="block w-full">Nachhaltigkeit</span></a></div></li></ul></div></header></div><section class="section default module-layout with-content layout-horizontal layout-gap-md layout-align-stretch layout-sizing-equal"><div class="section-content"><div class="module-slot module-slot--horizontal layout-slot"><div class="graph-module g-838c7608"><style>.g-838c7608-f76da746{gap:0;color:#ffffff;height:100%;display:flex;background:var(--g-background, #b21f25);min-height:clamp(0px, calc((100vw - 767px) * 1000), 100cqw);text-align:center;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;flex-direction:column;letter-spacing:0.32px}
+.g-838c7608-b9db8bf5{gap:0;display:flex;padding:40px 40px 24px;align-items:stretch;flex-direction:column}
+@container graph-module (min-width:768px){.g-838c7608-b9db8bf5{min-height:189px}}
+.g-838c7608-7a3e944f{width:auto;height:40px;margin:0 auto 25px;max-width:none;object-fit:contain}
+.g-838c7608-258b1178{color:inherit;margin:0;font-size:30px;font-family:"Noto Serif", Georgia, "Times New Roman", serif;font-weight:500;line-height:36px;overflow-wrap:break-word;letter-spacing:0.32px;text-transform:uppercase}
+.g-838c7608-e8ee8334{color:inherit;margin:3px 0 0;font-size:18px;font-family:"Noto Serif", Georgia, "Times New Roman", serif;font-weight:500;line-height:22px}
+.g-838c7608-c52ca9bc{gap:0;display:flex;padding:0 40px 40px;flex-direction:column}
+.g-838c7608-2f9b30ec{gap:0;display:flex;align-items:stretch;flex-direction:column}
+.g-838c7608-80459218{margin:0 -21px;display:flex;padding:0 21px;transition:opacity 0.2s;justify-content:center}
+.g-838c7608-2f9b30ec:has(.g-838c7608-80459218:hover) .g-838c7608-80459218:not(:hover){opacity:0.3}
+@supports (anchor-name:--g-838c7608-46c32134){:where(.g-838c7608-2f9b30ec){position:relative;isolation:isolate;anchor-scope:--g-838c7608-46c32134}.g-838c7608-2f9b30ec > :not(.g-838c7608-46c32134):hover{anchor-name:--g-838c7608-46c32134}.g-838c7608-46c32134{position:absolute;z-index:-1;left:0;right:0;top:anchor(--g-838c7608-46c32134 top,0px);height:anchor-size(--g-838c7608-46c32134 height,0px);opacity:0;pointer-events:none;transition:opacity 0.2s linear,top 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s,height 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s}.g-838c7608-2f9b30ec:has(> :not(.g-838c7608-46c32134):hover) > .g-838c7608-46c32134{opacity:1;transition-delay:0s}}
+@supports not (anchor-name:--g-838c7608-46c32134){.g-838c7608-46c32134{display:none}}
+.g-838c7608-46c32134{height:30px;margin:4px -21px 0;background:rgba(255,255,255,0.2)}
+.g-838c7608-fb1bbfba{color:#ffffff;display:inline-block;padding:7px 26px 7px 0;font-size:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M0 4h11M8 1l3 3-3 3' fill='none' stroke='white' stroke-width='1.1'/%3E%3C/svg%3E") no-repeat right center / 12px 8px;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;font-weight:300;line-height:27px;border-radius:0;letter-spacing:0.32px;text-decoration:none}
+.g-838c7608-fb1bbfba:hover{font-weight:500}</style><article class="g-838c7608-f76da746" style="--g-background:#b21f25"><div class="g-838c7608-b9db8bf5"><img class="g-838c7608-7a3e944f" src="/uploads/0a7c4295-bf64-4999-945a-c6092cba3a11.svg" alt=""/><div class="graph-binding"><h2 class="g-838c7608-258b1178" data-cms-field-id="35139168-815d-4bd7-a548-9aa6c31932b1.inputs.title">Literatur</h2></div><div class="graph-binding"><p class="g-838c7608-e8ee8334" data-cms-field-id="35139168-815d-4bd7-a548-9aa6c31932b1.inputs.subtitle">Literatur- und Sachbücher</p></div></div><div class="g-838c7608-c52ca9bc"><div class="g-838c7608-2f9b30ec"><div class="g-838c7608-80459218"><div class="graph-binding"><a class="text-center block g-838c7608-fb1bbfba" href="https://www.hanser-literaturverlage.de/" style="--item-button-color:#bf4f00" data-cms-field-id="35139168-815d-4bd7-a548-9aa6c31932b1.inputs.links.0.link.href"><span data-cms-field-id="35139168-815d-4bd7-a548-9aa6c31932b1.inputs.links.0.link.label" class="block w-full">HANSER</span></a></div></div><div class="g-838c7608-80459218"><div class="graph-binding"><a class="text-center block g-838c7608-fb1bbfba" href="https://www.hanser-literaturverlage.de/verlage/hanser-berlin-c-68" style="--item-button-color:#bf4f00" data-cms-field-id="35139168-815d-4bd7-a548-9aa6c31932b1.inputs.links.1.link.href"><span data-cms-field-id="35139168-815d-4bd7-a548-9aa6c31932b1.inputs.links.1.link.label" class="block w-full">HANSER Berlin</span></a></div></div><div class="g-838c7608-80459218"><div class="graph-binding"><a class="text-center block g-838c7608-fb1bbfba" href="https://www.hanser-literaturverlage.de/verlage/hanserblau-c-70" style="--item-button-color:#bf4f00" data-cms-field-id="35139168-815d-4bd7-a548-9aa6c31932b1.inputs.links.2.link.href"><span data-cms-field-id="35139168-815d-4bd7-a548-9aa6c31932b1.inputs.links.2.link.label" class="block w-full">HANSERBLAU</span></a></div></div><div class="g-838c7608-80459218"><div class="graph-binding"><a class="text-center block g-838c7608-fb1bbfba" href="https://www.hanser-literaturverlage.de/verlage/zsolnay-c-71" style="--item-button-color:#bf4f00" data-cms-field-id="35139168-815d-4bd7-a548-9aa6c31932b1.inputs.links.3.link.href"><span data-cms-field-id="35139168-815d-4bd7-a548-9aa6c31932b1.inputs.links.3.link.label" class="block w-full">ZSOLNAY</span></a></div></div><span class="g-838c7608-46c32134" aria-hidden="true"></span></div></div></article></div><div class="graph-module g-838c7608"><style>.g-838c7608-f76da746{gap:0;color:#ffffff;height:100%;display:flex;background:var(--g-background, #b21f25);min-height:clamp(0px, calc((100vw - 767px) * 1000), 100cqw);text-align:center;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;flex-direction:column;letter-spacing:0.32px}
+.g-838c7608-b9db8bf5{gap:0;display:flex;padding:40px 40px 24px;align-items:stretch;flex-direction:column}
+@container graph-module (min-width:768px){.g-838c7608-b9db8bf5{min-height:189px}}
+.g-838c7608-7a3e944f{width:auto;height:40px;margin:0 auto 25px;max-width:none;object-fit:contain}
+.g-838c7608-258b1178{color:inherit;margin:0;font-size:30px;font-family:"Noto Serif", Georgia, "Times New Roman", serif;font-weight:500;line-height:36px;overflow-wrap:break-word;letter-spacing:0.32px;text-transform:uppercase}
+.g-838c7608-e8ee8334{color:inherit;margin:3px 0 0;font-size:18px;font-family:"Noto Serif", Georgia, "Times New Roman", serif;font-weight:500;line-height:22px}
+.g-838c7608-c52ca9bc{gap:0;display:flex;padding:0 40px 40px;flex-direction:column}
+.g-838c7608-2f9b30ec{gap:0;display:flex;align-items:stretch;flex-direction:column}
+.g-838c7608-80459218{margin:0 -21px;display:flex;padding:0 21px;transition:opacity 0.2s;justify-content:center}
+.g-838c7608-2f9b30ec:has(.g-838c7608-80459218:hover) .g-838c7608-80459218:not(:hover){opacity:0.3}
+@supports (anchor-name:--g-838c7608-46c32134){:where(.g-838c7608-2f9b30ec){position:relative;isolation:isolate;anchor-scope:--g-838c7608-46c32134}.g-838c7608-2f9b30ec > :not(.g-838c7608-46c32134):hover{anchor-name:--g-838c7608-46c32134}.g-838c7608-46c32134{position:absolute;z-index:-1;left:0;right:0;top:anchor(--g-838c7608-46c32134 top,0px);height:anchor-size(--g-838c7608-46c32134 height,0px);opacity:0;pointer-events:none;transition:opacity 0.2s linear,top 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s,height 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s}.g-838c7608-2f9b30ec:has(> :not(.g-838c7608-46c32134):hover) > .g-838c7608-46c32134{opacity:1;transition-delay:0s}}
+@supports not (anchor-name:--g-838c7608-46c32134){.g-838c7608-46c32134{display:none}}
+.g-838c7608-46c32134{height:30px;margin:4px -21px 0;background:rgba(255,255,255,0.2)}
+.g-838c7608-fb1bbfba{color:#ffffff;display:inline-block;padding:7px 26px 7px 0;font-size:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M0 4h11M8 1l3 3-3 3' fill='none' stroke='white' stroke-width='1.1'/%3E%3C/svg%3E") no-repeat right center / 12px 8px;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;font-weight:300;line-height:27px;border-radius:0;letter-spacing:0.32px;text-decoration:none}
+.g-838c7608-fb1bbfba:hover{font-weight:500}</style><article class="g-838c7608-f76da746" style="--g-background:#cf4b13"><div class="g-838c7608-b9db8bf5"><img class="g-838c7608-7a3e944f" src="/uploads/b594f4b6-a95d-4e0e-a31e-e2fa32b7d5c5.svg" alt=""/><div class="graph-binding"><h2 class="g-838c7608-258b1178" data-cms-field-id="1c899937-97c9-4b7c-a8f0-ab1a42fb236b.inputs.title">Kinder- und Jugendbuch</h2></div><div class="graph-binding"><p class="g-838c7608-e8ee8334" data-cms-field-id="1c899937-97c9-4b7c-a8f0-ab1a42fb236b.inputs.subtitle"></p></div></div><div class="g-838c7608-c52ca9bc"><div class="g-838c7608-2f9b30ec"><div class="g-838c7608-80459218"><div class="graph-binding"><a class="text-center block g-838c7608-fb1bbfba" href="https://www.hanser-literaturverlage.de/verlage/hanser-kinder-und-jugendbuch-c-69" style="--item-button-color:#bf4f00" data-cms-field-id="1c899937-97c9-4b7c-a8f0-ab1a42fb236b.inputs.links.0.link.href"><span data-cms-field-id="1c899937-97c9-4b7c-a8f0-ab1a42fb236b.inputs.links.0.link.label" class="block w-full">Kinder- und Jugendbuch</span></a></div></div><span class="g-838c7608-46c32134" aria-hidden="true"></span></div></div></article></div><div class="graph-module g-838c7608"><style>.g-838c7608-f76da746{gap:0;color:#ffffff;height:100%;display:flex;background:var(--g-background, #b21f25);min-height:clamp(0px, calc((100vw - 767px) * 1000), 100cqw);text-align:center;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;flex-direction:column;letter-spacing:0.32px}
+.g-838c7608-b9db8bf5{gap:0;display:flex;padding:40px 40px 24px;align-items:stretch;flex-direction:column}
+@container graph-module (min-width:768px){.g-838c7608-b9db8bf5{min-height:189px}}
+.g-838c7608-7a3e944f{width:auto;height:40px;margin:0 auto 25px;max-width:none;object-fit:contain}
+.g-838c7608-258b1178{color:inherit;margin:0;font-size:30px;font-family:"Noto Serif", Georgia, "Times New Roman", serif;font-weight:500;line-height:36px;overflow-wrap:break-word;letter-spacing:0.32px;text-transform:uppercase}
+.g-838c7608-e8ee8334{color:inherit;margin:3px 0 0;font-size:18px;font-family:"Noto Serif", Georgia, "Times New Roman", serif;font-weight:500;line-height:22px}
+.g-838c7608-c52ca9bc{gap:0;display:flex;padding:0 40px 40px;flex-direction:column}
+.g-838c7608-2f9b30ec{gap:0;display:flex;align-items:stretch;flex-direction:column}
+.g-838c7608-80459218{margin:0 -21px;display:flex;padding:0 21px;transition:opacity 0.2s;justify-content:center}
+.g-838c7608-2f9b30ec:has(.g-838c7608-80459218:hover) .g-838c7608-80459218:not(:hover){opacity:0.3}
+@supports (anchor-name:--g-838c7608-46c32134){:where(.g-838c7608-2f9b30ec){position:relative;isolation:isolate;anchor-scope:--g-838c7608-46c32134}.g-838c7608-2f9b30ec > :not(.g-838c7608-46c32134):hover{anchor-name:--g-838c7608-46c32134}.g-838c7608-46c32134{position:absolute;z-index:-1;left:0;right:0;top:anchor(--g-838c7608-46c32134 top,0px);height:anchor-size(--g-838c7608-46c32134 height,0px);opacity:0;pointer-events:none;transition:opacity 0.2s linear,top 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s,height 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s}.g-838c7608-2f9b30ec:has(> :not(.g-838c7608-46c32134):hover) > .g-838c7608-46c32134{opacity:1;transition-delay:0s}}
+@supports not (anchor-name:--g-838c7608-46c32134){.g-838c7608-46c32134{display:none}}
+.g-838c7608-46c32134{height:30px;margin:4px -21px 0;background:rgba(255,255,255,0.2)}
+.g-838c7608-fb1bbfba{color:#ffffff;display:inline-block;padding:7px 26px 7px 0;font-size:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M0 4h11M8 1l3 3-3 3' fill='none' stroke='white' stroke-width='1.1'/%3E%3C/svg%3E") no-repeat right center / 12px 8px;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;font-weight:300;line-height:27px;border-radius:0;letter-spacing:0.32px;text-decoration:none}
+.g-838c7608-fb1bbfba:hover{font-weight:500}</style><article class="g-838c7608-f76da746" style="--g-background:#354f78"><div class="g-838c7608-b9db8bf5"><img class="g-838c7608-7a3e944f" src="/uploads/44d268e7-d298-482a-b69d-1a23e29c0ad9.svg" alt=""/><div class="graph-binding"><h2 class="g-838c7608-258b1178" data-cms-field-id="45f0c6e9-a676-4b95-8757-87f1be85222a.inputs.title">Fachbuch</h2></div><div class="graph-binding"><p class="g-838c7608-e8ee8334" data-cms-field-id="45f0c6e9-a676-4b95-8757-87f1be85222a.inputs.subtitle"></p></div></div><div class="g-838c7608-c52ca9bc"><div class="g-838c7608-2f9b30ec"><div class="g-838c7608-80459218"><div class="graph-binding"><a class="text-center block g-838c7608-fb1bbfba" href="https://www.hanser-fachbuch.de" style="--item-button-color:#bf4f00" data-cms-field-id="45f0c6e9-a676-4b95-8757-87f1be85222a.inputs.links.0.link.href"><span data-cms-field-id="45f0c6e9-a676-4b95-8757-87f1be85222a.inputs.links.0.link.label" class="block w-full">HANSER Fachbuch</span></a></div></div><div class="g-838c7608-80459218"><div class="graph-binding"><a class="text-center block g-838c7608-fb1bbfba" href="http://www.hanserpublications.com/" style="--item-button-color:#bf4f00" data-cms-field-id="45f0c6e9-a676-4b95-8757-87f1be85222a.inputs.links.1.link.href"><span data-cms-field-id="45f0c6e9-a676-4b95-8757-87f1be85222a.inputs.links.1.link.label" class="block w-full">HANSER Publications</span></a></div></div><span class="g-838c7608-46c32134" aria-hidden="true"></span></div></div></article></div></div></div></section><section class="section default module-layout with-content layout-horizontal layout-gap-md layout-align-stretch layout-sizing-equal"><div class="section-content"><div class="module-slot module-slot--horizontal layout-slot"><div class="graph-module g-838c7608"><style>.g-838c7608-f76da746{gap:0;color:#ffffff;height:100%;display:flex;background:var(--g-background, #b21f25);min-height:clamp(0px, calc((100vw - 767px) * 1000), 100cqw);text-align:center;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;flex-direction:column;letter-spacing:0.32px}
+.g-838c7608-b9db8bf5{gap:0;display:flex;padding:40px 40px 24px;align-items:stretch;flex-direction:column}
+@container graph-module (min-width:768px){.g-838c7608-b9db8bf5{min-height:189px}}
+.g-838c7608-7a3e944f{width:auto;height:40px;margin:0 auto 25px;max-width:none;object-fit:contain}
+.g-838c7608-258b1178{color:inherit;margin:0;font-size:30px;font-family:"Noto Serif", Georgia, "Times New Roman", serif;font-weight:500;line-height:36px;overflow-wrap:break-word;letter-spacing:0.32px;text-transform:uppercase}
+.g-838c7608-e8ee8334{color:inherit;margin:3px 0 0;font-size:18px;font-family:"Noto Serif", Georgia, "Times New Roman", serif;font-weight:500;line-height:22px}
+.g-838c7608-c52ca9bc{gap:0;display:flex;padding:0 40px 40px;flex-direction:column}
+.g-838c7608-2f9b30ec{gap:0;display:flex;align-items:stretch;flex-direction:column}
+.g-838c7608-80459218{margin:0 -21px;display:flex;padding:0 21px;transition:opacity 0.2s;justify-content:center}
+.g-838c7608-2f9b30ec:has(.g-838c7608-80459218:hover) .g-838c7608-80459218:not(:hover){opacity:0.3}
+@supports (anchor-name:--g-838c7608-46c32134){:where(.g-838c7608-2f9b30ec){position:relative;isolation:isolate;anchor-scope:--g-838c7608-46c32134}.g-838c7608-2f9b30ec > :not(.g-838c7608-46c32134):hover{anchor-name:--g-838c7608-46c32134}.g-838c7608-46c32134{position:absolute;z-index:-1;left:0;right:0;top:anchor(--g-838c7608-46c32134 top,0px);height:anchor-size(--g-838c7608-46c32134 height,0px);opacity:0;pointer-events:none;transition:opacity 0.2s linear,top 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s,height 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s}.g-838c7608-2f9b30ec:has(> :not(.g-838c7608-46c32134):hover) > .g-838c7608-46c32134{opacity:1;transition-delay:0s}}
+@supports not (anchor-name:--g-838c7608-46c32134){.g-838c7608-46c32134{display:none}}
+.g-838c7608-46c32134{height:30px;margin:4px -21px 0;background:rgba(255,255,255,0.2)}
+.g-838c7608-fb1bbfba{color:#ffffff;display:inline-block;padding:7px 26px 7px 0;font-size:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M0 4h11M8 1l3 3-3 3' fill='none' stroke='white' stroke-width='1.1'/%3E%3C/svg%3E") no-repeat right center / 12px 8px;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;font-weight:300;line-height:27px;border-radius:0;letter-spacing:0.32px;text-decoration:none}
+.g-838c7608-fb1bbfba:hover{font-weight:500}</style><article class="g-838c7608-f76da746" style="--g-background:#2a7e80"><div class="g-838c7608-b9db8bf5"><img class="g-838c7608-7a3e944f" src="/uploads/4b4849c2-c38b-4467-a4ff-692030ff3a9c.svg" alt=""/><div class="graph-binding"><h2 class="g-838c7608-258b1178" data-cms-field-id="ae191e52-9297-4286-b9eb-e243f099ef46.inputs.title">Fachzeitschriften</h2></div><div class="graph-binding"><p class="g-838c7608-e8ee8334" data-cms-field-id="ae191e52-9297-4286-b9eb-e243f099ef46.inputs.subtitle">Fachportale</p></div></div><div class="g-838c7608-c52ca9bc"><div class="g-838c7608-2f9b30ec"><div class="g-838c7608-80459218"><div class="graph-binding"><a class="text-center block g-838c7608-fb1bbfba" href="https://www.hanser-automotive.de/" style="--item-button-color:#bf4f00" data-cms-field-id="ae191e52-9297-4286-b9eb-e243f099ef46.inputs.links.0.link.href"><span data-cms-field-id="ae191e52-9297-4286-b9eb-e243f099ef46.inputs.links.0.link.label" class="block w-full">HANSER automotive</span></a></div></div><div class="g-838c7608-80459218"><div class="graph-binding"><a class="text-center block g-838c7608-fb1bbfba" href="https://www.form-werkzeug.de/" style="--item-button-color:#bf4f00" data-cms-field-id="ae191e52-9297-4286-b9eb-e243f099ef46.inputs.links.1.link.href"><span data-cms-field-id="ae191e52-9297-4286-b9eb-e243f099ef46.inputs.links.1.link.label" class="block w-full">FORM+Werkzeug</span></a></div></div><div class="g-838c7608-80459218"><div class="graph-binding"><a class="text-center block g-838c7608-fb1bbfba" href="https://www.kunststoffe.de/" style="--item-button-color:#bf4f00" data-cms-field-id="ae191e52-9297-4286-b9eb-e243f099ef46.inputs.links.2.link.href"><span data-cms-field-id="ae191e52-9297-4286-b9eb-e243f099ef46.inputs.links.2.link.label" class="block w-full">Kunststoffe/Plastics Insights</span></a></div></div><div class="g-838c7608-80459218"><div class="graph-binding"><a class="text-center block g-838c7608-fb1bbfba" href="https://www.qz-online.de/" style="--item-button-color:#bf4f00" data-cms-field-id="ae191e52-9297-4286-b9eb-e243f099ef46.inputs.links.3.link.href"><span data-cms-field-id="ae191e52-9297-4286-b9eb-e243f099ef46.inputs.links.3.link.label" class="block w-full">QZ Qualität und Zuverlässigkeit</span></a></div></div><div class="g-838c7608-80459218"><div class="graph-binding"><a class="text-center block g-838c7608-fb1bbfba" href="https://www.werkstatt-betrieb.de/" style="--item-button-color:#bf4f00" data-cms-field-id="ae191e52-9297-4286-b9eb-e243f099ef46.inputs.links.4.link.href"><span data-cms-field-id="ae191e52-9297-4286-b9eb-e243f099ef46.inputs.links.4.link.label" class="block w-full">WB Werkstatt + Betrieb</span></a></div></div><span class="g-838c7608-46c32134" aria-hidden="true"></span></div></div></article></div><div class="graph-module g-838c7608"><style>.g-838c7608-f76da746{gap:0;color:#ffffff;height:100%;display:flex;background:var(--g-background, #b21f25);min-height:clamp(0px, calc((100vw - 767px) * 1000), 100cqw);text-align:center;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;flex-direction:column;letter-spacing:0.32px}
+.g-838c7608-b9db8bf5{gap:0;display:flex;padding:40px 40px 24px;align-items:stretch;flex-direction:column}
+@container graph-module (min-width:768px){.g-838c7608-b9db8bf5{min-height:189px}}
+.g-838c7608-7a3e944f{width:auto;height:40px;margin:0 auto 25px;max-width:none;object-fit:contain}
+.g-838c7608-258b1178{color:inherit;margin:0;font-size:30px;font-family:"Noto Serif", Georgia, "Times New Roman", serif;font-weight:500;line-height:36px;overflow-wrap:break-word;letter-spacing:0.32px;text-transform:uppercase}
+.g-838c7608-e8ee8334{color:inherit;margin:3px 0 0;font-size:18px;font-family:"Noto Serif", Georgia, "Times New Roman", serif;font-weight:500;line-height:22px}
+.g-838c7608-c52ca9bc{gap:0;display:flex;padding:0 40px 40px;flex-direction:column}
+.g-838c7608-2f9b30ec{gap:0;display:flex;align-items:stretch;flex-direction:column}
+.g-838c7608-80459218{margin:0 -21px;display:flex;padding:0 21px;transition:opacity 0.2s;justify-content:center}
+.g-838c7608-2f9b30ec:has(.g-838c7608-80459218:hover) .g-838c7608-80459218:not(:hover){opacity:0.3}
+@supports (anchor-name:--g-838c7608-46c32134){:where(.g-838c7608-2f9b30ec){position:relative;isolation:isolate;anchor-scope:--g-838c7608-46c32134}.g-838c7608-2f9b30ec > :not(.g-838c7608-46c32134):hover{anchor-name:--g-838c7608-46c32134}.g-838c7608-46c32134{position:absolute;z-index:-1;left:0;right:0;top:anchor(--g-838c7608-46c32134 top,0px);height:anchor-size(--g-838c7608-46c32134 height,0px);opacity:0;pointer-events:none;transition:opacity 0.2s linear,top 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s,height 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s}.g-838c7608-2f9b30ec:has(> :not(.g-838c7608-46c32134):hover) > .g-838c7608-46c32134{opacity:1;transition-delay:0s}}
+@supports not (anchor-name:--g-838c7608-46c32134){.g-838c7608-46c32134{display:none}}
+.g-838c7608-46c32134{height:30px;margin:4px -21px 0;background:rgba(255,255,255,0.2)}
+.g-838c7608-fb1bbfba{color:#ffffff;display:inline-block;padding:7px 26px 7px 0;font-size:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M0 4h11M8 1l3 3-3 3' fill='none' stroke='white' stroke-width='1.1'/%3E%3C/svg%3E") no-repeat right center / 12px 8px;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;font-weight:300;line-height:27px;border-radius:0;letter-spacing:0.32px;text-decoration:none}
+.g-838c7608-fb1bbfba:hover{font-weight:500}</style><article class="g-838c7608-f76da746" style="--g-background:#465997"><div class="g-838c7608-b9db8bf5"><img class="g-838c7608-7a3e944f" src="/uploads/c3459a95-74cf-4ba8-97cc-ab7661ef175e.svg" alt=""/><div class="graph-binding"><h2 class="g-838c7608-258b1178" data-cms-field-id="661f699b-9ecf-466e-beb1-870fd18451db.inputs.title">Specials</h2></div><div class="graph-binding"><p class="g-838c7608-e8ee8334" data-cms-field-id="661f699b-9ecf-466e-beb1-870fd18451db.inputs.subtitle"></p></div></div><div class="g-838c7608-c52ca9bc"><div class="g-838c7608-2f9b30ec"><div class="g-838c7608-80459218"><div class="graph-binding"><a class="text-center block g-838c7608-fb1bbfba" href="https://plastics.ai/" style="--item-button-color:#bf4f00" data-cms-field-id="661f699b-9ecf-466e-beb1-870fd18451db.inputs.links.0.link.href"><span data-cms-field-id="661f699b-9ecf-466e-beb1-870fd18451db.inputs.links.0.link.label" class="block w-full">plastics.ai</span></a></div></div><div class="g-838c7608-80459218"><div class="graph-binding"><a class="text-center block g-838c7608-fb1bbfba" href="https://qualitymanagement.ai/" style="--item-button-color:#bf4f00" data-cms-field-id="661f699b-9ecf-466e-beb1-870fd18451db.inputs.links.1.link.href"><span data-cms-field-id="661f699b-9ecf-466e-beb1-870fd18451db.inputs.links.1.link.label" class="block w-full">QualityManagement.ai</span></a></div></div><div class="g-838c7608-80459218"><div class="graph-binding"><a class="text-center block g-838c7608-fb1bbfba" href="https://hanser-ecampus.de/" style="--item-button-color:#bf4f00" data-cms-field-id="661f699b-9ecf-466e-beb1-870fd18451db.inputs.links.2.link.href"><span data-cms-field-id="661f699b-9ecf-466e-beb1-870fd18451db.inputs.links.2.link.label" class="block w-full">HANSER eCampus</span></a></div></div><span class="g-838c7608-46c32134" aria-hidden="true"></span></div></div></article></div><div class="graph-module g-838c7608"><style>.g-838c7608-f76da746{gap:0;color:#ffffff;height:100%;display:flex;background:var(--g-background, #b21f25);min-height:clamp(0px, calc((100vw - 767px) * 1000), 100cqw);text-align:center;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;flex-direction:column;letter-spacing:0.32px}
+.g-838c7608-b9db8bf5{gap:0;display:flex;padding:40px 40px 24px;align-items:stretch;flex-direction:column}
+@container graph-module (min-width:768px){.g-838c7608-b9db8bf5{min-height:189px}}
+.g-838c7608-7a3e944f{width:auto;height:40px;margin:0 auto 25px;max-width:none;object-fit:contain}
+.g-838c7608-258b1178{color:inherit;margin:0;font-size:30px;font-family:"Noto Serif", Georgia, "Times New Roman", serif;font-weight:500;line-height:36px;overflow-wrap:break-word;letter-spacing:0.32px;text-transform:uppercase}
+.g-838c7608-e8ee8334{color:inherit;margin:3px 0 0;font-size:18px;font-family:"Noto Serif", Georgia, "Times New Roman", serif;font-weight:500;line-height:22px}
+.g-838c7608-c52ca9bc{gap:0;display:flex;padding:0 40px 40px;flex-direction:column}
+.g-838c7608-2f9b30ec{gap:0;display:flex;align-items:stretch;flex-direction:column}
+.g-838c7608-80459218{margin:0 -21px;display:flex;padding:0 21px;transition:opacity 0.2s;justify-content:center}
+.g-838c7608-2f9b30ec:has(.g-838c7608-80459218:hover) .g-838c7608-80459218:not(:hover){opacity:0.3}
+@supports (anchor-name:--g-838c7608-46c32134){:where(.g-838c7608-2f9b30ec){position:relative;isolation:isolate;anchor-scope:--g-838c7608-46c32134}.g-838c7608-2f9b30ec > :not(.g-838c7608-46c32134):hover{anchor-name:--g-838c7608-46c32134}.g-838c7608-46c32134{position:absolute;z-index:-1;left:0;right:0;top:anchor(--g-838c7608-46c32134 top,0px);height:anchor-size(--g-838c7608-46c32134 height,0px);opacity:0;pointer-events:none;transition:opacity 0.2s linear,top 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s,height 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s}.g-838c7608-2f9b30ec:has(> :not(.g-838c7608-46c32134):hover) > .g-838c7608-46c32134{opacity:1;transition-delay:0s}}
+@supports not (anchor-name:--g-838c7608-46c32134){.g-838c7608-46c32134{display:none}}
+.g-838c7608-46c32134{height:30px;margin:4px -21px 0;background:rgba(255,255,255,0.2)}
+.g-838c7608-fb1bbfba{color:#ffffff;display:inline-block;padding:7px 26px 7px 0;font-size:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M0 4h11M8 1l3 3-3 3' fill='none' stroke='white' stroke-width='1.1'/%3E%3C/svg%3E") no-repeat right center / 12px 8px;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;font-weight:300;line-height:27px;border-radius:0;letter-spacing:0.32px;text-decoration:none}
+.g-838c7608-fb1bbfba:hover{font-weight:500}</style><article class="g-838c7608-f76da746" style="--g-background:#663a5f"><div class="g-838c7608-b9db8bf5"><img class="g-838c7608-7a3e944f" src="/uploads/897d64cb-bc66-41a7-8cfd-5d9f7e1abe21.svg" alt=""/><div class="graph-binding"><h2 class="g-838c7608-258b1178" data-cms-field-id="55e41393-9851-4a4a-813f-e87083ef7992.inputs.title">Karriere</h2></div><div class="graph-binding"><p class="g-838c7608-e8ee8334" data-cms-field-id="55e41393-9851-4a4a-813f-e87083ef7992.inputs.subtitle"></p></div></div><div class="g-838c7608-c52ca9bc"><div class="g-838c7608-2f9b30ec"><div class="g-838c7608-80459218"><div class="graph-binding"><a class="text-center block g-838c7608-fb1bbfba" href="https://karriere.hanser.de/" style="--item-button-color:#bf4f00" data-cms-field-id="55e41393-9851-4a4a-813f-e87083ef7992.inputs.links.0.link.href"><span data-cms-field-id="55e41393-9851-4a4a-813f-e87083ef7992.inputs.links.0.link.label" class="block w-full">Karriere bei HANSER</span></a></div></div><div class="g-838c7608-80459218"><div class="graph-binding"><a class="text-center block g-838c7608-fb1bbfba" href="https://karriere.hanser.de/#jobliste" style="--item-button-color:#bf4f00" data-cms-field-id="55e41393-9851-4a4a-813f-e87083ef7992.inputs.links.1.link.href"><span data-cms-field-id="55e41393-9851-4a4a-813f-e87083ef7992.inputs.links.1.link.label" class="block w-full">Stellenangebote</span></a></div></div><span class="g-838c7608-46c32134" aria-hidden="true"></span></div></div></article></div></div></div></section><div class="graph-module g-5fdf909c"><style>.g-5fdf909c-ede60793{gap:0;margin:0 auto;display:flex;padding:100px 15px 30px;max-width:1392px;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;flex-direction:column}
+.g-5fdf909c-9bde7883{color:#595959;margin:0 0 5px;font-size:28px;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;font-weight:400;line-height:33.6px;letter-spacing:0.32px;text-transform:uppercase}
+.g-5fdf909c-6abee1ac{margin:0 0 10px;display:block;border-bottom:3px dotted #a8a8a8}</style><section class="g-5fdf909c-ede60793"><div class="graph-binding"><h2 class="g-5fdf909c-9bde7883" data-cms-field-id="d9e20af9-be7f-4e9e-b1ca-ce5198c17504.inputs.title">Hanser Service</h2></div><div class="g-5fdf909c-6abee1ac"></div></section></div><section class="section default module-layout with-content layout-horizontal layout-gap-md layout-align-stretch layout-sizing-equal"><div class="section-content"><div class="module-slot module-slot--horizontal layout-slot"><div class="graph-module g-acfc808f"><style>.g-acfc808f-20a2ad1a{gap:0;color:#ffffff;height:100%;display:flex;background:var(--g-background, #707070);text-align:center;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;flex-direction:column;letter-spacing:0.32px}
+.g-acfc808f-e77cc259{gap:0;display:flex;padding:30px 40px 0;flex-direction:column}
+.g-acfc808f-65138d05{color:inherit;margin:0;font-size:30px;font-family:"Noto Serif", Georgia, "Times New Roman", serif;font-weight:500;line-height:36px;overflow-wrap:break-word;letter-spacing:0.32px;text-transform:uppercase}
+.g-acfc808f-f42faef0{gap:0;display:flex;padding:10px 40px 30px;flex-direction:column}
+.g-acfc808f-d91891c9{gap:0;display:flex;align-items:stretch;flex-direction:column}
+.g-acfc808f-22a3bfd2{margin:0 -21px;display:flex;padding:0 21px;transition:opacity 0.2s;justify-content:center}
+.g-acfc808f-d91891c9:has(.g-acfc808f-22a3bfd2:hover) .g-acfc808f-22a3bfd2:not(:hover){opacity:0.3}
+@supports (anchor-name:--g-acfc808f-ca8acda5){:where(.g-acfc808f-d91891c9){position:relative;isolation:isolate;anchor-scope:--g-acfc808f-ca8acda5}.g-acfc808f-d91891c9 > :not(.g-acfc808f-ca8acda5):hover{anchor-name:--g-acfc808f-ca8acda5}.g-acfc808f-ca8acda5{position:absolute;z-index:-1;left:0;right:0;top:anchor(--g-acfc808f-ca8acda5 top,0px);height:anchor-size(--g-acfc808f-ca8acda5 height,0px);opacity:0;pointer-events:none;transition:opacity 0.2s linear,top 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s,height 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s}.g-acfc808f-d91891c9:has(> :not(.g-acfc808f-ca8acda5):hover) > .g-acfc808f-ca8acda5{opacity:1;transition-delay:0s}}
+@supports not (anchor-name:--g-acfc808f-ca8acda5){.g-acfc808f-ca8acda5{display:none}}
+.g-acfc808f-ca8acda5{height:30px;margin:4px -21px 0;background:rgba(255,255,255,0.2)}
+.g-acfc808f-44e690fb{color:#ffffff;display:inline-block;padding:7px 26px 7px 0;font-size:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M0 4h11M8 1l3 3-3 3' fill='none' stroke='white' stroke-width='1.1'/%3E%3C/svg%3E") no-repeat right center / 12px 8px;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;font-weight:300;line-height:27px;border-radius:0;letter-spacing:0.32px;text-decoration:none}
+.g-acfc808f-44e690fb:hover{font-weight:500}</style><article class="g-acfc808f-20a2ad1a" style="--g-background:#707070"><div class="g-acfc808f-e77cc259"><div class="graph-binding"><h3 class="g-acfc808f-65138d05" data-cms-field-id="154df69e-3d45-41c6-8a0b-057e26144923.inputs.title">Presse</h3></div></div><div class="g-acfc808f-f42faef0"><div class="g-acfc808f-d91891c9"><div class="g-acfc808f-22a3bfd2"><div class="graph-binding"><a class="text-center block g-acfc808f-44e690fb" href="https://www.hanser-literaturverlage.de/service/presse-c-49" style="--item-button-color:#bf4f00" data-cms-field-id="154df69e-3d45-41c6-8a0b-057e26144923.inputs.links.0.link.href"><span data-cms-field-id="154df69e-3d45-41c6-8a0b-057e26144923.inputs.links.0.link.label" class="block w-full">Literaturverlag</span></a></div></div><div class="g-acfc808f-22a3bfd2"><div class="graph-binding"><a class="text-center block g-acfc808f-44e690fb" href="https://www.hanser-fachbuch.de/presse" style="--item-button-color:#bf4f00" data-cms-field-id="154df69e-3d45-41c6-8a0b-057e26144923.inputs.links.1.link.href"><span data-cms-field-id="154df69e-3d45-41c6-8a0b-057e26144923.inputs.links.1.link.label" class="block w-full">Fachverlag</span></a></div></div><span class="g-acfc808f-ca8acda5" aria-hidden="true"></span></div></div></article></div><div class="graph-module g-acfc808f"><style>.g-acfc808f-20a2ad1a{gap:0;color:#ffffff;height:100%;display:flex;background:var(--g-background, #707070);text-align:center;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;flex-direction:column;letter-spacing:0.32px}
+.g-acfc808f-e77cc259{gap:0;display:flex;padding:30px 40px 0;flex-direction:column}
+.g-acfc808f-65138d05{color:inherit;margin:0;font-size:30px;font-family:"Noto Serif", Georgia, "Times New Roman", serif;font-weight:500;line-height:36px;overflow-wrap:break-word;letter-spacing:0.32px;text-transform:uppercase}
+.g-acfc808f-f42faef0{gap:0;display:flex;padding:10px 40px 30px;flex-direction:column}
+.g-acfc808f-d91891c9{gap:0;display:flex;align-items:stretch;flex-direction:column}
+.g-acfc808f-22a3bfd2{margin:0 -21px;display:flex;padding:0 21px;transition:opacity 0.2s;justify-content:center}
+.g-acfc808f-d91891c9:has(.g-acfc808f-22a3bfd2:hover) .g-acfc808f-22a3bfd2:not(:hover){opacity:0.3}
+@supports (anchor-name:--g-acfc808f-ca8acda5){:where(.g-acfc808f-d91891c9){position:relative;isolation:isolate;anchor-scope:--g-acfc808f-ca8acda5}.g-acfc808f-d91891c9 > :not(.g-acfc808f-ca8acda5):hover{anchor-name:--g-acfc808f-ca8acda5}.g-acfc808f-ca8acda5{position:absolute;z-index:-1;left:0;right:0;top:anchor(--g-acfc808f-ca8acda5 top,0px);height:anchor-size(--g-acfc808f-ca8acda5 height,0px);opacity:0;pointer-events:none;transition:opacity 0.2s linear,top 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s,height 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s}.g-acfc808f-d91891c9:has(> :not(.g-acfc808f-ca8acda5):hover) > .g-acfc808f-ca8acda5{opacity:1;transition-delay:0s}}
+@supports not (anchor-name:--g-acfc808f-ca8acda5){.g-acfc808f-ca8acda5{display:none}}
+.g-acfc808f-ca8acda5{height:30px;margin:4px -21px 0;background:rgba(255,255,255,0.2)}
+.g-acfc808f-44e690fb{color:#ffffff;display:inline-block;padding:7px 26px 7px 0;font-size:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M0 4h11M8 1l3 3-3 3' fill='none' stroke='white' stroke-width='1.1'/%3E%3C/svg%3E") no-repeat right center / 12px 8px;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;font-weight:300;line-height:27px;border-radius:0;letter-spacing:0.32px;text-decoration:none}
+.g-acfc808f-44e690fb:hover{font-weight:500}</style><article class="g-acfc808f-20a2ad1a" style="--g-background:#999999"><div class="g-acfc808f-e77cc259"><div class="graph-binding"><h3 class="g-acfc808f-65138d05" data-cms-field-id="10c6b402-ad52-464b-b81f-3b05f95bcbc0.inputs.title">Buchhandel</h3></div></div><div class="g-acfc808f-f42faef0"><div class="g-acfc808f-d91891c9"><div class="g-acfc808f-22a3bfd2"><div class="graph-binding"><a class="text-center block g-acfc808f-44e690fb" href="https://www.hanser-literaturverlage.de/service/buchhandel-c-48" style="--item-button-color:#bf4f00" data-cms-field-id="10c6b402-ad52-464b-b81f-3b05f95bcbc0.inputs.links.0.link.href"><span data-cms-field-id="10c6b402-ad52-464b-b81f-3b05f95bcbc0.inputs.links.0.link.label" class="block w-full">Literaturverlag</span></a></div></div><div class="g-acfc808f-22a3bfd2"><div class="graph-binding"><a class="text-center block g-acfc808f-44e690fb" href="https://www.hanser-fachbuch.de/handel" style="--item-button-color:#bf4f00" data-cms-field-id="10c6b402-ad52-464b-b81f-3b05f95bcbc0.inputs.links.1.link.href"><span data-cms-field-id="10c6b402-ad52-464b-b81f-3b05f95bcbc0.inputs.links.1.link.label" class="block w-full">Fachverlag</span></a></div></div><span class="g-acfc808f-ca8acda5" aria-hidden="true"></span></div></div></article></div><div class="graph-module g-acfc808f"><style>.g-acfc808f-20a2ad1a{gap:0;color:#ffffff;height:100%;display:flex;background:var(--g-background, #707070);text-align:center;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;flex-direction:column;letter-spacing:0.32px}
+.g-acfc808f-e77cc259{gap:0;display:flex;padding:30px 40px 0;flex-direction:column}
+.g-acfc808f-65138d05{color:inherit;margin:0;font-size:30px;font-family:"Noto Serif", Georgia, "Times New Roman", serif;font-weight:500;line-height:36px;overflow-wrap:break-word;letter-spacing:0.32px;text-transform:uppercase}
+.g-acfc808f-f42faef0{gap:0;display:flex;padding:10px 40px 30px;flex-direction:column}
+.g-acfc808f-d91891c9{gap:0;display:flex;align-items:stretch;flex-direction:column}
+.g-acfc808f-22a3bfd2{margin:0 -21px;display:flex;padding:0 21px;transition:opacity 0.2s;justify-content:center}
+.g-acfc808f-d91891c9:has(.g-acfc808f-22a3bfd2:hover) .g-acfc808f-22a3bfd2:not(:hover){opacity:0.3}
+@supports (anchor-name:--g-acfc808f-ca8acda5){:where(.g-acfc808f-d91891c9){position:relative;isolation:isolate;anchor-scope:--g-acfc808f-ca8acda5}.g-acfc808f-d91891c9 > :not(.g-acfc808f-ca8acda5):hover{anchor-name:--g-acfc808f-ca8acda5}.g-acfc808f-ca8acda5{position:absolute;z-index:-1;left:0;right:0;top:anchor(--g-acfc808f-ca8acda5 top,0px);height:anchor-size(--g-acfc808f-ca8acda5 height,0px);opacity:0;pointer-events:none;transition:opacity 0.2s linear,top 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s,height 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s}.g-acfc808f-d91891c9:has(> :not(.g-acfc808f-ca8acda5):hover) > .g-acfc808f-ca8acda5{opacity:1;transition-delay:0s}}
+@supports not (anchor-name:--g-acfc808f-ca8acda5){.g-acfc808f-ca8acda5{display:none}}
+.g-acfc808f-ca8acda5{height:30px;margin:4px -21px 0;background:rgba(255,255,255,0.2)}
+.g-acfc808f-44e690fb{color:#ffffff;display:inline-block;padding:7px 26px 7px 0;font-size:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M0 4h11M8 1l3 3-3 3' fill='none' stroke='white' stroke-width='1.1'/%3E%3C/svg%3E") no-repeat right center / 12px 8px;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;font-weight:300;line-height:27px;border-radius:0;letter-spacing:0.32px;text-decoration:none}
+.g-acfc808f-44e690fb:hover{font-weight:500}</style><article class="g-acfc808f-20a2ad1a" style="--g-background:#707070"><div class="g-acfc808f-e77cc259"><div class="graph-binding"><h3 class="g-acfc808f-65138d05" data-cms-field-id="884b2bbb-fbf6-40c6-91e0-c74c4fc35ba7.inputs.title">Kunden</h3></div></div><div class="g-acfc808f-f42faef0"><div class="g-acfc808f-d91891c9"><div class="g-acfc808f-22a3bfd2"><div class="graph-binding"><a class="text-center block g-acfc808f-44e690fb" href="https://www.hanser-literaturverlage.de/kundenservice-c-23" style="--item-button-color:#bf4f00" data-cms-field-id="884b2bbb-fbf6-40c6-91e0-c74c4fc35ba7.inputs.links.0.link.href"><span data-cms-field-id="884b2bbb-fbf6-40c6-91e0-c74c4fc35ba7.inputs.links.0.link.label" class="block w-full">Literaturverlag</span></a></div></div><div class="g-acfc808f-22a3bfd2"><div class="graph-binding"><a class="text-center block g-acfc808f-44e690fb" href="https://www.hanser-kundencenter.de" style="--item-button-color:#bf4f00" data-cms-field-id="884b2bbb-fbf6-40c6-91e0-c74c4fc35ba7.inputs.links.1.link.href"><span data-cms-field-id="884b2bbb-fbf6-40c6-91e0-c74c4fc35ba7.inputs.links.1.link.label" class="block w-full">Fachverlag</span></a></div></div><span class="g-acfc808f-ca8acda5" aria-hidden="true"></span></div></div></article></div><div class="graph-module g-acfc808f"><style>.g-acfc808f-20a2ad1a{gap:0;color:#ffffff;height:100%;display:flex;background:var(--g-background, #707070);text-align:center;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;flex-direction:column;letter-spacing:0.32px}
+.g-acfc808f-e77cc259{gap:0;display:flex;padding:30px 40px 0;flex-direction:column}
+.g-acfc808f-65138d05{color:inherit;margin:0;font-size:30px;font-family:"Noto Serif", Georgia, "Times New Roman", serif;font-weight:500;line-height:36px;overflow-wrap:break-word;letter-spacing:0.32px;text-transform:uppercase}
+.g-acfc808f-f42faef0{gap:0;display:flex;padding:10px 40px 30px;flex-direction:column}
+.g-acfc808f-d91891c9{gap:0;display:flex;align-items:stretch;flex-direction:column}
+.g-acfc808f-22a3bfd2{margin:0 -21px;display:flex;padding:0 21px;transition:opacity 0.2s;justify-content:center}
+.g-acfc808f-d91891c9:has(.g-acfc808f-22a3bfd2:hover) .g-acfc808f-22a3bfd2:not(:hover){opacity:0.3}
+@supports (anchor-name:--g-acfc808f-ca8acda5){:where(.g-acfc808f-d91891c9){position:relative;isolation:isolate;anchor-scope:--g-acfc808f-ca8acda5}.g-acfc808f-d91891c9 > :not(.g-acfc808f-ca8acda5):hover{anchor-name:--g-acfc808f-ca8acda5}.g-acfc808f-ca8acda5{position:absolute;z-index:-1;left:0;right:0;top:anchor(--g-acfc808f-ca8acda5 top,0px);height:anchor-size(--g-acfc808f-ca8acda5 height,0px);opacity:0;pointer-events:none;transition:opacity 0.2s linear,top 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s,height 0.5s cubic-bezier(0.33, 1.61, 0, 0.83) 0.2s}.g-acfc808f-d91891c9:has(> :not(.g-acfc808f-ca8acda5):hover) > .g-acfc808f-ca8acda5{opacity:1;transition-delay:0s}}
+@supports not (anchor-name:--g-acfc808f-ca8acda5){.g-acfc808f-ca8acda5{display:none}}
+.g-acfc808f-ca8acda5{height:30px;margin:4px -21px 0;background:rgba(255,255,255,0.2)}
+.g-acfc808f-44e690fb{color:#ffffff;display:inline-block;padding:7px 26px 7px 0;font-size:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M0 4h11M8 1l3 3-3 3' fill='none' stroke='white' stroke-width='1.1'/%3E%3C/svg%3E") no-repeat right center / 12px 8px;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;font-weight:300;line-height:27px;border-radius:0;letter-spacing:0.32px;text-decoration:none}
+.g-acfc808f-44e690fb:hover{font-weight:500}</style><article class="g-acfc808f-20a2ad1a" style="--g-background:#999999"><div class="g-acfc808f-e77cc259"><div class="graph-binding"><h3 class="g-acfc808f-65138d05" data-cms-field-id="96d32e9f-d234-4080-8552-3f2874ddc558.inputs.title">Mediacenter</h3></div></div><div class="g-acfc808f-f42faef0"><div class="g-acfc808f-d91891c9"><div class="g-acfc808f-22a3bfd2"><div class="graph-binding"><a class="text-center block g-acfc808f-44e690fb" href="https://www.hanser-mediacenter.de/" style="--item-button-color:#bf4f00" data-cms-field-id="96d32e9f-d234-4080-8552-3f2874ddc558.inputs.links.0.link.href"><span data-cms-field-id="96d32e9f-d234-4080-8552-3f2874ddc558.inputs.links.0.link.label" class="block w-full">Fachverlag</span></a></div></div><span class="g-acfc808f-ca8acda5" aria-hidden="true"></span></div></div></article></div></div></div></section><footer><div class="graph-module g-a7d92c9a"><style>.g-a7d92c9a-9ba99da1{color:#595959;margin:100px 0 0;display:block;padding:50px 0;font-size:16px;background:#f2f2f2;border-top:3px dotted #a8a8a8;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;font-weight:300;border-bottom:3px dotted #a8a8a8;letter-spacing:0.32px}
+.g-a7d92c9a-16e2766a{gap:0;margin:0 auto;display:flex;padding:0 15px;max-width:1392px;flex-direction:column}
+.g-a7d92c9a-c2dbed06{gap:30px;display:flex;flex-direction:column}
+@container graph-module (min-width:768px){.g-a7d92c9a-c2dbed06{gap:30px;flex-direction:row;justify-content:space-between}}
+.g-a7d92c9a-d45ef883{gap:0;display:flex;flex-direction:column}
+@container graph-module (min-width:768px){.g-a7d92c9a-d45ef883{gap:52px;flex:1 1 auto;flex-direction:row;justify-content:space-between}}
+.g-a7d92c9a-249b3ec4{color:#595959;margin:60px 0 0;font-size:14px;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;font-weight:300;line-height:21px;letter-spacing:normal}
+@container graph-module (min-width:768px){.g-a7d92c9a-249b3ec4{margin:90px 0 0}}
+.g-351c4c41-1ad7ee0b{gap:0;display:flex;flex-shrink:0;flex-direction:column}
+.g-351c4c41-19e318b7{gap:16px;display:flex;flex-direction:column}
+.g-351c4c41-b8af3961{color:#595959;margin:0;font-size:16px;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;font-weight:300;line-height:18px;white-space:pre-line;letter-spacing:0.32px}
+.g-351c4c41-6be5d1ce{gap:0.3em;margin:16px 0 0;display:flex;align-items:baseline;flex-direction:row}
+.g-351c4c41-3aecba3e{color:#595959;font-size:16px;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;font-weight:300;line-height:18px;letter-spacing:0.32px}
+.g-351c4c41-f2823bd9{color:#07518c;display:inline-block;padding:0;font-size:16px;background:transparent;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;font-weight:300;line-height:18px;border-radius:0;letter-spacing:0.32px;text-decoration:none}
+.g-351c4c41-f2823bd9:hover{text-decoration:underline}
+.g-bbb983e5-d85ce3d2{color:#595959;margin:0 0 30px;font-size:20px;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;font-weight:400;line-height:24px;letter-spacing:0.32px;text-transform:uppercase}
+.g-aa23a6ad-9981c3a1{gap:0 30px;margin:20px 0 0;display:grid;grid-template-columns:repeat(2, minmax(0, 1fr))}
+@container graph-module (min-width:768px){.g-aa23a6ad-9981c3a1{gap:0 30px;margin:50px 0 0;flex-grow:1;max-width:676px;grid-auto-flow:column;grid-template-rows:repeat(4, auto);grid-template-columns:repeat(3, minmax(0, 205px))}}
+.g-aa23a6ad-77310000{color:#595959;display:inline-block;padding:0;font-size:16px;background:transparent;font-family:Poppins, "Segoe UI", Helvetica, Arial, sans-serif;font-weight:300;line-height:34px;justify-self:start;border-radius:0;letter-spacing:0.32px;text-decoration:none}
+.g-aa23a6ad-77310000:hover{color:#07518c}
+.g-b9acb750-8ab7714c{gap:0;display:flex;flex-direction:column}
+@container graph-module (min-width:768px){.g-b9acb750-8ab7714c{flex:0 0 318px}}
+.g-b9acb750-36ba04c6{gap:20px;display:flex;flex-wrap:wrap}
+.g-b9acb750-c9a1f3bb{width:50px;height:50px;display:flex;position:relative;align-items:center;justify-content:center}
+.g-b9acb750-de0387aa{color:transparent;inset:0;display:block;padding:0;position:absolute;font-size:0;background:#999999;transition:background-color 0.15s ease-in-out;border-radius:0}
+.g-b9acb750-de0387aa:hover{background:#595959}
+.g-b9acb750-3c368687{width:auto;height:20px;position:relative;max-width:none;object-fit:contain;pointer-events:none}</style><footer class="g-a7d92c9a-9ba99da1"><div class="g-a7d92c9a-16e2766a"><div class="g-a7d92c9a-c2dbed06"><div class="g-a7d92c9a-d45ef883"><div class="g-351c4c41-1ad7ee0b"><div class="graph-binding"><h3 class="g-bbb983e5-d85ce3d2" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.addressTitle">Verlag</h3></div><div class="g-351c4c41-19e318b7"><div class="graph-binding"><p class="g-351c4c41-b8af3961" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.address.0.text">Carl Hanser Verlag GmbH &amp; Co. KG
+Postfach 86 04 20</p></div><div class="graph-binding"><p class="g-351c4c41-b8af3961" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.address.1.text">81631 München</p></div><div class="graph-binding"><p class="g-351c4c41-b8af3961" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.address.2.text">Tel.:  +49 89 99830-0
+Fax:  +49 89 984809</p></div></div><div class="g-351c4c41-6be5d1ce"><div class="graph-binding"><span class="g-351c4c41-3aecba3e" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.mailLabel">E-Mail:</span></div><div class="graph-binding"><a class="text-center block g-351c4c41-f2823bd9" href="mailto:info@hanser.de" style="--item-button-color:#bf4f00" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.mail.href"><span data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.mail.label" class="block w-full">info@hanser.de</span></a></div></div></div><nav class="g-aa23a6ad-9981c3a1"><div class="graph-binding"><a class="text-center block g-aa23a6ad-77310000" href="/kontakt" style="--item-button-color:#bf4f00" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.0.link.href"><span data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.0.link.label" class="block w-full">Kontakt</span></a></div><div class="graph-binding"><a class="text-center block g-aa23a6ad-77310000" href="https://karriere.hanser.de/" style="--item-button-color:#bf4f00" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.1.link.href"><span data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.1.link.label" class="block w-full">Karriere</span></a></div><div class="graph-binding"><a class="text-center block g-aa23a6ad-77310000" href="/anfahrtsskizze" style="--item-button-color:#bf4f00" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.2.link.href"><span data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.2.link.label" class="block w-full">Anfahrtsskizze</span></a></div><div class="graph-binding"><a class="text-center block g-aa23a6ad-77310000" href="/impressum" style="--item-button-color:#bf4f00" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.3.link.href"><span data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.3.link.label" class="block w-full">Impressum</span></a></div><div class="graph-binding"><a class="text-center block g-aa23a6ad-77310000" href="/agb" style="--item-button-color:#bf4f00" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.4.link.href"><span data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.4.link.label" class="block w-full">AGB</span></a></div><div class="graph-binding"><a class="text-center block g-aa23a6ad-77310000" href="/terms-and-conditions" style="--item-button-color:#bf4f00" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.5.link.href"><span data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.5.link.label" class="block w-full">Terms and Conditions</span></a></div><div class="graph-binding"><a class="text-center block g-aa23a6ad-77310000" href="/datenschutz" style="--item-button-color:#bf4f00" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.6.link.href"><span data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.6.link.label" class="block w-full">Datenschutz</span></a></div><div class="graph-binding"><a class="text-center block g-aa23a6ad-77310000" href="/privacy-policy" style="--item-button-color:#bf4f00" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.7.link.href"><span data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.7.link.label" class="block w-full">Privacy Policy</span></a></div><div class="graph-binding"><a class="text-center block g-aa23a6ad-77310000" href="https://www.hanser-literaturverlage.de/en/foreign-rights" style="--item-button-color:#bf4f00" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.8.link.href"><span data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.8.link.label" class="block w-full">Foreign Rights</span></a></div><div class="graph-binding"><a class="text-center block g-aa23a6ad-77310000" href="https://www.hanser-literaturverlage.de/rechte-und-lizenzen" style="--item-button-color:#bf4f00" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.9.link.href"><span data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.9.link.label" class="block w-full">Rechte &amp; Lizenzen</span></a></div><div class="graph-binding"><a class="text-center block g-aa23a6ad-77310000" href="/barrierefreiheit" style="--item-button-color:#bf4f00" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.10.link.href"><span data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.menu.10.link.label" class="block w-full">Barrierefreiheit</span></a></div></nav></div><div class="g-b9acb750-8ab7714c"><div class="graph-binding"><h3 class="g-bbb983e5-d85ce3d2" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.socialTitle">Social Media</h3></div><div class="g-b9acb750-36ba04c6"><div class="g-b9acb750-c9a1f3bb"><div class="graph-binding"><a class="text-center block g-b9acb750-de0387aa" href="https://www.youtube.com/user/HanserVerlag" style="--item-button-color:#bf4f00" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.social.0.link.href"><span data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.social.0.link.label" class="block w-full">YouTube</span></a></div><img class="g-b9acb750-3c368687" src="/uploads/722c6975-afce-4d68-bf37-1e37af702166.svg" alt=""/></div><div class="g-b9acb750-c9a1f3bb"><div class="graph-binding"><a class="text-center block g-b9acb750-de0387aa" href="https://www.xing.com/pages/carlhanserverlag" style="--item-button-color:#bf4f00" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.social.1.link.href"><span data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.social.1.link.label" class="block w-full">Xing</span></a></div><img class="g-b9acb750-3c368687" src="/uploads/578adce9-a4e4-44a9-a880-9e9712bd801e.svg" alt=""/></div><div class="g-b9acb750-c9a1f3bb"><div class="graph-binding"><a class="text-center block g-b9acb750-de0387aa" href="https://twitter.com/hanserliteratur" style="--item-button-color:#bf4f00" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.social.2.link.href"><span data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.social.2.link.label" class="block w-full">Twitter</span></a></div><img class="g-b9acb750-3c368687" src="/uploads/84b5dd04-793a-44ee-b948-83bed8fd2543.svg" alt=""/></div><div class="g-b9acb750-c9a1f3bb"><div class="graph-binding"><a class="text-center block g-b9acb750-de0387aa" href="https://instagram.com/hanserliteratur" style="--item-button-color:#bf4f00" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.social.3.link.href"><span data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.social.3.link.label" class="block w-full">Instagram</span></a></div><img class="g-b9acb750-3c368687" src="/uploads/c3dcbbcc-1f4d-41c6-9bfa-698bd3fbf57f.svg" alt=""/></div><div class="g-b9acb750-c9a1f3bb"><div class="graph-binding"><a class="text-center block g-b9acb750-de0387aa" href="https://de.linkedin.com/company/hanser-verlag" style="--item-button-color:#bf4f00" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.social.4.link.href"><span data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.social.4.link.label" class="block w-full">LinkedIn</span></a></div><img class="g-b9acb750-3c368687" src="/uploads/38741a0e-a98c-45c9-85ef-1bb831659662.svg" alt=""/></div><div class="g-b9acb750-c9a1f3bb"><div class="graph-binding"><a class="text-center block g-b9acb750-de0387aa" href="https://www.facebook.com/HanserLiteraturverlage" style="--item-button-color:#bf4f00" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.social.5.link.href"><span data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.social.5.link.label" class="block w-full">Facebook</span></a></div><img class="g-b9acb750-3c368687" src="/uploads/d2477f85-2509-461b-95fd-c7991d336068.svg" alt=""/></div></div></div></div><div class="graph-binding"><p class="g-a7d92c9a-249b3ec4" data-cms-field-id="22299fb6-12e7-441b-bbb1-0cbd42f700bf.inputs.copyright">© 2026 Carl Hanser Verlag GmbH &amp; Co. KG</p></div></div></footer></div></footer></main></div><script>// Renders a "Template" of a graph script: shared by the CMS preview (imported by graph-script-runtime.ts) and the
+// static build (prepended to ./script-runner.js by ./static.ts, without the `export`). No imports, no module scope.
+//
+// The renderer marks the template's bound fields (see GraphRenderer.tsx):
+// - text and attributes contain tokens ⟪path⟫ (`text`, `link.href`, `items.title`)
+// - images have data-slot-src="path" (no src, so nothing loads before a value is known)
+// - parts shown by a switch have the class graph-slot-if--path
+// - a "Wiederholen" over a list field holds its entry as <template data-slot-list="path">
+function renderGraphTemplate(template, values) {
+  const source = template.content && template.content.childNodes.length > 0 ? template.content : template
+  const fragment = document.createDocumentFragment()
+  source.childNodes.forEach((node) => fragment.appendChild(node.cloneNode(true)))
+  fillGraphTemplate(fragment, values || {})
+  const elements = Array.from(fragment.children)
+  if (elements.length === 1 && fragment.childNodes.length === 1) return elements[0]
+  const wrapper = document.createElement('div')
+  wrapper.style.display = 'contents'
+  wrapper.appendChild(fragment)
+  return wrapper
+}
+
+function graphTemplateValue(values, path) {
+  return path.split('.').reduce((value, key) => (value === null || value === undefined ? undefined : value[key]), values)
+}
+
+function fillGraphTemplate(root, values) {
+  const token = /⟪([\w.]+)⟫/g
+  const replace = (text) => text.replace(token, (_, path) => {
+    const value = graphTemplateValue(values, path)
+    return value === null || value === undefined ? '' : String(value)
+  })
+
+  // Lists first: each entry fills its own copy (its tokens are relative to the list: items.title → entry.title)
+  root.querySelectorAll('template[data-slot-list]').forEach((list) => {
+    const key = list.getAttribute('data-slot-list')
+    const entries = graphTemplateValue(values, key)
+    ;(Array.isArray(entries) ? entries : []).forEach((entry) => {
+      list.parentNode.insertBefore(renderGraphTemplate(list, { [key]: entry }), list)
+    })
+    list.remove()
+  })
+
+  root.querySelectorAll('[class*="graph-slot-if--"]').forEach((element) => {
+    const marker = Array.from(element.classList).find((name) => name.startsWith('graph-slot-if--'))
+    if (!marker) return
+    // Markers go once used, so an outer pass doesn't check list entries again against the outer values
+    element.classList.remove(marker)
+    if (!graphTemplateValue(values, marker.slice('graph-slot-if--'.length))) element.remove()
+  })
+
+  root.querySelectorAll('[data-slot-src]').forEach((image) => {
+    const value = graphTemplateValue(values, image.getAttribute('data-slot-src'))
+    image.removeAttribute('data-slot-src')
+    if (value) image.setAttribute('src', String(value))
+    else image.remove()
+  })
+
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT)
+  for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+    if (node.data.includes('⟪')) node.data = replace(node.data)
+  }
+  root.querySelectorAll('*').forEach((element) => {
+    Array.from(element.attributes).forEach((attribute) => {
+      if (!attribute.value.includes('⟪')) return
+      let value = replace(attribute.value)
+      // A link renders a template token as an internal path ("/⟪link.href⟫"): the value decides (absolute, or a path)
+      if (attribute.name === 'href' && attribute.value.startsWith('/\u27EA')) {
+        const target = replace(attribute.value.slice(1))
+        value = /^(\/|https?:|mailto:|tel:|#)/.test(target) ? target : `/${target}`
+      }
+      element.setAttribute(attribute.name, value)
+    })
+  })
+}
+
+// Injected as-is into the static build's HTML output (see ./static.ts) - runs standalone in the
+// browser, so it must not reference anything outside this file (no imports, no module scope).
+// Starts the "Script" nodes of graph modules: every element with data-graph-scripts is one graph instance, its
+// scripts were registered on window.__bergwerkGraphScripts by the module's markup (see GraphRenderer.tsx).
+// The CMS preview does the same with ../../lib/module-graph/graph-script-runtime.ts. renderGraphTemplate comes from
+// ./script-template.js, which ./static.ts puts in front of this file.
+(() => {
+  const registry = window.__bergwerkGraphScripts || {}
+  document.querySelectorAll('[data-graph-scripts]').forEach((host) => {
+    if (host.hasAttribute('data-graph-scripts-ready')) {
+      return
+    }
+    host.setAttribute('data-graph-scripts-ready', '')
+
+    let entries = []
+    try {
+      entries = JSON.parse(host.getAttribute('data-graph-scripts') || '[]')
+    } catch {
+      return
+    }
+    entries.forEach((entry) => {
+      const run = registry[entry.key]
+      if (typeof run !== 'function') return
+      const refs = {}
+      Object.entries(entry.refs || {}).forEach(([name, ref]) => {
+        const found = Array.from(host.querySelectorAll(ref.selector))
+        if (ref.kind === 'template') {
+          refs[name] = found[0] ? { render: (values) => renderGraphTemplate(found[0], values) } : null
+          return
+        }
+        refs[name] = ref.many ? found : found[0] || null
+      })
+      try {
+        // A static page is never torn down: cleanups are not needed here
+        run({ root: host, values: entry.values || {}, refs, onCleanup: () => {} })
+      } catch (error) {
+        console.error('[graph-script] Fehler in ' + entry.key, error)
+      }
+    })
+  })
+})()
+</script></body></html>

@@ -1,0 +1,341 @@
+{
+  "batch_id": "20261129T144837786494Z",
+  "created_utc": "2026-11-29T14:48:46.250929+00:00",
+  "cursor_start": 430,
+  "cursor_end": 440,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.grin.com/",
+      "final_url": "https://www.grin.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 08:42:34 GMT",
+      "etag": null,
+      "byte_count": 325022,
+      "sha256": "af083f58ad6faea2622143751622216ee37e9355038cd5a268683243c33e77f0",
+      "attempts": 1,
+      "batch_id": "20261129T144837786494Z",
+      "target_index": 430,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-13",
+          "source_code": "DE-13",
+          "site_name_raw": "GRIN (GRIN Publishing)",
+          "site_url_raw": "https://www.grin.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ],
+      "response_byte_count": 325022,
+      "response_sha256": "af083f58ad6faea2622143751622216ee37e9355038cd5a268683243c33e77f0",
+      "secret_redactions": [],
+      "archive_byte_count": 325022,
+      "archive_sha256": "af083f58ad6faea2622143751622216ee37e9355038cd5a268683243c33e77f0",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144837786494Z/responses/www.grin.com/c1588c0a30983e56.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.guru99.com/",
+      "final_url": "https://www.guru99.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 4549,
+      "error_body_sha256": "f063a4d41f9a0d5d0859fcf574843b5f754199cfbeca716c80cf575bbb9f6323",
+      "attempts": 1,
+      "batch_id": "20261129T144837786494Z",
+      "target_index": 431,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-23",
+          "source_code": "TN3D-23",
+          "site_name_raw": "Guru99",
+          "site_url_raw": "https://www.guru99.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.hanser.de/",
+      "final_url": "https://www.hanser.de/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Thu, 26 Nov 2026 09:57:44 GMT",
+      "etag": "\"6b080298-15a94\"",
+      "byte_count": 88724,
+      "sha256": "5566e7cea39d5fe4e98a277ffc1bd4902ccd0bcfa6e4980179d5fe1905361367",
+      "attempts": 1,
+      "batch_id": "20261129T144837786494Z",
+      "target_index": 432,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-31",
+          "source_code": "DE-31",
+          "site_name_raw": "HANSER (Carl Hanser Verlag)",
+          "site_url_raw": "https://www.hanser.de/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ],
+      "response_byte_count": 88724,
+      "response_sha256": "5566e7cea39d5fe4e98a277ffc1bd4902ccd0bcfa6e4980179d5fe1905361367",
+      "secret_redactions": [],
+      "archive_byte_count": 88724,
+      "archive_sha256": "5566e7cea39d5fe4e98a277ffc1bd4902ccd0bcfa6e4980179d5fe1905361367",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144837786494Z/responses/www.hanser.de/159cc6e84a9d1946.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.heflo.com/",
+      "final_url": "https://www.heflo.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 101126,
+      "sha256": "61983944b0f463fc95d10f4ae9cc06464f0b14f0468d29fcf5b190a0207153ce",
+      "attempts": 1,
+      "batch_id": "20261129T144837786494Z",
+      "target_index": 433,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-131",
+          "source_code": "TN3D-131",
+          "site_name_raw": "HEFLO",
+          "site_url_raw": "https://www.heflo.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 101126,
+      "response_sha256": "61983944b0f463fc95d10f4ae9cc06464f0b14f0468d29fcf5b190a0207153ce",
+      "secret_redactions": [],
+      "archive_byte_count": 101126,
+      "archive_sha256": "61983944b0f463fc95d10f4ae9cc06464f0b14f0468d29fcf5b190a0207153ce",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144837786494Z/responses/www.heflo.com/a112ed9dc5972095.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.hindawi.com/",
+      "final_url": "https://www.hindawi.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5779,
+      "error_body_sha256": "955423797441835aabc82c47f6da2850810d6d3861306c66bca604d46a9e2234",
+      "attempts": 1,
+      "batch_id": "20261129T144837786494Z",
+      "target_index": 434,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:61",
+          "source_code": "",
+          "site_name_raw": "Hindawi",
+          "site_url_raw": "https://www.hindawi.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:61",
+          "source_code": "",
+          "site_name_raw": "Hindawi",
+          "site_url_raw": "https://www.hindawi.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.hindawi.com/journals/",
+      "final_url": "https://www.hindawi.com/journals/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5827,
+      "error_body_sha256": "7092fa6cda4329bf9cd65dcf9e882424ca7edc1b8b58bacaa62dc7db95b610ce",
+      "attempts": 1,
+      "batch_id": "20261129T144837786494Z",
+      "target_index": 435,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:047",
+          "source_code": "",
+          "site_name_raw": "Hindawi",
+          "site_url_raw": "https://www.hindawi.com/journals/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-46",
+          "source_code": "TN2A-46",
+          "site_name_raw": "Hindawi",
+          "site_url_raw": "https://www.hindawi.com/journals/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.hitachi.com/",
+      "final_url": "https://www.hitachi.com/en/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 158281,
+      "sha256": "058752c011ad7eb642fca572ccfd37822db5dca0d0a4578e8c4c4290546c8cb2",
+      "attempts": 1,
+      "batch_id": "20261129T144837786494Z",
+      "target_index": 436,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-42",
+          "source_code": "TN3E-42",
+          "site_name_raw": "Hitachi",
+          "site_url_raw": "https://www.hitachi.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 158281,
+      "response_sha256": "058752c011ad7eb642fca572ccfd37822db5dca0d0a4578e8c4c4290546c8cb2",
+      "secret_redactions": [],
+      "archive_byte_count": 158281,
+      "archive_sha256": "058752c011ad7eb642fca572ccfd37822db5dca0d0a4578e8c4c4290546c8cb2",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144837786494Z/responses/www.hitachi.com/bc184c7e7794d50d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.homag.com/",
+      "final_url": "https://www.homag.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 308075,
+      "sha256": "0d69c87891930e5ebcc2115cdd246ebf07812e509848ace7aceb99189e5e8c5c",
+      "attempts": 1,
+      "batch_id": "20261129T144837786494Z",
+      "target_index": 437,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-25",
+          "source_code": "DE-25",
+          "site_name_raw": "HOMAG",
+          "site_url_raw": "https://www.homag.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ],
+      "response_byte_count": 308075,
+      "response_sha256": "0d69c87891930e5ebcc2115cdd246ebf07812e509848ace7aceb99189e5e8c5c",
+      "secret_redactions": [],
+      "archive_byte_count": 308075,
+      "archive_sha256": "0d69c87891930e5ebcc2115cdd246ebf07812e509848ace7aceb99189e5e8c5c",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144837786494Z/responses/www.homag.com/2a16c15f6ff54570.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.hs-niederrhein.de/",
+      "final_url": "https://www.hs-niederrhein.de/startseite/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 96990,
+      "sha256": "ea6fa55cfa09f74f8f51d15a7b8860da81487b8004dc3eba8785c14dc52d70f0",
+      "attempts": 1,
+      "batch_id": "20261129T144837786494Z",
+      "target_index": 438,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-19",
+          "source_code": "DE-19",
+          "site_name_raw": "HSNR (Hochschule Niederrhein: University of Applied Sciences)",
+          "site_url_raw": "https://www.hs-niederrhein.de/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ],
+      "response_byte_count": 96990,
+      "response_sha256": "ea6fa55cfa09f74f8f51d15a7b8860da81487b8004dc3eba8785c14dc52d70f0",
+      "secret_redactions": [],
+      "archive_byte_count": 96990,
+      "archive_sha256": "ea6fa55cfa09f74f8f51d15a7b8860da81487b8004dc3eba8785c14dc52d70f0",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144837786494Z/responses/www.hs-niederrhein.de/0b7a33a2ebdd104d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.htw-berlin.de/",
+      "final_url": "https://www.htw-berlin.de/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 56810,
+      "sha256": "910906f9eae5a5c59d82086426e8cf941c0104ad71ad86b7d88f8f2f0d46bf5f",
+      "attempts": 1,
+      "batch_id": "20261129T144837786494Z",
+      "target_index": 439,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-14",
+          "source_code": "DE-14",
+          "site_name_raw": "HTW-Berlin (University of Applied Sciences, Berlin)",
+          "site_url_raw": "https://www.htw-berlin.de/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ],
+      "response_byte_count": 56810,
+      "response_sha256": "910906f9eae5a5c59d82086426e8cf941c0104ad71ad86b7d88f8f2f0d46bf5f",
+      "secret_redactions": [],
+      "archive_byte_count": 56810,
+      "archive_sha256": "910906f9eae5a5c59d82086426e8cf941c0104ad71ad86b7d88f8f2f0d46bf5f",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144837786494Z/responses/www.htw-berlin.de/d175cbf0502d2385.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
