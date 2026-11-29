@@ -37,7 +37,7 @@ Registered the source as:
 - Source-register entry: S64
 - Source URL: the primary Sites-TN3E page linked above.
 
-The 63-record structured Sites dataset is stored at `data/historical-records/tn3e/sites-tn3e.jsonl`; the separate code inventory remains at `data/research-notes/tn3e-sites-code-inventory.jsonl`. The metadata dataset validates as 63 rows, 63 unique sequential codes and 13/13 targeted Index codes present. 20 descriptions have been transcribed; 37 remain summary-only and 6 have no substantive description. All transcription remains subject to source verification. The 13-record TN3E Index subset remains unchanged.
+The 63-record structured Sites dataset is stored at `data/historical-records/tn3e/sites-tn3e.jsonl`; the separate code inventory remains at `data/research-notes/tn3e-sites-code-inventory.jsonl`. The metadata dataset validates as 63 rows, 63 unique sequential codes and 13/13 targeted Index codes present. 54 descriptions have been transcribed; 3 remain summary-only and 6 have no substantive description. All transcription remains subject to source verification. The 13-record TN3E Index subset remains unchanged.
 
 ## 4. Next steps
 
