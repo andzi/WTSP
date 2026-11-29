@@ -68,3 +68,8 @@ The Sites page's □ section is explicitly headed as 37 sites and covers the ori
 4. Keep this count problem open until each aggregate can be tied to source rows.
 
 This is a historical-source capture audit, not a current evaluation of any listed website.
+
+
+## Preliminary-source cross-check added 29 Nov 2026
+
+The original preliminary survey HTML has now been reopened. It shows a country-worthy heading of 14 △ but only 13 visible △ rows, plus one △－ row (Azrights). It also states 17 － records without rendering their individual rows. These preliminary records are separately captured; they are not assigned TN3E codes or merged into the 63 final Index/Sites records. See [TN3E preliminary candidate-list audit](tn3e-preliminary-candidate-list-audit-2026-11-29.md).
