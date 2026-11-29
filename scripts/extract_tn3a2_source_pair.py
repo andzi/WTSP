@@ -7,8 +7,8 @@ from bs4 import BeautifulSoup
 
 ROOT=Path("data/source-captures/tn3-remaining/20261129T035559Z/TN3A2")
 OUT=Path("data/historical-records/tn3a2"); OUT.mkdir(parents=True,exist_ok=True)
-CODE_RE=re.compile(r"^TN3A2-\d{2}$")
-CODE_IN_TEXT=re.compile(r"TN3A2-\d{2}")
+CODE_RE=re.compile(r"^TN3A2-\d{2}[a-z]?$")
+CODE_IN_TEXT=re.compile(r"TN3A2-\d{2}[a-z]?")
 URL_RE=re.compile(r"(?:https?://|www\.)[^\s<>]+",re.I)
 RELATED_RE=re.compile(r"TN\d[A-Z0-9]*-\d{2}")
 NOW=datetime.now(timezone.utc).isoformat()
