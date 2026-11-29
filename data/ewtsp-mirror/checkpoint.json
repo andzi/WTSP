@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
-    "https://dtk.tankonyvtar.hu/xmlui/bitstream/handle/123456789/7577/G3_02_fejlesztes_modszertani_ismeretek.pdf?sequence=1&isAllowed=y",
-    "http://publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
-    "http://oktatas.ch.bme.hu/oktatas/konyvek/fizkem/Biomimetikus/irodalom/Biomimetics%20-%20its%20practice%20and%20theory.pdf",
-    "https://lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf",
-    "http://real.mtak.hu/93337/1/Deutsch_Hoffer_konyv.pdf",
-    "https://www.srac.ro/calitatea/en/arhiva/2021/QAS_Vol.22_No.180_Feb.2021.pdf",
-    "http://temp.uefiscdi.ro/EDIGIREGION/(Focus)%20Eunika%20Mercier-Laurent-The%20Innovation%20Biosphere_%20Planet%20and%20Brains%20in%20the%20Digital%20Era-Wiley-ISTE%20(2015).pdf",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.integratedconsulting.ro/",
-    "https://www.hqsc.govt.nz/assets/Primary-Care/PR/TRIZ-RNZCGP2019.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.anatelloglobal.com",
     "https://www.ithub.edu.pk/technologyManagement/Chapter1-TechnologyManagement.pdf",
     "http://dl.lib.uom.lk/bitstream/handle/123/16638/TH4391-2.pdf?sequence=2&isAllowed=y",
@@ -1619,11 +1609,14 @@
     "http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
     "http://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
     "http://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
+    "http://oktatas.ch.bme.hu/oktatas/konyvek/fizkem/Biomimetikus/irodalom/Biomimetics%20-%20its%20practice%20and%20theory.pdf",
     "http://openaccess.ogu.edu.tr:8080/xmlui/bitstream/handle/11684/481/10065344.pdf?sequence=1&isAllowed=y",
     "http://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
     "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf",
+    "http://publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
     "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
     "http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
+    "http://real.mtak.hu/93337/1/Deutsch_Hoffer_konyv.pdf",
     "http://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
     "http://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1",
     "http://repositorio.udlap.mx/xmlui/bitstream/handle/123456789/13316/Manuscript.pdf?sequence=1&isAllowed=y",
@@ -1633,6 +1626,7 @@
     "http://somim.org.mx/memorias/memorias2009/pdfs/A1/A1_19.pdf",
     "http://sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf",
     "http://sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf",
+    "http://temp.uefiscdi.ro/EDIGIREGION/(Focus)%20Eunika%20Mercier-Laurent-The%20Innovation%20Biosphere_%20Planet%20and%20Brains%20in%20the%20Digital%20Era-Wiley-ISTE%20(2015).pdf",
     "http://tigger.itc.mx/biblioteca/views/doc/Adquisicion2012.pdf",
     "http://trafik.gov.tr/kurumlar/trafik.gov.tr/06-Yayinlar/Sempozyum/KTGS/2015_Bildiriler1.pdf",
     "http://www.abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf",
@@ -1698,6 +1692,7 @@
     "https://download.atlantis-press.com/article/10767.pdf",
     "https://downloads.hindawi.com/journals/specialissues/523905.pdf",
     "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y",
+    "https://dtk.tankonyvtar.hu/xmlui/bitstream/handle/123456789/7577/G3_02_fejlesztes_modszertani_ismeretek.pdf?sequence=1&isAllowed=y",
     "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y",
     "https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf",
     "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
@@ -1713,6 +1708,7 @@
     "https://iem.csu.edu.tw/wSite/public/Attachment/f1532930073669.pdf",
     "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
     "https://innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf",
+    "https://lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf",
     "https://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
     "https://matriz.org/wp-content/uploads/2020/10/MATRIZ-Online-Forum-2020-Report-VS.pdf",
     "https://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1",
@@ -1743,6 +1739,7 @@
     "https://riunet.upv.es/bitstream/handle/10251/7202/tesisUPV3154.pdf",
     "https://riunet.upv.es/bitstream/handle/10251/96142/IJC2017_Book_of_Proceedings.pdf?sequence=4",
     "https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
+    "https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
     "https://socius.rc.iseg.ulisboa.pt/cv_membros/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
     "https://tfc20.eu/wp-content/uploads/TFC2020_PAPERS/pro_papers_TFC2020.zip",
     "https://trepo.tuni.fi/bitstream/handle/123456789/21341/Ryoppy.pdf?sequence=3",
@@ -1771,6 +1768,7 @@
     "https://www.fcca.umich.mx/doctorado/Descarga/Tesis/T6.pdf",
     "https://www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf",
     "https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
+    "https://www.hqsc.govt.nz/assets/Primary-Care/PR/TRIZ-RNZCGP2019.pdf",
     "https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf",
     "https://www.iati.co.il/files/files/ITTN-Brochure-program-2020%20(002).pdf",
     "https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
@@ -2329,6 +2327,7 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-SpanishLanguage-210709.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.auric.or.kr/",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.cambridgeconsultants.com/",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.integratedconsulting.ro/",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-UnfinishedManuscripts-Index.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog-Source/eWTSP-World%20Catalog-World/World-SourceDocuments.html",
@@ -2471,6 +2470,7 @@
     "https://www.sdu.dk/-/media/files/om_sdu/institutter/mci/uddannelse/forskningsbaseret+efteruddannelse+2014/trizlevel1certification.pdf",
     "https://www.seecore.org/d/20071106p.pdf",
     "https://www.seeport.at/wp-content/uploads/2019/08/Sergei-Ikovenko_Design-for-Patentability_P%C3%B6rtschach_2019-09.pdf",
+    "https://www.srac.ro/calitatea/en/arhiva/2021/QAS_Vol.22_No.180_Feb.2021.pdf",
     "https://www.stou.ac.th/Schools/sst/main/KM/KM%20Post/56/EcoECD.pdf",
     "https://www.tdx.cat/bitstream/handle/10803/10384/chulvi.pdf?sequence=1&isAllowed=y",
     "https://www.thersa.org/globalassets/triz-rsa.pptx.pdf",
@@ -11792,6 +11792,66 @@
       "last_modified": null,
       "etag": null,
       "kind": "asset"
+    },
+    "http://oktatas.ch.bme.hu/oktatas/konyvek/fizkem/Biomimetikus/irodalom/Biomimetics%20-%20its%20practice%20and%20theory.pdf": {
+      "url": "http://oktatas.ch.bme.hu/oktatas/konyvek/fizkem/Biomimetikus/irodalom/Biomimetics%20-%20its%20practice%20and%20theory.pdf",
+      "final_url": "http://oktatas.ch.bme.hu/oktatas/konyvek/fizkem/Biomimetikus/irodalom/Biomimetics%20-%20its%20practice%20and%20theory.pdf",
+      "path": "eWTSP/_linked-assets/oktatas.ch.bme.hu/oktatas/konyvek/fizkem/Biomimetikus/irodalom/Biomimetics - its practice and theory.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 228217,
+      "sha256": "6106fd87bda988c858bf738213bbce60ad4a51a845d4613237f934baa88306b6",
+      "last_modified": "Sun, 20 Sep 2015 19:12:46 GMT",
+      "etag": "\"37b79-520328cc92780\"",
+      "kind": "asset"
+    },
+    "https://lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf": {
+      "url": "https://lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf",
+      "final_url": "https://lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf",
+      "path": "eWTSP/_linked-assets/lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 12208,
+      "sha256": "9907195afdb4ed8755100ed5346075f1a8a7e94161ae52e70222c87af96851a5",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
+    },
+    "http://real.mtak.hu/93337/1/Deutsch_Hoffer_konyv.pdf": {
+      "url": "http://real.mtak.hu/93337/1/Deutsch_Hoffer_konyv.pdf",
+      "final_url": "https://real.mtak.hu/93337/1/Deutsch_Hoffer_konyv.pdf",
+      "path": "eWTSP/_linked-assets/real.mtak.hu/93337/1/Deutsch_Hoffer_konyv.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf; charset=binary",
+      "bytes": 6311591,
+      "sha256": "52d1bca04de704e879644adc15da13975fa25d7934b38d58519fce0a11da554b",
+      "last_modified": "Tue, 14 May 2019 22:43:36 GMT",
+      "etag": "a9db59df3238dd7d62a1c6501903b49c",
+      "kind": "asset"
+    },
+    "http://temp.uefiscdi.ro/EDIGIREGION/(Focus)%20Eunika%20Mercier-Laurent-The%20Innovation%20Biosphere_%20Planet%20and%20Brains%20in%20the%20Digital%20Era-Wiley-ISTE%20(2015).pdf": {
+      "url": "http://temp.uefiscdi.ro/EDIGIREGION/(Focus)%20Eunika%20Mercier-Laurent-The%20Innovation%20Biosphere_%20Planet%20and%20Brains%20in%20the%20Digital%20Era-Wiley-ISTE%20(2015).pdf",
+      "final_url": "http://temp.uefiscdi.ro/EDIGIREGION/(Focus)%20Eunika%20Mercier-Laurent-The%20Innovation%20Biosphere_%20Planet%20and%20Brains%20in%20the%20Digital%20Era-Wiley-ISTE%20(2015).pdf",
+      "path": "eWTSP/_linked-assets/temp.uefiscdi.ro/EDIGIREGION/(Focus) Eunika Mercier-Laurent-The Innovation Biosphere_ Planet and Brains in the Digital Era-Wiley-ISTE (2015).pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 6795441,
+      "sha256": "292fab24d36cc2b6bc784c2d64d54cb10f2f91c6413b00d26f19092a9c32d2dd",
+      "last_modified": "Thu, 03 Sep 2015 10:38:15 GMT",
+      "etag": "\"2650ec-67b0b1-51ed561766b56\"",
+      "kind": "asset"
+    },
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.integratedconsulting.ro/": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.integratedconsulting.ro/",
+      "final_url": "https://www.ogu.ac.jp/404.html",
+      "path": "eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.integratedconsulting.ro/index.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 88271,
+      "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+      "last_modified": null,
+      "etag": null,
+      "kind": "page"
     }
   },
   "failures": [
@@ -12370,15 +12430,35 @@
     {
       "url": "http://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "https://dtk.tankonyvtar.hu/xmlui/bitstream/handle/123456789/7577/G3_02_fejlesztes_modszertani_ismeretek.pdf?sequence=1&isAllowed=y",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "http://publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.srac.ro/calitatea/en/arhiva/2021/QAS_Vol.22_No.180_Feb.2021.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.hqsc.govt.nz/assets/Primary-Care/PR/TRIZ-RNZCGP2019.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T16:12:53.992833+00:00",
+  "updated_utc": "2026-11-29T16:14:42.545704+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 333,
-    "captures": 776,
-    "failures": 144
+    "remaining": 323,
+    "captures": 781,
+    "failures": 149
   },
   "failure_retry_passes": 0
 }
