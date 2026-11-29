@@ -1,0 +1,112 @@
+{
+  "batch_id": "20261129T150441601259Z",
+  "created_utc": "2026-11-29T15:04:42.748487+00:00",
+  "cursor_start": 770,
+  "cursor_end": 773,
+  "batch_size": 10,
+  "processed": 3,
+  "events": [
+    {
+      "requested_url": "https://www.interaction-design.org/",
+      "final_url": "https://ixdf.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 378522,
+      "sha256": "835b847cee8a6294f0d4e9b869ba5c00de6987042d09df6a5ff16bf04f87a5ac",
+      "attempts": 1,
+      "batch_id": "20261129T150441601259Z",
+      "target_index": 770,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a/index-tn3a.jsonl",
+          "historical_record_id": "src-tn3a-index-html-2019:row:TN3A-12",
+          "source_code": "TN3A-12",
+          "site_name_raw": "Interaction Design Foundation",
+          "site_url_raw": "https://www.interaction-design.org/",
+          "capture_url_candidate": "https://www.interaction-design.org/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html"
+        }
+      ],
+      "response_byte_count": 378522,
+      "response_sha256": "835b847cee8a6294f0d4e9b869ba5c00de6987042d09df6a5ff16bf04f87a5ac",
+      "secret_redactions": [],
+      "archive_byte_count": 378522,
+      "archive_sha256": "835b847cee8a6294f0d4e9b869ba5c00de6987042d09df6a5ff16bf04f87a5ac",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150441601259Z/responses/ixdf.org/1997554583ff4b71.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.quicksprout.com/",
+      "final_url": "https://www.quicksprout.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 15:04:42 GMT",
+      "etag": null,
+      "byte_count": 183626,
+      "sha256": "a285495ab152ef3596af72f9f6e2259fb2d7ba3ddb02d8632012983ecc642712",
+      "attempts": 1,
+      "batch_id": "20261129T150441601259Z",
+      "target_index": 771,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a/index-tn3a.jsonl",
+          "historical_record_id": "src-tn3a-index-html-2019:row:TN3A-16",
+          "source_code": "TN3A-16",
+          "site_name_raw": "Quick Sprout",
+          "site_url_raw": "https://www.quicksprout.com/",
+          "capture_url_candidate": "https://www.quicksprout.com/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html"
+        }
+      ],
+      "response_byte_count": 183626,
+      "response_sha256": "a285495ab152ef3596af72f9f6e2259fb2d7ba3ddb02d8632012983ecc642712",
+      "secret_redactions": [],
+      "archive_byte_count": 183626,
+      "archive_sha256": "a285495ab152ef3596af72f9f6e2259fb2d7ba3ddb02d8632012983ecc642712",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150441601259Z/responses/www.quicksprout.com/b7246a74e50647e0.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.ted.com/",
+      "final_url": "https://www.ted.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "\"1y14stcblaa5q8\"",
+      "byte_count": 474434,
+      "sha256": "da7831d3b17d85cc1fac814214b31dc958653f24d6ff8126cb73cda98374e9bd",
+      "attempts": 1,
+      "batch_id": "20261129T150441601259Z",
+      "target_index": 772,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a/index-tn3a.jsonl",
+          "historical_record_id": "src-tn3a-index-html-2019:row:TN3A-03",
+          "source_code": "TN3A-03",
+          "site_name_raw": "TED",
+          "site_url_raw": "https://www.ted.com/",
+          "capture_url_candidate": "https://www.ted.com/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html"
+        }
+      ],
+      "response_byte_count": 474434,
+      "response_sha256": "da7831d3b17d85cc1fac814214b31dc958653f24d6ff8126cb73cda98374e9bd",
+      "secret_redactions": [],
+      "archive_byte_count": 474434,
+      "archive_sha256": "da7831d3b17d85cc1fac814214b31dc958653f24d6ff8126cb73cda98374e9bd",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150441601259Z/responses/www.ted.com/f5668651c48f377d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
