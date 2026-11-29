@@ -121,7 +121,7 @@ def seed_urls():
     seeds = {TOP, PROJECT_INDEX, SOURCE_DOCS}
     if SOURCE_REGISTER.exists():
         text = SOURCE_REGISTER.read_text(encoding="utf-8")
-        for url in re.findall(r"https?://[^\\s|)<>]+", text):
+        for url in re.findall(r"https?://[^\s|)<>]+", text):
             seeds.add(url.rstrip(".,;"))
     for url, row in known.items():
         if url and row.get("format") in {"html", "web_article"}:
@@ -130,14 +130,18 @@ def seed_urls():
 
 def fetch(url):
     last_error = None
+    parts = urlsplit(url)
+    request_url = url
+    if parts.hostname in {"www.ogjc.osaka-gu.ac.jp", "ogjc.osaka-gu.ac.jp"}:
+        request_url = urlunsplit((parts.scheme, "www.osaka-gu.ac.jp", parts.path, parts.query, ""))
     for attempt in range(1, MAX_RETRIES + 1):
         try:
-            request = Request(url, headers={"User-Agent": USER_AGENT})
+            request = Request(request_url, headers={"User-Agent": USER_AGENT})
             with urlopen(request, timeout=TIMEOUT) as response:
                 length = response.headers.get("Content-Length")
                 if length and int(length) > MAX_BYTES:
                     return None, {
-                        "requested_url": url, "final_url": response.geturl(),
+                        "requested_url": url, "request_url": request_url, "final_url": response.geturl(),
                         "http_status": response.status, "content_type": response.headers.get("Content-Type", ""),
                         "status": "response_too_large", "declared_bytes": int(length),
                         "max_bytes": MAX_BYTES, "attempts": attempt
@@ -201,6 +205,11 @@ def main():
     queue = deque(state.get("queue", []))
     queued = set(state.get("queued", []))
     visited = set(state.get("visited", []))
+    # Merge correctly parsed seeds into an existing checkpoint after parser fixes.
+    for seed in seeds:
+        if seed not in queued and seed not in visited:
+            queue.append(seed)
+            queued.add(seed)
     batch_pages, batch_assets, batch_failures, batch_events = [], [], [], []
     processed = 0
     batch_root = BATCH_DIR / BATCH_ID
