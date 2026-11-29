@@ -292,3 +292,11 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - The 13-record targeted Index subset has been compared with Sites: all 13 codes match; 10 records match across evaluation/name/URL/location/language/roles/search-page count; 3 have source differences (TN3E-33 URL trailing slash, TN3E-53 URL trailing slash, TN3E-54 role-label capitalization). Keep both source versions.
 - TN3E-23's owner form is summarized and attributed to Bill Fowlkes, but verbatim field-level extraction is still pending. TN3E-62's personal-site-to-Mission-Barns transition is retained in the summary and requires separate historical identity states.
 - See [TN3E Sites metadata capture and Index comparison](../docs/research-reports/tn3e-sites-metadata-capture-and-index-comparison-2026-11-29.md).
+
+
+## TN3E Index complete rendered-table audit (29 November 2026)
+
+- The primary Index page now exposes 63 code-labelled rows in its current browser-readable rendering: 6 ◎, 21 ○, 30 □ and 6 deleted. The four lists cover TN3E-01–TN3E-63 exactly once.
+- `research-notes/tn3e-index-code-inventory.jsonl` preserves the 63 Index codes in Index row order and section placement. This is a code inventory, not yet a full field-level Index dataset.
+- The earlier 60-row visibility estimate is superseded. The separate 14 △ and 1 △－ rows in the interim grade table are still not rendered as a complete separate table. The 95/96/92 source count discrepancies remain unresolved.
+- See [TN3E Index complete rendered-table audit](../docs/research-reports/tn3e-index-complete-rendered-table-audit-2026-11-29.md).
