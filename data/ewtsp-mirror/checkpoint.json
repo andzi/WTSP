@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
-    "https://dr.ntu.edu.sg/bitstream/10356/136715/2/user_requirementdriven_approach_incorporating_triz_and_qfd_for_designing_a_smart_vessel_alarm_system_to_reduce_alarm_fatigue.pdf",
-    "https://www.ijicc.net/images/vol10iss6/10621_Sossa_2019_E_R.pdf",
-    "https://idc.sutd.edu.sg/wp-content/uploads/sites/10/2015/08/2015-The-Potential-of-Design-by-Analogy-Methods-to-Support-Product-Service-and-Product-Service-Systems-Idea-Generation.pdf",
-    "http://203.250.217.22/article/JAKO202009252092270.pdf",
-    "https://www.nast.ph/images/pdf%20files/Publications/NAST%20Transactions/NAST%202007%20Transactions%20Volume%2029%20Issue%20No.%202/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf",
-    "http://hkqaa.org/cmsimg/Training/M513_08(1).pdf",
-    "https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
-    "http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
-    "https://dspace.uii.ac.id/bitstream/handle/123456789/16579/06%20daftar%20pustaka.pdf?sequence=12&isAllowed=y",
     "http://digilib.uin-suka.ac.id/8079/1/BAB%20I%2C%20V%2C%20DAFTAR%20PUSTAKA.pdf",
     "https://eprints.uns.ac.id/9139/1/80812207200909511.pdf",
     "http://repository.unsada.ac.id/635/1/PENGEMBANGAN%20PRODUK%20GANTUNGAN%20KUNCI%20%20DENGAN%20METODE%20TRIZ%20UNTUK%20MENINGKATKAN%20PENJUALAN%20PRODUK.pdf",
@@ -1289,9 +1279,11 @@
     "https://www2.mtec.or.th/th/e-magazine/admin/upload/284_57.pdf"
   ],
   "done": [
+    "http://203.250.217.22/article/JAKO202009252092270.pdf",
     "http://acacia.org.mx/busqueda/pdf/01-081_Edgardo_C__rdova_L__pez.pdf",
     "http://acacia.org.mx/busqueda/pdf/10_17_matriz_de_contradicciones.pdf",
     "http://acikerisim.uludag.edu.tr/bitstream/11452/1522/1/497209.pdf",
+    "http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
     "http://aissmscoe.com/wp-content/uploads/2017/04/SHW-new-Faculty-Profiles-for-college-Website-1.pdf",
     "http://amexcomp.mx/files/Castro-Rodriguez-LibroIHC-ISBN.pdf",
     "http://biotriz.be/data/documents/BioTRIZ_Biomimetic-Design.pdf",
@@ -1312,6 +1304,7 @@
     "http://fcm.esn.ac.lk/images/downloads/Faculty-Prospectus-2018.pdf",
     "http://gebrc.nccu.edu.tw/proceedings/APDSI/2004/pdf/119.pdf",
     "http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf",
+    "http://hkqaa.org/cmsimg/Training/M513_08(1).pdf",
     "http://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf",
     "http://iaidres.org.mx/assets/gestion_de_desarrollo_empresarial_capitulo_4.pdf",
     "http://iats17.firat.edu.tr/images/Proceedings2/Chapter-8.pdf",
@@ -1365,6 +1358,7 @@
     "http://www.bosd.ir/book-summary/TRIZ.pdf",
     "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
     "http://www.cce.iisc.ernet.in/ihb-ad-2020.pdf",
+    "http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
     "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
     "http://www.emprenur.edu.uy/sites/default/files/publicaciones/small_plan_de_negocios_para_emprendedores_cc_by-sa_3.0.pdf",
     "http://www.eng.uwaterloo.ca/~jzelek/teaching/syde361/TRIZ40.pdf",
@@ -1429,7 +1423,9 @@
     "https://digitum.um.es/xmlui/bitstream/10201/46942/1/TESIS-Carlos%20Garc%C3%ADa%20Moreno.pdf",
     "https://download.atlantis-press.com/article/10767.pdf",
     "https://downloads.hindawi.com/journals/specialissues/523905.pdf",
+    "https://dr.ntu.edu.sg/bitstream/10356/136715/2/user_requirementdriven_approach_incorporating_triz_and_qfd_for_designing_a_smart_vessel_alarm_system_to_reduce_alarm_fatigue.pdf",
     "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y",
+    "https://dspace.uii.ac.id/bitstream/handle/123456789/16579/06%20daftar%20pustaka.pdf?sequence=12&isAllowed=y",
     "https://dtk.tankonyvtar.hu/xmlui/bitstream/handle/123456789/7577/G3_02_fejlesztes_modszertani_ismeretek.pdf?sequence=1&isAllowed=y",
     "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y",
     "https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf",
@@ -1442,8 +1438,10 @@
     "https://flore.unifi.it/retrieve/handle/2158/436257/15520/4.pdf",
     "https://gateway.edu.in/gsb/pdf/MOI.pdf",
     "https://gianlluisribechini.com/docs/A3SIR.pdf",
+    "https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
     "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
     "https://hvtc.edu.vn/Portals/0/files/635840409280854565innovative-service-design-workbook.pdf",
+    "https://idc.sutd.edu.sg/wp-content/uploads/sites/10/2015/08/2015-The-Potential-of-Design-by-Analogy-Methods-to-Support-Product-Service-and-Product-Service-Systems-Idea-Generation.pdf",
     "https://iem.csu.edu.tw/wSite/public/Attachment/f1532930073669.pdf",
     "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
     "https://innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf",
@@ -1526,6 +1524,7 @@
     "https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
     "https://www.ijee.ie/articles/Vol22-1/IJEE1618.pdf",
     "https://www.ijee.ie/articles/Vol22-3/17_ijee1773.pdf",
+    "https://www.ijicc.net/images/vol10iss6/10621_Sossa_2019_E_R.pdf",
     "https://www.imi.nu/userfiles/imi.nu/files/Towards%20a%20science%20of%20ideas%20august%202018.pdf",
     "https://www.imtex.in/pdf/2021/imtex_connect_2021_retrospect.pdf",
     "https://www.incite.at/upload/pdf/cvs/Dell_Michael_CV.pdf",
@@ -1539,6 +1538,7 @@
     "https://www.ktu.edu.in/data/projects/ACECOLLEGE/Implementing%20the%20Theory%20of%20Problem%20Solving%20Methodology%20in%20Developing%20Innovative%20Products.pdf?=uWTI23gGiCWBGCam8u8IwC7sszxmNMDJ3FOYIvXCI16L4Kt4e5PmZLbRsqJkLZpXaOv9Dh03nuDC7l8TvIMPJ7KRCKlZHnUu6MZ5j6zF9TkG98deWV%2BU%2B9dcIA4Jhh6zeEDEHHCtx6NXQUtHvFh7zKwnuSI5OHWPZEmDgAQN2gc%3D",
     "https://www.leanbusinessireland.ie/includes/documents/2013%20LEAN%20EDUCATE%2001%20July%20For%20Web.pdf",
     "https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
+    "https://www.nast.ph/images/pdf%20files/Publications/NAST%20Transactions/NAST%202007%20Transactions%20Volume%2029%20Issue%20No.%202/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf",
     "https://www.ogu.ac.jp/assets/css/add_style.css",
     "https://www.ogu.ac.jp/assets/css/style.css",
     "https://www.ogu.ac.jp/assets/img/common/apple-touch-icon.png",
@@ -15928,15 +15928,55 @@
     {
       "url": "https://www.ithub.edu.pk/technologyManagement/Chapter1-TechnologyManagement.pdf",
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://dr.ntu.edu.sg/bitstream/10356/136715/2/user_requirementdriven_approach_incorporating_triz_and_qfd_for_designing_a_smart_vessel_alarm_system_to_reduce_alarm_fatigue.pdf",
+      "error": "HTTPError: HTTP Error 405: Not Allowed"
+    },
+    {
+      "url": "https://www.ijicc.net/images/vol10iss6/10621_Sossa_2019_E_R.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://idc.sutd.edu.sg/wp-content/uploads/sites/10/2015/08/2015-The-Potential-of-Design-by-Analogy-Methods-to-Support-Product-Service-and-Product-Service-Systems-Idea-Generation.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "http://203.250.217.22/article/JAKO202009252092270.pdf",
+      "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
+      "url": "https://www.nast.ph/images/pdf%20files/Publications/NAST%20Transactions/NAST%202007%20Transactions%20Volume%2029%20Issue%20No.%202/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://hkqaa.org/cmsimg/Training/M513_08(1).pdf",
+      "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+    },
+    {
+      "url": "https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    {
+      "url": "http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://dspace.uii.ac.id/bitstream/handle/123456789/16579/06%20daftar%20pustaka.pdf?sequence=12&isAllowed=y",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T16:44:57.671787+00:00",
+  "updated_utc": "2026-11-29T16:45:37.673568+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 40,
+    "remaining": 30,
     "captures": 1077,
-    "failures": 127
+    "failures": 137
   },
   "failure_retry_passes": 1
 }
