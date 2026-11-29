@@ -18,8 +18,9 @@ Six Index records, six Sites records and six typed source relationships are capt
 
 ## 2. Source count and grade discrepancy
 
-The TN2F Index page says the 2019 preliminary search found 91 sites and that 68 are listed after omitting 22 irrelevant/neglected sites. The editor's initial grade summary reports 6 ◎, 11 ○, 27 □ and 24 △. The visible table sections instead show 7 ◎, 10 ○, 27 □ and 24 △. Both sum to 68, but one site's grade appears to have shifted between ◎ and ○ without the top summary being updated. Preserve both the page-level summary and the visible table section values; do not silently reconcile.
+**Correction to the earlier count interpretation:** the 68-site aggregate consists of 6 ◎, 11 ○, 27 □ and 24 △ in the page-level summary. The paired Index/Sites World Catalog tables actually display 44 rows: 7 ◎, 10 ○ and 27 □. The 24 △ country-worthy candidates are included in the aggregate 68 but are not displayed as rows in these paired ◎/○/□ tables. The separate grade discrepancy is that the summary says 6 ◎ / 11 ○ while the visible sections show 7 ◎ / 10 ○. Preserve both source statements; do not describe the 24 △ candidates as missing Sites anchors.
 
+The full 44-row visible Index/Sites import is now recorded separately in [the TN2F full visible-pair report](tn2f-full-import-quality-2026-11-29.md).
 ## 3. Source URL anomaly: TN2F-10
 
 The TN2F Index and Sites pages both label TN2F-10 as **SlideShare**, but both print the URL `https://www.theiet.org/`, which is the IET domain, not SlideShare. The row also says “See TN3B-04”, and TN3B-04 is SlideShare with the expected SlideShare domain.
