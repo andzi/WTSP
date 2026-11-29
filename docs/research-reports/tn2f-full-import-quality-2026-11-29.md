@@ -69,7 +69,7 @@ The 44 Sites records currently preserve the source metadata and mark prose/form 
 - Pair correspondence: 44/44 codes match in source order.
 - Source artifacts: Index and Sites remain separate manifest entries (S30/S31).
 - The six prior targeted cross-reference records and relationships were not overwritten.
-- The 24 △ sites are not fabricated or backfilled; they remain outside the visible paired table and require a separate source if the project later needs those country-worthy candidates.
+- The 24 △ candidates are captured in the separate 2019 preliminary survey dataset; they are not part of the later 44-row paired World Catalog tables.
 
 ## 7. Sources
 
@@ -82,4 +82,4 @@ The 44 Sites records currently preserve the source metadata and mark prose/form 
 1. Complete transcription of the narrative descriptions and the TN2F-06/TN2F-29 forms, within source-use limits and with attribution.
 2. Obtain and checksum the companion DOCX source if accessible.
 3. Run a full independent field-by-field comparison from raw HTML snapshots when acquired.
-4. If the 24 △ candidates are needed, locate their separate source listing; do not infer them from the 44 World Catalog rows.
+4. Complete a field-by-field crosswalk between the 68 preliminary records and 44 later coded Index/Sites records, preserving grade changes, URL changes, repeated domains and identity ambiguity.
