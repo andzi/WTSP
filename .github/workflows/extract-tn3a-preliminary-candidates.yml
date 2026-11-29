@@ -1,0 +1,38 @@
+name: Extract TN3A preliminary site candidates
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/extract_tn3a_preliminary_candidates.py"
+      - ".github/workflows/extract-tn3a-preliminary-candidates.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wtsp-tn3a-preliminary-candidates
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Extract visible candidate records
+        run: python scripts/extract_tn3a_preliminary_candidates.py
+      - name: Commit candidate records and report
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/extracted-source-records/tn3a/
+          git commit -m "Extract TN3A preliminary candidate records" || echo "No extraction changes"
+          git pull --rebase origin main
+          git push
