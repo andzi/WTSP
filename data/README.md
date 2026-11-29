@@ -31,10 +31,10 @@ The index transcription preserves source codes, source order, historical grades,
 - `historical-records/tn2a-preliminary/index-2a-english-world.jsonl` — 62 visible rows from the 2019 preliminary English-language, worldwide TRIZ search. This is not the final TN2A source pair.
 - [TN2A preliminary import quality report](../docs/research-reports/tn2a-preliminary-import-quality-2026-11-29.md).
 
-The preliminary page declares 81 top-ranked sites but only 62 rows are visible in the accessible HTML extraction. The 19-row difference (1 □, 18 △) remains unresolved. The missing □ may be the same underlying record implied by the final Index's 24 □ header versus 23 visible rows; this is a plausible arithmetic reconciliation, not an identified site. The linked DOCX is registered but was not retrievable; no binary or checksum is archived.
+The preliminary page declares 81 top-ranked sites but only 62 rows are visible in the accessible HTML extraction. The 19-row difference (1 □, 18 △) remains unresolved. The missing □ may be the same underlying record implied by the final Index's 24 □ header versus 23 visible rows; this is a plausible arithmetic reconciliation, not an identified site. The linked DOCX is now preserved byte-for-byte at `data/source-captures/unarchived-binary/20261129T040029Z/TN2A/`; the count discrepancy remains a separate extraction question.
 
 - The original B3-News preliminary page is separately registered as source artifact `src-tn2a-pre2a-b3-html-2019` and source-register entry S35. It is distinct from the catalog-folder copy used for the current 62-row transcription; a complete row-by-row comparison between the two HTML copies remains pending.
-- The linked DOCX `SearchTRIZ-Yahoo-World-inEnglish-190315A.docx` has a verified URL but remains unacquired; no binary or checksum is archived.
+- The linked DOCX `SearchTRIZ-Yahoo-World-inEnglish-190315A.docx` is preserved byte-for-byte; see the source-artifact register for its archive path and checksum.
 
 ## TN2A final source pair
 
@@ -410,3 +410,8 @@ See [the dated extraction log](../logs/2026-11-29.md) for the capture references
 - The public Taiwan Stage 3a announcement page is preserved byte-for-byte at `source-captures/unarchived-html/20261129T040157Z/TW/src-tw-stage3a-linkedin-announcement-2024/`.
 - The response returned HTTP 200, `text/html`, 197,628 bytes; SHA-256 is `c4058203cea2931b6a64b5a3b5d15c7ac0189ba493fd53027f3657a46da7c244`.
 - Repository-wide integrity check: all 61 raw archive paths (including two duplicate manuscript copies) exist in the Git tree and their byte sizes match the registered metadata.
+
+
+## Linked original source assets — discovery and capture in progress
+
+The workflow `.github/workflows/archive-linked-source-assets.yml` scans every archived registered HTML source page for linked documents, images, archives, audio and video, resolves relative URLs against the original page URL, and preserves each unique response body without transformation. The first run is underway. Early manual inspection has already identified additional TN2A/TN2F preliminary Word files, Korea and Japan PDFs, World Catalog print PDFs, and original site-introduction figures/slides. The workflow capture manifest will be the authoritative URL/provenance/checksum inventory for this asset layer; these files are not to be conflated with the 61 registered source-page artifacts.
