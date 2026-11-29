@@ -125,3 +125,12 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 4. Link current sites to every relevant historical record.
 5. Keep source artifacts and capture fidelity explicit.
 6. Do not publish a candidate current record until current verification and editorial review are complete.
+
+
+## Optional owner close introductions
+
+- `research-notes/owner-site-introduction-summaries.jsonl` — seven editorial, non-verbatim summaries for the seven optional close introductions listed in section (5) of the original WTSP Source Documents register: JP-01, RUL-01, MY-01, JP-10, TN2F-06, TN2F-07 and DE-03.
+- Each summary is separate from the historical Index/Sites record and linked to its own source artifact. No historical site description was overwritten.
+- The seven pages vary in language, authorship, date, and composition: third-party overview, owner Standard Form, free-format introduction, presentation and annual-report supplements are distinct components.
+- DE-03's HTML page links to a revised PDF. The PDF text was reviewed through browser extraction (28 pages exposed), while the WTSP source register describes it as 26 pages. The PDF binary remains unarchived and unchecked.
+- [Owner close-introduction capture report](../docs/research-reports/owner-site-introduction-capture-2026-11-29.md).
