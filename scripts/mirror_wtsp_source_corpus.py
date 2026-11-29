@@ -317,13 +317,17 @@ def main():
             batch_events.append(info)
         print("OK", info["status"], url, info["byte_count"], flush=True)
 
-    # Retry each failed/oversized URL once after the discovery queue has been exhausted.
-    # This gives transient failures a fresh request without creating an infinite retry loop.
-    if not queue and unresolved and not state.get("retry_phase", False):
+    # Retry unresolved URLs in bounded passes: one normal retry, then one
+    # LFS-enabled retry pass for large assets after LFS is configured.
+    retry_passes = state.get("retry_passes", 1 if state.get("retry_phase", False) else 0)
+    allow_retry = retry_passes == 0 or (retry_passes == 1 and os.getenv("WTSP_USE_LFS") == "1")
+    if not queue and unresolved and retry_passes < 2 and allow_retry:
         retry_urls = sorted(unresolved)
         for retry_url in retry_urls:
             visited.discard(retry_url)
             queue.append(retry_url)
+        retry_passes += 1
+        state["retry_passes"] = retry_passes
         state["retry_phase"] = True
     remaining = list(queue)
     state["unresolved_failures"] = list(unresolved.values())
