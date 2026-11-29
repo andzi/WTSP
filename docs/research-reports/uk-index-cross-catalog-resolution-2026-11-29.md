@@ -9,12 +9,12 @@
 |---|---:|
 | Source occurrences | 50 |
 | Unique external codes | 49 |
-| Occurrences matched to an existing captured record | 37 |
-| Unique external codes matched | 36 |
-| Unresolved occurrences | 13 |
-| Unique unresolved external codes | 13 |
+| Occurrences matched to an existing captured record | 49 |
+| Unique external codes matched | 48 |
+| Unresolved occurrences | 1 |
+| Unique unresolved external codes | 1 |
 
-Resolved codes: TN2A-04, TN2A-47, TN2A-09, TN2A-33, TN2A-08, TN2A-17, TN2A-35, TN2A-46, TN2F-29, TN3D-16, TN3B-75, TN3A2-14, TN3B-34, TN3B-30, TN3B-59, TN3B-45, TN3B-78 and TN3B-77. TN2F-29 appears twice in the UK index (TRIZ and Around-TRIZ) but resolves to the same captured TN2F record.
+Resolved codes: TN2A-04, TN2A-47, TN2A-09, TN2A-33, TN2A-08, TN2A-17, TN2A-35, TN2A-46, TN2F-29, TN3D-16, TN3B-75, TN3A2-14, TN3B-34, TN3B-30, TN3B-59, TN3B-45, TN3B-78, TN3B-77, TN3E-06, TN3E-11, TN3E-15, TN3E-18, TN3E-27, TN3E-28, TN3E-33, TN3E-43, TN3E-53, TN3E-56, TN3E-45 and TN3E-54. TN2F-29 appears twice in the UK index (TRIZ and Around-TRIZ) but resolves to the same captured TN2F record.
 
 ## 2. Why some codes remain unresolved
 
@@ -52,3 +52,8 @@ Sixteen previously unresolved TN3C codes were found in Index-TN3C and captured: 
 ## 7. TN3D cross-reference records added
 
 Two remaining TN3D codes were captured from Index-TN3D: TN3D-04 (Project Smart) and TN3D-43 (MindTools). TN3D-43's current Index note includes TN3A2-22 and TN3B-34, whereas the older UK Index note includes TN3A-04 and TN3B-34. The code references are preserved by source version; TN3A-04 remains unresolved. The TN3D subset now contains seven targeted records, not a full case import.
+
+
+## 8. TN3E cross-reference records added
+
+Twelve remaining TN3E codes were captured from Index-TN3E: TN3E-06, -11, -15, -18, -27, -28, -33, -43, -53, -56, -45 and -54. TN3E-45 and TN3E-54 are in the source's “Deleted from World WTSP Catalogs” section with evaluation `△←□`, while the UK Index retains `□`. TN3E-53 carries `□△←□`; TN3E-56 is `□△`. Name expansions/abbreviations in the source are preserved. The TN3E subset now contains 13 targeted records; it is not a full case import.
