@@ -134,3 +134,12 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - The seven pages vary in language, authorship, date, and composition: third-party overview, owner Standard Form, free-format introduction, presentation and annual-report supplements are distinct components.
 - DE-03's HTML page links to a revised PDF. The PDF text was reviewed through browser extraction (28 pages exposed), while the WTSP source register describes it as 26 pages. The PDF binary remains unarchived and unchecked.
 - [Owner close-introduction capture report](../docs/research-reports/owner-site-introduction-capture-2026-11-29.md).
+
+
+## WTSP unfinished source-data manuscripts (index updated 15 May 2024)
+
+- `source-register/unfinished-manuscripts-2024.jsonl` — 19 visible entries from Toru Nakagawa's separate index of unfinished/ongoing source manuscripts, in source-page order.
+- The records preserve the original five-stage process and sub-stage labels. They are source-manuscript metadata, not website records; use `schemas/unfinished-manuscript-register.schema.json`, not the historical site-record schema.
+- Visible distribution: 2 Stage 1 entries, 11 Stage 2, 3 Stage 3 and 3 Stage 4. The Stage 5 heading is present but no entries are exposed in the rendered page.
+- The page header says latest update 15 May 2024, while the footer says 22 Oct 2023. Both are retained. The linked manuscript destinations are rendered as image controls and were not exposed by the page extractor; no filenames or URLs have been guessed.
+- [Unfinished-manuscript register capture report](../docs/research-reports/unfinished-manuscripts-register-2026-11-29.md).
