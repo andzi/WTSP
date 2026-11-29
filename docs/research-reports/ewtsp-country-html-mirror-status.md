@@ -30,12 +30,13 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 | Ireland (4th-round survey) (S4-A-IRELAND) | 1 | 0 | 0 | 0 | YES |
 | Italy (4th-round survey) (S4-A-ITALY) | 1 | 0 | 0 | 0 | YES |
 | Netherlands (4th-round survey) (S4-A-NETHERLANDS) | 1 | 0 | 0 | 0 | YES |
+| Norway (4th-round survey) (S4-A-NORWAY) | 1 | 0 | 0 | 0 | YES |
 | Taiwan (TW) | 1 | 0 | 0 | 0 | YES |
 | United Kingdom (UK) | 3 | 0 | 0 | 0 | YES |
 
 ## Current batch
 
-- Country: Netherlands (4th-round survey) (S4-A-NETHERLANDS)
+- Country: Norway (4th-round survey) (S4-A-NORWAY)
 - Batch size: 5
 - Captured HTML pages: 1
 - Remaining in this country queue: 0
@@ -47,7 +48,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 ## Source record
 
 - Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/
-- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Netherlands-210601.html
+- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Norway-210805.html
 
 ## Failed URLs
 
