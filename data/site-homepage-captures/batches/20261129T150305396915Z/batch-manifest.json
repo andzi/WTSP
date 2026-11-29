@@ -1,0 +1,296 @@
+{
+  "batch_id": "20261129T150305396915Z",
+  "created_utc": "2026-11-29T15:03:25.190148+00:00",
+  "cursor_start": 740,
+  "cursor_end": 750,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://l-kojevnikova.ru/",
+      "final_url": "https://l-kojevnikova.ru/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 41459,
+      "sha256": "26e8e1e109bb16d12b06308046fe47d2e65f73561243b18e077be23a7a67ac42",
+      "attempts": 1,
+      "batch_id": "20261129T150305396915Z",
+      "target_index": 740,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-23",
+          "source_code": "RUL-23",
+          "site_name_raw": "Custodian of the TRIZ Materials Fund in Chelyabinsk",
+          "site_url_raw": "https://l-kojevnikova.ru/",
+          "capture_url_candidate": "https://l-kojevnikova.ru/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 41459,
+      "response_sha256": "26e8e1e109bb16d12b06308046fe47d2e65f73561243b18e077be23a7a67ac42",
+      "secret_redactions": [],
+      "archive_byte_count": 41459,
+      "archive_sha256": "26e8e1e109bb16d12b06308046fe47d2e65f73561243b18e077be23a7a67ac42",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150305396915Z/responses/l-kojevnikova.ru/8330a8a3e7df95ca.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://matriz.info/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T150305396915Z",
+      "target_index": 741,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-04",
+          "source_code": "RUL-04",
+          "site_name_raw": "MATRIZ (The International TRIZ Association)",
+          "site_url_raw": "https://matriz.info",
+          "capture_url_candidate": "https://matriz.info",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://otsm-triz.org/",
+      "final_url": "https://otsm-triz.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 15:03:10 GMT",
+      "etag": null,
+      "byte_count": 76177,
+      "sha256": "b2ccf7ca833895d7fb3820214832de72248810808b2afc560bda5d70d25cdc7f",
+      "attempts": 1,
+      "batch_id": "20261129T150305396915Z",
+      "target_index": 742,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-02",
+          "source_code": "RUL-02",
+          "site_name_raw": "OTSM by Nikolai Khomenko",
+          "site_url_raw": "https://otsm-triz.org",
+          "capture_url_candidate": "https://otsm-triz.org",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 76177,
+      "response_sha256": "b2ccf7ca833895d7fb3820214832de72248810808b2afc560bda5d70d25cdc7f",
+      "secret_redactions": [],
+      "archive_byte_count": 76177,
+      "archive_sha256": "b2ccf7ca833895d7fb3820214832de72248810808b2afc560bda5d70d25cdc7f",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150305396915Z/responses/otsm-triz.org/78aef09bf00475d6.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://otsm-triz.org/en",
+      "final_url": "https://otsm-triz.org/en",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 15:03:12 GMT",
+      "etag": null,
+      "byte_count": 70108,
+      "sha256": "4898c07545531311acfd7f95a9e92810f76655bba07dae767c1309471af00dd2",
+      "attempts": 1,
+      "batch_id": "20261129T150305396915Z",
+      "target_index": 743,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-02",
+          "source_code": "RUL-02",
+          "site_name_raw": "OTSM by Nikolai Khomenko",
+          "site_url_raw": "https://otsm-triz.org/en",
+          "capture_url_candidate": "https://otsm-triz.org/en",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 70108,
+      "response_sha256": "4898c07545531311acfd7f95a9e92810f76655bba07dae767c1309471af00dd2",
+      "secret_redactions": [],
+      "archive_byte_count": 70108,
+      "archive_sha256": "4898c07545531311acfd7f95a9e92810f76655bba07dae767c1309471af00dd2",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150305396915Z/responses/otsm-triz.org/bc733d98cd979f25.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://ru.wikibooks.org/wiki/Теория_решения_изобретательских_задач",
+      "status": "unexpected_error",
+      "error_type": "UnicodeEncodeError",
+      "error": "'ascii' codec can't encode characters in position 10-15: ordinal not in range(128)",
+      "attempts": 2,
+      "batch_id": "20261129T150305396915Z",
+      "target_index": 744,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-39",
+          "source_code": "RUL-39",
+          "site_name_raw": "Wikibooks (about TRIZ)",
+          "site_url_raw": "https://ru.wikibooks.org/wiki/Теория_решения_изобретательских_задач",
+          "capture_url_candidate": "https://ru.wikibooks.org/wiki/Теория_решения_изобретательских_задач",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://ru.wikipedia.org/wiki/Теория_решения_изобретательских_задач",
+      "status": "unexpected_error",
+      "error_type": "UnicodeEncodeError",
+      "error": "'ascii' codec can't encode characters in position 10-15: ordinal not in range(128)",
+      "attempts": 2,
+      "batch_id": "20261129T150305396915Z",
+      "target_index": 745,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-38",
+          "source_code": "RUL-38",
+          "site_name_raw": "Wikipedia (about TRIZ)",
+          "site_url_raw": "https://ru.wikipedia.org/wiki/Теория_решения_изобретательских_задач",
+          "capture_url_candidate": "https://ru.wikipedia.org/wiki/Теория_решения_изобретательских_задач",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://triz-summit.ru/en/",
+      "final_url": "https://triz-summit.ru/en/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 14106,
+      "sha256": "abaffb5a84870beed56b7b4927cdbb7172c3d977761a25fe9f8593de91b529d4",
+      "attempts": 1,
+      "batch_id": "20261129T150305396915Z",
+      "target_index": 746,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-36",
+          "source_code": "RUL-36",
+          "site_name_raw": "TRIZ Summit / TDS",
+          "site_url_raw": "https://triz-summit.ru/en/",
+          "capture_url_candidate": "https://triz-summit.ru/en/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 14106,
+      "response_sha256": "abaffb5a84870beed56b7b4927cdbb7172c3d977761a25fe9f8593de91b529d4",
+      "secret_redactions": [],
+      "archive_byte_count": 14106,
+      "archive_sha256": "abaffb5a84870beed56b7b4927cdbb7172c3d977761a25fe9f8593de91b529d4",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150305396915Z/responses/triz-summit.ru/30ce79206dd44436.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://triztrainer.ru/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "attempts": 2,
+      "batch_id": "20261129T150305396915Z",
+      "target_index": 747,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-15",
+          "source_code": "RUL-15",
+          "site_name_raw": "Distant training in TRIZ basics",
+          "site_url_raw": "https://triztrainer.ru",
+          "capture_url_candidate": "https://triztrainer.ru",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://volga-triz.org/",
+      "final_url": "https://volga-triz.org/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Thu, 05 Nov 2026 06:15:54 GMT",
+      "etag": "\"6aec1f1a-89b4\"",
+      "byte_count": 35252,
+      "sha256": "78f4ebadccce3f6faadf2a3a363710df954da72c85e03546a71c7e5cabc0cc2d",
+      "attempts": 1,
+      "batch_id": "20261129T150305396915Z",
+      "target_index": 748,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-33",
+          "source_code": "RUL-33",
+          "site_name_raw": "Public organization \"VOLGA-TRIZ\"",
+          "site_url_raw": "https://volga-triz.org",
+          "capture_url_candidate": "https://volga-triz.org",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 35252,
+      "response_sha256": "78f4ebadccce3f6faadf2a3a363710df954da72c85e03546a71c7e5cabc0cc2d",
+      "secret_redactions": [],
+      "archive_byte_count": 35252,
+      "archive_sha256": "78f4ebadccce3f6faadf2a3a363710df954da72c85e03546a71c7e5cabc0cc2d",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150305396915Z/responses/volga-triz.org/c20af92f06eb53cb.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.altshuller.ru/",
+      "final_url": "https://www.altshuller.ru/",
+      "http_status": 200,
+      "content_type": "text/html; charset=windows-1251",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 25433,
+      "sha256": "efef99693e14c3a1b21b5b03bb2d5cf1462c2f358e8a2eadc44dd39ad33d3157",
+      "attempts": 1,
+      "batch_id": "20261129T150305396915Z",
+      "target_index": 749,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-01",
+          "source_code": "RUL-01",
+          "site_name_raw": "The official foundation of G.S. Altshuller",
+          "site_url_raw": "https://www.altshuller.ru",
+          "capture_url_candidate": "https://www.altshuller.ru",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 25433,
+      "response_sha256": "efef99693e14c3a1b21b5b03bb2d5cf1462c2f358e8a2eadc44dd39ad33d3157",
+      "secret_redactions": [],
+      "archive_byte_count": 25433,
+      "archive_sha256": "efef99693e14c3a1b21b5b03bb2d5cf1462c2f358e8a2eadc44dd39ad33d3157",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150305396915Z/responses/www.altshuller.ru/40ccfd19f503ab49.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
