@@ -48,7 +48,7 @@ The full TN3C/TN3D/TN3E pages timed out when opened directly during this session
 
 ## 5. Relationship semantics
 
-The eight links are stored as cross_reference_in_historical_source relationships. They preserve the original surveyor's connections between TRIZ and Around-TRIZ cases. They do not prove duplicate identity and do not authorize merging or deletion of historical observations.
+The relationship file stores eight TN2A-originating links plus one reverse-source assertion from TN3C-23 to TN2A-17, all typed as cross_reference_in_historical_source. They preserve the original surveyor's connections between TRIZ and Around-TRIZ cases. They do not prove duplicate identity and do not authorize merging or deletion of historical observations.
 
 ## 6. Next steps
 
