@@ -1,0 +1,119 @@
+name: Discover and archive linked WTSP source assets
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/archive-linked-source-assets.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wtsp-linked-source-assets
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Discover and preserve linked files from archived source pages
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib, json, mimetypes, re
+          from datetime import datetime, timezone
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import urljoin, urlparse, unquote
+          from urllib.request import Request, urlopen
+
+          registry_path = Path("data/source-artifacts.jsonl")
+          records = [json.loads(x) for x in registry_path.read_text(encoding="utf-8").splitlines() if x.strip()]
+          known = {x.get("source_url") for x in records}
+          captured = {x.get("source_url") for x in records if x.get("raw_archive")}
+          extensions = {".doc", ".docx", ".pdf", ".ppt", ".pptx", ".xls", ".xlsx", ".zip",
+                        ".jpg", ".jpeg", ".png", ".gif", ".svg", ".webp", ".bmp", ".tif", ".tiff",
+                        ".mp4", ".mov", ".mp3", ".wav"}
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(); self.values=[]
+              def handle_starttag(self, tag, attrs):
+                  a=dict(attrs)
+                  for key in ("href","src","data"):
+                      value=a.get(key)
+                      if value: self.values.append(value.strip())
+
+          discovered={}
+          for page in records:
+              if page.get("format") != "html" or not page.get("raw_archive"): continue
+              raw_path=Path(page["raw_archive"]["path"])
+              if not raw_path.exists(): continue
+              parser=Links()
+              try: parser.feed(raw_path.read_text(encoding="utf-8",errors="replace"))
+              except Exception: continue
+              for href in parser.values:
+                  if not href or href.startswith(("mailto:","javascript:","data:","#")): continue
+                  absolute=urljoin(page["source_url"],href)
+                  parsed=urlparse(absolute)
+                  if parsed.scheme not in ("http","https"): continue
+                  ext=Path(unquote(parsed.path)).suffix.lower()
+                  if ext not in extensions: continue
+                  discovered.setdefault(absolute,[]).append({
+                      "source_artifact_id":page["source_artifact_id"],
+                      "source_page_url":page["source_url"],
+                      "original_link":href
+                  })
+
+          pending={u:refs for u,refs in discovered.items() if u not in captured}
+          # Do not silently overwrite an existing artifact record: each new linked URL gets a stable URL-hash ID.
+          now=datetime.now().astimezone()
+          stamp=now.astimezone(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+          root=Path("data/source-captures/linked-assets")/stamp
+          root.mkdir(parents=True,exist_ok=False)
+          manifest={"capture_timestamp_local":now.isoformat(),"capture_timestamp_utc":stamp,
+                    "capture_method":"byte-preserving HTTP response-body download; no transformation",
+                    "discovery":"href/src/data links with known document, image, archive, audio or video extensions from archived registered HTML source pages",
+                    "discovered_unique_urls":len(discovered),"already_archived_urls":len(discovered)-len(pending),
+                    "files":[],"failures":[]}
+          for url,refs in sorted(pending.items()):
+              parsed=urlparse(url); ext=Path(unquote(parsed.path)).suffix.lower()
+              leaf=Path(unquote(parsed.path)).name or "asset"+ext
+              safe=re.sub(r"[^A-Za-z0-9._-]+","-",leaf)[:140]
+              digest=hashlib.sha256(url.encode()).hexdigest()[:16]
+              rel=Path("assets")/(digest[:2])/(digest+"-"+safe)
+              target=root/rel
+              try:
+                  req=Request(url,headers={"User-Agent":"WTSP-source-archive/1.0"})
+                  with urlopen(req,timeout=60) as response:
+                      body=response.read()
+                      info={"requested_url":url,"final_url":response.geturl(),"http_status":response.status,
+                            "content_type":response.headers.get("Content-Type"),"last_modified":response.headers.get("Last-Modified"),
+                            "etag":response.headers.get("ETag"),"byte_count":len(body),
+                            "sha256":hashlib.sha256(body).hexdigest(),"path":str(root/rel),
+                            "source_references":refs}
+                  target.parent.mkdir(parents=True,exist_ok=True); target.write_bytes(body)
+                  manifest["files"].append(info)
+                  print(f'OK {info["path"]} {info["byte_count"]} bytes {info["sha256"]}')
+              except Exception as exc:
+                  manifest["failures"].append({"requested_url":url,"error_type":type(exc).__name__,"error":str(exc),"source_references":refs})
+                  print(f"FAILED {url}: {type(exc).__name__}: {exc}")
+          (root/"capture-manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          print(f"Discovered {len(discovered)} unique URLs; archived {len(manifest['files'])}; failed {len(manifest['failures'])}; already captured {manifest['already_archived_urls']}")
+          PY
+      - name: Commit linked source assets
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/source-captures/linked-assets/
+          git commit -m "Archive linked WTSP source documents and media" || echo "No new linked assets to commit"
+          git pull --rebase origin main
+          git push
