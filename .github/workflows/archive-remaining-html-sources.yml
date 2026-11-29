@@ -39,9 +39,13 @@ jobs:
           pending = {}
           for row in records:
               url = row.get("source_url")
-              if row.get("format") != "html" or not url or row.get("raw_archive"):
+              if row.get("format") != "html" or not url or row.get("raw_archive") or row.get("archive_status"):
                   continue
               pending.setdefault(url, []).append(row)
+
+          if not pending:
+              print("No remaining registered HTML sources to archive; exiting without creating an empty capture batch.")
+              raise SystemExit(0)
 
           now = datetime.now().astimezone()
           stamp = now.astimezone(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
