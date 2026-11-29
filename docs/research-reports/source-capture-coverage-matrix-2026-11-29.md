@@ -15,11 +15,11 @@
 | TN2A | Final Index 49 | Sites 49 | Preliminary HTML 62 | 5 | Final pair code-aligned; preliminary HTML exposes 62 vs 81 declared; linked DOCX remains unavailable |
 | TN2F | Final Index 44 | Sites 44 | Preliminary 2019: 68; 2020 copy: 68 | Cross-reference Index 6; description subset 6 | Final pair captured; preliminary versions kept separate; 24 △ records remain preliminary-only |
 | TN3A | — | — | Preliminary targeted row 1 (no code) | 2 | One MindTools row captured; original coded TN3A Index/Sites pair not captured; linked DOCX unavailable |
-| TN3A2 | — | — | Targeted Index subset 2 | 2 | Original Index + Sites HTML pair byte-preserved; only two targeted Index records structured; source Index lists 194 sites |
-| TN3B | — | — | Targeted Index subset 10; description subset 4 | 2 | Original Index + Sites HTML pair byte-preserved; structured records remain targeted subsets |
-| TN3C | — | — | Targeted Index subset 18; description subset 2 | 2 | Original Index + Sites HTML pair byte-preserved; structured records remain targeted subsets |
-| TN3D | — | — | Targeted Index subset 7; description subset 5 | 2 | Original Index + Sites HTML pair byte-preserved in separate capture; structured records remain targeted subsets |
-| TN3E | Index 63 | Sites 63 | Targeted cross-reference subset 13; full code pair 63 | 4 | Original Index + Sites HTML pair byte-preserved; 63 Index and 63 Sites historical records structured separately; 48/63 field-level matches and 15 source differences; narrative fidelity remains partial |
+| TN3A2 | — | — | Targeted Index subset 2 | 3 | Original Index + Sites HTML pair and linked DOCX byte-preserved; only two targeted Index records structured; source Index lists 194 sites |
+| TN3B | — | — | Targeted Index subset 10; description subset 4 | 3 | Original Index + Sites HTML pair and linked DOCX byte-preserved; structured records remain targeted subsets |
+| TN3C | — | — | Targeted Index subset 18; description subset 2 | 3 | Original Index + Sites HTML pair and linked DOCX byte-preserved; structured records remain targeted subsets |
+| TN3D | — | — | Targeted Index subset 7; description subset 5 | 3 | Original Index + Sites HTML pair and linked DOCX byte-preserved; structured records remain targeted subsets |
+| TN3E | Index 63 | Sites 63 | Targeted cross-reference subset 13; full code pair 63 | 5 | Original Index + Sites HTML pair and linked DOCX byte-preserved; 63 Index and 63 Sites historical records structured separately; 48/63 field-level matches and 15 source differences; narrative fidelity remains partial |
 | TW | Index 33 (11 World + 22 △) | Sites 11 | — | 2 | Eleven forms match the 11 World Catalog entries; 22 △ entries have no forms. Other source versions claim 12+22 and 11+19; TW-48 form body prints TW-15 |
 | UK | Local Index 29 | Sites 29 | External-code occurrences 50; 49 resolved | 3 | Local pair code-aligned; 49/50 external occurrences resolve to 48 unique historical records |
 
@@ -27,7 +27,7 @@
 
 - 15 case folders under `data/historical-records`.
 - 31 historical-record JSONL files.
-- 55 source-artifact manifest records (55 unique IDs).
+- 61 source-artifact manifest records (61 unique IDs).
 - 63 source-register entries.
 - UK external-code relationship set: 50 occurrences, 49 unique codes; 49 occurrences resolve to 48 unique captured records; TN3A-04 remains unresolved as an exact coded record.
 - UK Sites editorial summaries are separate from historical raw records: 26 summaries, 164 words total, stored in `data/research-notes/uk-site-description-summaries.jsonl`.
@@ -118,3 +118,10 @@ The 8-file capture was committed by GitHub Actions (archive commit `1248f0c`); t
 ## Repository-wide raw HTML source archive — 29 November 2026
 
 A second batch archived 37 additional registered HTML source URLs byte-for-byte at `data/source-captures/unarchived-html/20261129T035758Z/`. It covers JP, TN2A, TN2F, TN3A, TN3E, MY, DE, KR, TW, UK, RUL and WORLD/WORLD-A. All 37 archived paths are present in the Git tree and their tree byte sizes match the capture manifest. The artifact register now contains 55 unique IDs, of which 47 have raw archive references. Two TN3D ogjc mirror URLs failed TLS hostname verification; the equivalent primary www-host pages were archived separately and the mirror failures are explicitly recorded. Six remaining unarchived artifact records are non-HTML formats. See [repository-wide HTML source archive report](tn3-remaining-original-source-archive-2026-11-29.md) and [repository-wide raw HTML archive report](repository-wide-html-source-archive-2026-11-29.md).
+
+
+## Remaining binary-source archive — 29 November 2026
+
+Five additional registered DOCX/PDF sources were archived byte-for-byte at `data/source-captures/unarchived-binary/20261129T040029Z/`: TN2A preliminary DOCX, TN3A preliminary DOCX, DE-03 PDF and two Korea WTSP PDFs. All five returned HTTP 200; their capture-manifest byte counts match Git tree sizes. The TN2A and TN3A preliminary DOCX files were previously marked unavailable but are now captured. Six additional linked survey manuscripts were registered from earlier TN3 capture batches (TN3A2, TN3B, TN3C, TN3D, TN3E and the shared French preliminary source).
+
+Current artifact register: 61 unique records; 58 have raw archive references. Three records remain without raw bytes: two TN3D ogjc mirror aliases (TLS hostname mismatch; primary www-host equivalents are archived separately) and one LinkedIn announcement page. See [remaining DOCX/PDF source archive report](remaining-docx-pdf-source-archive-2026-11-29.md).
