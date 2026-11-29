@@ -1,59 +1,108 @@
-# WTSP catalog-record coverage — 2026-11-29
+# WTSP catalog-record and source-capture coverage — corrected snapshot
 
-**Purpose:** report the state of actual WTSP catalog records and source-index imports, not crawler batches or arbitrary linked files.
+**Snapshot date:** 2026-11-29  
+**Repository:** `andzi/WTSP`, branch `main`  
+**Historical project attribution:** The original World TRIZ & Around-TRIZ Sites Project was initiated and led by Toru Nakagawa. This repository is an independent continuation and reconstruction effort, not an officially endorsed WTSP publication.
 
-**Attribution and status:** The original World TRIZ & Around-TRIZ Sites Project was initiated and led by Toru Nakagawa. This repository is an independent continuation and reconstruction effort; this report does not imply official WTSP status or endorsement.
+> **Correction to the earlier 770-row report:** the 770 figure counted only 13 selected Index datasets. It omitted several case folders, preliminary records, source-only captures and other source relationships. It is not a WTSP-wide total and must not be used as one. This report supersedes that interpretation.
 
-## 1. What is counted
+## 1. What this snapshot measures
 
-Counts below are rows in historical source-index JSONL datasets currently present in this repository. A row is a historical WTSP source observation, not necessarily a unique website. The same website may occur in multiple country/team indexes and survey cases. These counts do not measure live website status or homepage mirroring.
+This is a repository source-coverage inventory based on the [source-capture coverage matrix](../docs/research-reports/source-capture-coverage-matrix-2026-11-29.md), [source corpus inventory](../docs/source-corpus-inventory.md), source register and historical-record datasets.
 
-## 2. Current imported source-index rows
+It distinguishes:
+- **Index observations:** rows visible in a particular historical Index or preliminary survey.
+- **Sites observations:** anchors, descriptions or forms in the companion source; these are not always one-to-one with Index rows.
+- **Other source observations:** preliminary candidates, neglected lists, cross-references, owner introductions and extracted DOCX content.
+- **Raw source capture:** original response bodies or files preserved in the repository.
+- **Current website capture:** a separate operation that must retrieve and archive the listed site's own homepage/domain content.
 
-| WTSP domain | Source set | Historical index rows | Repository dataset |
-|---|---|---:|---|
-| A — TRIZ | Germany (DE) | 52 | [index-de-2022.jsonl](../data/historical-records/de/index-de-2022.jsonl) |
-| A — TRIZ | Japan (JP) | 26 | [index-jp.jsonl](../data/historical-records/jp/index-jp.jsonl) |
-| A — TRIZ | South Korea (KR) | 26 | [index-kr.jsonl](../data/historical-records/kr/index-kr.jsonl) |
-| A — TRIZ | Malaysia (MY) | 18 | [index-my.jsonl](../data/historical-records/my/index-my.jsonl) |
-| A — TRIZ | TN2A final worldwide TRIZ survey | 49 | [index-tn2a.jsonl](../data/historical-records/tn2a/index-tn2a.jsonl) |
-| A — TRIZ | TN2F USA TRIZ survey | 44 | [index-tn2f.jsonl](../data/historical-records/tn2f/index-tn2f.jsonl) |
-| A — TRIZ | Taiwan (TW) | 33 | [index-tw.jsonl](../data/historical-records/tw/index-tw.jsonl) |
-| A — TRIZ | United Kingdom (UK) | 29 | [index-uk-local-2022.jsonl](../data/historical-records/uk/index-uk-local-2022.jsonl) |
-| **A subtotal** | **8 source sets** | **277** | |
-| C — Around-TRIZ | TN3A2 creative thinking methods | 95 | [index-tn3a2.jsonl](../data/historical-records/tn3a2/index-tn3a2.jsonl) |
-| C — Around-TRIZ | TN3B creative/problem-solving methods | 97 | [index-tn3b.jsonl](../data/historical-records/tn3b/index-tn3b.jsonl) |
-| C — Around-TRIZ | TN3C innovation process/management | 99 | [index-tn3c.jsonl](../data/historical-records/tn3c/index-tn3c.jsonl) |
-| C — Around-TRIZ | TN3D quality/value/cost/productivity | 139 | [index-tn3d.jsonl](../data/historical-records/tn3d/index-tn3d.jsonl) |
-| C — Around-TRIZ | TN3E patents/IP | 63 | [index-tn3e.jsonl](../data/historical-records/tn3e/index-tn3e.jsonl) |
-| **C subtotal** | **5 source sets** | **493** | |
-| **Combined** | **13 source sets** | **770** | |
+None of the historical row counts below is a unique-site count. Repeated sites across source cases are expected and must remain separate historical observations until evidence-based identity resolution.
 
-The separately preserved [TN2A preliminary survey](../data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl) contains 62 visible rows. It is an earlier survey version and is deliberately excluded from the 770-row final/current-source-set subtotal to avoid silently combining versions.
+## 2. Source-case coverage
 
-## 3. Known source-count discrepancies
+| Source case | WTSP domain | Index / preliminary observations | Sites / description observations | Other evidence and unresolved points | Current source-record state |
+|---|---|---:|---:|---|---|
+| DE — Germany | A | 52 (36 DE + 16 DEx) | 52 anchors | 14 neglected; DE-03 owner form/PDF separate | 52 Sites descriptions transcribed with raw HTML blocks; 51 contain narrative text |
+| JP — Japan | A | 26 | 26 | Raw HTML enrichment for all 26; five narrative differences retained | All 26 anchors matched; source-to-record differences still need review |
+| KR — South Korea | A | 26 | 26 | KR-14 absent in source; not invented | 26 descriptions transcribed with raw HTML blocks |
+| MY — Malaysia | A | 18 (1 ◎, 4 □, 13 △) | 5 forms | Source note claims six forms, five render; 13 △ remain Index-only | All five visible forms captured source-faithfully |
+| TN2A — TRIZ worldwide | A | Final Index 49; preliminary HTML 62 | Final Sites 49 | Preliminary source declares 81 top-ranked; DOCX recovered and preserved; final source implies one missing □ | Final pair code-aligned; preliminary-to-final comparison retained separately |
+| TN2F — TRIZ USA | A | Final Index 44; preliminary versions 68 + 68 | Final Sites 44 | 24 △ preliminary-only; top summary grade split differs from visible sections | Final pair code-aligned; both preliminary versions preserved separately |
+| TN3A — creative thinking methods | C | Preliminary HTML: 1 visible candidate | No final Sites pair identified | Preliminary DOCX contains 68 candidate headings; source says 117 listed, 68 evaluated, 40 omitted (9-count gap); TN3A-04 unresolved | Preliminary DOCX preserved and extracted; no final coded pair identified |
+| TN3A2 — creative thinking methods | C | 95 | 96 | 95/96 codes match; TN3A2-07 Sites-only; 194 search results vs 170 grade subtotal | Visible Index/Sites pair extracted with raw HTML |
+| TN3B — creative/problem solving | C | 97 | 99 | TN3B-09 and -15 Sites-only; 194 search results vs 189 grade subtotal | Visible Index/Sites pair extracted with raw HTML |
+| TN3C — innovation process | C | 99 | 99 | 194 search results vs 206 grade subtotal | Visible Index/Sites pair extracted with raw HTML |
+| TN3D — quality/value/cost/productivity | C | 139 | 140 | TN3D-132 Sites-only with deletion/duplicate note; 223 search results vs 217 grade subtotal | Primary-host Index/Sites pair extracted with raw HTML |
+| TN3E — patents/IP | C | 63 structured records; 62 visible in current Index rendering | 63 | TN3E-20 Sites-only in current Index; preliminary list has 13 △ + 1 △－ visible, 17 － not individually listed; 95/96/92 count discrepancy | Full 63-row Index/Sites datasets retained; source-visible extraction and comparison document 15 field differences |
+| TW — Taiwan | A | 33 (11 World + 22 △) | 11 forms | TW-48 anchor/form mismatch (form body prints TW-15); alternate source versions differ | All 11 source-present forms captured with raw HTML |
+| UK — United Kingdom | A | Local Index 29 | Sites 29 | 50 external-code occurrences; 49 resolved to 48 unique historical records; TN3A-04 unresolved | Local pair code-aligned; external cross-references separately retained |
+| RUL — Russian region | A / country contribution | No complete Index/Sites pair established in current matrix | Owner intro for RUL-01 | Owner introduction by Larisa Komarcheva; country source pair remains to be verified | Owner-introduction source is registered; do not infer a complete RUL catalog |
 
-The repository's [extraction summary](../data/extracted-source-records/extraction-summary.json) reports 102 TN3B Index rows and 118 TN3C Index rows in its BeautifulSoup extraction datasets. The curated historical index datasets linked above currently contain 97 TN3B and 99 TN3C rows respectively. These are not interchangeable counts. The difference is unresolved here and must be reconciled against the exact rendered source tables and source versions before any completeness claim.
+**Important:** this table reports source-case coverage, not website-homepage capture coverage. The detailed row-level source records remain in their case-specific JSONL datasets under [data/historical-records](../data/historical-records/).
 
-TN2A final source documentation separately records 49 visible rows while its section headings imply 50; one □ record remains unidentified. TN2F's visible final paired Index/Sites tables contain 44 rows, while a separate preliminary source contains 68 rows. The [TN2F import report](../docs/research-reports/tn2f-full-import-quality-2026-11-29.md) explains that distinction.
+## 3. Repository-wide source-corpus measures
 
-## 4. What this does not establish
+The dated coverage matrix reports:
+- 15 case folders under `data/historical-records`;
+- 31 historical-record JSONL files;
+- 64 unique source-artifact manifest records;
+- 58 manifest records with primary raw-archive pointers;
+- 61 archive file references including copies and six failed mirror aliases;
+- 63 source-register entries.
 
-- This is not a count of unique canonical websites.
-- It does not establish that all official A and C catalog components or country contributions have been imported.
-- It does not establish current website availability.
-- It does not establish that the homepage of any listed site has been archived.
-- It does not establish completeness or fidelity of every narrative Sites description.
-- It does not count linked documents or assets as websites.
+These are repository bookkeeping measures, not counts of websites. A registered artifact is not necessarily a successfully acquired binary, and a raw source-page archive is not the same thing as an archive of a website listed by that page.
 
-The detailed historical Index and Sites observations remain in their source-specific JSONL files. Original grade strings, site codes, source ordering, source URLs and provenance must remain attached to those records. Historical WTSP grades (◎, ○, □, △, － and composite notations) must not be overwritten by new editorial evaluations.
+## 4. Source gaps and known discrepancies
 
-## 5. Next work — catalog-first sequence
+The current evidence identifies at least these unresolved issues:
 
-1. Reconcile all imported Index datasets against the official World A and World C indexes and the original source-document register; enumerate every missing source set.
-2. Resolve TN3B/TN3C count differences and TN2A/TN2F count issues without fabricating missing rows.
-3. Build a cross-source occurrence register and evidence-based relationships. Do not merge records solely by matching hostnames.
-4. Build a distinct website-homepage capture register keyed to historical source records. Each row must show the exact homepage URL, retrieval date, HTTP status, final URL, exact archive path, and independent verification state.
-5. Keep linked documents/assets in an auxiliary artifact register. They are not substitutes for site records or homepage captures.
+1. **Catalog-wide source completeness:** the source-document register includes additional country/SIG/manuscript material beyond the currently tabulated case pairs. CN, RUL, X1BZ and X2TL need explicit source-by-source status rather than being silently treated as absent or complete.
+2. **TN2A:** 62 visible preliminary HTML rows vs 81 declared top-ranked sites; final Index has 49 visible rows while its section declarations imply 50; one □ identity remains unresolved.
+3. **TN2F:** final paired tables contain 44 rows, while the separate preliminary survey versions each contain 68; the 24 △ candidates are not rows in the final paired tables.
+4. **TN3A:** preliminary DOCX contains 68 candidate headings; no final TN3A Index/Sites pair has been established; TN3A-04 remains an unresolved cross-reference.
+5. **TN3A2/TN3B/TN3C/TN3D/TN3E:** retain the individual source count differences and Index/Sites-only codes shown in the table; do not force counts to reconcile.
+6. **Country-team forms:** MY and TW Sites counts are subsets by source design, not missing rows to be invented. JP/KR field-level differences and DE narrative fidelity remain separate review tasks.
+7. **Duplicates and repeated sites:** do not merge source observations merely because names or hostnames match. Preserve source-specific codes, grades, values and dates.
 
-**Status label:** partial historical catalog-record import; website-level mirror coverage not yet established.
+## 5. Historical evaluation and classification preservation
+
+Preserve the two original catalog domains:
+- **A — World TRIZ Sites**
+- **C — World Around-TRIZ Sites**
+
+Keep historical WTSP grade strings verbatim, including ◎, ○, □, △, － and composite/change notations such as L markers and arrows. Never replace historical grades with current editorial evaluations. Any new editorial evaluation must be a separate, dated field.
+
+## 6. The next catalog operation: homepage-level capture
+
+The next unit of work is the **historical site occurrence**, not a crawler batch and not a linked PDF.
+
+For each historical occurrence, the homepage capture register must record:
+- historical source-record ID, source case and original site code;
+- raw historical site name and URL exactly as recorded;
+- normalized candidate homepage URL in a separate field;
+- retrieval timestamp, HTTP status and final URL;
+- response content type and byte count;
+- exact archive path and SHA-256;
+- capture result and verification notes;
+- whether the capture represents the actual site homepage/domain or only a redirect/error page.
+
+A site occurrence is counted as homepage-captured only after the actual response is checked and the archived bytes are verified. Linked resources must remain in a separate auxiliary artifact register. This operation must be incremental, resumable and traceable to the historical record.
+
+## 7. Immediate work queue
+
+1. Complete the source-document register reconciliation for CN, RUL, X1BZ, X2TL and all other named source artifacts.
+2. Generate a source-occurrence URL queue from every historical Index and preliminary dataset, preserving duplicates and provenance.
+3. Separate homepage URLs from deep links, malformed URLs, blank URLs and non-website entries; do not silently repair raw values.
+4. Capture website homepages in small, checkpointed batches; archive original response bytes and record failures without treating HTTP 200 error pages as success.
+5. Publish a site-occurrence status table with direct links to historical source rows and verified archive paths.
+
+**Status:** partial historical source-corpus reconstruction. Catalog-wide source completeness and website-homepage mirror coverage are not yet established.
+
+## 8. Primary source references
+
+- [Original World WTSP Catalogs Top Page](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html)
+- [Original World Source Documents register](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-SourceDocuments.html)
+- [Repository source-capture coverage matrix](../docs/research-reports/source-capture-coverage-matrix-2026-11-29.md)
+- [Repository source-corpus inventory](../docs/source-corpus-inventory.md)
+- [Repository primary source register](../sources/source-register.md)
