@@ -765,7 +765,7 @@
     "https://www.trizland.ru/",
     "https://www.wallstreetmojo.com/"
   ],
-  "cursor": 220,
+  "cursor": 230,
   "occurrences_by_url": {
     "https://etria.eu/portal/": [
       {
@@ -18723,9 +18723,9 @@
     "source_url_occurrences": 1062,
     "valid_unique_targets": 761,
     "rejected_occurrences": 64,
-    "captured_html_candidates": 154,
+    "captured_html_candidates": 160,
     "non_html_responses": 0,
-    "failures": 66,
+    "failures": 70,
     "redacted_response_bodies": 1,
     "redacted_token_occurrences": 1
   },
@@ -24995,9 +24995,356 @@
       "archive_path": "data/site-homepage-captures/batches/20261129T143849791627Z/responses/leibniz-institut.de/fd7c848dbd3006a2.html",
       "homepage_root_path": false,
       "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://liberatingstructures.com/",
+      "final_url": "https://www.liberatingstructures.com/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"23d7cf3d228fcb28c80a1c39ddb456f3\"",
+      "byte_count": 1388342,
+      "sha256": "3a54baf74b872d14f77e3c1377727467c2679c14043e1f8e06abc744a4a29b98",
+      "attempts": 1,
+      "batch_id": "20261129T143933295382Z",
+      "target_index": 220,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DEx-06",
+          "source_code": "DEx-06",
+          "site_name_raw": "Liberating Structures",
+          "site_url_raw": "https://liberatingstructures.com/"
+        }
+      ],
+      "response_byte_count": 1388342,
+      "response_sha256": "3a54baf74b872d14f77e3c1377727467c2679c14043e1f8e06abc744a4a29b98",
+      "secret_redactions": [],
+      "archive_byte_count": 1388342,
+      "archive_sha256": "3a54baf74b872d14f77e3c1377727467c2679c14043e1f8e06abc744a4a29b98",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143933295382Z/responses/www.liberatingstructures.com/a564dcb5c227d872.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://liberatingstructures.de/",
+      "final_url": "https://liberatingstructures.de/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 52,
+      "error_body_sha256": "889403e5cfbb7981f7a26aced0d7492524e5397d6996f7fccd67562d2a4a71a3",
+      "attempts": 1,
+      "batch_id": "20261129T143933295382Z",
+      "target_index": 221,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DEx-13",
+          "source_code": "DEx-13",
+          "site_name_raw": "Liberating Structures",
+          "site_url_raw": "https://liberatingstructures.de/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://librarysearch.northumbria.ac.uk/",
+      "final_url": "https://librarysearch.northumbria.ac.uk/discovery/search?vid=44UON_INST:northumbria",
+      "http_status": 403,
+      "content_type": "text/plain;charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: ",
+      "error_body_byte_count": 9,
+      "error_body_sha256": "78342a0905a72ce44da083dcb5d23b8ea0c16992ba2a82eece97e033d76ba3d3",
+      "attempts": 1,
+      "batch_id": "20261129T143933295382Z",
+      "target_index": 222,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-27",
+          "source_code": "UK-27",
+          "site_name_raw": "Northumbria University Newcastle: University Library",
+          "site_url_raw": "https://librarysearch.northumbria.ac.uk/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://lifehacker.com/",
+      "final_url": "https://lifehacker.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 14:11:19 GMT",
+      "etag": null,
+      "byte_count": 514989,
+      "sha256": "9e9d626fdc28a0baa257b1ad606b4fc2ca6117cd7a7ec0cdc445f5cd5b95e6bf",
+      "attempts": 1,
+      "batch_id": "20261129T143933295382Z",
+      "target_index": 223,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-92",
+          "source_code": "TN3A2-92",
+          "site_name_raw": "Lifehacker",
+          "site_url_raw": "https://lifehacker.com/"
+        }
+      ],
+      "response_byte_count": 514989,
+      "response_sha256": "9e9d626fdc28a0baa257b1ad606b4fc2ca6117cd7a7ec0cdc445f5cd5b95e6bf",
+      "secret_redactions": [],
+      "archive_byte_count": 514989,
+      "archive_sha256": "9e9d626fdc28a0baa257b1ad606b4fc2ca6117cd7a7ec0cdc445f5cd5b95e6bf",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143933295382Z/responses/lifehacker.com/7afce7cd6d5ea348.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://link.springer.com/",
+      "final_url": "https://link.springer.com/?error=cookies_not_supported&code=bcf55960-440c-4194-a4b6-f2b8db1c73d0",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 205801,
+      "sha256": "059d769523712cf5b8e288baca6c7a222ac0362013fe5a4fb315b4974d6618a2",
+      "attempts": 1,
+      "batch_id": "20261129T143933295382Z",
+      "target_index": 224,
+      "source_occurrence_count": 6,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:018",
+          "source_code": "",
+          "site_name_raw": "SpringerLink",
+          "site_url_raw": "https://link.springer.com/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-18",
+          "source_code": "TN2A-18",
+          "site_name_raw": "Springer : SpringerLink",
+          "site_url_raw": "https://link.springer.com/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-14",
+          "source_code": "TN2F-14",
+          "site_name_raw": "Springer : SpringerLink",
+          "site_url_raw": "https://link.springer.com/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:14",
+          "source_code": "",
+          "site_name_raw": "SpringerLink",
+          "site_url_raw": "https://link.springer.com/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:14",
+          "source_code": "",
+          "site_name_raw": "SpringerLink",
+          "site_url_raw": "https://link.springer.com/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-26",
+          "source_code": "TN3C-26",
+          "site_name_raw": "Springer : Springer Link",
+          "site_url_raw": "https://link.springer.com/"
+        }
+      ],
+      "response_byte_count": 205801,
+      "response_sha256": "059d769523712cf5b8e288baca6c7a222ac0362013fe5a4fb315b4974d6618a2",
+      "secret_redactions": [],
+      "archive_byte_count": 205801,
+      "archive_sha256": "059d769523712cf5b8e288baca6c7a222ac0362013fe5a4fb315b4974d6618a2",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143933295382Z/responses/link.springer.com/707bfa7cf88e0e0b.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://managementhelp.org/",
+      "final_url": "https://management.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 13:38:56 GMT",
+      "etag": null,
+      "byte_count": 225992,
+      "sha256": "fd37a80ecd9846076453bb6fd98d02450ca8c4efde9078dbe18db84515aadb44",
+      "attempts": 1,
+      "batch_id": "20261129T143933295382Z",
+      "target_index": 225,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-08",
+          "source_code": "TN3A2-08",
+          "site_name_raw": "Free Management Library",
+          "site_url_raw": "https://managementhelp.org"
+        }
+      ],
+      "response_byte_count": 225992,
+      "response_sha256": "fd37a80ecd9846076453bb6fd98d02450ca8c4efde9078dbe18db84515aadb44",
+      "secret_redactions": [],
+      "archive_byte_count": 225992,
+      "archive_sha256": "fd37a80ecd9846076453bb6fd98d02450ca8c4efde9078dbe18db84515aadb44",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143933295382Z/responses/management.org/63e89209ffbd6803.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://managementstudyguide.com/",
+      "final_url": "https://www.managementstudyguide.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 13:32:26 GMT",
+      "etag": null,
+      "byte_count": 644215,
+      "sha256": "88983485573b35eb635849f2c7dfd1fb726ae8718c2a3a017f555025399dbafa",
+      "attempts": 1,
+      "batch_id": "20261129T143933295382Z",
+      "target_index": 226,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-48",
+          "source_code": "TN3D-48",
+          "site_name_raw": "MSG (Management Study Guide)",
+          "site_url_raw": "https://managementstudyguide.com/"
+        }
+      ],
+      "response_byte_count": 644215,
+      "response_sha256": "88983485573b35eb635849f2c7dfd1fb726ae8718c2a3a017f555025399dbafa",
+      "secret_redactions": [],
+      "archive_byte_count": 644215,
+      "archive_sha256": "88983485573b35eb635849f2c7dfd1fb726ae8718c2a3a017f555025399dbafa",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143933295382Z/responses/www.managementstudyguide.com/d6fcf3205ff9447b.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://matriz.org/",
+      "final_url": "https://matriz.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 1123997,
+      "sha256": "67b423962aceed2ce8c200eec8d0b45ec412ab8ffd3c8c7881f6053d1e7cd89e",
+      "attempts": 1,
+      "batch_id": "20261129T143933295382Z",
+      "target_index": 227,
+      "source_occurrence_count": 4,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-01",
+          "source_code": "TN2F-01",
+          "site_name_raw": "MATRIZ (International TRIZ Association)",
+          "site_url_raw": "https://matriz.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:01",
+          "source_code": "",
+          "site_name_raw": "MATRIZ (International TRIZ Association)",
+          "site_url_raw": "https://matriz.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:01",
+          "source_code": "",
+          "site_name_raw": "MATRIZ (International TRIZ Association)",
+          "site_url_raw": "https://matriz.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-04",
+          "source_code": "RUL-04",
+          "site_name_raw": "MATRIZ (The International TRIZ Association)",
+          "site_url_raw": "https://matriz.org"
+        }
+      ],
+      "response_byte_count": 1123997,
+      "response_sha256": "67b423962aceed2ce8c200eec8d0b45ec412ab8ffd3c8c7881f6053d1e7cd89e",
+      "secret_redactions": [],
+      "archive_byte_count": 1123997,
+      "archive_sha256": "67b423962aceed2ce8c200eec8d0b45ec412ab8ffd3c8c7881f6053d1e7cd89e",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143933295382Z/responses/matriz.org/1dea260b48fb8f98.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://medium.com/",
+      "final_url": "https://medium.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5518,
+      "error_body_sha256": "1d1654863794be3628634f2495e9d98e26abc21a3838966d0f344a550a90a7a3",
+      "attempts": 1,
+      "batch_id": "20261129T143933295382Z",
+      "target_index": 228,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:62",
+          "source_code": "",
+          "site_name_raw": "The Liberators (Medium)",
+          "site_url_raw": "https://medium.com/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:62",
+          "source_code": "",
+          "site_name_raw": "The Liberators (Medium)",
+          "site_url_raw": "https://medium.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://medium.com/personal-growth/",
+      "final_url": "https://medium.com/personal-growth/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5587,
+      "error_body_sha256": "a545b6a5c23e6eadb521472972ebfec902e8b5a6828f455c0949056d31487d9e",
+      "attempts": 1,
+      "batch_id": "20261129T143933295382Z",
+      "target_index": 229,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-66",
+          "source_code": "TN3A2-66",
+          "site_name_raw": "Personal Growth (in Medium)",
+          "site_url_raw": "https://medium.com/personal-growth/"
+        }
+      ]
     }
   ],
-  "updated_utc": "2026-11-29T14:38:55.493894+00:00",
-  "last_batch_id": "20261129T143849791627Z",
+  "updated_utc": "2026-11-29T14:39:41.966269+00:00",
+  "last_batch_id": "20261129T143933295382Z",
   "complete": false
 }
