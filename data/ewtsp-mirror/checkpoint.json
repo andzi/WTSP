@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://www.stou.ac.th/Schools/sst/main/KM/KM%20Post/56/EcoECD.pdf",
-    "http://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
-    "http://biotriz.be/data/documents/BioTRIZ_Biomimetic-Design.pdf",
-    "https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
-    "https://innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf",
-    "https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf",
-    "https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
-    "https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
-    "http://www.bosd.ir/book-summary/TRIZ.pdf",
-    "http://chap.sch.ir/sites/default/files/lbooks/96-97/148/167-186-C210654.pdf",
     "http://journals.miau.ac.ir/article_2771_1be931d1d43a83f98cd921b71d1246a7.pdf",
     "https://www.ahu.edu.jo/AHUJournal/Admin_Site/Articles/Images/49760049-0571-4830-be02-5b893b92609e.pdf",
     "http://search.shamaa.org/PDF/Articles/EGJfeau/JfeauVol32No4P2Y2016/jfeau_2016-v32-n4-p2_463-539.pdf",
@@ -1715,7 +1705,10 @@
     "https://www2.mtec.or.th/th/e-magazine/admin/upload/284_57.pdf"
   ],
   "done": [
+    "http://biotriz.be/data/documents/BioTRIZ_Biomimetic-Design.pdf",
+    "http://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
     "http://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.baztech-2d77869d-c08b-4bd8-a744-cf36afd6080a/c/Karendal_theory_org_zarz_1-2018.pdf",
+    "http://chap.sch.ir/sites/default/files/lbooks/96-97/148/167-186-C210654.pdf",
     "http://contents.kocw.or.kr/document/wcu/2012/JunNam/LeeBongKee_04/02_6_TRIZ.pdf",
     "http://dl.ifip.org/db/conf/ifip5-4/cai2008/RegazzoniN08.pdf",
     "http://elearning.kocw.net/document/wcu/2012/JunNam/LeeBongKee_04/02_5_TRIZ.pdf",
@@ -1741,6 +1734,7 @@
     "http://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
     "http://sites.cjcu.edu.tw/wSiteFile/File/C0200/1611041456023%E5%AA%92%E9%AB%94%E7%B3%BB%E9%99%B3%E7%82%AB%E5%8A%A9%E5%8A%A9%E7%90%86%E6%95%99%E6%8E%88.pptx",
     "http://sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf",
+    "http://www.bosd.ir/book-summary/TRIZ.pdf",
     "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
     "http://www.eng.uwaterloo.ca/~jzelek/teaching/syde361/TRIZ40.pdf",
     "http://www.feu.edu.tw/adms/aao/aao95/jfeu/26/2604/260411.pdf",
@@ -1771,6 +1765,7 @@
     "https://gianlluisribechini.com/docs/A3SIR.pdf",
     "https://iem.csu.edu.tw/wSite/public/Attachment/f1532930073669.pdf",
     "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
+    "https://innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf",
     "https://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
     "https://matriz.org/wp-content/uploads/2020/10/MATRIZ-Online-Forum-2020-Report-VS.pdf",
     "https://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1",
@@ -1790,16 +1785,19 @@
     "https://w4ra.org/wp-content/uploads/2020/03/WebSci20-ACM-DigDivDigHum-20_Proceedings-final-07July2020.pdf",
     "https://web.i-sim.org/conference/icsi2016/2016_ICSI_Proceedings.pdf",
     "https://www.agileforinnovation.com/wp-content/uploads/2015/03/Systematic-Innovation-@-Agile-for-Innovation_2015.pdf",
+    "https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
     "https://www.arma.org.au/wp-content/uploads/2017/03/innovative-design-guidebook-for-game-changers.pdf",
     "https://www.atlantis-press.com/article/25854154.pdf",
     "https://www.bioin.or.kr/InnoDS/data/upload/policy_rep/1271828055946.pdf",
     "https://www.en.kku.ac.th/web/wp-content/uploads/204%20%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%B4%E0%B8%94%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AA%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%B0triz.pdf",
     "https://www.esc-engineering.com/documentazione/Applicazione%20metodo%20TRIZ%20alla%20progettazione%20-%20esempio.pdf",
     "https://www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf",
+    "https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf",
     "https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
     "https://www.imi.nu/userfiles/imi.nu/files/Towards%20a%20science%20of%20ideas%20august%202018.pdf",
     "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
     "https://www.koreascience.or.kr/article/JAKO201428764978393.pdf",
+    "https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
     "https://www.ogu.ac.jp/assets/css/add_style.css",
     "https://www.ogu.ac.jp/assets/css/style.css",
     "https://www.ogu.ac.jp/assets/img/common/apple-touch-icon.png",
@@ -2475,7 +2473,9 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jpapers/2019Papers/Naka-WTSP2-TRIZSymp2019/Naka-WTSP2-TRIZSymp2019-190905.pdf",
     "https://www.polimi.it/fileadmin/_migrated/content_uploads/CV_KUCHARAVY_Dzmitry_07.pdf",
     "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+    "https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
     "https://www.seecore.org/d/20071106p.pdf",
+    "https://www.stou.ac.th/Schools/sst/main/KM/KM%20Post/56/EcoECD.pdf",
     "https://www.thersa.org/globalassets/triz-rsa.pptx.pdf",
     "https://www.wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf",
     "https://www2.mtec.or.th/th/e-magazine/admin/upload/284_57.pdf"
@@ -10964,6 +10964,66 @@
       "last_modified": "Wed, 10 Aug 2016 03:12:30 GMT",
       "etag": "\"57aa9b9e-196217\"",
       "kind": "asset"
+    },
+    "https://www.stou.ac.th/Schools/sst/main/KM/KM%20Post/56/EcoECD.pdf": {
+      "url": "https://www.stou.ac.th/Schools/sst/main/KM/KM%20Post/56/EcoECD.pdf",
+      "final_url": "https://www.stou.ac.th/Schools/sst/main/KM/KM%20Post/56/EcoECD.pdf",
+      "path": "eWTSP/_linked-assets/www.stou.ac.th/Schools/sst/main/KM/KM Post/56/EcoECD.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1805622,
+      "sha256": "394c80da86148cd1e7c4df834a74b27d4ed5c30dedd22669b2c3aa6b8b384878",
+      "last_modified": "Wed, 23 Oct 2024 04:26:58 GMT",
+      "etag": "\"106ed5cc325db1:0\"",
+      "kind": "asset"
+    },
+    "https://innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf": {
+      "url": "https://innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf",
+      "final_url": "https://innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf",
+      "path": "eWTSP/_linked-assets/innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 514239,
+      "sha256": "9054456e42c1c8d8e6c6ab5f1156ff2564be432a79e1a2ac974815b07efb01c2",
+      "last_modified": "Sat, 12 Nov 2022 10:16:16 GMT",
+      "etag": "\"7d8bf-636f7270-8bd261ffdd9c6f88;;;\"",
+      "kind": "asset"
+    },
+    "https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf": {
+      "url": "https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf",
+      "final_url": "https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf",
+      "path": "eWTSP/_linked-assets/www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 660048,
+      "sha256": "1cfe0962c0165fee1be4f180b23f8db7d5dffcc3f75fa2b084fdbb25fd042e23",
+      "last_modified": "Thu, 05 Aug 2010 18:01:16 GMT",
+      "etag": "\"a1250-48d175626f300\"",
+      "kind": "asset"
+    },
+    "https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf": {
+      "url": "https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
+      "final_url": "https://www.aluflex.com/",
+      "path": "eWTSP/_linked-assets/www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog Item Nyheter 2019 11.pdf",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 134671,
+      "sha256": "a1964c9cec06cc3070951bf5f5b40953e859cb5fc3d4c6b437adae2db96918d9",
+      "last_modified": null,
+      "etag": "\"52276-1795965478;;;\"",
+      "kind": "asset"
+    },
+    "http://chap.sch.ir/sites/default/files/lbooks/96-97/148/167-186-C210654.pdf": {
+      "url": "http://chap.sch.ir/sites/default/files/lbooks/96-97/148/167-186-C210654.pdf",
+      "final_url": "http://chap.sch.ir/sites/default/files/lbooks/96-97/148/167-186-C210654.pdf",
+      "path": "eWTSP/_linked-assets/chap.sch.ir/sites/default/files/lbooks/96-97/148/167-186-C210654.pdf",
+      "http_status": 200,
+      "content_type": "application/octet-stream",
+      "bytes": 2001631,
+      "sha256": "70feb0a9f9ffbd0fade4745306ed06bcdf403e36d75c4efdc3aab1faf1797c5a",
+      "last_modified": "Tue, 05 Sep 2017 10:57:15 GMT",
+      "etag": "\"44034b-1e8adf-5586f170e98c0\"",
+      "kind": "asset"
     }
   },
   "failures": [
@@ -11258,15 +11318,35 @@
     {
       "url": "http://www.hu.ac.th/conference/conference2019/proceedings2019/FullText/01%20-%20%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%20-%20%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B8%B2%E0%B8%A2/G9-He/1-025He-NO%20(%E0%B8%AA%E0%B8%A1%E0%B8%84%E0%B9%80%E0%B8%93%20%20%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%87)%20726-735.pdf",
       "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "http://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "http://biotriz.be/data/documents/BioTRIZ_Biomimetic-Design.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
+      "error": "HTTPError: HTTP Error 404: "
+    },
+    {
+      "url": "http://www.bosd.ir/book-summary/TRIZ.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T16:01:03.345501+00:00",
+  "updated_utc": "2026-11-29T16:01:25.892255+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 473,
-    "captures": 707,
-    "failures": 73
+    "remaining": 463,
+    "captures": 712,
+    "failures": 78
   },
   "failure_retry_passes": 0
 }
