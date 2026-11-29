@@ -1,0 +1,756 @@
+<!DOCTYPE HTML>
+<html  lang="en">
+<head>
+	<meta charset="utf-8"/>
+	<meta name="keywords" content="TRIZ, triz, innovation, problem solving skill, theory of inventive problem solving, problem solving training, technical innovation, innovation consulting, triz training, triz consultant, triz consulting, innovation training, contradictions, contradiction, Altshuller, altshuller, Genrikh, genrikh, Genrich, genrikh, creativity, quality, problem solving, problem, education, engineering, principles, principle, systematic innovation, innovation technology, systematic problem solving, paradigm shift, problem analysis, critical thinking, systematic thinking, working smarter, solution space, solution concepts, ideation, problem analysis, product development, system development, process management, process manager, product manager, product development, quality, reliability, failure, cost reduction, TOP-triz, function analysis, function diagram, triz software" />
+	<meta name="rights" content="(c) TRIZ Consulting, Inc., All Rights Reserved" />
+	<meta name="description" content="Complete TRIZ training and consulting by TRIZ Master Z. Royzen using the most powerful version of TRIZ he developed into a single system of systematic innovation." />
+ 	<meta name="author" content="Margaret Royzen" />
+	
+ 
+	<!--<link href="https://fonts.googleapis.com/css?family=Abril+Fatface&display=swap" rel="stylesheet"> 
+
+	<link href="https://fonts.googleapis.com/css?family=Patua+One&display=swap" rel="stylesheet"> -->
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">	
+	
+	<link rel="stylesheet" href="libs/bootstrap.min.css">	
+	<script src="Libs/jquery.min.js"></script>
+	<script src="libs/bootstrap.min.js"></script>
+	<link href="trizN.css" rel="stylesheet" type="text/css" >
+	
+	<link rel="shortcut icon" href="webico.png" type="image/x-icon">
+	<link rel="icon" href="webico.png" type="image/x-icon">
+
+	<link rel="preload" as="image" href="images/seattle1.jpg" >
+	<link rel="preload" as="script" href="Libs/jquery.min.js" >
+	<link rel="preload" as="script" href="libs/bootstrap.min.js" >
+	<link rel="preload" as="style" href="trizN.css" >
+	<link rel="preload" as="style" href="libs/bootstrap.min.css" >
+
+	<title>Complete TRIZ Training and Consulting</title>
+<script type="text/javascript">
+	$(document).ready(function() {
+		// settings
+		var $slider = $('.slider'); // class or id of carousel slider
+		var $slide = 'li'; // could also use 'img' if you're not using a ul
+		var $transition_time = 1500; // 1 second
+		var $time_between_slides = 3000; // 
+		
+		function slides(){
+			return $slider.find($slide);
+		}
+		
+		slides().fadeOut();
+		
+		// set active classes
+		slides().first().addClass('active');
+		slides().first().fadeIn($transition_time);
+		
+		// auto scroll 
+		$interval = setInterval(
+			function(){
+				var $i = $slider.find($slide + '.active').index();
+			
+				slides().eq($i).removeClass('active');
+				slides().eq($i).fadeOut($transition_time);
+			
+				if (slides().length == $i + 1) $i = -1; // loop to start
+			
+				slides().eq($i + 1).fadeIn($transition_time);
+				slides().eq($i + 1).addClass('active');
+			}
+			, $transition_time +  $time_between_slides 
+		);
+	});
+</script>
+<style>
+:root{
+	font-size:1em;
+}
+#logo {
+
+	background:url('images/trainingroll4dNewMQ.webp') repeat-x top left; /*trainingroll4d.png') url('images/seattle1.jpg');  url('logosm.png');*/
+	height:15rem;
+
+}
+/*.highlight:hover{
+background-color:rgb(248,170,79);
+	color: lightblue;
+}*/
+
+.reviews p:first-child{
+	font-size:0.8rem;
+	line-height:150%;
+	margin-top:3%;
+	
+}
+.row{
+	clear:both;
+	display:flex;
+	flex-direction:row;
+	justify-content:space-around;
+	
+	margin-top:1%;
+	align-items:stretch;
+}
+
+	.boxItem10{
+			flex:1;
+			margin-right:2%;
+		}
+	.boxItem1{
+		flex:1;
+		margin-left:1%;
+		margin-right:1%;
+	}
+	.boxItem2{
+		flex:50%;
+		margin-left:2%;
+		margin-right:2%;
+	}
+	.column{
+		display:flex;
+		flex-direction:column;
+		align-content:space-between;
+	}
+	#p1{
+		flex:1;
+	}
+	.itemCenter{
+		text-align:center;
+	}
+	.dark{
+		background-color:#333;
+		color:white;
+	}
+	.light{
+		background-color:#ddd;
+		color:black;
+	}
+	.blue{
+		background-color:rgb(30,91,121); /*rgb(34,107,142); rgb(38,120,159);*/
+		color:white;
+	}	
+	.lightblue{
+		background-color:rgb(34,107,142); /*rgb(38,120,159);*/
+		color:white;
+	}
+
+.grey2{
+	background-color:#eeeeee; 
+	padding:1rem 1.2rem;
+	border-radius:3px;
+	margin-bottom:1.4em;
+	border:1px solid #ddd;
+	box-shadow:5px 5px 15px #eeeeee;
+	font-size:0.875rem;
+	line-height:150%;
+}
+.grey2 p{
+	font-size:0.8rem;
+}
+#rec{
+	position:fixed;
+	width:41vw;
+
+	top:8vh;
+	left:57vw;
+	border:1px solid #ddd;
+	background-color:white;
+	box-shadow: 1px 1px 1px #ccc;
+}
+#jim{
+	display:block;
+	padding-left:0.7em;
+	padding-bottom:0.5em;
+	width:99%;
+	
+}
+#xbut {
+	display:block;
+	position: absolute;
+	top:0.4em;
+	right:0.4em;
+}
+#rec h2{
+	font-size:1.2rem;
+}
+#xbut:hover{
+	cursor: pointer;
+}
+@font-face{
+	font-family:PatuaOne;
+	src:url('fonts/PatuaOne-Regular.ttf');
+	font-display: block;
+}
+.box9{
+	border:1px solid #999;
+	background-color: #066D9F; /*#C2C2C2;#1B8CC2;rgb(60,160,208);rgb(74,196,255);lightblue;*/
+	background: radial-gradient(26rem circle at center,  yellow, orange, red);
+	background: radial-gradient(26rem circle at center,  #8ECDEB, #1B8CC2, #066D9F);
+	color:white;
+	padding:0px;
+}
+.box9 a{
+	font-size:1.1rem;
+	color:white; /*#eee;*/
+	/*background-color:#C2C2C2;  #066D9F;#1B8CC2;rgb(60,160,208);rgb(74,196,255);lightblue;*/
+
+	height:4rem;
+	text-decoration:none; 
+	width:100%;
+	margin-left:0;
+	display:block;
+}
+.softShade{
+	box-shadow:2px 2px 2px #ddd;
+}
+.highlight:hover{
+	color:#FFD567;  /* DodgerBlue; rgb(255,198,170); rgb(255,137,0);*/
+}
+.revs {
+  quotes: '"' '"' "'" "'";
+}
+.quot {
+  color: #000;
+  
+  font-size: 4em;
+  font-style:italic;
+  margin-right: 0.25em;
+  vertical-align: -0.4em;
+  
+}
+#what{
+	clear:both;
+	display:flex;
+	flex-direction:row;
+
+	
+	margin-top:4rem;
+	font-size:1rem;
+	font-family:Arial;
+}
+#col1{
+
+	flex:50%;
+	padding:1rem;
+	width:50vw;
+	margin-right:1%;
+	
+}
+#col2{
+	flex:50%;
+	padding-top:1%;
+	
+}
+.emph9{
+	margin-top:0;
+	text-align:left;
+	color:black;
+	font-weight:bold;
+	margin-bottom:1.5rem;
+}
+.carousel-inner img {
+          width: 100%;
+          height: 80%;
+}
+#reviews{
+	width:100%;
+	margin:auto;
+	margin-top:0.5%;
+	
+	display:flex;
+	flex-direction:row;
+	flex-wrap:wrap;
+}
+.revItem{
+  flex-basis:27%;
+
+  margin-left:3rem;
+   margin-bottom:3rem;
+  padding:1.2rem;
+  /*box-shadow:1px 2px 3px #333;*/
+ 
+}
+.revitem p{
+ font-size:0.5rem;
+  line-height:100%;
+}
+button:active{
+	border:1px solid grey;
+}
+.flexRow{
+	display:flex;
+	flex-direction:row;
+}
+.flexBx{
+	display:flex;
+	flex-direction:column;
+	border:1px solid #444;
+
+	border-radius:2px;
+	font-size:1rem;
+	align-items: center;
+
+	color:black;
+	font-weight:bold;
+	flex:1;
+	padding: 0.5%;
+	text-align: center;
+}
+a:hover {
+	text-decoration: none;
+}
+
+a:hover p{
+	color:#066D9F;
+	
+	text-decoration-line:none;
+}
+.flexBx img{
+	margin-bottom:1.1rem;
+
+}
+
+.marginRight{
+	margin-right: 1%;
+}
+.row img{
+	margin:0.5em;
+	width:40%;
+	}
+/*a{
+	display:block;
+}*/
+#ad{
+	position:fixed;
+	top:14vh;
+	left:3vw;
+	width:10vw;
+	border:2px solid #777;
+	padding:10px;
+	background-color: white;
+	background-image: linear-gradient(to right, white , beige);
+	box-shadow: 2px 2px 2px #aaa;
+}
+#ad img{
+	width:100%;
+}
+</style>
+</head>
+<body>
+	<!--<div id="logo">-->
+	<h3 style="z-index:100000;color:white;font-weight:bold;position:fixed;  left:0.65rem;font-size:0.9rem;">TRIZ CONSULTING, INC.</h3>
+		<!--<h1 style="top:35px;text-shadow: 1px 1px #444;">TRIZ CONSULTING, INC.</h1>
+		<img  src="images/bus32.jpeg" alt="32 years in business" style="width:5%;position:absolute; top:7%;left:8%;z-index:-1;"/> -->
+	<!--</div>-->
+
+<nav class="navbar navbar-inverse navbar-fixed-top" style="border-bottom:0px solid white;">
+  <div class="container-fluid" style="background-color:white;padding-left:0; padding-right:0;">
+    
+    <div>
+      <div class="collapse navbar-collapse" id="myNavbar" style="background-color:white;">
+	  
+	
+	<div id="links" >
+		<ul class="nav">
+			<li class="bold" style="margin-left:19%"><a href="top-triz.html">TOP-TRIZ</a>
+				<div class="m1">
+					<div class="menuSubitem" style="clear:both;margin-top:-5px;">
+						<a href="top-triz.html" >WHAT IS TOP-TRIZ</a>
+					</div>				
+					<div class="menuSubitem" >
+						<a href="flowchart.html" >TOP-TRIZ FLOWCHART</a>
+					</div>
+					<div class="menuSubitem" >
+						<a href="classicaltriz.html" >CLASSICAL TRIZ</a>
+					</div>
+				</div>
+			</li>
+			<li class="bold"><a href="training.html">TRAINING</a>
+				<div class="m1">
+<!--					<h4 style="clear:both;margin-top:1%;margin-left:25%; color:white;">TRIZ Consulting Offers Most Complete TRIZ Training Available in US</h4> -->
+					<div class="menuSubitem" style="clear:both;margin-top:-5px;">
+						<a href="training.html" >TOP-TRIZ TRAINING PROGRAM</a>
+					</div>
+					<div class="menuSubitem">
+						<a href="register.html" >TOP-TRIZ FREE OVERVIEW</a>
+					</div>
+					<div class="menuSubitem">
+						<a href="basicclass.html" >DESIGNING BETTER PRODUCTS FASTER USING TRIZ</a>
+					</div>
+					<div class="menuSubitem" >
+						<a href="rootcause.html" >TOP-TRIZ RCCA AND QUALITY IMPROVEMENT</a>
+					</div>	
+					<div class="menuSubitem" >
+						<a href="advancedclass.html" >ADVANCED PRACTICE TRIZ COURSE</a>
+					</div>				
+					<div class="menuSubitem" >
+						<a href="practclass.html" >CERTIFIED TRIZ PRACTITIONER COURSE</a>
+					</div>
+					<div class="menuSubitem" >
+						<a href="certification.html" >TRIZ CERTIFICATION</a>
+					</div>
+					<div class="menuSubitem" >
+						<a href="testimonials.html" >CUSTOMER TESTIMONIALS</a>
+					</div>
+				</div>
+			</li>
+			<li class="bold"><a href="consulting.html">CONSULTING</a>
+				<div class="m1">
+					<div class="menuSubitem" style="clear:both;margin-top:-5px;">
+						<a href="consulting.html" >CONSULTING</a>
+					</div>
+					<div class="menuSubitem" >
+						<a href="consulting_more.html" >CONSULTING CASES</a>
+					</div>				
+					<div class="menuSubitem" >
+						<a href="testimonials.html" >CUSTOMER TESTIMONIALS</a>
+					</div>
+				</div>
+			</li>
+			<li class="bold"><a href="sw.html">PRODUCTS</a>
+				<div class="m1">
+					<div class="menuSubitem" style="clear:both;margin-top:-5px;">
+						<a href="sw.html" >INNOVATOR'S ENGINE SOFTWARE</a>
+					</div>
+					<div class="menuSubitem" >
+						<a href="publications.html" >PUBLICATIONS</a>
+					</div>				
+				</div>		
+			</li>
+			<li class="bold"><a href="staff.html">ABOUT US</a>
+				<div class="m1">
+					<div class="menuSubitem" >
+						<a href="customers.html" >CUSTOMERS</a>
+					</div>
+					<div class="menuSubitem" >
+						<a href="conferences.html" >TRIZ CONSULTING AT CONFERENCES</a>
+					</div>
+					<div class="menuSubitem" >
+						<a href="staff.html" >STAFF</a>
+					</div>				
+				</div>
+			</li>	
+			<li class="bold"><a href="contactus.html">CONTACT US</a>
+
+			</li>
+		</ul>
+
+	</div>
+
+      </div>
+    </div>
+  </div>
+</nav> 	
+<div id="ad">
+	<a href="https://www.machinedesign.com/automation-iiot/article/55252319/enhance-your-innovation-technique-using-top-triz-the-next-generation-of-triz">
+
+		New Publication:
+		<div>
+			<img src="images/md2.png" alt="">
+		</div>
+		<div>
+				<img src="images/md1.png" alt="">
+
+		</div>
+</a>
+</div>
+<div id="section1" class="container-fluid" style="width:100%;">
+	<!--<div id="rec">
+		<h2>Our Customers Achieve Outstanding Results</h2>
+		<img id="jim" src="images/jims_refferalZin2.webp" alt="Referral">
+		<img id="xbut" src="images/x1.png" alt="x-button">
+	</div>-->
+	<div id="container" style="margin-top:-280px;">
+		<div id="left">
+			<h2 style="margin-top:0.2em;margin-bottom:0.2em;font-family:Verdana;font-size:2.3rem;line-height:170%;color:#333;letter-spacing:0.2rem;"><img  src="images/a332.png" alt="32 years in business"> WE OFFER THE MOST COMPLETE TRIZ TRAINING PROGRAM</h2>
+<!--			<h2 style="margin-top:0;margin-bottom:0em;font-family: 'Ubuntu', sans-serif;font-size:2.3rem;line-height:170%;color:black;letter-spacing:0.1em;">We offer the most complete TRIZ Training program</h2> -->
+		</div>
+
+		<div id="right" >		
+				<!--<h2 id="h2A" style="font-family: 'Abril Fatface', cursive;font-size:2.5em;line-height:170%;color:black;margin-top:0;margin-bottom:0.8em;font-size:1.6em;letter-spacing:0.2em;">COURSES</h2>-->
+			<div class="row " >
+				
+					<a class="flexBx marginRight" href="register.html" >
+						
+						<img src="images/infoSession.jpg" alt="class0" style="border-radius:2px;box-shadow:2px 2px 3px #333;"/>
+						<p>TOP TRIZ Free Webinar</p><br>
+						<p class="" style="font-size: 0.7rem;">December 10, 2026</p>
+						<p class="" style="font-size:0.6rem;margin-top:-0.8rem;">8AM - 9AM PST, Online</p>					
+					</a>
+					<a class="flexBx marginRight" href="basicclass.html" >
+						
+						<img src="images/class1_sm.webp" alt="class0" style="border-radius:2px;box-shadow:2px 2px 3px #333;"/>
+						<p>Designing Better Products Faster Using TRIZ</p>
+						<p class="" style="font-size:0.7rem;">Tuesdays, January 12 - March 16, 2027</p>
+						<p class="" style="font-size:0.6rem;margin-top:-0.8rem;">8AM - 12:00PM PST, Online</p>
+					</a>
+					<a class="flexBx marginRight" href="rootcause.html" >
+						<img src="images/tutsm.jpg" alt="class0" style="border-radius:2px;box-shadow:2px 2px 3px #333;"/>
+						<p>TOP TRIZ RCCA and Quality Improvement</p>
+						
+						<p class="" style="font-size:0.7rem;"> TBD</p>
+						<p class="" style="font-size:0.6rem;margin-top:-0.8rem;">8AM - 12:30PM PST, Online</p>
+					</a>
+
+					<a class="flexBx marginRight"  href="advancedclass.html" >
+						<img src="images/DSC02270_sm.webp" alt="class0" style="border-radius:2px;box-shadow:2px 2px 3px #333;"/>
+						<p>Advanced Practice <br>TRIZ Course</p>
+						
+						<p class="" style="font-size:0.7em;">Wednesdays, January 13 - March 17, 2027</p>
+						<p class="" style="font-size:0.6em;margin-top:-0.8rem;">8AM - 12:00PM PST, Online</p>
+					</a>
+					<a class="flexBx" href="practclass.html" >
+						<img src="images/teaching1_smS2.jpg" alt="class0" style="border-radius:2px;box-shadow:2px 2px 3px #333;"/>
+						<p>Certified TRIZ<br> Practitioner Course</p>	
+						
+						<p class="boxItem1 itemCenter" style="font-size:0.7rem;">  Thursdays, January 14 - March 18, 2027</p>
+						<p class="boxItem1 itemCenter" style="font-size:0.6rem;margin-top:-0.8rem;">8AM - 12:00PM PST, Online</p>
+					</a>
+							
+			</div>
+				<div id="row">
+					<h3 style="color:#333; font-weight:bold;text-align:center;margin-top:2rem;">Participants of our TOP TRIZ training have become the top inventors and saved hundreds of millions of dollars to their companies.</h3>
+				</div>
+				
+				<div id="what">
+					
+					<div id="col1" >
+					<h3 class="emph9" >TOP TRIZ, the new generation of TRIZ</h3> 
+						<p style="padding-right:7%;line-height:150%;">We have transformed Classical TRIZ into TOP TRIZ, the most powerful and user-friendly modern generation of TRIZ. 
+						</p>
+						<p style="padding-right:7%;line-height:150%;">
+						TOP TRIZ offers the most advanced problem formulation techniques, including our Tool-Object-Product Function Modeling, and integrates further developed TRIZ methods into a single cohesive system. 
+						</p>
+						<p style="padding-right:7%;line-height:150%;">
+						TOP TRIZ has proven essential in solving challenging problems step-by-step and developing ideal solutions for improving quality, reliability, productivity, and reducing costs. 
+						</p>
+						<p style="padding-right:7%;line-height:150%;">
+						Our TOP TRIZ has helped customers win new orders, save hundreds of millions of dollars, improve product reliability, and protect their innovations with patents.
+						</p>
+					</div>
+					<div id="col2" >							
+							<div id="myCarousel" class="carousel slide" data-ride="carousel"  data-interval="4000">
+							  <!-- Indicators -->
+							  <ol class="carousel-indicators">
+								<li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+								<li data-target="#myCarousel" data-slide-to="1"></li>
+								<li data-target="#myCarousel" data-slide-to="2"></li>
+								<li data-target="#myCarousel" data-slide-to="3"></li>
+								<li data-target="#myCarousel" data-slide-to="4"></li>
+								<li data-target="#myCarousel" data-slide-to="5"></li>
+							  </ol>
+						  
+							  <!-- Wrapper for slides -->
+							  <div class="carousel-inner">
+								<div class="item active">
+								  <img src="images/custRev4.png" alt="TRIZ classes are the best" >
+								</div>
+								<div class="item">
+									<img src="images/custRev7.png" alt="TRIZ classes are the best" >
+								</div>
+								<div class="item">
+									<img src="images/custRev5.png" alt="TRIZ classes are the best" >
+								</div>
+								<div class="item">
+									<img src="images/custRev6.png" alt="TRIZ classes are the best" >
+								</div>
+								<div class="item">
+									<img src="images/custRev8.png" alt="TRIZ classes are the best" >
+								</div>
+															  
+								<div class="item">
+								  <img src="images/custRev3.png" alt="Find new solutions" >
+								</div>
+							  </div>
+						
+							</div>
+
+					</div>
+				</div>
+				<div style="width:100%; margin:auto;  margin-top:5%;margin-bottom:5%;">
+					<ul class="slider" style="opacity:0.9;">
+						<li>
+						  <img src="images/cust1.png"> 
+						</li>
+						 <li>
+						  <img src="images/cust2.png"> 
+						</li>
+						<li>
+						  <img src="images/cust3.png"> 
+						</li>
+						<li>
+						  <img src="images/cust4.png"> 
+						</li>	
+						 <li>
+						  <img src="images/cust5.png"> 
+						</li>	
+						<li>
+						  <img src="images/cust6.png"> 
+						</li>	
+					   
+					</ul>
+				</div>
+		</div>
+<!--				<h2 id="h2A" style="font-family: 'Abril Fatface', cursive;font-size:1.5em;line-height:170%;color:black;margin-top:1%;">Customer Reviews</h2>-->
+				<br>
+				<h2  data-nosnippet id="h2A" style="clear:both;font-family:Verdana;font-size:1.5rem;line-height:170%;color:black;margin-bottom:2rem;margin-top:5vh;letter-spacing:0.2rem;">CUSTOMER REVIEWS</h2>
+				<div  data-nosnippet id="reviews" style="clear:both;border:solid white 1px;width:100%; margin-left:5%; margin-top:4rem;">	
+					<div class="grey2 revItem" >
+						<p><span class="quot">&quot;</span>
+							The Basic TRIZ training course provided by Zinovy, uses his algorithmic flow and user friendly methods to guide the student through problem formulation, classification, and solution using the appropriate TRIZ tools to determine the best solution concepts. The course material is very well organized with examples detailing the use of each tool or principle. I found the course comprehensive and challenging. The Advance and Practitioner courses taught me greater understanding and developed my ability to apply TRIZ to real life problems. Since the Practitioner course I've applied TRIZ to solve problems, lead TRIZ workshops, and made presentations on the theory and benefits of TRIZ. In that time, Zinovy has continued to be an excellent mentor for me. I highly recommend his courses.
+						</p><br>
+						<p style="font-weight:bold;font-size: 0.7rem;letter-spacing:0;line-height:130%;">
+							Ted Barnes <br>
+							Associate Technical Fellow, Boeing Company <br>
+							Certified TRIZ Practitioner
+	
+						</p>
+					</div>	
+					<div class="grey2 revItem" >
+						<p><span class="quot">&quot;</span>
+							I have taken many professional development training courses over my career in science and engineering. I found the Basic TRIZ and Advanced Practice TRIZ courses to be the most useful, the most stimulating, and the most satisfying of these trainings. Although I have only been applying the techniques and algorithms for a few months, I have been able to find new solutions to chronic manufacturing problems in our plant. The process can be used on low tech and high tech levels. I have used the method from simply helping to take cost out of a manufacturing process to developing intellectual property based on new solid state physics.
+							<br>
+							Two features of TRIZ that I really find to be especially valuable are:
+							1) The functional analysis process forces you understand what the problem really is on a fundamental level.
+							2) The TOP TRIZ algorithm is complete. You can't miss what the general solutions are. You can be confident that if a solution to your challenge exists, you will find it."								
+						</p><br>
+						<p style="font-weight:bold;font-size: 0.7rem;letter-spacing:0;line-height:130%;">
+							Peter R. Menge, Ph. D.<br>
+							Senior Scientist. Saint-Gobain Crystals							
+						</p>
+					</div>	
+					<div class="grey2 revItem" >
+							<p><span class="quot">&quot;</span>
+								Are you looking for a no-compromises way employ all the benefits of classical TRIZ without all the down time to learn it? Then Zinovy’s TOP-TRIZ program may be for you. Zinovy is on a mission to bring the power of TRIZ thinking and tools to as many people as possible, as quickly as possible. To do this, he has leveraged his unique TRIZ master certification under founder Genrich Altshuller, to further evolve classical TRIZ into "TOP-TRIZ".
+								<br>
+								TOP-TRIZ combines "Tool-Object-Product" (TOP) modeling with Zinovy’s proprietary simplified methods of "ideal ways", "ARIZ", "Direct Ways", and root-cause analysis--to give TRIZ students the tools to quickly exercise the power of TRIZ in less time.
+	
+							
+								<button type="button" class="btn btn-info" data-toggle="collapse" data-target="#rev1" >More</button>
+								  <div id="rev1" class="collapse">
+								I first took this TOP-TRIZ training back in 2004 (based on the recommendation of a colleague) as a young engineer with moderate experience in finding solutions. But since achieving TOP-TRIZ practitioner certification, I have been invited within my company to work in teams outside of my own expertise (Civil-Environmental Engineering) to provide the TRIZ perspective. And these opportunities have allowed me to observe how some of the design "tricks" that the smartest senior engineers use, learned by trial and error over many years, are often already catalogued in TRIZ. Therefore, I come in to a project with a suite of shortcuts, tricks, and solution algorithms that were once discerned by only the best and brightest, allowing me to "fit in" and be invited back.
+								<br>
+								But now Zinovy has taken TOP-TRIZ another step in the evolution, with the introduction of Innovator’s EngineTM software, which shortens the learning and implementation curves further. Now, much of the process of TOP modeling, ARIZ, direct ways, and ideal ways is performed by the software, allowing users to focus on solutions. So for me, it has become a must have, even though I was already comfortable working TOP-TRIZ by hand.
+								<br>
+								So, if you are seeking a TRIZ teacher, mentor, or consultant, or want to hyper-drive your implementation of TRIZ without compromising the power of classical TRIZ, you need to consider Zinovy’s TOP-TRIZ program and Innovator’s EngineTM. It is the only TRIZ program with TOP, now made even easier with software, to give you the power of classical TRIZ without all the down time to learn and implement it.
+								</div>
+							</p><br>
+							<p style="font-weight:bold;font-size: 0.7rem;letter-spacing:0;line-height:130%;">
+								Mark Richardson<br>
+								Lead Engineer, Supplier Liaison, The Boeing Company<br>
+								Certified TRIZ Practitioner
+		
+							</p>
+					</div>	
+					<div class="grey2 revItem" >
+						<p><span class="quot">&quot;</span>
+							Zinovy is a truly amazing TRIZ educator, inventor, and problem solver. His series of TRIZ classes are the best, most useful, and most interesting classes I've ever taken (and like all engineers I've taken a LOT of classes, and then some). They will make you a much better and more inventive problem solver.
+
+							Don't let the word 'Theory' in 'Theory of Inventive Problem Solving' fool you; TRIZ is a practical tool for solving all types of engineering, scientific, and business problems. For these reasons, and also because TRIZ Masters are very few and far between, if you have a chance to work with Zinovy, through his classes or through his consulting business, I highly recommend it.
+
+						</p><br>
+						<p style="font-weight:bold;font-size: 0.7rem;letter-spacing:0;line-height:130%;">
+							Ross Blanton<br>
+							P.E., Certified TRIZ Practitioner,<br>
+							Mechanical Design Engineer, Boeing
+						</p>
+					</div>	
+					<div class="grey2 revItem" >
+						<p><span class="quot">&quot;</span>
+							I was first exposed to TRIZ in 1998, as an alternative problem solving method. After studying Altshuller's materials and the TRIZ journal, I took Zinovy's beginning level class in 2000, and pursued the Advanced Practice and the Certified TRIZ Practitioner Course 2014.  
+							<br>
+							Zinovy's course materials include a summary of the methods in his 'TOP-TRIZ Problem Formulator', which contains a TOP-TRIZ Flow Chart, to provide a step by step process flow to problem formulation, classification, solution, and evaluation. This is a handy reference I rely on in my application of TRIZ to both practice and real-world problems.
+							<br>
+							I was most interested in the application of TRIZ to organizational conflicts and to software development. Although the course examples are focused on technical contradictions, I have been successful in extending Zinovy's analysis approach
+					
+							<button type="button" class="btn btn-info" data-toggle="collapse" data-target="#rev3">More</button>
+  							<div id="rev3" class="collapse">
+							and TOP (Tool-Object-Product) model to organizational and software development conflicts.
+							<br>
+							Extending these concepts beyond technical and physical contradictions is an additional level of abstraction, and in my opinion one level more difficult. Zinovy's technical problems in the advanced class provides sufficient practice to abstract the concepts.
+							<br>
+							I have also applied Zinovy's techniques for the critical evaluation of an immature technology with great success. Using skills honed in the Advanced Practice course, I was able to confirm the conditions exist for a very harmful type of wear, which the company experts had earlier dismissed. 
+							<br>
+							I highly recommend Zinovy's course series to anyone interested in solving difficult, complex, and/or inventive problems, whether they are technical, physical, organizational, or in software development."
+							</div>
+						</p><br>
+						<p style="font-weight:bold;font-size: 0.7rem;letter-spacing:0;line-height:130%;">
+							Scott Button<br>
+							PE, MSME, MSEM, Theory of Constraints Jonah<br>
+							Certified TRIZ Practitioner<br>
+							Boeing Special Invention Award, 2000, 2008, 2010, 2013<br>
+							Patents #6,164,477, #6,325,568, #8,581,904, others pending<br>
+							Associate Technical Fellow, Boeing
+						</p>
+					</div>
+					
+					<div class="grey2 revItem" >
+						<p><span class="quot">&quot;</span>
+							I am so glad that I attended your class in Seattle, Washington. I have been following the TRIZ development for some time. I like the way you conducting your teaching and more importantly. I also think that you made good contribution on developing TRIZ towards an exact science.
+
+							<br>Your TOP (Tool-Object-Product) model is much cleaner than original substance-field model for functions, and based on this new model of functions, you can actually reduce the number of standard solutions, and make those solutions more independent from subject-of-matter knowledge. This is a 'trimming of unnecessary functions' of original TRIZ, make it more coherent and easier to use. Also, this new model for functions are very compatible with other commonly used function definitions of other field, such as value engineering, axiomatic design. So eventually, it will make TRIZ easier to be integrated with other methods.
+	
+							<br>Thank you again!"							
+						</p><br>
+						<p style="font-weight:bold;font-size: 0.7rem;letter-spacing:0;line-height:130%;">
+							Kai Yang, Ph.D.<br>
+							Associate Professor, Industrial and Manufacturing Engineering Department<br>
+							Wayne State University 							
+						</p>
+					</div>	
+					<!--<div class="grey2 revItem" >
+						<p><span class="quot">&quot;</span>
+							Dear Mr. Royzen,<br>
+
+							<br>Congratulations on rating among the top 10 percent of more than 200 short course instructors from industry, government and academia who lectured for UCLA Extension last year! The data was recently complied from our performance evaluations for fiscal year 1998/1999.
+	
+							<br><br>Because UCLA Extension serves a public audience, we placed a strong emphasis on the teaching skills of our instructors. This is especially important in our computer science, engineering and technical management short courses where participants come from all over U.S. and abroad to gain important insights into state-of-the-art technology and methodology. Since industry professionals look to academic institutions to provide such insight, we greatly appreciate your assistance in meeting the challenge. Thank you again for this impressive performance, and I look forward to working with you in the future."
+								
+						</p><br>
+						<p style="font-weight:bold;font-size: 0.7rem;letter-spacing:0;line-height:130%;">
+							William R. Goodin, Ph.D.<br>
+						    Manager, Short Course Program<br>
+						   University of California, Los Angeles 							
+						</p>
+					</div>	-->
+				</div>	
+	</div>
+
+</div>
+
+
+
+	<div class="footer">
+		<div id="fLeft" >
+		<h5><a href="contactus.html">Contact Us</a></h5>
+		<h5 id="exp">Copyright &#169;	2019 TRIZ Consulting, Inc. All rights reserved.</h5>
+		</div>
+		<div class="fmLeft">		
+			<a href="mailto:zroyzen@trizconsulting.com"><img src="images/email21sm.png" alt="email"/></a>
+		</div>
+		<div class="fmLeft">		
+			<a href="https://www.facebook.com/TRIZ-Consulting-Inc-534403529959713/?fref=ts"><img src="images/fb5sm.png" alt="facebook"/></a>
+		</div>
+		<div id="fRight">
+			<a href="https://www.linkedin.com/in/zinovy-royzen-62832010?authType=name&authToken=Zz-s&trk=contacts-contacts-list-contact_name-0"><img src="images/in3sm.png" alt="linkedin"/></a>
+		</div>
+	</div>
+
+
+	<script>
+$(document).ready(function(){
+    $('body').scrollspy({target: ".navbar", offset: 50}); 
+	var today = new Date();
+	var year = today.getFullYear();
+	var el = document.getElementById('exp');
+	el.innerHTML ='Copyright &#169; '+year+ ' TRIZ Consulting, Inc. All rights reserved.';	
+	$('#xbut').click(function(){
+		$('#rec').css("left","-9000px");
+	});
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,448 @@
+{
+  "batch_id": "20261129T145622845621Z",
+  "created_utc": "2026-11-29T14:57:14.102187+00:00",
+  "cursor_start": 650,
+  "cursor_end": 660,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.toolshero.com/",
+      "final_url": "https://www.toolshero.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12032,
+      "sha256": "bc44141d3c97ed2490092ef3267f4f9d031562c4b6c95e49f161231e64a051bd",
+      "attempts": 1,
+      "batch_id": "20261129T145622845621Z",
+      "target_index": 650,
+      "source_occurrence_count": 4,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:042",
+          "source_code": "",
+          "site_name_raw": "ToolsHero",
+          "site_url_raw": "https://www.toolshero.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-42",
+          "source_code": "TN2A-42",
+          "site_name_raw": "ToolsHero",
+          "site_url_raw": "https://www.toolshero.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-85",
+          "source_code": "TN3A2-85",
+          "site_name_raw": "ToolsHero",
+          "site_url_raw": "https://www.toolshero.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-45",
+          "source_code": "TN3D-45",
+          "site_name_raw": "ToolsHero",
+          "site_url_raw": "https://www.toolshero.com",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 12032,
+      "response_sha256": "bc44141d3c97ed2490092ef3267f4f9d031562c4b6c95e49f161231e64a051bd",
+      "secret_redactions": [],
+      "archive_byte_count": 12032,
+      "archive_sha256": "bc44141d3c97ed2490092ef3267f4f9d031562c4b6c95e49f161231e64a051bd",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145622845621Z/responses/www.toolshero.com/79eed053c3c2d051.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.tris-europe.com/eng/",
+      "final_url": "https://www.tris-europe.com/eng/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Tue, 25 Aug 2026 23:14:03 GMT",
+      "etag": "\"6a8e21bb-4072\"",
+      "byte_count": 16498,
+      "sha256": "adba59fb28bab124bfb2d9bb0b0d8e6d85b7e5dc7306d7a1884a73296b5e7332",
+      "attempts": 1,
+      "batch_id": "20261129T145622845621Z",
+      "target_index": 651,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-02",
+          "source_code": "DE-02",
+          "site_name_raw": "TriS Europe",
+          "site_url_raw": "https://www.tris-europe.com/eng/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ],
+      "response_byte_count": 16498,
+      "response_sha256": "adba59fb28bab124bfb2d9bb0b0d8e6d85b7e5dc7306d7a1884a73296b5e7332",
+      "secret_redactions": [],
+      "archive_byte_count": 16498,
+      "archive_sha256": "adba59fb28bab124bfb2d9bb0b0d8e6d85b7e5dc7306d7a1884a73296b5e7332",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145622845621Z/responses/www.tris-europe.com/ce2146443183012c.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.trisolver.eu/",
+      "final_url": "https://www.trisolver.eu/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Sat, 29 Aug 2026 13:42:48 GMT",
+      "etag": "\"6a92e1d8-798a\"",
+      "byte_count": 31114,
+      "sha256": "00ec6e5946a1048bcebcbeb15eab93f6f27551b49852f45841a3011946e16437",
+      "attempts": 1,
+      "batch_id": "20261129T145622845621Z",
+      "target_index": 652,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-07",
+          "source_code": "DE-07",
+          "site_name_raw": "TriSolver (TriSolver Consulting)",
+          "site_url_raw": "https://www.trisolver.eu/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ],
+      "response_byte_count": 31114,
+      "response_sha256": "00ec6e5946a1048bcebcbeb15eab93f6f27551b49852f45841a3011946e16437",
+      "secret_redactions": [],
+      "archive_byte_count": 31114,
+      "archive_sha256": "00ec6e5946a1048bcebcbeb15eab93f6f27551b49852f45841a3011946e16437",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145622845621Z/responses/www.trisolver.eu/354808eff24c98b5.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.triz-ri.com/eng/",
+      "status": "network_error",
+      "error": "The read operation timed out",
+      "attempts": 2,
+      "batch_id": "20261129T145622845621Z",
+      "target_index": 653,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:029",
+          "source_code": "",
+          "site_name_raw": "TRIZ-RI Group",
+          "site_url_raw": "https://www.triz-ri.com/eng/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-29",
+          "source_code": "TN2A-29",
+          "site_name_raw": "TRIZ-RI Group",
+          "site_url_raw": "https://www.triz-ri.com/eng/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.triz.co.uk/",
+      "final_url": "https://www.triz.co.uk/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Thu, 26 Nov 2026 15:05:50 GMT",
+      "etag": null,
+      "byte_count": 56671,
+      "sha256": "ea3b72d99207fcb6d139fd87a3ddc1b6ad0cd4ba3f5c8200e9b972b87e3d7418",
+      "attempts": 1,
+      "batch_id": "20261129T145622845621Z",
+      "target_index": 654,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-02",
+          "source_code": "UK-02",
+          "site_name_raw": "Oxford Creativity",
+          "site_url_raw": "https://www.triz.co.uk/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html"
+        }
+      ],
+      "response_byte_count": 56671,
+      "response_sha256": "ea3b72d99207fcb6d139fd87a3ddc1b6ad0cd4ba3f5c8200e9b972b87e3d7418",
+      "secret_redactions": [],
+      "archive_byte_count": 56671,
+      "archive_sha256": "ea3b72d99207fcb6d139fd87a3ddc1b6ad0cd4ba3f5c8200e9b972b87e3d7418",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145622845621Z/responses/www.triz.co.uk/f39efbbf5f769337.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.triz.es/",
+      "final_url": "https://triz.es/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 163836,
+      "sha256": "b87f3bac9cc6ce77b6e7bb371727c171700ae2f16d1b2352774a6a8dee0be657",
+      "attempts": 1,
+      "batch_id": "20261129T145622845621Z",
+      "target_index": 655,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:037",
+          "source_code": "",
+          "site_name_raw": "TRIZ XXI (TRIZ 21)",
+          "site_url_raw": "https://www.triz.es/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-37",
+          "source_code": "TN2A-37",
+          "site_name_raw": "TRIZ XXI (TRIZ 21)",
+          "site_url_raw": "https://www.triz.es/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        }
+      ],
+      "response_byte_count": 163836,
+      "response_sha256": "b87f3bac9cc6ce77b6e7bb371727c171700ae2f16d1b2352774a6a8dee0be657",
+      "secret_redactions": [],
+      "archive_byte_count": 163836,
+      "archive_sha256": "b87f3bac9cc6ce77b6e7bb371727c171700ae2f16d1b2352774a6a8dee0be657",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145622845621Z/responses/triz.es/e00a6322fbb7dfbf.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.triz.org/",
+      "final_url": "https://www.triz.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 13017,
+      "sha256": "06642cdf287b02e266767fef5297f92bd5200c9b5c3b38b1085159b5a33237ff",
+      "attempts": 1,
+      "batch_id": "20261129T145622845621Z",
+      "target_index": 656,
+      "source_occurrence_count": 5,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:036",
+          "source_code": "",
+          "site_name_raw": "Technical Innovation Center, Inc.",
+          "site_url_raw": "https://www.triz.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-36",
+          "source_code": "TN2A-36",
+          "site_name_raw": "Technical Innovation Center, Inc.",
+          "site_url_raw": "https://www.triz.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-22",
+          "source_code": "TN2F-22",
+          "site_name_raw": "Technical Innovation Center, Inc",
+          "site_url_raw": "https://www.triz.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:22",
+          "source_code": "",
+          "site_name_raw": "Technical Innovation Center, Inc",
+          "site_url_raw": "https://www.triz.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:22",
+          "source_code": "",
+          "site_name_raw": "Technical Innovation Center, Inc",
+          "site_url_raw": "https://www.triz.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 13017,
+      "response_sha256": "06642cdf287b02e266767fef5297f92bd5200c9b5c3b38b1085159b5a33237ff",
+      "secret_redactions": [],
+      "archive_byte_count": 13017,
+      "archive_sha256": "06642cdf287b02e266767fef5297f92bd5200c9b5c3b38b1085159b5a33237ff",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145622845621Z/responses/www.triz.org/5e68268d45864689.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.trizconsulting.com/",
+      "final_url": "https://www.trizconsulting.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Wed, 25 Nov 2026 23:34:30 GMT",
+      "etag": "\"2e8e384357ddd1:0\"",
+      "byte_count": 31477,
+      "sha256": "9757ad37302237ee128fac0c2bfce3f4a72632402994db48c575cb001ccb8317",
+      "attempts": 1,
+      "batch_id": "20261129T145622845621Z",
+      "target_index": 657,
+      "source_occurrence_count": 5,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:034",
+          "source_code": "",
+          "site_name_raw": "TRIZ Consulting, Inc.",
+          "site_url_raw": "https://www.trizconsulting.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-34",
+          "source_code": "TN2A-34",
+          "site_name_raw": "TRIZ Consulting, Inc.",
+          "site_url_raw": "https://www.trizconsulting.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-21",
+          "source_code": "TN2F-21",
+          "site_name_raw": "TRIZ Consulting, Inc.",
+          "site_url_raw": "https://www.trizconsulting.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:21",
+          "source_code": "",
+          "site_name_raw": "TRIZ Consulting, Inc.",
+          "site_url_raw": "https://www.trizconsulting.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:21",
+          "source_code": "",
+          "site_name_raw": "TRIZ Consulting, Inc.",
+          "site_url_raw": "https://www.trizconsulting.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 31477,
+      "response_sha256": "9757ad37302237ee128fac0c2bfce3f4a72632402994db48c575cb001ccb8317",
+      "secret_redactions": [],
+      "archive_byte_count": 31477,
+      "archive_sha256": "9757ad37302237ee128fac0c2bfce3f4a72632402994db48c575cb001ccb8317",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145622845621Z/responses/www.trizconsulting.com/dddff2da321397eb.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.trizfest2018.com/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T145622845621Z",
+      "target_index": 658,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:020",
+          "source_code": "",
+          "site_name_raw": "TRIZfest2018",
+          "site_url_raw": "https://www.trizfest2018.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-20",
+          "source_code": "TN2A-20",
+          "site_name_raw": "TRIZfest (International conference held by MATRIZ) (TRIZfest2018 at Lisbon)",
+          "site_url_raw": "https://www.trizfest2018.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.tue.nl/",
+      "final_url": "https://www.tue.nl/en/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 63669,
+      "sha256": "b63d9fb7473b59673f7f443eea5a57b4cc37ac29c573d82bd34745b27bdc9c86",
+      "attempts": 1,
+      "batch_id": "20261129T145622845621Z",
+      "target_index": 659,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-51",
+          "source_code": "TN3C-51",
+          "site_name_raw": "TU/e (Eindhoven University of Technology)",
+          "site_url_raw": "https://www.tue.nl",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 63669,
+      "response_sha256": "b63d9fb7473b59673f7f443eea5a57b4cc37ac29c573d82bd34745b27bdc9c86",
+      "secret_redactions": [],
+      "archive_byte_count": 63669,
+      "archive_sha256": "b63d9fb7473b59673f7f443eea5a57b4cc37ac29c573d82bd34745b27bdc9c86",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145622845621Z/responses/www.tue.nl/28a5537faf8dedc9.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
