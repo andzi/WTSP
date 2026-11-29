@@ -49,6 +49,7 @@ This repository is an independent working project informed by the original WTSP.
 - [UK Index cross-catalog resolution report](docs/research-reports/uk-index-cross-catalog-resolution-2026-11-29.md)
 - [TN3A2 targeted cross-reference capture](docs/research-reports/tn3a2-14-targeted-capture-2026-11-29.md)
 - [MindTools cross-catalog identity candidate](docs/research-reports/mindtools-cross-catalog-identity-candidate-2026-11-29.md)
+- [Source-capture coverage matrix](docs/research-reports/source-capture-coverage-matrix-2026-11-29.md)
 - [JSON Schemas](schemas/)
 - [Pilot historical and current data](data/README.md)
 - [Source register](sources/source-register.md)
