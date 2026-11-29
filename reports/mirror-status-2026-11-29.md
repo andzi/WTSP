@@ -101,7 +101,7 @@ Batch: [`20261129T130649226559Z`](https://github.com/andzi/WTSP/tree/main/data/s
 
 ## 4. Latest unresolved failures
 
-The latest batch recorded **12 failed captures** (three attempts each). The full error details are in the [latest manifest]( https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T130649226559Z/batch-manifest.json ).
+The latest batch recorded **12 failed captures** (three attempts each). The full error details are in the [latest manifest](https://github.com/andzi/WTSP/blob/main/data/source-captures/full-mirror-batches/20261129T130649226559Z/batch-manifest.json).
 
 | Failed source | Result |
 |---|---|
