@@ -214,3 +214,5 @@ if __name__ == "__main__":
 # Re-extraction trigger for named Index field mappings.
 
 # Correct role-list separator regex to split only between coded roles.
+
+# Re-extraction trigger for coded-role split correction.
