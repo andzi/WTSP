@@ -1,0 +1,322 @@
+{
+  "batch_id": "20261129T150352102979Z",
+  "created_utc": "2026-11-29T15:04:39.005700+00:00",
+  "cursor_start": 760,
+  "cursor_end": 770,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.wallstreetmojo.com/",
+      "final_url": "https://www.wallstreetmojo.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 05:34:35 GMT",
+      "etag": null,
+      "byte_count": 266324,
+      "sha256": "18850e3c47870f066aa00f8158fb0db50beb73ea62d4d99180cd4bfabc0a4aac",
+      "attempts": 1,
+      "batch_id": "20261129T150352102979Z",
+      "target_index": 760,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/x1bz/index-x1bz.jsonl",
+          "historical_record_id": "src-x1bz-index-html-2020:index-row:X1BZ-02",
+          "source_code": "X1BZ-02",
+          "site_name_raw": "WallStreetMojo",
+          "site_url_raw": "https://www.wallstreetmojo.com/",
+          "capture_url_candidate": "https://www.wallstreetmojo.com/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X1BZ-BusinessOriented/Index-X1BZ.html"
+        }
+      ],
+      "response_byte_count": 266324,
+      "response_sha256": "18850e3c47870f066aa00f8158fb0db50beb73ea62d4d99180cd4bfabc0a4aac",
+      "secret_redactions": [],
+      "archive_byte_count": 266324,
+      "archive_sha256": "18850e3c47870f066aa00f8158fb0db50beb73ea62d4d99180cd4bfabc0a4aac",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150352102979Z/responses/www.wallstreetmojo.com/57628e686f1e6238.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://blog.adioma.com/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T150352102979Z",
+      "target_index": 761,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a/index-tn3a.jsonl",
+          "historical_record_id": "src-tn3a-index-html-2019:row:TN3A-09",
+          "source_code": "TN3A-09",
+          "site_name_raw": "Adioma （Infographics by Anna Vital)",
+          "site_url_raw": "https://blog.adioma.com/",
+          "capture_url_candidate": "https://blog.adioma.com/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://ctb.ku.edu/",
+      "final_url": "https://ctb.ku.edu/en",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 07:01:31 GMT",
+      "etag": "\"1795935691\"",
+      "byte_count": 65408,
+      "sha256": "9be3e5309e1888cddd65045f6f24c9fbe563c2c78e2f3561164fc4b81b2970a3",
+      "attempts": 1,
+      "batch_id": "20261129T150352102979Z",
+      "target_index": 762,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a/index-tn3a.jsonl",
+          "historical_record_id": "src-tn3a-index-html-2019:row:TN3A-05",
+          "source_code": "TN3A-05",
+          "site_name_raw": "Community Tool Box (University of Kansas)",
+          "site_url_raw": "https://ctb.ku.edu/",
+          "capture_url_candidate": "https://ctb.ku.edu/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html"
+        }
+      ],
+      "response_byte_count": 65408,
+      "response_sha256": "9be3e5309e1888cddd65045f6f24c9fbe563c2c78e2f3561164fc4b81b2970a3",
+      "secret_redactions": [],
+      "archive_byte_count": 65408,
+      "archive_sha256": "9be3e5309e1888cddd65045f6f24c9fbe563c2c78e2f3561164fc4b81b2970a3",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150352102979Z/responses/ctb.ku.edu/5582062a641f201f.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://fs.blog/",
+      "final_url": "https://fs.blog/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sat, 28 Nov 2026 14:39:02 GMT",
+      "etag": null,
+      "byte_count": 140602,
+      "sha256": "346a1331de95bf39b6e78d44709923ff028668afeee91ec056c25d24dd2dbb01",
+      "attempts": 1,
+      "batch_id": "20261129T150352102979Z",
+      "target_index": 763,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a/index-tn3a.jsonl",
+          "historical_record_id": "src-tn3a-index-html-2019:row:TN3A-07",
+          "source_code": "TN3A-07",
+          "site_name_raw": "Farnam Street",
+          "site_url_raw": "https://fs.blog/",
+          "capture_url_candidate": "https://fs.blog/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html"
+        }
+      ],
+      "response_byte_count": 140602,
+      "response_sha256": "346a1331de95bf39b6e78d44709923ff028668afeee91ec056c25d24dd2dbb01",
+      "secret_redactions": [],
+      "archive_byte_count": 140602,
+      "archive_sha256": "346a1331de95bf39b6e78d44709923ff028668afeee91ec056c25d24dd2dbb01",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150352102979Z/responses/fs.blog/3fdff00ed80fe316.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://kahoot.com/",
+      "final_url": "https://kahoot.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 490687,
+      "sha256": "0459b414e6e31226822066b51afb14f59fd979c2d39d862ad85454c5df6d4a91",
+      "attempts": 1,
+      "batch_id": "20261129T150352102979Z",
+      "target_index": 764,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a/index-tn3a.jsonl",
+          "historical_record_id": "src-tn3a-index-html-2019:row:TN3A-19",
+          "source_code": "TN3A-19",
+          "site_name_raw": "Kahoot!",
+          "site_url_raw": "https://kahoot.com/",
+          "capture_url_candidate": "https://kahoot.com/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html"
+        }
+      ],
+      "response_byte_count": 490687,
+      "response_sha256": "0459b414e6e31226822066b51afb14f59fd979c2d39d862ad85454c5df6d4a91",
+      "secret_redactions": [],
+      "archive_byte_count": 490687,
+      "archive_sha256": "0459b414e6e31226822066b51afb14f59fd979c2d39d862ad85454c5df6d4a91",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150352102979Z/responses/kahoot.com/377055195e8f2ac3.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://leanstack.com/",
+      "final_url": "https://leanstack.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Mon, 23 Nov 2026 08:01:32 GMT",
+      "etag": "W/\"5e9c980a03206c4d49279875d82aadac\"",
+      "byte_count": 6507,
+      "sha256": "459f3916c106cc07b15797ac5f502596dc497d3c1da90d4a21ae4bc8a0870e90",
+      "attempts": 1,
+      "batch_id": "20261129T150352102979Z",
+      "target_index": 765,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a/index-tn3a.jsonl",
+          "historical_record_id": "src-tn3a-index-html-2019:row:TN3A-10",
+          "source_code": "TN3A-10",
+          "site_name_raw": "LeanStack",
+          "site_url_raw": "https://leanstack.com/",
+          "capture_url_candidate": "https://leanstack.com/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html"
+        }
+      ],
+      "response_byte_count": 6507,
+      "response_sha256": "459f3916c106cc07b15797ac5f502596dc497d3c1da90d4a21ae4bc8a0870e90",
+      "secret_redactions": [],
+      "archive_byte_count": 6507,
+      "archive_sha256": "459f3916c106cc07b15797ac5f502596dc497d3c1da90d4a21ae4bc8a0870e90",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150352102979Z/responses/leanstack.com/6ef91c7f4c199944.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://mindmapsunleashed.com/",
+      "final_url": "https://mindmapsunleashed.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12104,
+      "sha256": "bc4cef2c2f57556945d5ffe4bbdb71f790b182250110b4b17ddefca40b296a06",
+      "attempts": 1,
+      "batch_id": "20261129T150352102979Z",
+      "target_index": 766,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a/index-tn3a.jsonl",
+          "historical_record_id": "src-tn3a-index-html-2019:row:TN3A-20",
+          "source_code": "TN3A-20",
+          "site_name_raw": "Mind/Maps Unleashed",
+          "site_url_raw": "https://mindmapsunleashed.com/",
+          "capture_url_candidate": "https://mindmapsunleashed.com/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html"
+        }
+      ],
+      "response_byte_count": 12104,
+      "response_sha256": "bc4cef2c2f57556945d5ffe4bbdb71f790b182250110b4b17ddefca40b296a06",
+      "secret_redactions": [],
+      "archive_byte_count": 12104,
+      "archive_sha256": "bc4cef2c2f57556945d5ffe4bbdb71f790b182250110b4b17ddefca40b296a06",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150352102979Z/responses/mindmapsunleashed.com/3811a233096940bd.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://open.buffer.com/",
+      "final_url": "https://buffer.com/resources/open/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 294008,
+      "sha256": "e21f4dca259f87b558b1329dfe103fcb88e3a2b9b4fb6352e49f4f2afef6eec9",
+      "attempts": 1,
+      "batch_id": "20261129T150352102979Z",
+      "target_index": 767,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a/index-tn3a.jsonl",
+          "historical_record_id": "src-tn3a-index-html-2019:row:TN3A-08",
+          "source_code": "TN3A-08",
+          "site_name_raw": "Buffer Open Blog",
+          "site_url_raw": "https://open.buffer.com/",
+          "capture_url_candidate": "https://open.buffer.com/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html"
+        }
+      ],
+      "response_byte_count": 294008,
+      "response_sha256": "e21f4dca259f87b558b1329dfe103fcb88e3a2b9b4fb6352e49f4f2afef6eec9",
+      "secret_redactions": [],
+      "archive_byte_count": 294008,
+      "archive_sha256": "e21f4dca259f87b558b1329dfe103fcb88e3a2b9b4fb6352e49f4f2afef6eec9",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150352102979Z/responses/buffer.com/35083097765a0e53.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://openbookproject.net/",
+      "final_url": "https://openbookproject.net/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 2717,
+      "sha256": "edd33302c35699354a300a800d6889681c74bba5a24fef2c424d3f3d6e1f8305",
+      "attempts": 1,
+      "batch_id": "20261129T150352102979Z",
+      "target_index": 768,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a/index-tn3a.jsonl",
+          "historical_record_id": "src-tn3a-index-html-2019:row:TN3A-18",
+          "source_code": "TN3A-18",
+          "site_name_raw": "Open Book Project （How to Think Like a Computer Scientist)",
+          "site_url_raw": "https://openbookproject.net/",
+          "capture_url_candidate": "https://openbookproject.net/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html"
+        }
+      ],
+      "response_byte_count": 2717,
+      "response_sha256": "edd33302c35699354a300a800d6889681c74bba5a24fef2c424d3f3d6e1f8305",
+      "secret_redactions": [],
+      "archive_byte_count": 2717,
+      "archive_sha256": "edd33302c35699354a300a800d6889681c74bba5a24fef2c424d3f3d6e1f8305",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150352102979Z/responses/openbookproject.net/fa956d6a0757076b.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://teachcreate.org/",
+      "status": "network_error",
+      "error": "<urlopen error timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T150352102979Z",
+      "target_index": 769,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a/index-tn3a.jsonl",
+          "historical_record_id": "src-tn3a-index-html-2019:row:TN3A-06",
+          "source_code": "TN3A-06",
+          "site_name_raw": "C.R.E.A.T.E. Transform Understanding of Science",
+          "site_url_raw": "https://teachcreate.org/",
+          "capture_url_candidate": "https://teachcreate.org/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html"
+        }
+      ]
+    }
+  ]
+}
