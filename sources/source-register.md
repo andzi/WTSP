@@ -125,3 +125,8 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 ## Byte-preserving TN3 source capture batch — 29 November 2026
 
 The following original Index/Sites HTML response bodies were archived without HTML rewriting at `data/source-captures/tn3-remaining/20261129T035559Z/`: TN3A2 (Index + Sites), TN3B (Index + Sites), TN3C (Index + Sites), and TN3E (Index + Sites). All eight requests returned HTTP 200. Exact response byte counts, ETags, Last-Modified headers, final URLs and SHA-256 checksums are recorded in the capture manifest and linked source-artifact records. This is a raw-source archive; it does not claim that the structured historical datasets are complete.
+
+
+## Repository-wide raw HTML source archive — 29 November 2026
+
+A second byte-preserving capture batch archived 37 additional registered HTML source URLs at `data/source-captures/unarchived-html/20261129T035758Z/`. It covers the remaining registered HTML sources across country catalogs, preliminary surveys, source-document indexes, owner introductions and World Catalog parent/index pages. The exact artifact IDs, paths and SHA-256 checksums are maintained in `data/source-artifacts.jsonl` and the capture manifest. Two TN3D ogjc mirror requests failed TLS hostname verification; the equivalent primary www-host TN3D Index/Sites files are separately archived at `data/source-captures/tn3d/20261129T030225Z/`. See [repository-wide HTML source archive report](../docs/research-reports/repository-wide-html-source-archive-2026-11-29.md).
