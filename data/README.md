@@ -62,6 +62,7 @@ This is a targeted subset, not a complete TN3B import.
 - `historical-records/tn3e/` — one TN3E index and site-description record cross-referenced from TN2A.
 - `relationships/tn2a-tn3cde-cross-references.jsonl` — eight forward source relationships plus one reverse-source assertion documenting a mismatch.
 - [TN2A–TN3C/TN3D/TN3E cross-reference report](../docs/research-reports/tn2a-tn3cde-cross-reference-capture-2026-11-29.md).
+- Eight non-verbatim editorial description summaries: `research-notes/tn3cde-site-description-summaries.jsonl`.
 
 This is a targeted subset, not complete imports of these survey cases. Some description fields are partial because full-page retrieval timed out.
 
