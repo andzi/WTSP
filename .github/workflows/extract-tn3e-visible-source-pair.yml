@@ -1,0 +1,40 @@
+name: Extract TN3E visible source pair without overwriting prior transcription
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/extract_tn3e_visible_source_pair.py"
+      - ".github/workflows/extract-tn3e-visible-source-pair.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wtsp-tn3e-visible-extraction
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install HTML parser
+        run: python -m pip install beautifulsoup4
+      - name: Extract visible Index and Sites source blocks
+        run: python scripts/extract_tn3e_visible_source_pair.py
+      - name: Commit source-visible extraction separately
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/historical-records/tn3e/source-visible/
+          git commit -m "Capture TN3E visible source HTML rows and blocks" || echo "No extraction changes"
+          git pull --rebase origin main
+          git push
