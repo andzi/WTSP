@@ -85,7 +85,7 @@ The repository previously contained only seven targeted TN3D Index records and s
 - `data/historical-records/tn3d/cross-referenced-index-records.jsonl`
 - `data/historical-records/tn3d/cross-referenced-site-descriptions.jsonl`
 
-Those seven records are a cross-reference subset, not a complete TN3D import. Preserve them and compare them by exact code when full datasets are created.
+Those seven records are a cross-reference subset, not a complete TN3D import. Preserve them and compare them by exact code when full datasets are created. Their existing artifact IDs (`src-tn3d-index-html-2022` and `src-tn3d-sites-html-2022`) continue to identify the originally registered ogjc-host sources. The newly re-accessed primary-host sources have distinct IDs: `src-tn3d-index-primary-html-2022` and `src-tn3d-sites-primary-html-2022`; use these IDs for new full captures so the source provenance remains unambiguous.
 
 ## 6. Next capture sequence
 
