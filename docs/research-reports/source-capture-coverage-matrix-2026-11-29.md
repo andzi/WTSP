@@ -163,7 +163,7 @@ The 8-file TN3 source-pair capture manifest shows TN3C Index/Sites and TN3E Inde
 
 ## Current source-artifact register and extraction status — 29 November 2026
 
-The source-artifact register now contains 64 unique records. There are 58 records with a primary `raw_archive` pointer and 3 additional copy pointers, for 61 source-artifact archive file references; all 61 paths exist in the Git tree and their byte sizes match the registered values. Six old-host aliases remain explicitly unarchived: TN3C Index/Sites, TN3D Index/Sites and TN3E Index/Sites. Their corresponding primary-host pages are preserved under separate artifact IDs; TN3E Sites has two preserved primary-host copies.
+The source-artifact register now contains 64 unique records. There are 58 records with a primary `raw_archive` pointer and 3 additional copy pointers, for 61 source-artifact archive file references; all 61 paths exist in the Git tree and their byte sizes match the registered values. The linked-asset primary-host recovery manifest contains 13 responses: 12 valid linked assets and one HTTP-200 university not-found HTML page returned instead of the requested TN3E PNG; that response is preserved but explicitly classified as a failed asset recovery. Six old-host aliases remain explicitly unarchived: TN3C Index/Sites, TN3D Index/Sites and TN3E Index/Sites. Their corresponding primary-host pages are preserved under separate artifact IDs; TN3E Sites has two preserved primary-host copies.
 
 Complete visible source-pair extraction now exists for TN3A2 (95 Index / 96 Sites), TN3B (97 / 99), TN3C (99 / 99), and TN3D (139 / 140). TN3E has a separate raw source-visible layer (62 Index / 63 Sites) and its earlier structured 63/63 datasets remain intact. TN3A has not yet been imported as a complete final source pair. The source-pair extraction reports preserve every count discrepancy rather than reconciling by inference.
 
@@ -196,3 +196,8 @@ All 11 source-present site forms were enriched from the archived combined Taiwan
 ## Malaysia Sites-MY source-form extraction — 29 November 2026
 
 All five source anchors (MY-01, MY-02, MY-05, MY-06 and MY-07) match the five existing historical records. The enriched records preserve source description text, paragraph HTML, complete site-block HTML and source-line links separately from existing summaries. MY-01 contains the original Site Description Form table (14 rows); the global navigation/footer tables after MY-07 are excluded from that site's source block. No missing or duplicate codes were found. The 13 △ Index entries remain Index-only because the Sites page contains no forms for them. See `data/historical-records/my/sites-my-html-enrichment-report.md` and its JSON manifest.
+
+
+## Linked-asset primary-host recovery quality check — 29 November 2026
+
+The 29 Nov primary-host recovery batch contains 13 HTTP-200 responses with no transport failures. Twelve responses are valid linked assets (six GIFs, two PDFs, three DOCX files and one PNG). The remaining response is not an asset: the requested `Index-TN3E_clip_image002.png` redirected to `https://www.ogu.ac.jp/404.html` and returned the university's Japanese not-found page with HTTP 200. Its response bytes are retained as evidence, but the manifest now marks it `http_200_not_found_html` and `valid_linked_asset: false`. Do not count it as a recovered PNG. The 12 valid assets and their original source-page/link references remain preserved.
