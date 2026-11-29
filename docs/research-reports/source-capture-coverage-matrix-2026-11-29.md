@@ -96,3 +96,8 @@ The full 63-row Index dataset is now stored in `data/historical-records/tn3e/ind
 ## TN3E preliminary candidate source
 
 Registered the 19 Sep 2019 preliminary survey HTML as S65 / `src-tn3e-preliminary-html-2019`. Captured 13 visible △ candidates and one △－ candidate in `data/historical-records/tn3e/preliminary-country-worthy-candidates-2019.jsonl`. The page states 14 △, so one is not rendered; 17 － are stated but not individually listed. The 95/96/92 counts remain unresolved. The attached DOCX direct URL has not yet been recovered. See [TN3E preliminary candidate-list audit](tn3e-preliminary-candidate-list-audit-2026-11-29.md).
+
+
+## TN3D primary source-pair re-access (29 November 2026)
+
+The primary-host TN3D Index and Sites pages have both been reopened and registered as S66/S67. The Index reports 223 preliminary search results, original grade groups totalling 217, interim grade groups also totalling 217, and 140 ◎/○/□ entries in the simplified World Catalog. Its visible deleted table lists seven codes; the Sites page separately marks TN3D-132 as deleted due to duplication with TN3D-82, which is not listed in that Index deleted table. Existing repository TN3D data remains seven targeted cross-referenced Index rows and seven targeted Sites rows; full source-pair capture is pending. See [TN3D source-pair re-access and count audit](tn3d-source-pair-reaccess-and-count-audit-2026-11-29.md).
