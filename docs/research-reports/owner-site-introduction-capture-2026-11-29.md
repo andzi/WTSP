@@ -41,7 +41,11 @@ The source page's order is contribution chronology. The table above preserves th
 
 These are editorial summaries, not verbatim source text. They do not replace or alter historical `raw_description` values.
 
-## 4. Fidelity and limitations
+## 4. Additional PDF verification — DE-03
+
+The DE-03 HTML page links to a separate PDF at [SiteIntro-DE-03-ModernTRIZAcademy.pdf](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/epapers/e2022Papers/eOrloff-MTRIZSite/SiteIntro-DE-03-ModernTRIZAcademy.pdf). The PDF's extracted text identifies the essay as revised 25 Jan 2024 and exposes 28 pages. The source-document register describes the close introduction as 26 pages. Both observations are retained; page-count interpretation is not silently reconciled. The PDF binary was not downloaded or checksummed.
+
+## 5. Fidelity and limitations
 
 - All seven pages were reached by following explicit links from the original source-document register.
 - Rendered page content and metadata were reviewed; raw HTML files were not downloaded or checksummed.
@@ -49,7 +53,7 @@ These are editorial summaries, not verbatim source text. They do not replace or 
 - A page being accessible is not evidence that the underlying site is currently operational or that its historical evaluation remains valid.
 - No current canonical-site verification or new editorial quality grade was assigned.
 
-## 5. Next actions
+## 6. Next actions
 
 1. Acquire and checksum linked PDFs/slide decks where direct links are available.
 2. Compare each owner Standard Form with the corresponding historical Sites record, retaining all differences.
