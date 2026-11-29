@@ -8,6 +8,7 @@ This directory contains pilot data illustrating the project's two-layer architec
 - [Germany Sites-DE source-anchor capture and fidelity report](../docs/research-reports/de-sites-anchor-capture-2026-11-29.md).
 - This is a coverage/locator capture, not a full transcription of description prose. It records 46 narrative-bearing anchors, 3 editor-note-only anchors and 3 anchors without substantive description text. `raw_description` is null by design; consult the original [Sites-DE page](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/Sites-DE.html).
 - DE-03's owner-contributed Standard Form and close introduction are separate artifacts in the source manifest. DEx records remain out-of-Germany source observations.
+- `historical-records/de/de03-owner-form-2022.jsonl` captures the structured fields of the DE-03 owner-contributed form (Michael Orloff, 26 Dec 2022); the long-form introduction remains a separate HTML/PDF source artifact.
 
 ## Structure
 
