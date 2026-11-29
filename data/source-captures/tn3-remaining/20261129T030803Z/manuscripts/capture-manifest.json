@@ -1,0 +1,51 @@
+{
+  "capture_timestamp_utc": "2026-11-29T03:09:26.966374+00:00",
+  "capture_method": "byte-preserving HTTP response-body download",
+  "selection": "Only manuscript DOCX files explicitly linked from the corresponding TN3 Index/Sites HTML pages; shared French preliminary document excluded.",
+  "files": [
+    {
+      "path": "data/source-captures/tn3-remaining/20261129T030803Z/manuscripts/TN3A2/eWTSP-Survey-3A2-CreativeThinkMethod-190516.docx",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3A2-CreativeThinkMethod-190516.docx",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3A2-CreativeThinkMethod-190516.docx",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "last_modified": "Fri, 17 May 2019 14:24:43 GMT",
+      "etag": "\"1f305-5891624c920c0\"",
+      "byte_count": 127749,
+      "sha256": "47743529c5febe3003b7c39cddf8e305d07605038c5449f920c178b42a14f7a1"
+    },
+    {
+      "path": "data/source-captures/tn3-remaining/20261129T030803Z/manuscripts/TN3B/eWTSP-Survey-3B-CreativeProblemSolvingMethod-190621.docx",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3B-CreativeProblemSolvingMethod-190621.docx",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3B-CreativeProblemSolvingMethod-190621.docx",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "last_modified": "Sun, 23 Jun 2019 15:17:09 GMT",
+      "etag": "\"28ceb-58bff306e2740\"",
+      "byte_count": 167147,
+      "sha256": "169e1c2e66f24b4202f405fd250d2fb5fd4a875644af036f4e6cd5b9fbde148f"
+    },
+    {
+      "path": "data/source-captures/tn3-remaining/20261129T030803Z/manuscripts/TN3C/eWTSP-Survey-3C-InnovationManagement-190704.docx",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3C-InnovationManagement-190704.docx",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3C-InnovationManagement-190704.docx",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "last_modified": "Sat, 06 Jul 2019 14:47:38 GMT",
+      "etag": "\"2ed82-58d044aceb680\"",
+      "byte_count": 191874,
+      "sha256": "d0093e1d9d677492cf81c5dd11dddd16bdb22618db1478c2cdc1caff58f7381b"
+    },
+    {
+      "path": "data/source-captures/tn3-remaining/20261129T030803Z/manuscripts/TN3E/eWTSP-Survey-3E-Patennt-190919.docx",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3E-Patennt-190919.docx",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3E-Patennt-190919.docx",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "last_modified": "Thu, 19 Sep 2019 16:01:36 GMT",
+      "etag": "\"321bd-592ea116e5800\"",
+      "byte_count": 205245,
+      "sha256": "59039a85d112ad23af303858001f79729016220102254ed3d7b40c438264f6d2"
+    }
+  ]
+}\n
