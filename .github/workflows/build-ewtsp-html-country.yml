@@ -54,7 +54,7 @@ jobs:
             python scripts/mirror_ewtsp_html_country.py
             code=$?
             set -e
-            git add -A eWTSP-html data/ewtsp-html-mirror docs/research-reports/ewtsp-country-html-mirror-status.md
+            git add -A
             if ! git diff --cached --quiet; then git commit -m "Mirror ${{ inputs.country || 'JP' }} WTSP HTML checkpoint"; fi
             pushed=0
             for attempt in 1 2 3; do
