@@ -401,7 +401,7 @@ See [the dated extraction log](../logs/2026-11-29.md) for the capture references
 - `source-captures/unarchived-binary/20261129T040029Z/` preserves five additional DOCX/PDF response bodies byte-for-byte; all five requests returned HTTP 200.
 - The previously inaccessible TN2A preliminary DOCX and TN3A preliminary DOCX were successfully retrieved in this batch.
 - The DE-03 owner-introduction PDF and two Korea WTSP project PDFs are also preserved as original binaries.
-- The artifact register now has 61 unique records, 59 with raw archive references. The Taiwan LinkedIn announcement page is also preserved as a raw HTML response. The only records without raw bytes are two TN3D ogjc mirror aliases marked as failed while their primary-host equivalents are archived.
+- The source-artifact register now has 64 unique records: 58 records have a primary `raw_archive` reference, plus three additional archive-copy references; 61 archive file references in total. Six old TN3C/TN3D/TN3E ogjc URLs remain explicit failed aliases; their equivalent primary-host pages are archived under distinct IDs.
 - See [remaining DOCX/PDF source archive report](../docs/research-reports/remaining-docx-pdf-source-archive-2026-11-29.md).
 
 
@@ -409,12 +409,12 @@ See [the dated extraction log](../logs/2026-11-29.md) for the capture references
 
 - The public Taiwan Stage 3a announcement page is preserved byte-for-byte at `source-captures/unarchived-html/20261129T040157Z/TW/src-tw-stage3a-linkedin-announcement-2024/`.
 - The response returned HTTP 200, `text/html`, 197,628 bytes; SHA-256 is `c4058203cea2931b6a64b5a3b5d15c7ac0189ba493fd53027f3657a46da7c244`.
-- Repository-wide integrity check: all 61 raw archive paths (including two duplicate manuscript copies) exist in the Git tree and their byte sizes match the registered metadata.
+- Repository-wide integrity check: all 61 source-artifact archive file references (including two duplicate manuscript copies) exist in the Git tree and their byte sizes match the registered metadata.
 
 
 ## Linked original source assets — discovery and capture in progress
 
-The workflow `.github/workflows/archive-linked-source-assets.yml` scans every archived registered HTML source page for linked documents, images, archives, audio and video, resolves relative URLs against the original page URL, and preserves each unique response body without transformation. The first run is underway. Early manual inspection has already identified additional TN2A/TN2F preliminary Word files, Korea and Japan PDFs, World Catalog print PDFs, and original site-introduction figures/slides. The first run completed successfully on 29 Nov 2026: 180 unique linked URLs discovered, 9 already archived, and 158 newly archived (62,949,431 bytes). A primary-host recovery then captured 12 of the 13 old-ogjc-host TLS failures; one PNG request returned a soft 404 HTML page and remains unresolved. All 158 original-host files and 12 valid alternate-host copies are present in the Git tree with matching byte sizes. `data/linked-assets.jsonl` provides 180 individually addressable records: 158 original-host captures, 12 valid primary-host recoveries, 9 pre-existing archived source artifacts, and one unresolved soft-404 URL. Each record retains provenance and source-page references where available. The capture manifests remain authoritative for exact HTTP provenance; these files are not to be conflated with the 61 registered source-page artifacts. See [linked source assets archive report](../docs/research-reports/linked-source-assets-archive-2026-11-29.md).
+- The workflow `.github/workflows/archive-linked-source-assets.yml` scans every archived registered HTML source page for linked documents, images, archives, audio and video, resolves relative URLs against the original page URL, and preserves each unique response body without transformation. Completed 29 Nov 2026: 180 unique linked URLs discovered, 9 already archived as source artifacts, 158 newly archived from original linked URLs, 12 valid primary-host recoveries after old-ogjc-host TLS failures, and one unresolved soft-404 image. All 158 original-host files and 12 valid alternate-host copies are present in the Git tree with matching byte sizes. `data/linked-assets.jsonl` provides 180 individually addressable records and provenance. The capture manifests remain authoritative for exact HTTP provenance; these files are separate from the 64 registered source-page artifacts. See [linked source assets archive report](../docs/research-reports/linked-source-assets-archive-2026-11-29.md).
 
 
 ## TN3A2 complete visible source-pair extraction
