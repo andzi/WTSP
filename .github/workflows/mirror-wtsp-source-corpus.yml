@@ -39,6 +39,7 @@ jobs:
         shell: bash
         env:
           WTSP_BATCH_SIZE: ${{ inputs.batch_size || '25' }}
+          WTSP_USE_LFS: "1"
         run: |
           set +e
           set -u
