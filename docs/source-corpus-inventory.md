@@ -240,3 +240,10 @@ The v0.7 count is inconsistent across public sources: 25 in the unfinished-manus
 The combined Taiwan manuscript page contains preparation history, an Index table and Site Description forms. It was posted 16 July 2023 and reached Stage 3a on 30 January 2024 after Youn-Jan Lin contributed four further site descriptions. The capture contains 33 visible Index rows (11 World Catalog entries and 22 △ Country Catalog entries) and 11 Site Description forms. Seven descriptions are attributed to Ming-Hung Sung; four are attributed to Youn-Jan Lin.
 
 The source counts conflict across publications: the July 2023 note says 7+25; a February 2024 LinkedIn announcement says 11+19; the visible Stage 3a Index table contains 11+22; the unfinished-manuscript index says 12+22. TW-48's Site Description Form body prints TW-15. These discrepancies remain unresolved. Index metadata is transcribed; Site Description prose is summarized non-verbatim. See [Taiwan Stage 3a capture report](research-reports/tw-stage3a-import-quality-2026-11-29.md).
+
+
+## Taiwan Stage 3a — integration status in published World Catalog components
+
+The Taiwan Stage 3a source manuscript (updated 30 Jan 2024) was checked against the accessible A World TRIZ Catalog components. No TW- code appears in A1 (latest update 22 Aug 2021), A2 (1 Dec 2020) or A2P (22 Aug 2021). The A parent page marks A3 (the □ Extended Index) and A3P as under construction. The World Catalog Top Page's current-active-version note says 17 Aug 2022, while its footer says 2 Apr 2023.
+
+The evidence therefore supports that the Taiwan Stage 3a manuscript has not been integrated into the published A1/A2/A2P components inspected. This is not proof that no unpublished or later integration file exists. In particular, the □ integration path remains unresolved while A3 is under construction. See the [Taiwan Stage 3a capture report](research-reports/tw-stage3a-import-quality-2026-11-29.md) and machine-readable observations in `data/research-notes/tw-stage3a-world-integration-check.jsonl`.
