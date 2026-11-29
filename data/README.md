@@ -211,7 +211,7 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 
 - `historical-records/uk/index-uk-local-2022.jsonl` — 29 local UK-coded rows: 15 TRIZ (A) and 14 Around-TRIZ (C).
 - `historical-records/uk/sites-uk-2022.jsonl` — 29 corresponding site-description records, summarized non-verbatim.
-- Published Index-UK.html contains 79 rows: the 29 local UK codes plus 50 external TN2A/TN2F/TN3-coded cross-reference rows. The 50 external rows are not merged into the local dataset; separate relationship capture remains pending.
+- Published Index-UK.html contains 79 rows: the 29 local UK codes plus 50 external TN2A/TN2F/TN3-coded cross-reference rows. The 50 external rows are captured separately in relationship data; they are not merged into the local UK site dataset.
 - Index-UK is updated 16 Dec 2022, while Sites-UK footer remains 2 Mar 2022. Evaluation/role differences (UK-01, UK-04/05, UK-20, UK-22) are preserved by component.
 - [UK Stage 4b source-pair report](../docs/research-reports/uk-stage4b-source-pair-capture-2026-11-29.md).
 
@@ -221,7 +221,7 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - [UK Index cross-catalog occurrence report](../docs/research-reports/uk-index-cross-catalog-occurrences-2026-11-29.md).
 
 
-- `relationships/uk-index-cross-catalog-resolution-2022.jsonl` — exact-code resolution of the 50 UK external-code occurrences against captured historical Index records. 12 occurrences map to 11 unique records; 38 remain unresolved (36 absent from targeted TN3 subsets, two in cases not yet captured).
+- `relationships/uk-index-cross-catalog-resolution-2022.jsonl` — exact-code resolution of the 50 UK external-code occurrences against captured historical Index records. 49 occurrences map to 48 unique records; one remains unresolved (TN3A-04, whose source-case record is not captured).
 - `schemas/cross-catalog-resolution.schema.json` validates the resolution dataset.
 - [UK cross-catalog resolution report](../docs/research-reports/uk-index-cross-catalog-resolution-2026-11-29.md).
 
@@ -230,7 +230,7 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 
 - `historical-records/tn3a2/cross-referenced-index-records.jsonl` contains two targeted captures: TN3A2-14 (Skills You Need) and TN3A2-22 (Mind Tools), both relevant to UK Index external-code references.
 - The source TN3A2 Index lists 194 sites; only TN3A2-14 is imported at this stage. This is not a full TN3A2 dataset.
-- [TN3A2-14 targeted capture report](../docs/research-reports/tn3a2-14-targeted-capture-2026-11-29.md).
+- [TN3A2 targeted captures report](../docs/research-reports/tn3a2-14-targeted-capture-2026-11-29.md).
 
 
 - `relationships/mindtools-alias-candidate-2022.jsonl` — source-explicit cross-reference cluster for MindTools codes TN3A-04, TN3A2-22, TN3B-34 and TN3D-43. It is a strong same-site candidate, not a canonical merge; three target case records remain uncaptured.
