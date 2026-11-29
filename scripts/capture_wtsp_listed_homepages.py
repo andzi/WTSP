@@ -168,6 +168,23 @@ def fetch(url):
     return None, last or {"requested_url": url, "status": "failed_capture"}
 
 
+MAPBOX_TOKEN_RE = re.compile(rb"(?<![A-Za-z0-9])(?:pk|sk)\.[A-Za-z0-9._-]{20,}")
+
+
+def redact_embedded_tokens(body):
+    """Redact detected Mapbox access tokens before publishing archived HTML."""
+    matches = list(MAPBOX_TOKEN_RE.finditer(body))
+    if not matches:
+        return body, []
+    redacted = MAPBOX_TOKEN_RE.sub(b"[REDACTED_MAPBOX_TOKEN]", body)
+    return redacted, [
+        {"type": "mapbox_access_token", "byte_offset": m.start(),
+         "byte_length": m.end() - m.start(),
+         "replacement": "[REDACTED_MAPBOX_TOKEN]"}
+        for m in matches
+    ]
+
+
 def classify(url, info, body):
     ctype = (info.get("content_type") or "").lower()
     final = info.get("final_url") or url
@@ -192,6 +209,8 @@ def main():
     else:
         state = build_state()
 
+    state["counts"].setdefault("redacted_response_bodies", 0)
+    state["counts"].setdefault("redacted_token_occurrences", 0)
     queue = state["queue"]
     cursor = int(state.get("cursor", 0))
     batch_id = STAMP
@@ -222,6 +241,18 @@ def main():
             print("FAIL", url, info.get("status"), info.get("error", ""), flush=True)
             continue
 
+        # Preserve original response hash/size, but do not publish detected
+        # access tokens. Archive bytes have their own explicit hash/size.
+        info["response_byte_count"] = info.get("byte_count")
+        info["response_sha256"] = info.get("sha256")
+        body, redactions = redact_embedded_tokens(body)
+        info["secret_redactions"] = redactions
+        info["archive_byte_count"] = len(body)
+        info["archive_sha256"] = hashlib.sha256(body).hexdigest()
+        if redactions:
+            state["counts"]["redacted_response_bodies"] += 1
+            state["counts"]["redacted_token_occurrences"] += len(redactions)
+
         status = classify(url, info, body)
         host = re.sub(r"[^A-Za-z0-9.-]+", "-", urlsplit(info.get("final_url") or url).hostname or "unknown")
         digest = hashlib.sha256(url.encode("utf-8")).hexdigest()[:16]
@@ -239,7 +270,8 @@ def main():
         else:
             state["counts"]["non_html_responses"] += 1
         events.append(info)
-        print("CAPTURE", status, url, info["byte_count"], flush=True)
+        print("CAPTURE", status, url, info["archive_byte_count"],
+              "redactions", len(redactions), flush=True)
 
     manifest = {
         "batch_id": batch_id,
