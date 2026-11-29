@@ -15,11 +15,11 @@
 | TN2A | Final Index 49 | Sites 49 | Preliminary HTML 62 | 5 | Final pair code-aligned; preliminary HTML exposes 62 vs 81 declared; linked DOCX remains unavailable |
 | TN2F | Final Index 44 | Sites 44 | Preliminary 2019: 68; 2020 copy: 68 | Cross-reference Index 6; description subset 6 | Final pair captured; preliminary versions kept separate; 24 △ records remain preliminary-only |
 | TN3A | — | — | Preliminary targeted row 1 (no code) | 2 | One MindTools row captured; original coded TN3A Index/Sites pair not captured; linked DOCX unavailable |
-| TN3A2 | — | — | Targeted Index subset 2 | 1 | Targeted only; source Index lists 194 sites |
-| TN3B | — | — | Targeted Index subset 10; description subset 4 | 2 | Targeted only; full Index/Sites pair not imported |
-| TN3C | — | — | Targeted Index subset 18; description subset 2 | 2 | Targeted only; full Index/Sites pair not imported |
-| TN3D | — | — | Targeted Index subset 7; description subset 5 | 2 | Targeted only; full Index/Sites pair not imported |
-| TN3E | — | 63 Sites metadata records (narrative summaries only) | Targeted Index subset 13 | 4 | 63/63 sequential Sites codes structured; 57 non-verbatim description summaries, 6 no substantive description; 13/13 Index subset codes present; 10 exact field matches and 3 source-version differences. Verbatim narratives and full Index import pending.
+| TN3A2 | — | — | Targeted Index subset 2 | 2 | Original Index + Sites HTML pair byte-preserved; only two targeted Index records structured; source Index lists 194 sites |
+| TN3B | — | — | Targeted Index subset 10; description subset 4 | 2 | Original Index + Sites HTML pair byte-preserved; structured records remain targeted subsets |
+| TN3C | — | — | Targeted Index subset 18; description subset 2 | 2 | Original Index + Sites HTML pair byte-preserved; structured records remain targeted subsets |
+| TN3D | — | — | Targeted Index subset 7; description subset 5 | 2 | Original Index + Sites HTML pair byte-preserved in separate capture; structured records remain targeted subsets |
+| TN3E | Index 63 | Sites 63 | Targeted cross-reference subset 13; full code pair 63 | 4 | Original Index + Sites HTML pair byte-preserved; 63 Index and 63 Sites historical records structured separately; 48/63 field-level matches and 15 source differences; narrative fidelity remains partial |
 | TW | Index 33 (11 World + 22 △) | Sites 11 | — | 2 | Eleven forms match the 11 World Catalog entries; 22 △ entries have no forms. Other source versions claim 12+22 and 11+19; TW-48 form body prints TW-15 |
 | UK | Local Index 29 | Sites 29 | External-code occurrences 50; 49 resolved | 3 | Local pair code-aligned; 49/50 external occurrences resolve to 48 unique historical records |
 
@@ -27,7 +27,7 @@
 
 - 15 case folders under `data/historical-records`.
 - 31 historical-record JSONL files.
-- 49 source-artifact manifest records (49 unique IDs).
+- 55 source-artifact manifest records (55 unique IDs).
 - 63 source-register entries.
 - UK external-code relationship set: 50 occurrences, 49 unique codes; 49 occurrences resolve to 48 unique captured records; TN3A-04 remains unresolved as an exact coded record.
 - UK Sites editorial summaries are separate from historical raw records: 26 summaries, 164 words total, stored in `data/research-notes/uk-site-description-summaries.jsonl`.
@@ -106,3 +106,10 @@ The primary-host TN3D Index and Sites pages have both been reopened and register
 ## TN3D World Catalog count clarification (29 November 2026)
 
 The Index's stated 140-site simplified World Catalog total matches the arithmetic of its stated section totals (16 ◎ + 38 ○ + 86 □), but those headings retain earlier grade totals and do not prove the current 2022 rendered row counts after re-evaluations. A full code inventory is needed to count the current rows and separately count deleted records. The 223 Yahoo Japan search-result count, 217 preliminary grade allocations and 140 stated World Catalog subset are distinct measures. Full row-level Index/Sites import and the TN3D-132 cross-page deletion discrepancy remain pending. See [TN3D source-pair re-access and count audit](tn3d-source-pair-reaccess-and-count-audit-2026-11-29.md).
+
+
+## Byte-preserving TN3 source archive — 29 November 2026
+
+A separate raw-source capture batch is stored at `data/source-captures/tn3-remaining/20261129T035559Z/`. It contains the original Index and Sites HTML response bodies for TN3A2, TN3B, TN3C and TN3E (8 files; all HTTP 200). The capture manifest records exact response byte counts, SHA-256 checksums, ETags, Last-Modified headers and requested/final URLs. The earlier TN3D pair remains in `data/source-captures/tn3d/20261129T030225Z/`. Raw HTML preservation is independent of structured historical-record completeness; it does not imply that missing or unrendered source rows have been reconstructed.
+
+The 8-file capture was committed by GitHub Actions (archive commit `1248f0c`); the manifest JSON syntax was corrected and the 7 existing source-artifact records were enriched with raw archive paths/checksums. One new artifact record was added for TN3A2 Sites. Current source-artifact register count: 55 records / unique IDs.
