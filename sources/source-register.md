@@ -100,4 +100,4 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 | S59 | UK TRIZ and Around-TRIZ Sites — first manuscript page | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/eWTSP-Output-A-uk-UK-220301.html | Toru Nakagawa; posted 2 Mar 2022, updated 16 Dec 2022; editor requests UK colleagues to revise and enhance the first manuscript |
 
 
-| S60 | TN3A2 Creative Think Method — World Index | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html | Toru Nakagawa; posted 28 Jul 2019, updated 31 May 2022; 194 sites; targeted TN3A2-14 capture only |
+| S60 | TN3A2 Creative Think Method — World Index | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html | Toru Nakagawa; posted 28 Jul 2019, updated 31 May 2022; 194 sites; targeted TN3A2-14 and TN3A2-22 captures only |
