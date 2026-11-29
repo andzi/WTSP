@@ -109,7 +109,7 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 
 | S63 | Germany TRIZ and Around-TRIZ Sites — Sites-DE descriptions | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/Sites-DE.html | Toru Nakagawa; posted 16 Dec 2022, updated 30 Jan 2024; describes DE-01–36 and DEx-01–16; page verified, 52 description records not yet transcribed |
 
-| S64 | TN3E World WTSP Catalog — Sites-TN3E.html (companion site descriptions) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html | Toru Nakagawa; posted 19 Sep 2019, updated 18 May 2022; opened 29 Nov 2026; exposes coded TN3E site entries through TN3E-63 and description/form material; row-by-row reconciliation with the Index (updated 31 May 2022) remains pending |
+| S64 | TN3E World WTSP Catalog — Sites-TN3E.html (primary-host companion site descriptions) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html | Primary-host artifact `src-tn3e-sites-primary-html-2022`; updated 18 May 2022; 63 visible anchors extracted with raw HTML blocks; TN3E-20 is Sites-only relative to the 62 visible Index rows |
 
 | S65 | TN3E Preliminary Internet Search (3E) — Patent/IP, wider-scope survey HTML | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre3E-Patent-190919.html | Toru Nakagawa; 19 Sep 2019; 186 results, top 95 used, 91 neglected; interim grades total 92; 13 △ rows visible against stated 14, plus 1 △－; attached DOCX direct URL not yet recovered |
 
