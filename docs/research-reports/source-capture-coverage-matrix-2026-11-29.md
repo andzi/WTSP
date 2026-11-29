@@ -40,7 +40,7 @@ The earlier pre-import baseline (15 folders, 31 JSONL files, 64 source artifacts
 3. DE has an Index and neglected-sites file plus a verified Sites-DE page covering DE-01–36 and DEx-01–16; the 52 Sites description records have not yet been transcribed into JSONL.
 4. TN3A, TN3A2, TN3B, TN3C and TN3D now have visible Index/Sites source-pair transcriptions with raw row/block HTML preserved. TN3A has a 20/20 code match; TN3E has a separate source-visible raw extraction (62 Index rows / 63 Sites anchors) alongside its earlier 63/63 structured datasets.
 5. TN3A-04 MindTools is now confirmed in the recovered final Index/Sites pair; the preliminary no-code record remains separate, and the 117/68/40/9 source count discrepancy is unresolved.
-6. TN2A and TN3A preliminary source count discrepancies and inaccessible DOCX links remain documented in their case reports.
+6. TN2A's preliminary source-count discrepancy and inaccessible DOCX remain documented. TN3A's preliminary 117/68/40/9 count discrepancy remains, but its DOCX is captured and the final Index/Sites pair has been recovered.
 7. Historical evaluations, source locations and naming differences remain source-specific. No canonical identity merge is implied by exact code matching.
 
 ## 4. Recommended next capture order
