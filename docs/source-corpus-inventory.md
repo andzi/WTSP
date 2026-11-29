@@ -233,3 +233,10 @@ The source codes run KR-01–KR-13 and KR-15–KR-27; KR-14 is not present and h
 The February 2023 Korea v0.7 draft is not publicly available as a complete workbook in the sources reviewed. The 2023 WTSP Forum records Lee's correspondence and explicitly says not to upload v0.7 before permission from site owners/key persons; it also notes that email addresses were removed from the shared attachment. The forum refers to an attached edited Word file and an Excel workbook, but their destinations are not exposed in the rendered page. A public March 2023 infographic summarizes the issues but is not the catalog itself.
 
 The v0.7 count is inconsistent across public sources: 25 in the unfinished-manuscript index; 27 in the ETRIA TFC 2023 slide; 28 in the Stage 3a history; and 38 when the same history's additions (8+6+24) are summed. These statements are preserved separately in `data/research-notes/kr-stage2b-provenance-2023.jsonl`; none is treated as authoritative. See [the provenance report](research-reports/kr-stage2b-provenance-2023-2026-11-29.md).
+
+
+## Taiwan TRIZ manuscript — Stage 3a (latest update 30 January 2024)
+
+The combined Taiwan manuscript page contains preparation history, an Index table and Site Description forms. It was posted 16 July 2023 and reached Stage 3a on 30 January 2024 after Youn-Jan Lin contributed four further site descriptions. The capture contains 33 visible Index rows (11 World Catalog entries and 22 △ Country Catalog entries) and 11 Site Description forms. Seven descriptions are attributed to Ming-Hung Sung; four are attributed to Youn-Jan Lin.
+
+The source counts conflict across publications: the July 2023 note says 7+25; a February 2024 LinkedIn announcement says 11+19; the visible Stage 3a Index table contains 11+22; the unfinished-manuscript index says 12+22. TW-48's Site Description Form body prints TW-15. These discrepancies remain unresolved. Index metadata is transcribed; Site Description prose is summarized non-verbatim. See [Taiwan Stage 3a capture report](research-reports/tw-stage3a-import-quality-2026-11-29.md).
