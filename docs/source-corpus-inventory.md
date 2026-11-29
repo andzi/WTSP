@@ -285,3 +285,8 @@ The 50 external-code rows in published Index-UK are now captured separately in `
 
 
 The 50 external UK Index occurrences have been resolved against the historical records currently captured in the repository. Twelve occurrences map to 11 unique records (eight TN2A codes, one TN2F code appearing twice, one TN3D code and one TN3B code); 38 remain unresolved because the relevant TN3 cases are only partially captured or not yet captured. Exact-code matches only; no canonical identity merges. See [UK cross-catalog resolution report](research-reports/uk-index-cross-catalog-resolution-2026-11-29.md).
+
+
+## TN3A2 Creative Think Method — targeted cross-reference capture
+
+The TN3A2 World Index (194 sites; latest update 31 May 2022) has one targeted record imported: TN3A2-14, Skills You Need. It resolves the matching UK Index cross-reference. The full TN3A2 index remains unimported; see [targeted capture report](research-reports/tn3a2-14-targeted-capture-2026-11-29.md).
