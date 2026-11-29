@@ -1,0 +1,332 @@
+{
+  "batch_id": "20261129T145749921685Z",
+  "created_utc": "2026-11-29T14:57:54.423489+00:00",
+  "cursor_start": 680,
+  "cursor_end": 690,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.wazoku.com/",
+      "final_url": "https://www.wazoku.com/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 52,
+      "error_body_sha256": "889403e5cfbb7981f7a26aced0d7492524e5397d6996f7fccd67562d2a4a71a3",
+      "attempts": 1,
+      "batch_id": "20261129T145749921685Z",
+      "target_index": 680,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-76",
+          "source_code": "TN3C-76",
+          "site_name_raw": "Wazoku",
+          "site_url_raw": "https://www.wazoku.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.wbdg.org/",
+      "final_url": "https://www.wbdg.org/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Tue, 24 Nov 2026 17:18:33 GMT",
+      "etag": "\"6b05c6e9-1f5\"",
+      "byte_count": 501,
+      "sha256": "88bc6c859b452e334fe23b08eb68e1c7d65fdbd178e8ac7168b7c35c192a80f2",
+      "attempts": 1,
+      "batch_id": "20261129T145749921685Z",
+      "target_index": 681,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-46",
+          "source_code": "TN3D-46",
+          "site_name_raw": "WBDG (Whole Building Design Guide)",
+          "site_url_raw": "https://www.wbdg.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 501,
+      "response_sha256": "88bc6c859b452e334fe23b08eb68e1c7d65fdbd178e8ac7168b7c35c192a80f2",
+      "secret_redactions": [],
+      "archive_byte_count": 501,
+      "archive_sha256": "88bc6c859b452e334fe23b08eb68e1c7d65fdbd178e8ac7168b7c35c192a80f2",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145749921685Z/responses/www.wbdg.org/dc16b12759e547cc.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.whereinnovationbegins.net/",
+      "final_url": "https://www.whereinnovationbegins.net/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 7309,
+      "sha256": "77725be4b47ac33f61e1d147e0a30f3425a64d2082480f00bfbe786a24a6e187",
+      "attempts": 1,
+      "batch_id": "20261129T145749921685Z",
+      "target_index": 682,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:04",
+          "source_code": "",
+          "site_name_raw": "Ideation International, Inc. (Where Innovation Begins)",
+          "site_url_raw": "https://www.whereinnovationbegins.net/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 7309,
+      "response_sha256": "77725be4b47ac33f61e1d147e0a30f3425a64d2082480f00bfbe786a24a6e187",
+      "secret_redactions": [],
+      "archive_byte_count": 7309,
+      "archive_sha256": "77725be4b47ac33f61e1d147e0a30f3425a64d2082480f00bfbe786a24a6e187",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145749921685Z/responses/www.whereinnovationbegins.net/99f48e439f60e7a0.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.wikihow.com/",
+      "final_url": "https://www.wikihow.com/Main-Page",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 14:16:22 GMT",
+      "etag": null,
+      "byte_count": 380496,
+      "sha256": "09586b196e96a0caaa54d274264ebba890c20def1fc760513cbf19458b5342eb",
+      "attempts": 1,
+      "batch_id": "20261129T145749921685Z",
+      "target_index": 683,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-31",
+          "source_code": "TN3A2-31",
+          "site_name_raw": "WikiHow",
+          "site_url_raw": "https://www.wikihow.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 380496,
+      "response_sha256": "09586b196e96a0caaa54d274264ebba890c20def1fc760513cbf19458b5342eb",
+      "secret_redactions": [],
+      "archive_byte_count": 380496,
+      "archive_sha256": "09586b196e96a0caaa54d274264ebba890c20def1fc760513cbf19458b5342eb",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145749921685Z/responses/www.wikihow.com/fdbeab7098a565df.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.wiley.com/",
+      "final_url": "https://www.wiley.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5663,
+      "error_body_sha256": "c5951499aca0daf1247cd5677684c45cab2dbb48c0d3db9b7bf73b74c9ac0463",
+      "attempts": 1,
+      "batch_id": "20261129T145749921685Z",
+      "target_index": 684,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:58",
+          "source_code": "",
+          "site_name_raw": "Wiley",
+          "site_url_raw": "https://www.wiley.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:58",
+          "source_code": "",
+          "site_name_raw": "Wiley",
+          "site_url_raw": "https://www.wiley.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.winspc.com/",
+      "final_url": "https://www.advantive.com/products/winspc/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Tue, 24 Nov 2026 15:08:02 GMT",
+      "etag": null,
+      "byte_count": 192842,
+      "sha256": "35a0c7bfd9e4617429fcf98df19f754db0655b2d456217d72d6654bf35df5798",
+      "attempts": 1,
+      "batch_id": "20261129T145749921685Z",
+      "target_index": 685,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-76",
+          "source_code": "TN3D-76",
+          "site_name_raw": "WinSPC",
+          "site_url_raw": "https://www.winspc.com",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 192842,
+      "response_sha256": "35a0c7bfd9e4617429fcf98df19f754db0655b2d456217d72d6654bf35df5798",
+      "secret_redactions": [],
+      "archive_byte_count": 192842,
+      "archive_sha256": "35a0c7bfd9e4617429fcf98df19f754db0655b2d456217d72d6654bf35df5798",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145749921685Z/responses/www.advantive.com/104a70351776c893.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.worldscientific.com/",
+      "final_url": "https://www.worldscientific.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5616,
+      "error_body_sha256": "6cba22b15a33163e18e70d3e7a27a2ccbcd6db3287b33b49f6715ce9307f2e35",
+      "attempts": 1,
+      "batch_id": "20261129T145749921685Z",
+      "target_index": 686,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-39",
+          "source_code": "TN3C-39",
+          "site_name_raw": "World Scientific",
+          "site_url_raw": "https://www.worldscientific.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.wrike.com/",
+      "final_url": "https://www.wrike.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 1651626,
+      "sha256": "0f5fb1d200c6de91b46c02f2b1ac1717d8013179682b33ead31b0a0b548da8f1",
+      "attempts": 1,
+      "batch_id": "20261129T145749921685Z",
+      "target_index": 687,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-107",
+          "source_code": "TN3D-107",
+          "site_name_raw": "Wrike",
+          "site_url_raw": "https://www.wrike.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 1651626,
+      "response_sha256": "0f5fb1d200c6de91b46c02f2b1ac1717d8013179682b33ead31b0a0b548da8f1",
+      "secret_redactions": [],
+      "archive_byte_count": 1651626,
+      "archive_sha256": "0f5fb1d200c6de91b46c02f2b1ac1717d8013179682b33ead31b0a0b548da8f1",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145749921685Z/responses/www.wrike.com/834f032fbba2e8b3.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.wynne-jones.com/",
+      "final_url": "https://www.wynne-jones.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 180974,
+      "sha256": "de24fbad05122f656fb9c4598c15d87d99694131e9b93fdab8eb8cf66e295246",
+      "attempts": 1,
+      "batch_id": "20261129T145749921685Z",
+      "target_index": 688,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/preliminary-country-worthy-candidates-2019.jsonl",
+          "historical_record_id": "src-tn3e-preliminary-html-2019:row:11",
+          "source_code": "",
+          "site_name_raw": "Wynne-Jones IP",
+          "site_url_raw": "https://www.wynne-jones.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre3E-Patent-190919.html"
+        }
+      ],
+      "response_byte_count": 180974,
+      "response_sha256": "de24fbad05122f656fb9c4598c15d87d99694131e9b93fdab8eb8cf66e295246",
+      "secret_redactions": [],
+      "archive_byte_count": 180974,
+      "archive_sha256": "de24fbad05122f656fb9c4598c15d87d99694131e9b93fdab8eb8cf66e295246",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145749921685Z/responses/www.wynne-jones.com/bc3216ab9f6b9130.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.xerox.com/",
+      "final_url": "https://www.xerox.com/en-us",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 413677,
+      "sha256": "d14c5f9653890e39046ca85b281adc2b9ab455cb3173452c4d319db58e46804f",
+      "attempts": 1,
+      "batch_id": "20261129T145749921685Z",
+      "target_index": 689,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-129",
+          "source_code": "TN3D-129",
+          "site_name_raw": "Xerox",
+          "site_url_raw": "https://www.xerox.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 413677,
+      "response_sha256": "d14c5f9653890e39046ca85b281adc2b9ab455cb3173452c4d319db58e46804f",
+      "secret_redactions": [],
+      "archive_byte_count": 413677,
+      "archive_sha256": "d14c5f9653890e39046ca85b281adc2b9ab455cb3173452c4d319db58e46804f",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145749921685Z/responses/www.xerox.com/8c8d069acbaad92c.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
