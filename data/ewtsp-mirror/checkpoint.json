@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
-    "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
-    "http://www.odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
-    "https://findresearcher.sdu.dk:8443/ws/files/118932532/1_s2.0_S2212827116001955_main.pdf",
-    "http://www.ijaiem.org/Volume4Issue3/IJAIEM-2015-03-24-66.pdf",
-    "http://innovation.technion.ac.il/upload/_dtdfr51r6v.pdf",
-    "https://www.iati.co.il/files/files/ITTN-Brochure-program-2020%20(002).pdf",
-    "http://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015",
-    "http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
-    "https://nptel.ac.in/content/storage2/courses/107108010/mod01/lec01.pdf",
     "https://www.coep.org.in/sites/default/files/txt,%20pdf,%20docx,%20odt,%20doc,%20wps,%20ppt,%20pptx,%20rar,%20tar,%20jpeg,%20gif,%20xlr,%20xlsx,%20zip/2Day_TRIZ_Brochure_15_16Dec2017_Final_draft.pdf",
     "http://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
     "https://www.djsce.ac.in/Common/Uploads/TabbedContentTemplate/272_VTBiodata_Prof%20Ravikant%20Hattale_02082021.pdf",
@@ -1365,6 +1355,7 @@
     "http://ijergs.org/files/documents/INNOVATION32.pdf",
     "http://ijiset.com/vol2/v2s1/IJISET_V2_I1_75.pdf",
     "http://img.shinhan.com/cib/ko/data/FSB_0606_10.pdf",
+    "http://innovation.technion.ac.il/upload/_dtdfr51r6v.pdf",
     "http://ir.lib.ctu.edu.tw/bitstream/310909700/6318/3/paper1.pdf",
     "http://ir.lib.kuas.edu.tw/bitstream/987654321/11247/2/Enhancing+Repair+Service+Quality+of+Mobile+Phones.pdf",
     "http://irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
@@ -1377,6 +1368,7 @@
     "http://maestriaindustrial.itcelaya.edu.mx/wp-content/uploads/2017/05/asignaturas.pdf",
     "http://max-meijer.com/wp-content/uploads/2017/01/CV-Max-Meijer-.pdf",
     "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
+    "http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
     "http://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
     "http://oktatas.ch.bme.hu/oktatas/konyvek/fizkem/Biomimetikus/irodalom/Biomimetics%20-%20its%20practice%20and%20theory.pdf",
     "http://openaccess.ogu.edu.tr:8080/xmlui/bitstream/handle/11684/481/10065344.pdf?sequence=1&isAllowed=y",
@@ -1410,14 +1402,17 @@
     "http://www.hksq.org/01-Nov-2013-HKSQ-Talk-on-TRIZ.pdf",
     "http://www.hu.ac.th/conference/conference2019/proceedings2019/FullText/01%20-%20%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%20-%20%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B8%B2%E0%B8%A2/G9-He/1-025He-NO%20(%E0%B8%AA%E0%B8%A1%E0%B8%84%E0%B9%80%E0%B8%93%20%20%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%87)%20726-735.pdf",
     "http://www.ifip.org/WG54/OTSMNetworkOfProblemsForRepresentingAndAnalyzingProblem.pdf",
+    "http://www.ijaiem.org/Volume4Issue3/IJAIEM-2015-03-24-66.pdf",
     "http://www.ijirset.com/upload/july/65_CONCEPTS,.pdf",
     "http://www.ijitee.org/wp-content/uploads/papers/v9i7/G5701059720.pdf",
     "http://www.improve2011.it/Full_Paper/88.pdf",
     "http://www.inzynieriakreatywnosci.put.poznan.pl/prace/TMC_Matrix_13.pdf",
+    "http://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015",
     "http://www.irbnet.de/daten/iconda/CIB15607.pdf",
     "http://www.irdg.ie/wp-content/uploads/2014/11/Final-IRDG-Workshop-Materials-Darrell-Mann.pdf",
     "http://www.isassymposium.org/isas2019_winter/ENS_proceedings_isaswinter2019.pdf",
     "http://www.laccei.org/LACCEI2005-Cartagena/Presentations/Tutorial_LeonRovira.pdf",
+    "http://www.odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/%EF%BF%BD",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-BasicInformation/MembershipApplicationForm.doc",
@@ -1434,6 +1429,7 @@
     "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
     "http://www.uv.mx/personal/ermeneses/files/2019/02/Clase10-TRIZ_parte1.pdf",
     "http://www.uv.mx/personal/ermeneses/files/2019/02/TRIZ-contradicciones.pdf",
+    "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
     "http://www.xtriz.com/publications/TRIZ_in_the_world_RUS.pdf",
     "http://www7b.biglobe.ne.jp/~most/kaihatu20130421.pdf",
     "http://www7b.biglobe.ne.jp/~most/kannbugyouseki20150208.pdf",
@@ -1459,6 +1455,7 @@
     "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
     "https://europark.arp.pl/aktualnosci/innowacje-za-pomoca-triz-wprowadzenie/program_triz_5.06_v2-3.pdf",
     "https://fhi.nl/app/uploads/sites/64/2018/11/Using-TRIZ-for-Systematic-Reliability-Engineering-Erik-Veninga-V2i.pdf",
+    "https://findresearcher.sdu.dk:8443/ws/files/118932532/1_s2.0_S2212827116001955_main.pdf",
     "https://flore.unifi.it/retrieve/handle/2158/436257/15520/4.pdf",
     "https://gateway.edu.in/gsb/pdf/MOI.pdf",
     "https://gianlluisribechini.com/docs/A3SIR.pdf",
@@ -1472,6 +1469,7 @@
     "https://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
     "https://matriz.org/wp-content/uploads/2020/10/MATRIZ-Online-Forum-2020-Report-VS.pdf",
     "https://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1",
+    "https://nptel.ac.in/content/storage2/courses/107108010/mod01/lec01.pdf",
     "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
     "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
     "https://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
@@ -1525,8 +1523,10 @@
     "https://www.fst-usmba.ac.ma/framework/uploads/2019/04/Avis-de-soutenance-NABDI.pdf",
     "https://www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf",
     "https://www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+    "https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
     "https://www.hkpc.org/images/stories/reports/AR0304.pdf",
     "https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf",
+    "https://www.iati.co.il/files/files/ITTN-Brochure-program-2020%20(002).pdf",
     "https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
     "https://www.ijee.ie/articles/Vol22-1/IJEE1618.pdf",
     "https://www.ijee.ie/articles/Vol22-3/17_ijee1773.pdf",
@@ -15728,15 +15728,55 @@
     {
       "url": "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "url": "http://www.odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
+      "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
+      "url": "https://findresearcher.sdu.dk:8443/ws/files/118932532/1_s2.0_S2212827116001955_main.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "http://www.ijaiem.org/Volume4Issue3/IJAIEM-2015-03-24-66.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "http://innovation.technion.ac.il/upload/_dtdfr51r6v.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.iati.co.il/files/files/ITTN-Brochure-program-2020%20(002).pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://nptel.ac.in/content/storage2/courses/107108010/mod01/lec01.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T16:41:43.851392+00:00",
+  "updated_utc": "2026-11-29T16:42:02.285652+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 90,
+    "remaining": 80,
     "captures": 1077,
-    "failures": 77
+    "failures": 87
   },
   "failure_retry_passes": 1
 }
