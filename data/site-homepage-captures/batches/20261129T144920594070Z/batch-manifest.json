@@ -1,0 +1,354 @@
+{
+  "batch_id": "20261129T144920594070Z",
+  "created_utc": "2026-11-29T14:50:10.067157+00:00",
+  "cursor_start": 460,
+  "cursor_end": 470,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.innologics.de/",
+      "final_url": "https://www.innologics.de/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 2382,
+      "sha256": "f35a1c597a931697ac5c1fed3fae0107569d14c6701fa6efa248d42cfc488862",
+      "attempts": 1,
+      "batch_id": "20261129T144920594070Z",
+      "target_index": 460,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-09",
+          "source_code": "DE-09",
+          "site_name_raw": "INNOLOGICS (Association for Logic based Innovation, Problem solving and Idea generation)",
+          "site_url_raw": "https://www.innologics.de/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ],
+      "response_byte_count": 2382,
+      "response_sha256": "f35a1c597a931697ac5c1fed3fae0107569d14c6701fa6efa248d42cfc488862",
+      "secret_redactions": [],
+      "archive_byte_count": 2382,
+      "archive_sha256": "f35a1c597a931697ac5c1fed3fae0107569d14c6701fa6efa248d42cfc488862",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144920594070Z/responses/www.innologics.de/4af882f44bc5a045.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.innovation-triz.com/",
+      "final_url": "https://innovation-triz.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 13 Jun 2021 19:54:53 GMT",
+      "etag": null,
+      "byte_count": 9957,
+      "sha256": "311444678a0afce6cb5f5976cf8e88f41824e0b792fbd79b37c279e58c460346",
+      "attempts": 1,
+      "batch_id": "20261129T144920594070Z",
+      "target_index": 461,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:030",
+          "source_code": "",
+          "site_name_raw": "Innovation-TRIZ",
+          "site_url_raw": "https://www.innovation-triz.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-30",
+          "source_code": "TN2A-30",
+          "site_name_raw": "Innovation-TRIZ",
+          "site_url_raw": "https://www.innovation-triz.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        }
+      ],
+      "response_byte_count": 9957,
+      "response_sha256": "311444678a0afce6cb5f5976cf8e88f41824e0b792fbd79b37c279e58c460346",
+      "secret_redactions": [],
+      "archive_byte_count": 9957,
+      "archive_sha256": "311444678a0afce6cb5f5976cf8e88f41824e0b792fbd79b37c279e58c460346",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144920594070Z/responses/innovation-triz.com/a0682c90006008fd.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.innovationinpractice.com/",
+      "status": "network_error",
+      "error": "<urlopen error timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T144920594070Z",
+      "target_index": 462,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-94",
+          "source_code": "TN3A2-94",
+          "site_name_raw": "Inside the Box (Innovation in Practice)",
+          "site_url_raw": "https://www.innovationinpractice.com",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.innovationlogic.com.au/",
+      "final_url": "https://www.innovationlogic.com.au/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12149,
+      "sha256": "f846c1cdb1bcf28a648f6a8be56b99e6956beab9e823d5bbc59dda55ad85af67",
+      "attempts": 1,
+      "batch_id": "20261129T144920594070Z",
+      "target_index": 463,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-48",
+          "source_code": "TN2A-48",
+          "site_name_raw": "AULIVE",
+          "site_url_raw": "https://www.innovationlogic.com.au/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        }
+      ],
+      "response_byte_count": 12149,
+      "response_sha256": "f846c1cdb1bcf28a648f6a8be56b99e6956beab9e823d5bbc59dda55ad85af67",
+      "secret_redactions": [],
+      "archive_byte_count": 12149,
+      "archive_sha256": "f846c1cdb1bcf28a648f6a8be56b99e6956beab9e823d5bbc59dda55ad85af67",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144920594070Z/responses/www.innovationlogic.com.au/9542a70956de3df8.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.innovationservices.philips.com/",
+      "final_url": "https://www.innovationservices.philips.com/",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 2,
+      "sha256": "3639efcd08abb273b1619e82e78c29a7df02c1051b1820e99fc395dcaa3326b8",
+      "attempts": 1,
+      "batch_id": "20261129T144920594070Z",
+      "target_index": 464,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-93",
+          "source_code": "TN3C-93",
+          "site_name_raw": "Phillips : Philips Engineering Solutions",
+          "site_url_raw": "https://www.innovationservices.philips.com",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 2,
+      "response_sha256": "3639efcd08abb273b1619e82e78c29a7df02c1051b1820e99fc395dcaa3326b8",
+      "secret_redactions": [],
+      "archive_byte_count": 2,
+      "archive_sha256": "3639efcd08abb273b1619e82e78c29a7df02c1051b1820e99fc395dcaa3326b8",
+      "status": "http_ok_non_html",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144920594070Z/responses/www.innovationservices.philips.com/e73061b052996978.bin",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.innovazionesistematica.it/",
+      "final_url": "https://www.innovazionesistematica.it/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12123,
+      "sha256": "f77e598efde2e42132e5067447598c5e6233db267e837ea6dcea18b1b70bc348",
+      "attempts": 1,
+      "batch_id": "20261129T144920594070Z",
+      "target_index": 465,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:058",
+          "source_code": "",
+          "site_name_raw": "IS (Innovazione Sistematica)",
+          "site_url_raw": "https://www.innovazionesistematica.it/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        }
+      ],
+      "response_byte_count": 12123,
+      "response_sha256": "f77e598efde2e42132e5067447598c5e6233db267e837ea6dcea18b1b70bc348",
+      "secret_redactions": [],
+      "archive_byte_count": 12123,
+      "archive_sha256": "f77e598efde2e42132e5067447598c5e6233db267e837ea6dcea18b1b70bc348",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144920594070Z/responses/www.innovazionesistematica.it/1b53bb012daf14e9.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.intechopen.com/",
+      "final_url": "https://www.intechopen.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"178ab3-1Da+gmgiK6np9ZhLkZVGkngo3eQ\"",
+      "byte_count": 1542835,
+      "sha256": "abdc3a92a6df8b0c408186e1fb2c14e42583619f93c8d5cdf1f0a14ecbb0f8c4",
+      "attempts": 1,
+      "batch_id": "20261129T144920594070Z",
+      "target_index": 466,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-34",
+          "source_code": "TN2F-34",
+          "site_name_raw": "IntechOpen",
+          "site_url_raw": "https://www.intechopen.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:34",
+          "source_code": "",
+          "site_name_raw": "IntechOpen",
+          "site_url_raw": "https://www.intechopen.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:34",
+          "source_code": "",
+          "site_name_raw": "IntechOpen",
+          "site_url_raw": "https://www.intechopen.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 1542835,
+      "response_sha256": "abdc3a92a6df8b0c408186e1fb2c14e42583619f93c8d5cdf1f0a14ecbb0f8c4",
+      "secret_redactions": [],
+      "archive_byte_count": 1542835,
+      "archive_sha256": "abdc3a92a6df8b0c408186e1fb2c14e42583619f93c8d5cdf1f0a14ecbb0f8c4",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144920594070Z/responses/www.intechopen.com/a00adc454e225057.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.integratedconsulting.eu/",
+      "final_url": "https://www.integratedconsulting.eu/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Fri, 27 Nov 2026 09:55:13 GMT",
+      "etag": null,
+      "byte_count": 127074,
+      "sha256": "a3c4c0fff4fcce07bdbbb4ad3d23c1a566509f3c3f3fe652967804e2edb79194",
+      "attempts": 1,
+      "batch_id": "20261129T144920594070Z",
+      "target_index": 467,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DEx-09",
+          "source_code": "DEx-09",
+          "site_name_raw": "ICG (Integrated Consulting Group)",
+          "site_url_raw": "https://www.integratedconsulting.eu/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ],
+      "response_byte_count": 127074,
+      "response_sha256": "a3c4c0fff4fcce07bdbbb4ad3d23c1a566509f3c3f3fe652967804e2edb79194",
+      "secret_redactions": [],
+      "archive_byte_count": 127074,
+      "archive_sha256": "a3c4c0fff4fcce07bdbbb4ad3d23c1a566509f3c3f3fe652967804e2edb79194",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144920594070Z/responses/www.integratedconsulting.eu/eb08c63786af3cb9.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.intellectualpropertymagazine.com/",
+      "final_url": "https://www.intellectualpropertymagazine.com/",
+      "http_status": 404,
+      "content_type": "",
+      "status": "http_error",
+      "error": "HTTP Error 404: Not Found",
+      "error_body_byte_count": 0,
+      "error_body_sha256": null,
+      "attempts": 1,
+      "batch_id": "20261129T144920594070Z",
+      "target_index": 468,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-54",
+          "source_code": "TN3E-54",
+          "site_name_raw": "IPM (Intellectual Property Magazine)",
+          "site_url_raw": "https://www.intellectualpropertymagazine.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.intelligen.com/",
+      "final_url": "https://www.intelligen.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12142,
+      "sha256": "f514937b444f70de46f70b6bdca95f2ffead7461ac3103fcd6812943e03db9d3",
+      "attempts": 1,
+      "batch_id": "20261129T144920594070Z",
+      "target_index": 469,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-87",
+          "source_code": "TN3D-87",
+          "site_name_raw": "Intelligen.Inc.",
+          "site_url_raw": "https://www.intelligen.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 12142,
+      "response_sha256": "f514937b444f70de46f70b6bdca95f2ffead7461ac3103fcd6812943e03db9d3",
+      "secret_redactions": [],
+      "archive_byte_count": 12142,
+      "archive_sha256": "f514937b444f70de46f70b6bdca95f2ffead7461ac3103fcd6812943e03db9d3",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144920594070Z/responses/www.intelligen.com/ba20c625a179677d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
