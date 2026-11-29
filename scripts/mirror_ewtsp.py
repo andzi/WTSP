@@ -76,7 +76,7 @@ def rewrite(path,source,mapping):
  if updated!=text:path.write_text(updated,encoding="utf-8")
  return n
 def main():
- seeds=sitemap(); s=json.loads(STATE.read_text()) if STATE.exists() else {"root":ROOT,"queue":seeds,"queued":seeds,"done":[],"records":{},"failures":[]}
+ site_urls=sitemap(); anchors=[ROOT,ROOT+"eWTSP-index.html",ROOT+"eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html"]; seeds=sorted(set(site_urls+anchors)); s=json.loads(STATE.read_text()) if STATE.exists() else {"root":ROOT,"queue":seeds,"queued":seeds,"done":[],"records":{},"failures":[]}
  if s["root"]!=ROOT:raise RuntimeError("scope mismatch")
  for u in seeds:
   if u not in s["queued"] and u not in s["done"]:s["queue"].append(u);s["queued"].append(u)
@@ -100,7 +100,7 @@ def main():
   except Exception as e:
    s["failures"].append({"url":u,"error":type(e).__name__+": "+str(e)})
    print("FAIL",u,str(e),flush=True)
- s["queue"]=list(q);s["queued"]=sorted(queued);s["done"]=sorted(done);s["updated_utc"]=datetime.now(timezone.utc).isoformat()
+ s["queue"]=list(q);s["queued"]=sorted(queued);s["done"]=sorted(done);s["sitemap_urls"]=site_urls;s["updated_utc"]=datetime.now(timezone.utc).isoformat()
  s["last_batch"]={"processed":processed,"remaining":len(q),"captures":len(s["records"]),"failures":len(s["failures"])};save(s)
  if q:print("BATCH_CONTINUE",s["last_batch"],flush=True);sys.exit(10)
  mapping={u:Path(r["path"]) for u,r in s["records"].items()}; rewritten=0;missing=set();integrity=[]
@@ -117,12 +117,12 @@ def main():
     if v and not v.startswith(SKIP) and "_linked-assets/" not in v:
      x=norm(urljoin(u,v))
      if branch(x) and x not in mapping:missing.add((u,x))
- sm_missing=sorted(set(seeds)-set(s["records"]))
- complete=not s["failures"] and not sm_missing and not missing and not integrity
- lines=["# eWTSP mirror — build and verification","",f"Generated UTC: {s['updated_utc']}",f"Source root: {ROOT}",f"Sitemap: {SITEMAP}","Repository root: eWTSP/ (source eTRIZ parent omitted).","Scope: sitemap-listed eWTSP pages plus recursively linked eWTSP pages and linked document/media/style/script assets. Third-party catalog-listed websites excluded.","Original URL path hierarchy and filenames retained. Local eWTSP/resource links rewritten to relative paths; external navigation remains external.","Existing timestamped source captures remain unchanged.","","## Verification","", "| Check | Result |","|---|---:|",f"| Sitemap eWTSP URLs | {len(seeds)} |",f"| Captured resources | {len(s['records'])} |",f"| Sitemap URLs missing | {len(sm_missing)} |",f"| Unresolved internal links | {len(missing)} |",f"| Capture failures | {len(s['failures'])} |",f"| Missing/size mismatch | {len(integrity)} |",f"| Local links rewritten | {rewritten} |",f"| Complete | {'YES' if complete else 'NO'} |",""]
- for title,rows in [("Sitemap omissions",sm_missing),("Unresolved internal links",[f"{a} -> {b}" for a,b in sorted(missing)]),("Capture failures",[f"{x['url']} — {x['error']}" for x in s["failures"]]),("Integrity errors",[f"{a} — {b}" for a,b in integrity])]:
+ sm_missing=sorted(set(site_urls)-set(s["records"])); anchor_missing=sorted(set(anchors)-set(s["records"]))
+ complete=not s["failures"] and not sm_missing and not anchor_missing and not missing and not integrity
+ lines=["# eWTSP mirror — build and verification","",f"Generated UTC: {s['updated_utc']}",f"Source root: {ROOT}",f"Sitemap: {SITEMAP}","Repository root: eWTSP/ (source eTRIZ parent omitted).","Scope: sitemap-listed eWTSP pages plus recursively linked eWTSP pages and linked document/media/style/script assets. Third-party catalog-listed websites excluded.","Original URL path hierarchy and filenames retained. Local eWTSP/resource links rewritten to relative paths; external navigation remains external.","Existing timestamped source captures remain unchanged.","","## Verification","", "| Check | Result |","|---|---:|",f"| Sitemap eWTSP URLs | {len(site_urls)} |",f"| Actual WTSP entry points seeded | {len(anchors)} |",f"| Entry points not captured | {len(anchor_missing)} |",f"| Captured resources | {len(s['records'])} |",f"| Sitemap URLs missing | {len(sm_missing)} |",f"| Unresolved internal links | {len(missing)} |",f"| Capture failures | {len(s['failures'])} |",f"| Missing/size mismatch | {len(integrity)} |",f"| Local links rewritten | {rewritten} |",f"| Complete | {'YES' if complete else 'NO'} |",""]
+ for title,rows in [("Sitemap omissions",sm_missing),("Entry-point omissions",anchor_missing),("Unresolved internal links",[f"{a} -> {b}" for a,b in sorted(missing)]),("Capture failures",[f"{x['url']} — {x['error']}" for x in s["failures"]]),("Integrity errors",[f"{a} — {b}" for a,b in integrity])]:
   lines+=["## "+title,""]+["- "+str(x) for x in rows or ["None"]]+[""]
- s["verification"]={"sitemap_count":len(seeds),"sitemap_missing":sm_missing,"unresolved_internal_links":[list(x) for x in sorted(missing)],"integrity_errors":[list(x) for x in integrity],"rewritten_links":rewritten,"complete":complete}
+ s["verification"]={"sitemap_count":len(site_urls),"entry_points":anchors,"entry_points_missing":anchor_missing,"sitemap_missing":sm_missing,"unresolved_internal_links":[list(x) for x in sorted(missing)],"integrity_errors":[list(x) for x in integrity],"rewritten_links":rewritten,"complete":complete}
  save(s);REPORT.parent.mkdir(parents=True,exist_ok=True);REPORT.write_text("\n".join(lines),encoding="utf-8")
  print("FINAL_RESULT",json.dumps(s["verification"]),flush=True);sys.exit(0 if complete else 1)
 if __name__=="__main__":main()
