@@ -1,0 +1,100 @@
+name: Retry failed OGJC linked assets via primary WTSP host
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/recover-ogjc-linked-assets-via-primary-host.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wtsp-ogjc-linked-asset-recovery
+  cancel-in-progress: false
+
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Retry failed asset paths on primary host
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib, json, re
+          from concurrent.futures import ThreadPoolExecutor, as_completed
+          from datetime import datetime, timezone
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+
+          old_manifest=Path("data/source-captures/linked-assets/20261129T040828Z/capture-manifest.json")
+          source=json.loads(old_manifest.read_text(encoding="utf-8"))
+          now=datetime.now().astimezone()
+          stamp=now.astimezone(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+          root=Path("data/source-captures/linked-assets-primary-host-recovery")/stamp
+          root.mkdir(parents=True,exist_ok=False)
+          manifest={"capture_timestamp_local":now.isoformat(),"capture_timestamp_utc":stamp,
+                    "capture_method":"byte-preserving HTTP response-body download from primary host; alternate-host alias recovery only",
+                    "original_failed_manifest":"data/source-captures/linked-assets/20261129T040828Z/capture-manifest.json",
+                    "files":[],"failures":[]}
+          tasks=[]
+          for failure in source["failures"]:
+              original=failure["requested_url"]
+              if "www.ogjc.osaka-gu.ac.jp" not in original:
+                  continue
+              alternate=original.replace("www.ogjc.osaka-gu.ac.jp","www.osaka-gu.ac.jp",1)
+              tasks.append((original,alternate,failure.get("source_references",[])))
+          def capture(task):
+              original,alternate,refs=task
+              try:
+                  req=Request(alternate,headers={"User-Agent":"WTSP-source-archive/1.0"})
+                  with urlopen(req,timeout=60) as response:
+                      body=response.read()
+                      name=Path(response.geturl().split("?",1)[0]).name or "asset.bin"
+                      digest=hashlib.sha256(alternate.encode()).hexdigest()[:16]
+                      safe=re.sub(r"[^A-Za-z0-9._-]+","-",name)[:140]
+                      rel=Path("assets")/(digest[:2])/(digest+"-"+safe)
+                      target=root/rel
+                      target.parent.mkdir(parents=True,exist_ok=True)
+                      target.write_bytes(body)
+                      return {"original_failed_url":original,"alternate_request_url":alternate,
+                              "final_url":response.geturl(),"http_status":response.status,
+                              "content_type":response.headers.get("Content-Type"),
+                              "last_modified":response.headers.get("Last-Modified"),
+                              "etag":response.headers.get("ETag"),"byte_count":len(body),
+                              "sha256":hashlib.sha256(body).hexdigest(),"path":str(root/rel),
+                              "source_references":refs}
+              except Exception as exc:
+                  return {"original_failed_url":original,"alternate_request_url":alternate,
+                          "error_type":type(exc).__name__,"error":str(exc),"source_references":refs}
+          with ThreadPoolExecutor(max_workers=8) as pool:
+              futures=[pool.submit(capture,t) for t in tasks]
+              for future in as_completed(futures):
+                  result=future.result()
+                  if "path" in result:
+                      manifest["files"].append(result)
+                      print(f'OK {result["path"]} {result["byte_count"]} bytes')
+                  else:
+                      manifest["failures"].append(result)
+                      print(f'FAILED {result["alternate_request_url"]}: {result["error"]}')
+          manifest["files"].sort(key=lambda x:x["original_failed_url"])
+          manifest["failures"].sort(key=lambda x:x["original_failed_url"])
+          (root/"capture-manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          print(f'Primary-host recovery: {len(manifest["files"])} captured; {len(manifest["failures"])} failed.')
+          PY
+      - name: Commit recovered alternate-host copies
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/source-captures/linked-assets-primary-host-recovery/
+          git commit -m "Preserve linked assets via primary host after OGJC TLS failures" || echo "No recovered assets to commit"
+          git pull --rebase origin main
+          git push
