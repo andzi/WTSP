@@ -1,0 +1,1384 @@
+
+
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr" class="no-js">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    
+
+<title>APM | Chartered Membership Organisation</title>
+<meta name="description" content="APM is the chartered membership organisation that provides membership, qualifications, events and publications for project professionals." />
+<meta name="keywords" content="project management, project manager, membership organisation, qualification, UK, project professional, chartered" />
+<meta name="robots" content="index, follow" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="canonical" href="https://www.apm.org.uk/"/>        <meta name="author" content="Association for Project Management"/>
+
+
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+    <link rel="stylesheet" href="/Ibis/dist/css/all.css?v=cWgmo3V6LhV_rTmJrIMamlP9M3BwIIdJeCcnXLQusUU">
+
+<style>
+    .blur-image
+    {
+        filter: blur(6px);
+        -webkit-filter: blur(6px);
+    }
+</style>
+    <script>
+    var d = document.documentElement.classList;
+    d.remove('no-js');
+    d.add('js');
+</script>
+
+<script defer type="module">
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; // This is equivalent to window.dataLayer = window.dataLayer || [];
+            w[l].push({
+                "gtm.start": new Date().getTime(),
+                event: "gtm.js"
+            });
+            var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != "dataLayer" ? "&l=" + l : "";
+            j.async = true;
+            j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+            f.parentNode.insertBefore(j, f);
+        })(window, document, "script", "dataLayer", "GTM-M8JKLT");
+         window.dataLayer = window.dataLayer || [];
+
+            const gtmDataElements = document.querySelectorAll("script.gtm-data");
+
+            for (const element of gtmDataElements) {
+                const jsonContent = element.textContent;
+                if (jsonContent) {
+                    const gtmData = JSON.parse(jsonContent);
+                    window.dataLayer.push(gtmData);
+                }
+            }
+</script>
+<script type="application/json" class="gtm-data">
+        {"isLoggedIn":false,"isCorporate":false,"userId":"","membershipLevel":"","accountName":""}
+</script>
+    <script type="text/plain" data-cookieconsent="statistics" async>
+    var appInsights = window.appInsights || function (config) {
+        function r(config) { t[config] = function () { var i = arguments; t.queue.push(function () { t[config].apply(t, i) }) } }
+        var t = { config: config }, u = document, e = window, o = 'script', s = u.createElement(o), i, f;
+        for (s.src = config.url || '//az416426.vo.msecnd.net/scripts/a/ai.0.js',
+            u.getElementsByTagName(o)[0].parentNode.appendChild(s),
+            t.cookie = u.cookie, t.queue = [], i = ['Event', 'Exception', 'Metric', 'PageView', 'Trace', 'Ajax'];
+            i.length;)r('track' + i.pop()); return r('setAuthenticatedUserContext'), r('clearAuthenticatedUserContext'),
+                config.disableExceptionTracking || (i = 'onerror', r('_' + i), f = e[i], e[i] = function (config, r, u, e, o) { var s = f && f(config, r, u, e, o); return s !== !0 && t['_' + i](config, r, u, e, o), s }),
+                t
+    }({
+        instrumentationKey: '2b588801-db59-463f-a836-cf7730c11771'
+    });
+    window.appInsights = appInsights;
+    appInsights.trackPageView();
+</script>
+
+    <script type="text/plain" data-cookieconsent="preferences, statistics" async>
+    ; (function (o, l, a, r, k, y) {
+        if (o.olark) return;
+        r = "script"; y = l.createElement(r); r = l.getElementsByTagName(r)[0];
+        y.async = 1; y.src = "//" + a; r.parentNode.insertBefore(y, r);
+        y = o.olark = function () { k.s.push(arguments); k.t.push(+new Date) };
+        y.extend = function (i, j) { y("extend", i, j) };
+        y.identify = function (i) { y("identify", k.i = i) };
+        y.configure = function (i, j) { y("configure", i, j); k.c[i] = j };
+        k = y._ = { s: [], t: [+new Date], c: {}, l: a };
+    })(window, document, "static.olark.com/jsclient/loader.js");
+    /* Add configuration calls below this comment */
+    (function () {
+
+        var secondsUntilAutoDelay = 120;
+        var didSendMessageToVisitor = sessionStorage.getItem('didSendMessageToVisitor');
+
+        olark('api.chat.onMessageToVisitor', function () {
+            didSendMessageToVisitor = true;
+            sessionStorage.setItem('didSendMessageToVisitor', true);
+        });
+
+        olark('api.rules.defineRule', {
+
+            id: 'delayed_response',
+            description: 'Will send a response to the visitor after an agent doesn\'t respond.',
+
+            condition: function (pass) {
+                olark('api.visitor.getDetails', function (details) {
+
+                    if (details.isConversing &&
+                        !didSendMessageToVisitor &&
+                        details.secondsSinceLastMessageToOperator >= secondsUntilAutoDelay) {
+                        pass();
+                    }
+
+                });
+            },
+
+            // Message the visitor, but also notify the agent that they
+            // hit this delay limit.
+            action: function () {
+                olark('api.chat.sendMessageToVisitor', {
+                    body: 'Sorry to keep you waiting – I will be with you shortly.'
+                });
+                olark('api.chat.sendNotificationToOperator', {
+                    body: 'Automated delay message has been sent to visitor.'
+                });
+            },
+
+            // Only do this once per visit.
+            perVisit: true
+
+        });
+
+    })();
+
+    olark.identify('4483-786-10-2665');
+</script>
+    <script src="/scripts/common/load-script-callback.js?v=z3N7bfiAJLSeZ5kwePBqvafkAYZHohVabMtzQKOYz74"></script>
+</head>
+<body>
+
+    <!--GTM No Script-->
+    <noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M8JKLT"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+
+    <a data-module="ibis-skiplink" href="#content" class="ibis-skiplink">
+        Skip to content
+    </a>
+
+    <div class="iu-wrapper">
+        <div class="iu-site">
+            
+
+
+
+<div data-module="ibis-global-masthead" class="ibis-global-masthead">
+    <header class="ibis-global-masthead__header">
+        <div class="ibis-global-masthead__header-inner">
+            <a class="ibis-global-masthead__branding" href="/">
+                <img datamodule="ibis-logo" class="ibis-logo ibis-global-masthead__logo" alt="APM: The Chartered Body for the Project Profession" src="/Ibis/dist/images/logo-full.svg?rmode=pad" />
+            </a>
+            <div class="ibis-global-masthead__controls">
+                <div class="ibis-global-masthead__user">
+                        <nav data-module="ibis-user-account" aria-label="User account navigation" class="ibis-user-account">
+                            <button class="ibis-user-account__toggle">
+                                <div class="ibis-user-account__avatar">
+                                    <div data-module="ibis-avatar"
+                                         class="ibis-avatar">
+                                        <img class="blur-image ibis-avatar__image" alt="Default Avatar" loaded-src="/Ibis/dist/images/default-avatar.png?rmode=pad&amp;format=webp&amp;quality=50" src="/Ibis/dist/images/default-avatar.png?rmode=pad&amp;width=100&amp;format=webp&amp;quality=25" loading="lazy" />
+                                    </div>
+
+                                </div>
+                                <div class="ibis-user-account__name">
+                                    Not logged in
+                                </div>
+                                <svg class="ibis-icon ibis-icon--caret-down ibis-user-account__toggle-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#caret-down"></use></svg>
+                            </button>
+                            <div class="ibis-user-account__menu">
+                                <ul class="ibis-user-account__list">
+                                    <li class="ibis-user-account__item">
+                                        <a class="ibis-user-account__link" id="c12187b1-13e5-4645-9272-d088d8a48925" href="/login">
+                                            Log in
+                                        </a>
+                                    </li>
+                                    <li class="ibis-user-account__item">
+                                        <a class="ibis-user-account__link" href="/umbraco/Surface/AzureAuthentication/Register">
+                                            Register
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </nav>
+
+                </div>
+                <div class="ibis-global-masthead__search">
+                    <form data-module="ibis-form" class="ibis-form" action="/search/results" method="get" data-do-not-prompt-unload>
+                        <div data-module="ibis-search-input" class="ibis-search-input">
+                            <div class="ibis-form-row ibis-search-input__row">
+                                <label class="ibis-form-label iu-sr" for="SearchHeader">
+                                    Search the APM website
+                                </label>
+                                <input class="ibis-input ibis-search-input__input" id="SearchHeader" name="Search"
+                                       placeholder="Search APM" type="search" enterkeyhint="search">
+                            </div>
+                            <button class="ibis-search-input__button" type="submit">
+                                <svg class="ibis-icon ibis-icon--search" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#search"></use></svg>
+                                <span class="iu-sr">Go</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <button class="ibis-global-masthead__menu-toggle" type="button" id="mastheadToggleNav">
+                <div class="ibis-menu-icon">
+                    <svg class="ibis-icon ibis-icon--menu ibis-menu-icon__close" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#menu"></use></svg>
+                    <svg class="ibis-icon ibis-icon--arrow-left ibis-menu-icon__open" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-left"></use></svg>
+                    <span class="iu-sr">Toggle navigation menu</span>
+                </div>
+            </button>
+        </div>
+    </header>
+
+    <nav class="ibis-global-masthead__nav" id="navigation" aria-controlledby="mastheadToggleNav" aria-label="Main navigation">
+        <div class="ibis-global-masthead__nav-inner">
+            <div class="ibis-global-masthead__nav-search">
+                <form data-module="ibis-form" class="ibis-form" action="/search/results" method="get" data-do-not-prompt-unload>
+                    <div data-module="ibis-search-input" class="ibis-search-input">
+                        <div class="ibis-form-row ibis-search-input__row">
+
+                            <label class="ibis-form-label iu-sr" for="SearchNavigation">
+                                Search the APM website
+                            </label>
+
+                            <input class="ibis-input ibis-search-input__input" id="SearchNavigation" name="Search"
+                                   placeholder="Search APM" type="search" enterkeyhint="search">
+                        </div>
+                        <button class="ibis-search-input__button" type="submit">
+                            <svg class="ibis-icon ibis-icon--search" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#search"></use></svg>
+                            <span class="iu-sr">Go</span>
+                        </button>
+                    </div>
+                </form>
+
+            </div>
+            <ul class="ibis-global-masthead__nav-list">
+                            <li class="ibis-global-masthead__nav-item">
+                                <a class="ibis-global-masthead__nav-link" href="/resources/">
+                                    <span class="ibis-global-masthead__nav-label">
+                                        Resources
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="ibis-global-masthead__nav-item">
+                                <a class="ibis-global-masthead__nav-link" href="/membership/">
+                                    <span class="ibis-global-masthead__nav-label">
+                                        Membership
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="ibis-global-masthead__nav-item">
+                                <a class="ibis-global-masthead__nav-link" href="/chartered-standard/">
+                                    <span class="ibis-global-masthead__nav-label">
+                                        Chartered standard
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="ibis-global-masthead__nav-item">
+                                <a class="ibis-global-masthead__nav-link" href="/qualifications-and-training/">
+                                    <span class="ibis-global-masthead__nav-label">
+                                        Qualifications and training
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="ibis-global-masthead__nav-item">
+                                <a class="ibis-global-masthead__nav-link" href="/jobs-and-careers/">
+                                    <span class="ibis-global-masthead__nav-label">
+                                        Jobs and careers
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="ibis-global-masthead__nav-item">
+                                <a class="ibis-global-masthead__nav-link" href="/resources/project-magazine/">
+                                    <span class="ibis-global-masthead__nav-label">
+                                        Project magazine
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="ibis-global-masthead__nav-item">
+                                <a class="ibis-global-masthead__nav-link" href="/community/">
+                                    <span class="ibis-global-masthead__nav-label">
+                                        Community
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="ibis-global-masthead__nav-item">
+                                <a class="ibis-global-masthead__nav-link" href="/events/">
+                                    <span class="ibis-global-masthead__nav-label">
+                                        Events
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="ibis-global-masthead__nav-item">
+                                <a class="ibis-global-masthead__nav-link" href="/book-shop/">
+                                    <span class="ibis-global-masthead__nav-label">
+                                        Books
+                                    </span>
+                                </a>
+                            </li>
+            </ul>
+        </div>
+    </nav>
+</div>
+            <main id="content">
+
+
+                <div class="it-content">
+    <div class="it-landing__body">
+        
+
+    <link rel="preload" as="image" type="image/jpeg" fetchpriority="high" href="/media/zaapexrl/apm-awards-2024-hero-2-2.png?rxy=0.5022995272356849,0.50721350473816&amp;width=100&amp;v=1db3e611a2bf5c0&amp;format=webp&amp;quality=25">
+    <link rel="preload" as="image" type="image/jpeg" fetchpriority="high" href="/media/zaapexrl/apm-awards-2024-hero-2-2.png?rxy=0.5022995272356849,0.50721350473816&amp;width=100&amp;height=100&amp;v=1db3e611a2bf5c0&amp;format=webp&amp;quality=25">
+    <link rel="preload" as="image" type="image/jpeg" fetchpriority="high" href="/media/zaapexrl/apm-awards-2024-hero-2-2.png?rxy=0.5022995272356849,0.50721350473816&amp;v=1db3e611a2bf5c0&amp;format=webp&amp;quality=50">
+    <link rel="preload" as="image" type="image/jpeg" fetchpriority="high" href="/media/zaapexrl/apm-awards-2024-hero-2-2.png?rxy=0.5022995272356849,0.50721350473816&amp;v=1db3e611a2bf5c0&amp;format=webp&amp;quality=50">
+    <div class="it-landing__row" data-full-width="">
+        <div class="ibis-hero-banner__wrapper">
+            <section data-module="ibis-hero-banner" class="ibis-hero-banner" data-theme="brand-primary">
+                <div class="flex-container">
+                    <div class="ibis-hero-banner__body">
+                        <div class="ibis-hero-banner__content">
+                                <h1 class="ibis-heading ibis-heading--jumbotron">
+                                    APM Project Management Awards
+                                </h1>
+                                <div class="ibis-prose">
+                                    Monday 16 November 2026 Park Plaza, Westminster Bridge, London
+                                </div>
+                                <div class="ibis-hero-banner__cta">
+                                    <a data-module="ibis-button" class="ibis-button" data-appearance="secondary" data-layout="elastic" href="/apm-awards/">
+                                        <span class="ibis-button__text">View the winners</span>
+                                    </a>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ibis-hero-banner__media">
+                        <div data-module="ibis-image" class="ibis-image">
+                            <img class="ibis-image__image blur-image" srcset="/media/zaapexrl/apm-awards-2024-hero-2-2.png?rxy=0.5022995272356849,0.50721350473816&amp;width=100&amp;height=100&amp;v=1db3e611a2bf5c0&amp;format=webp&amp;quality=25 760w, /media/zaapexrl/apm-awards-2024-hero-2-2.png?rxy=0.5022995272356849,0.50721350473816&amp;width=100&amp;v=1db3e611a2bf5c0&amp;format=webp&amp;quality=25 800w" loaded-srcset="/media/zaapexrl/apm-awards-2024-hero-2-2.png?rxy=0.5022995272356849,0.50721350473816&amp;v=1db3e611a2bf5c0&amp;format=webp&amp;quality=50 760w, /media/zaapexrl/apm-awards-2024-hero-2-2.png?rxy=0.5022995272356849,0.50721350473816&amp;v=1db3e611a2bf5c0&amp;format=webp&amp;quality=50 800w" sizes="(max-width:760px) 760px, 800px" alt="Apm Awards 2024 Hero 2 (2)" style="object-position: 50.721350473816000% 50.22995272356849000%" loading="eager" fetchpriority="high">
+                        </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+        
+            <nav data-module="ibis-section-navigation" aria-label="MyAPM navigation" class="ibis-section-navigation ibis-section-navigation--campaigns ibis-section-navigation--sticky">
+                <div class="ibis-section-navigation__inner">
+                    <ul class="ibis-section-navigation__list">
+                    </ul>
+                </div>
+            </nav>
+        
+
+    <div class="it-landing__section" style="background: #d2ddd4" data-theme="">
+        <div class="it-landing__row it-landing__margins" style="display:grid;">
+<div data-module="ibis-grid" class="ibis-grid it-sigs-and-branches__row iu-padding-top-6 iu-padding-bottom-6" data-size="1/3"><div data-module="ibis-resource-card" class="ibis-resource-card " style="grid-column: span 3">
+<div class="ibis-prose ibis-resource-card__body">
+<h2><span>We’re APM: Association for Project Management&nbsp;</span></h2>
+<p>We’re the only chartered membership organisation for the project profession in the world. We have over 40,000 members and more than 480 <a href="/corporate-partnership-programme/" title="APM Corporate Partnership Programme">corporate partners</a> that benefit from what we do.</p>
+<p>Our activities – from <a href="/qualifications-and-training/">qualifications</a>,&nbsp;<a href="/events/">networking and events</a>&nbsp;to <a href="/resources/research/">research</a>, <a href="/resources/">resources</a> and debate – raise the profile of the project profession, challenge the status quo where it matters and set the highest standards. In a complex world, we’re helping the project profession deliver better.&nbsp;Because when projects succeed, society benefits.</p>
+<p><a href="/about-us/" title="About us">About us</a></p>
+</div>
+</div>
+
+</div>        </div>
+    </div>
+
+    <div class="it-landing__section" style="background: " data-theme="">
+        <div class="it-landing__row it-landing__margins" style="display:grid;">
+
+<div class="it-landing__col">
+        <div data-module="ibis-stack" class="ibis-stack  ibis-stack--horizontal-grid it-landing__cards">
+                <article data-module="ibis-card" class="ibis-card">
+                    <div class="ibis-card__media">
+                        <div data-module="ibis-image" class="ibis-image">
+                                <img class="blur-image ibis-image__image" alt="" loaded-src="/media/h34l3exp/chartered-standard-homepage-section.png?width=740&amp;height=410&amp;v=1db373d49962130&amp;format=webp&amp;quality=100" src="/media/h34l3exp/chartered-standard-homepage-section.png?width=740&amp;height=410&amp;v=1db373d49962130&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                        </div>
+                    </div>
+                        <header class="ibis-card__header">
+                                <strong class="ibis-heading ibis-heading--small-subtitle">
+                                    Chartered Standard
+                                </strong>
+                        </header>
+                    <div class="ibis-card__body">
+                        <div class="ibis-prose">
+<p>Whether you manage projects, programmes or portfolios, chartered status shows you’ve achieved the highest standard of expertise and have proven your exceptional project capabilities.</p>
+                        </div>                            <footer class="ibis-signpost__footer">
+                                <a class="ibis-signpost__link" href="/chartered-standard/">
+                                    <span class="ibis-signpost__link-text">Get Chartered</span>
+                                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                                </a>
+                            </footer>
+                    </div>
+                </article>
+                <article data-module="ibis-card" class="ibis-card">
+                    <div class="ibis-card__media">
+                        <div data-module="ibis-image" class="ibis-image">
+                                <img class="blur-image ibis-image__image" alt="" loaded-src="/media/h1hdwx4u/qualifications-homepage-section.png?width=740&amp;height=410&amp;v=1db373d48c78690&amp;format=webp&amp;quality=100" src="/media/h1hdwx4u/qualifications-homepage-section.png?width=740&amp;height=410&amp;v=1db373d48c78690&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                        </div>
+                    </div>
+                        <header class="ibis-card__header">
+                                <strong class="ibis-heading ibis-heading--small-subtitle">
+                                    Qualifications and certificates
+                                </strong>
+                        </header>
+                    <div class="ibis-card__body">
+                        <div class="ibis-prose">
+<p>Wherever you are in your career, our project management qualifications and certificates grow your skillset, enhance your credentials and give you a competitive edge so you can deliver better.</p>
+                        </div>                            <footer class="ibis-signpost__footer">
+                                <a class="ibis-signpost__link" href="/qualifications-and-training/">
+                                    <span class="ibis-signpost__link-text">Enhance your career</span>
+                                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                                </a>
+                            </footer>
+                    </div>
+                </article>
+                <article data-module="ibis-card" class="ibis-card">
+                    <div class="ibis-card__media">
+                        <div data-module="ibis-image" class="ibis-image">
+                                <img class="blur-image ibis-image__image" alt="" loaded-src="/media/hfhdicrc/membership-homepage-section.png?width=740&amp;height=410&amp;v=1db373d4800b420&amp;format=webp&amp;quality=100" src="/media/hfhdicrc/membership-homepage-section.png?width=740&amp;height=410&amp;v=1db373d4800b420&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                        </div>
+                    </div>
+                        <header class="ibis-card__header">
+                                <strong class="ibis-heading ibis-heading--small-subtitle">
+                                    Membership
+                                </strong>
+                        </header>
+                    <div class="ibis-card__body">
+                        <div class="ibis-prose">
+<p>Be a part of APM and at every stage of your career you’ll make an impact, delivering better projects with better outcomes. That’s better for you and for the wider world too.</p>
+                        </div>                            <footer class="ibis-signpost__footer">
+                                <a class="ibis-signpost__link" href="/membership/">
+                                    <span class="ibis-signpost__link-text">Become a member</span>
+                                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                                </a>
+                            </footer>
+                    </div>
+                </article>
+        </div>
+</div>
+        </div>
+    </div>
+
+    <div class="it-landing__section" style="background: #f8f8f8" data-theme="">
+        <div class="it-landing__row it-landing__margins" style="display:grid;">
+<div data-module="ibis-grid" class="ibis-grid it-sigs-and-branches__row iu-padding-top-6 iu-padding-bottom-6" data-size="1/3"><div data-module="ibis-resource-card" class="ibis-resource-card " style="grid-column: span 2">
+<div class="ibis-prose ibis-resource-card__body">
+<h2>Discover the benefits that APM Corporate Partnership delivers</h2>
+<p>Take a trip to the Roundhouse in Birmingham where the&nbsp;National Trust’s project professionals talk all things qualifications, explaining the impact their membership has made to the projects they deliver, as well as their individual careers.</p>
+<p><a href="/corporate-partnership-programme/" title="APM Corporate Partnership Programme">APM Corporate Partnership Programme</a></p>
+</div>
+</div>
+<div data-module="ibis-resource-card" class="ibis-resource-card " >
+<div class="ibis-prose ibis-resource-card__body">
+<p><strong>National Trust, The Roundhouse, Birmingham &amp; West Midlands</strong></p>
+<p><iframe src="https://player.vimeo.com/video/909157223?h=efc31cf747" width="640" height="360" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen=""></iframe></p>
+</div>
+</div>
+
+</div>        </div>
+    </div>
+
+    <div class="it-landing__section" style="background: #dfe0e1" data-theme="">
+        <div class="it-landing__row it-landing__margins" style="display:grid;">
+<div data-module="ibis-grid" class="ibis-grid it-sigs-and-branches__row iu-padding-top-6 iu-padding-bottom-6" data-size="1/3"><div data-module="ibis-resource-card" class="ibis-resource-card " style="grid-column: span 3">
+<div class="ibis-prose ibis-resource-card__body">
+<h2><span class="iu-align-right"><img src="/media/twkj2ji5/bok8-apm-learning-email-660x350-nocta-1.png?rmode=max&amp;width=500&amp;height=265" alt="" width="500" height="265"></span>The APM Body of Knowledge is an essential resource for project professionals seeking to adapt and thrive in today’s project environment.</h2>
+<p>Whether you’re an<span>&nbsp;<strong>experienced professional</strong>, a&nbsp;<strong>career changer</strong>, or&nbsp;<strong>just starting your journey</strong>, this comprehensive resource provides valuable insights and knowledge to help you to navigate the changing landscape and contribute positively to the world around us.<br><br></span></p>
+<div style="display: flex; flex-wrap: wrap; gap: 2em;">
+<div><a href="/apm-body-of-knowledge/" title="APM Body of Knowledge" class="ibis-button" data-appearance="secondary" data-module="ibis-button" data-anchor="#">Find out more</a></div>
+<div><a href="/book-shop/apm-body-of-knowledge-8th-edition/" title="APM Body of Knowledge 8th edition" class="ibis-button" data-appearance="primary" data-module="ibis-button" data-anchor="#">Buy from our bookshop</a></div>
+</div>
+</div>
+</div>
+
+</div>        </div>
+    </div>
+
+    <div class="it-landing__section" style="background: #006885" data-theme="clay">
+        <div class="it-landing__row it-landing__margins" style="display:grid;">
+
+<div class="it-landing__row" data-full-width style="display:contents">
+    
+<section data-module="ibis-blog-feed" class="ibis-blog-feed iu-padding-top-6 iu-padding-bottom-6">
+    <div class="ibis-blog-feed__inner" style="padding-left:0;padding-right:0">
+        <header class="ibis-blog-feed__header">
+                <h2 class="ibis-heading ibis-heading--title ibis-blog-feed__heading">
+                    Project magazine
+                </h2>
+
+                <div class="ibis-prose ibis-blog-feed__description">
+                    Articles for paying members only
+                </div>
+
+                <a href="/resources/project-magazine/"
+                   data-module="ibis-button"
+                   class="ibis-button ibis-blog-feed__cta"
+                   data-appearance="ghost"
+                   data-layout="elastic"
+                   data-size="small">
+                    <span class="ibis-button__text">
+                        Project magazine
+                    </span>
+                </a>
+        </header>
+        <div class="ibis-blog-feed__slider">
+            <div class="ibis-blog-feed__slider-wrapper">
+                        
+
+<div class="ibis-blog-feed__slider-slide">
+    <article data-module="ibis-signpost" class="ibis-signpost ibis-signpost--with-image">
+            <div class="ibis-signpost__image">
+                <div data-module="ibis-image" class="ibis-image">
+                    <img class="blur-image ibis-image__image" alt="Placeholder" loaded-src="/media/mkshqooi/project_dark_banner.jpg?rmode=min&amp;width=80&amp;height=80&amp;format=webp&amp;quality=50" src="/media/mkshqooi/project_dark_banner.jpg?rmode=min&amp;width=80&amp;height=80&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                </div>
+            </div>
+
+        <header class="ibis-signpost__header">
+                <strong class="ibis-heading ibis-heading--small-subtitle ibis-signpost__heading">
+                    One message, different people, different outcomes
+                </strong>
+        </header>
+
+            <div class="ibis-prose ibis-signpost__body">
+                <time datetime="16/11/2026 00:00:00">16 November 2026</time>
+            </div>
+
+            <div class="ibis-signpost__body">
+                <p>Communication sits at the heart of almost everything project professionals do, so it’s easy to assume we’re good at it simply because we do it so often. Yet projects still experience misunderstandings, rework, frustration and misalignment.</p>
+            </div>
+
+            <footer class="ibis-signpost__footer">
+                <a class="ibis-signpost__link" href="/blog/one-message-different-people-different-outcomes/">
+                    <span class="ibis-signpost__link-text">Read more</span>
+                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                </a>
+            </footer>
+    </article>
+</div>
+                        
+
+<div class="ibis-blog-feed__slider-slide">
+    <article data-module="ibis-signpost" class="ibis-signpost ibis-signpost--with-image">
+            <div class="ibis-signpost__image">
+                <div data-module="ibis-image" class="ibis-image">
+                    <img class="blur-image ibis-image__image" alt="Placeholder" loaded-src="/media/mkshqooi/project_dark_banner.jpg?rmode=min&amp;width=80&amp;height=80&amp;format=webp&amp;quality=50" src="/media/mkshqooi/project_dark_banner.jpg?rmode=min&amp;width=80&amp;height=80&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                </div>
+            </div>
+
+        <header class="ibis-signpost__header">
+                <strong class="ibis-heading ibis-heading--small-subtitle ibis-signpost__heading">
+                    How to boost your strategic value as a project manager
+                </strong>
+        </header>
+
+            <div class="ibis-prose ibis-signpost__body">
+                <time datetime="12/11/2026 00:00:00">12 November 2026</time>
+            </div>
+
+            <div class="ibis-signpost__body">
+                <p><span class="NormalTextRun SCXW8899439 BCX0">Moving from task doer to value creator means understanding strategy, building influence and staying calm under pressure, as speakers at the APM Women in Project Management Conference explained.</span>&nbsp;</p>
+            </div>
+
+            <footer class="ibis-signpost__footer">
+                <a class="ibis-signpost__link" href="/blog/how-to-boost-your-strategic-value-as-a-project-manager/">
+                    <span class="ibis-signpost__link-text">Read more</span>
+                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                </a>
+            </footer>
+    </article>
+</div>
+                        
+
+<div class="ibis-blog-feed__slider-slide">
+    <article data-module="ibis-signpost" class="ibis-signpost ibis-signpost--with-image">
+            <div class="ibis-signpost__image">
+                <div data-module="ibis-image" class="ibis-image">
+                    <img class="blur-image ibis-image__image" alt="Placeholder" loaded-src="/media/mkshqooi/project_dark_banner.jpg?rmode=min&amp;width=80&amp;height=80&amp;format=webp&amp;quality=50" src="/media/mkshqooi/project_dark_banner.jpg?rmode=min&amp;width=80&amp;height=80&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                </div>
+            </div>
+
+        <header class="ibis-signpost__header">
+                <strong class="ibis-heading ibis-heading--small-subtitle ibis-signpost__heading">
+                    The Lower Thames Crossing megaproject: building the UK&#x2019;s greenest road
+                </strong>
+        </header>
+
+            <div class="ibis-prose ibis-signpost__body">
+                <time datetime="12/11/2026 00:00:00">12 November 2026</time>
+            </div>
+
+            <div class="ibis-signpost__body">
+                <p>Construction recently began on the £11bn Lower Thames Crossing megaproject, a road tunnel under the Thames that will connect Essex and Kent to ease congestion on the M25 and the Dartford Crossing. It is due to be delivered by the early to mid 2030s.</p>
+            </div>
+
+            <footer class="ibis-signpost__footer">
+                <a class="ibis-signpost__link" href="/blog/the-lower-thames-crossing-megaproject-building-the-uk-s-greenest-road/">
+                    <span class="ibis-signpost__link-text">Read more</span>
+                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                </a>
+            </footer>
+    </article>
+</div>
+                        
+
+<div class="ibis-blog-feed__slider-slide">
+    <article data-module="ibis-signpost" class="ibis-signpost ibis-signpost--with-image">
+            <div class="ibis-signpost__image">
+                <div data-module="ibis-image" class="ibis-image">
+                    <img class="blur-image ibis-image__image" alt="Placeholder" loaded-src="/media/mkshqooi/project_dark_banner.jpg?rmode=min&amp;width=80&amp;height=80&amp;format=webp&amp;quality=50" src="/media/mkshqooi/project_dark_banner.jpg?rmode=min&amp;width=80&amp;height=80&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                </div>
+            </div>
+
+        <header class="ibis-signpost__header">
+                <strong class="ibis-heading ibis-heading--small-subtitle ibis-signpost__heading">
+                    Why I volunteer with the boards of charities and community projects
+                </strong>
+        </header>
+
+            <div class="ibis-prose ibis-signpost__body">
+                <time datetime="12/11/2026 00:00:00">12 November 2026</time>
+            </div>
+
+            <div class="ibis-signpost__body">
+                <p><span class="NormalTextRun SCXW151447278 BCX0" data-ccp-parastyle="Body A" data-ccp-parastyle-defn="{&quot;ObjectId&quot;:&quot;3922a1ed-5458-5fb4-8840-477e6c1dfc36|1&quot;,&quot;ClassId&quot;:1073872969,&quot;Properties&quot;:[469775450,&quot;Body A&quot;,201340122,&quot;2&quot;,134233614,&quot;true&quot;,469778129,&quot;BodyA&quot;,335572020,&quot;1&quot;,469777841,&quot;Helvetica Neue&quot;,469777842,&quot;Arial Unicode MS&quot;,469777844,&quot;Helvetica Neue&quot;,469769226,&quot;Helvetica Neue,Arial Unicode MS&quot;,335551500,&quot;0&quot;,268442635,&quot;22&quot;,335551547,&quot;1033&quot;,469777843,&quot;Arial Unicode MS&quot;]}">Simon Wingfield, founder of Wingfield Consultants, gives back by lending a hand to social enterprise.</span>&nbsp;</p>
+            </div>
+
+            <footer class="ibis-signpost__footer">
+                <a class="ibis-signpost__link" href="/blog/why-i-volunteer-with-the-boards-of-charities-and-community-projects/">
+                    <span class="ibis-signpost__link-text">Read more</span>
+                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                </a>
+            </footer>
+    </article>
+</div>
+                        
+
+<div class="ibis-blog-feed__slider-slide">
+    <article data-module="ibis-signpost" class="ibis-signpost ibis-signpost--with-image">
+            <div class="ibis-signpost__image">
+                <div data-module="ibis-image" class="ibis-image">
+                    <img class="blur-image ibis-image__image" alt="Placeholder" loaded-src="/media/mkshqooi/project_dark_banner.jpg?rmode=min&amp;width=80&amp;height=80&amp;format=webp&amp;quality=50" src="/media/mkshqooi/project_dark_banner.jpg?rmode=min&amp;width=80&amp;height=80&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                </div>
+            </div>
+
+        <header class="ibis-signpost__header">
+                <strong class="ibis-heading ibis-heading--small-subtitle ibis-signpost__heading">
+                    WiPM 2026: How to use your voice and be heard&#x202F;
+                </strong>
+        </header>
+
+            <div class="ibis-prose ibis-signpost__body">
+                <time datetime="11/11/2026 00:00:00">11 November 2026</time>
+            </div>
+
+            <div class="ibis-signpost__body">
+                <p><span class="NormalTextRun SCXW58357736 BCX0" data-ccp-charstyle="normaltextrun" data-ccp-charstyle-defn="{&quot;ObjectId&quot;:&quot;ac0262f4-8a9e-5820-b908-2d943c5f7113|1&quot;,&quot;ClassId&quot;:1073872969,&quot;Properties&quot;:[201342446,&quot;1&quot;,201342447,&quot;5&quot;,201342448,&quot;1&quot;,201342449,&quot;1&quot;,469777841,&quot;Calibri&quot;,469777842,&quot;Arial&quot;,469777843,&quot;Calibri&quot;,469777844,&quot;Calibri&quot;,201341986,&quot;1&quot;,469769226,&quot;Calibri,Arial&quot;,268442635,&quot;24&quot;,469775450,&quot;normaltextrun&quot;,201340122,&quot;1&quot;,134233614,&quot;true&quot;,469778129,&quot;normaltextrun&quot;,335572020,&quot;1&quot;,469778324,&quot;Default Paragraph Font&quot;]}">How can project professionals speak up, connect with others and communicate with greater impact? Emma De Vita reports on the APM Women in Project Management Conference, where speakers shared practical ways to build emotional audacity, strengthen your presence and make your voice heard.</span><span class="NormalTextRun SCXW58357736 BCX0" data-ccp-charstyle="eop" data-ccp-charstyle-defn="{&quot;ObjectId&quot;:&quot;920dbcde-2834-5e15-a5fa-062170b236ba|1&quot;,&quot;ClassId&quot;:1073872969,&quot;Properties&quot;:[201342446,&quot;1&quot;,201342447,&quot;5&quot;,201342448,&quot;1&quot;,201342449,&quot;1&quot;,469777841,&quot;Calibri&quot;,469777842,&quot;Arial&quot;,469777843,&quot;Calibri&quot;,469777844,&quot;Calibri&quot;,201341986,&quot;1&quot;,469769226,&quot;Calibri,Arial&quot;,268442635,&quot;24&quot;,469775450,&quot;eop&quot;,201340122,&quot;1&quot;,134233614,&quot;true&quot;,469778129,&quot;eop&quot;,335572020,&quot;1&quot;,469778324,&quot;Default Paragraph Font&quot;]}"> </span>&nbsp;</p>
+            </div>
+
+            <footer class="ibis-signpost__footer">
+                <a class="ibis-signpost__link" href="/blog/wipm-2026-how-to-use-your-voice-and-be-heard/">
+                    <span class="ibis-signpost__link-text">Read more</span>
+                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                </a>
+            </footer>
+    </article>
+</div>
+                        
+
+<div class="ibis-blog-feed__slider-slide">
+    <article data-module="ibis-signpost" class="ibis-signpost ibis-signpost--with-image">
+            <div class="ibis-signpost__image">
+                <div data-module="ibis-image" class="ibis-image">
+                    <img class="blur-image ibis-image__image" alt="Placeholder" loaded-src="/media/mkshqooi/project_dark_banner.jpg?rmode=min&amp;width=80&amp;height=80&amp;format=webp&amp;quality=50" src="/media/mkshqooi/project_dark_banner.jpg?rmode=min&amp;width=80&amp;height=80&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                </div>
+            </div>
+
+        <header class="ibis-signpost__header">
+                <strong class="ibis-heading ibis-heading--small-subtitle ibis-signpost__heading">
+                    The two-year project to restore the Menin Gate Memorial in Ypres
+                </strong>
+        </header>
+
+            <div class="ibis-prose ibis-signpost__body">
+                <time datetime="09/11/2026 00:00:00">09 November 2026</time>
+            </div>
+
+            <div class="ibis-signpost__body">
+                <p>The Menin Gate Memorial in Ypres, Belgium, is a UNESCO World Heritage Site and one of the world’s most iconic war memorials. Rob Norton-Edwards reflects on how a two-year project to restore it became a catalyst for organisational change.</p>
+            </div>
+
+            <footer class="ibis-signpost__footer">
+                <a class="ibis-signpost__link" href="/blog/the-two-year-project-to-restore-the-menin-gate-memorial-in-ypres/">
+                    <span class="ibis-signpost__link-text">Read more</span>
+                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                </a>
+            </footer>
+    </article>
+</div>
+            </div>
+            <div class="ibis-blog-feed__slider-controls">
+                <button type="button" class="ibis-blog-feed__slider-control ibis-blog-feed__slider-control--prev">
+                    <svg class="ibis-icon ibis-icon--arrow-left" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-left"></use></svg>
+                    <span class="iu-sr">Previous slide</span>
+                </button>
+                <button type="button" class="ibis-blog-feed__slider-control ibis-blog-feed__slider-control--next">
+                    <svg class="ibis-icon ibis-icon--arrow-right" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                    <span class="iu-sr">Next slide</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+<script type="module">
+    loadCss("/Ibis/dist/css/blogfeed.css");
+    loadScript('/Ibis/dist/js/blogfeed.js', () => { window.blogfeed.initBlogFeed(); });
+</script>
+</div>
+        </div>
+    </div>
+
+    <div class="it-landing__section" style="background: #e9e9eb" data-theme="">
+        <div class="it-landing__row it-landing__margins" style="display:grid;">
+
+<div class="it-landing__row" data-full-width style="display:contents">
+    
+<section data-module="ibis-blog-feed" class="ibis-blog-feed iu-padding-top-6 iu-padding-bottom-6">
+    <div class="ibis-blog-feed__inner" style="padding-left:0;padding-right:0">
+        <header class="ibis-blog-feed__header">
+                <h2 class="ibis-heading ibis-heading--title ibis-blog-feed__heading">
+                    News
+                </h2>
+
+                <div class="ibis-prose ibis-blog-feed__description">
+                    Latest news from the project community
+                </div>
+
+                <a href="/news/"
+                   data-module="ibis-button"
+                   class="ibis-button ibis-blog-feed__cta"
+                   data-appearance="ghost"
+                   data-layout="elastic"
+                   data-size="small">
+                    <span class="ibis-button__text">
+                        News
+                    </span>
+                </a>
+        </header>
+        <div class="ibis-blog-feed__slider">
+            <div class="ibis-blog-feed__slider-wrapper">
+                        
+
+<div class="ibis-blog-feed__slider-slide">
+    <article data-module="ibis-signpost" class="ibis-signpost ibis-signpost--with-image">
+            <div class="ibis-signpost__image">
+                <div data-module="ibis-image" class="ibis-image">
+                    <img class="blur-image ibis-image__image" alt="Placeholder" loaded-src="/media/lk5nsdwv/apm-governance-in-stacked-rgb.png?rmode=min&amp;width=80&amp;height=80&amp;format=webp&amp;quality=50" src="/media/lk5nsdwv/apm-governance-in-stacked-rgb.png?rmode=min&amp;width=80&amp;height=80&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                </div>
+            </div>
+
+        <header class="ibis-signpost__header">
+                <strong class="ibis-heading ibis-heading--small-subtitle ibis-signpost__heading">
+                    Sponsorship for new sponsors webinar
+                </strong>
+        </header>
+
+            <div class="ibis-prose ibis-signpost__body">
+                <time datetime="23/11/2026 14:02:54">23 November 2026</time>
+            </div>
+
+            <div class="ibis-signpost__body">
+                <p>Providing an introduction to project sponsorship for those new to the role - covering what it involves, what good looks like, and how to effectively work with Project Managers.</p>
+            </div>
+
+            <footer class="ibis-signpost__footer">
+                <a class="ibis-signpost__link" href="/news/sponsorship-for-new-sponsors-webinar/">
+                    <span class="ibis-signpost__link-text">Read more</span>
+                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                </a>
+            </footer>
+    </article>
+</div>
+                        
+
+<div class="ibis-blog-feed__slider-slide">
+    <article data-module="ibis-signpost" class="ibis-signpost ibis-signpost--with-image">
+            <div class="ibis-signpost__image">
+                <div data-module="ibis-image" class="ibis-image">
+                    <img class="blur-image ibis-image__image" alt="Placeholder" loaded-src="/media/zkpj0flu/golden-thread-webinar.jpg?rmode=min&amp;width=80&amp;height=80&amp;format=webp&amp;quality=50" src="/media/zkpj0flu/golden-thread-webinar.jpg?rmode=min&amp;width=80&amp;height=80&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                </div>
+            </div>
+
+        <header class="ibis-signpost__header">
+                <strong class="ibis-heading ibis-heading--small-subtitle ibis-signpost__heading">
+                    From outputs to outcomes to owned benefits: APM webinar shares framework for realising value
+                </strong>
+        </header>
+
+            <div class="ibis-prose ibis-signpost__body">
+                <time datetime="20/11/2026 09:13:32">20 November 2026</time>
+            </div>
+
+            <div class="ibis-signpost__body">
+                <p style="margin-bottom: 6.0pt;" class="MsoNormal">Jason Stevens, Portfolio Manager (Benefits) at the Met Office, shared his framework for delivering not only outputs but also outcomes, benefits and value during an APM Real World Project Management Webinar</p>
+            </div>
+
+            <footer class="ibis-signpost__footer">
+                <a class="ibis-signpost__link" href="/news/from-outputs-to-outcomes-to-owned-benefits-apm-webinar-shares-framework-for-realising-value/">
+                    <span class="ibis-signpost__link-text">Read more</span>
+                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                </a>
+            </footer>
+    </article>
+</div>
+                        
+
+<div class="ibis-blog-feed__slider-slide">
+    <article data-module="ibis-signpost" class="ibis-signpost ibis-signpost--with-image">
+            <div class="ibis-signpost__image">
+                <div data-module="ibis-image" class="ibis-image">
+                    <img class="blur-image ibis-image__image" alt="Placeholder" loaded-src="/media/rlxhrbfd/association-excellence-awards-2026-best-learning-or-professional-development-programme-apm-learning.png?rmode=min&amp;width=80&amp;height=80&amp;format=webp&amp;quality=50" src="/media/rlxhrbfd/association-excellence-awards-2026-best-learning-or-professional-development-programme-apm-learning.png?rmode=min&amp;width=80&amp;height=80&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                </div>
+            </div>
+
+        <header class="ibis-signpost__header">
+                <strong class="ibis-heading ibis-heading--small-subtitle ibis-signpost__heading">
+                    APM Learning recognised at the Association Excellence Awards
+                </strong>
+        </header>
+
+            <div class="ibis-prose ibis-signpost__body">
+                <time datetime="18/11/2026 10:25:32">18 November 2026</time>
+            </div>
+
+            <div class="ibis-signpost__body">
+                <p>Association for Project Management's online learning platform, APM Learning, earned a silver award at the prestigious Association Excellence Awards.</p>
+            </div>
+
+            <footer class="ibis-signpost__footer">
+                <a class="ibis-signpost__link" href="/news/apm-learning-recognised-at-the-association-excellence-awards/">
+                    <span class="ibis-signpost__link-text">Read more</span>
+                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                </a>
+            </footer>
+    </article>
+</div>
+                        
+
+<div class="ibis-blog-feed__slider-slide">
+    <article data-module="ibis-signpost" class="ibis-signpost ibis-signpost--with-image">
+            <div class="ibis-signpost__image">
+                <div data-module="ibis-image" class="ibis-image">
+                    <img class="blur-image ibis-image__image" alt="Placeholder" loaded-src="/media/qy5pgq2f/apm-people-in-stacked-rgb.png?rmode=min&amp;width=80&amp;height=80&amp;format=webp&amp;quality=50" src="/media/qy5pgq2f/apm-people-in-stacked-rgb.png?rmode=min&amp;width=80&amp;height=80&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                </div>
+            </div>
+
+        <header class="ibis-signpost__header">
+                <strong class="ibis-heading ibis-heading--small-subtitle ibis-signpost__heading">
+                    APM People IN podcast series, What Three Things?: Project professionals tell us the three things they look for before starting a project
+                </strong>
+        </header>
+
+            <div class="ibis-prose ibis-signpost__body">
+                <time datetime="18/11/2026 09:22:22">18 November 2026</time>
+            </div>
+
+            <div class="ibis-signpost__body">
+                <p>What does a project manager always want to have in place before they start on a new project, subproject or phase? Robert Blakemore, interview.</p>
+            </div>
+
+            <footer class="ibis-signpost__footer">
+                <a class="ibis-signpost__link" href="/news/apm-people-in-podcast-series-what-three-things-project-professionals-tell-us-the-three-things-they-look-for-before-starting-a-project/">
+                    <span class="ibis-signpost__link-text">Read more</span>
+                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                </a>
+            </footer>
+    </article>
+</div>
+                        
+
+<div class="ibis-blog-feed__slider-slide">
+    <article data-module="ibis-signpost" class="ibis-signpost ibis-signpost--with-image">
+            <div class="ibis-signpost__image">
+                <div data-module="ibis-image" class="ibis-image">
+                    <img class="blur-image ibis-image__image" alt="Placeholder" loaded-src="/media/0h4jegl1/apm_build_env_600x600.png?rmode=min&amp;width=80&amp;height=80&amp;format=webp&amp;quality=50" src="/media/0h4jegl1/apm_build_env_600x600.png?rmode=min&amp;width=80&amp;height=80&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                </div>
+            </div>
+
+        <header class="ibis-signpost__header">
+                <strong class="ibis-heading ibis-heading--small-subtitle ibis-signpost__heading">
+                     APM Built Environment IN podcast series, Mentoring in a digital world: Trust, connection and growth
+                </strong>
+        </header>
+
+            <div class="ibis-prose ibis-signpost__body">
+                <time datetime="16/11/2026 13:40:45">16 November 2026</time>
+            </div>
+
+            <div class="ibis-signpost__body">
+                <p>Discussing how digital platforms create opportunities to connect across geographical and professional boundaries, alongside the challenges of building trust and rapport online.</p>
+            </div>
+
+            <footer class="ibis-signpost__footer">
+                <a class="ibis-signpost__link" href="/news/apm-built-environment-in-podcast-series-mentoring-in-a-digital-world-trust-connection-and-growth/">
+                    <span class="ibis-signpost__link-text">Read more</span>
+                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                </a>
+            </footer>
+    </article>
+</div>
+                        
+
+<div class="ibis-blog-feed__slider-slide">
+    <article data-module="ibis-signpost" class="ibis-signpost ibis-signpost--with-image">
+            <div class="ibis-signpost__image">
+                <div data-module="ibis-image" class="ibis-image">
+                    <img class="blur-image ibis-image__image" alt="Placeholder" loaded-src="/media/wc2a4l3i/rachael-keeble.png?rmode=min&amp;width=80&amp;height=80&amp;format=webp&amp;quality=50" src="/media/wc2a4l3i/rachael-keeble.png?rmode=min&amp;width=80&amp;height=80&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                </div>
+            </div>
+
+        <header class="ibis-signpost__header">
+                <strong class="ibis-heading ibis-heading--small-subtitle ibis-signpost__heading">
+                    Rachael Keeble joins APM Board as organisation&#x2019;s newest Trustee
+                </strong>
+        </header>
+
+            <div class="ibis-prose ibis-signpost__body">
+                <time datetime="16/11/2026 09:04:10">16 November 2026</time>
+            </div>
+
+            <div class="ibis-signpost__body">
+                <p>Association for Project Management (APM) has welcomed Rachael Keeble to its Board of Trustees, following its annual board elections.</p>
+            </div>
+
+            <footer class="ibis-signpost__footer">
+                <a class="ibis-signpost__link" href="/news/rachael-keeble-joins-apm-board-as-organisation-s-newest-trustee/">
+                    <span class="ibis-signpost__link-text">Read more</span>
+                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                </a>
+            </footer>
+    </article>
+</div>
+            </div>
+            <div class="ibis-blog-feed__slider-controls">
+                <button type="button" class="ibis-blog-feed__slider-control ibis-blog-feed__slider-control--prev">
+                    <svg class="ibis-icon ibis-icon--arrow-left" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-left"></use></svg>
+                    <span class="iu-sr">Previous slide</span>
+                </button>
+                <button type="button" class="ibis-blog-feed__slider-control ibis-blog-feed__slider-control--next">
+                    <svg class="ibis-icon ibis-icon--arrow-right" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                    <span class="iu-sr">Next slide</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+<script type="module">
+    loadCss("/Ibis/dist/css/blogfeed.css");
+    loadScript('/Ibis/dist/js/blogfeed.js', () => { window.blogfeed.initBlogFeed(); });
+</script>
+</div>
+        </div>
+    </div>
+
+    <div class="it-landing__section" style="background: #f8f8f8" data-theme="">
+        <div class="it-landing__row it-landing__margins" style="display:grid;">
+
+<div class="it-landing__row" data-full-width style="display:contents">
+    
+<section data-module="ibis-blog-feed" class="ibis-blog-feed iu-padding-top-6 iu-padding-bottom-6">
+    <div class="ibis-blog-feed__inner" style="padding-left:0;padding-right:0">
+        <header class="ibis-blog-feed__header">
+                <h2 class="ibis-heading ibis-heading--title ibis-blog-feed__heading">
+                    Blogs
+                </h2>
+
+                <div class="ibis-prose ibis-blog-feed__description">
+                    Latest blogs from the project community
+                </div>
+
+                <a href="/blog/"
+                   data-module="ibis-button"
+                   class="ibis-button ibis-blog-feed__cta"
+                   data-appearance="ghost"
+                   data-layout="elastic"
+                   data-size="small">
+                    <span class="ibis-button__text">
+                        Blog
+                    </span>
+                </a>
+        </header>
+        <div class="ibis-blog-feed__slider">
+            <div class="ibis-blog-feed__slider-wrapper">
+                        
+
+<div class="ibis-blog-feed__slider-slide">
+    <article data-module="ibis-signpost" class="ibis-signpost ibis-signpost--with-image">
+            <div class="ibis-signpost__image">
+                <div data-module="ibis-image" class="ibis-image">
+                    <img class="blur-image ibis-image__image" alt="Placeholder" loaded-src="/media/hxmpnt5l/medium-gettyimages-2218792706.jpg?rmode=min&amp;width=80&amp;height=80&amp;format=webp&amp;quality=50" src="/media/hxmpnt5l/medium-gettyimages-2218792706.jpg?rmode=min&amp;width=80&amp;height=80&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                </div>
+            </div>
+
+        <header class="ibis-signpost__header">
+                <strong class="ibis-heading ibis-heading--small-subtitle ibis-signpost__heading">
+                    The more we use AI, the more human we need to become 
+                </strong>
+        </header>
+
+            <div class="ibis-prose ibis-signpost__body">
+                <time datetime="26/11/2026 13:47:59">26 November 2026</time>
+            </div>
+
+            <div class="ibis-signpost__body">
+                <p>As AI takes on more project tasks, project professionals must strengthen critical thinking, empathy, ethical judgement and accountability.</p>
+            </div>
+
+            <footer class="ibis-signpost__footer">
+                <a class="ibis-signpost__link" href="/blog/the-more-we-use-ai-the-more-human-we-need-to-become/">
+                    <span class="ibis-signpost__link-text">Read more</span>
+                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                </a>
+            </footer>
+    </article>
+</div>
+                        
+
+<div class="ibis-blog-feed__slider-slide">
+    <article data-module="ibis-signpost" class="ibis-signpost ibis-signpost--with-image">
+            <div class="ibis-signpost__image">
+                <div data-module="ibis-image" class="ibis-image">
+                    <img class="blur-image ibis-image__image" alt="Placeholder" loaded-src="/media/i5pdr3h2/gettyimages-537402702.png?rmode=min&amp;width=80&amp;height=80&amp;format=webp&amp;quality=50" src="/media/i5pdr3h2/gettyimages-537402702.png?rmode=min&amp;width=80&amp;height=80&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                </div>
+            </div>
+
+        <header class="ibis-signpost__header">
+                <strong class="ibis-heading ibis-heading--small-subtitle ibis-signpost__heading">
+                    The knowledge we pass on: What mentorship taught me about knowledge sharing 
+                </strong>
+        </header>
+
+            <div class="ibis-prose ibis-signpost__body">
+                <time datetime="25/11/2026 13:36:34">25 November 2026</time>
+            </div>
+
+            <div class="ibis-signpost__body">
+                <p>How mentorship and knowledge sharing shape careers. A personal story of leadership, learning, networking and the lasting impact of a mentor.</p>
+            </div>
+
+            <footer class="ibis-signpost__footer">
+                <a class="ibis-signpost__link" href="/blog/the-knowledge-we-pass-on-what-mentorship-taught-me-about-knowledge-sharing/">
+                    <span class="ibis-signpost__link-text">Read more</span>
+                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                </a>
+            </footer>
+    </article>
+</div>
+                        
+
+<div class="ibis-blog-feed__slider-slide">
+    <article data-module="ibis-signpost" class="ibis-signpost ibis-signpost--with-image">
+            <div class="ibis-signpost__image">
+                <div data-module="ibis-image" class="ibis-image">
+                    <img class="blur-image ibis-image__image" alt="Placeholder" loaded-src="/media/v30k3iro/medium-gettyimages-15.jpg?rmode=min&amp;width=80&amp;height=80&amp;format=webp&amp;quality=50" src="/media/v30k3iro/medium-gettyimages-15.jpg?rmode=min&amp;width=80&amp;height=80&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                </div>
+            </div>
+
+        <header class="ibis-signpost__header">
+                <strong class="ibis-heading ibis-heading--small-subtitle ibis-signpost__heading">
+                    Your previous roles may be your project management advantage
+                </strong>
+        </header>
+
+            <div class="ibis-prose ibis-signpost__body">
+                <time datetime="24/11/2026 10:19:12">24 November 2026</time>
+            </div>
+
+            <div class="ibis-signpost__body">
+                <p>Project managers often focus on new skills to develop, but existing experience can be just as valuable. See how design, manufacturing and quality engineering shaped a project management career and improved planning, risk management and delivery.</p>
+            </div>
+
+            <footer class="ibis-signpost__footer">
+                <a class="ibis-signpost__link" href="/blog/your-previous-roles-may-be-your-project-management-advantage/">
+                    <span class="ibis-signpost__link-text">Read more</span>
+                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                </a>
+            </footer>
+    </article>
+</div>
+                        
+
+<div class="ibis-blog-feed__slider-slide">
+    <article data-module="ibis-signpost" class="ibis-signpost ibis-signpost--with-image">
+            <div class="ibis-signpost__image">
+                <div data-module="ibis-image" class="ibis-image">
+                    <img class="blur-image ibis-image__image" alt="Placeholder" loaded-src="/media/ezelr5gz/medium-gettyimages-29.jpg?rmode=min&amp;width=80&amp;height=80&amp;format=webp&amp;quality=50" src="/media/ezelr5gz/medium-gettyimages-29.jpg?rmode=min&amp;width=80&amp;height=80&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                </div>
+            </div>
+
+        <header class="ibis-signpost__header">
+                <strong class="ibis-heading ibis-heading--small-subtitle ibis-signpost__heading">
+                    Ensuring projects deliver their intended organisational and social benefits 
+                </strong>
+        </header>
+
+            <div class="ibis-prose ibis-signpost__body">
+                <time datetime="18/11/2026 14:35:16">18 November 2026</time>
+            </div>
+
+            <div class="ibis-signpost__body">
+                <p>Finishing a project on time and on budget is not enough. Explore how benefits management helps public sector organisations deliver measurable value for citizens and achieve long-term strategic goals.</p>
+            </div>
+
+            <footer class="ibis-signpost__footer">
+                <a class="ibis-signpost__link" href="/blog/ensuring-projects-deliver-their-intended-organisational-and-social-benefits/">
+                    <span class="ibis-signpost__link-text">Read more</span>
+                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                </a>
+            </footer>
+    </article>
+</div>
+                        
+
+<div class="ibis-blog-feed__slider-slide">
+    <article data-module="ibis-signpost" class="ibis-signpost ibis-signpost--with-image">
+            <div class="ibis-signpost__image">
+                <div data-module="ibis-image" class="ibis-image">
+                    <img class="blur-image ibis-image__image" alt="Placeholder" loaded-src="/media/bdniypu2/medium-gettyimages-8.jpg?rmode=min&amp;width=80&amp;height=80&amp;format=webp&amp;quality=50" src="/media/bdniypu2/medium-gettyimages-8.jpg?rmode=min&amp;width=80&amp;height=80&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                </div>
+            </div>
+
+        <header class="ibis-signpost__header">
+                <strong class="ibis-heading ibis-heading--small-subtitle ibis-signpost__heading">
+                    The hidden dependencies that can make or break a project 
+                </strong>
+        </header>
+
+            <div class="ibis-prose ibis-signpost__body">
+                <time datetime="17/11/2026 13:15:31">17 November 2026</time>
+            </div>
+
+            <div class="ibis-signpost__body">
+                <p>How do you spot hidden project dependencies? Five practical techniques for reviewing programme logic and identifying schedule risks early.</p>
+            </div>
+
+            <footer class="ibis-signpost__footer">
+                <a class="ibis-signpost__link" href="/blog/the-hidden-dependencies-that-can-make-or-break-a-project/">
+                    <span class="ibis-signpost__link-text">Read more</span>
+                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                </a>
+            </footer>
+    </article>
+</div>
+                        
+
+<div class="ibis-blog-feed__slider-slide">
+    <article data-module="ibis-signpost" class="ibis-signpost ibis-signpost--with-image">
+            <div class="ibis-signpost__image">
+                <div data-module="ibis-image" class="ibis-image">
+                    <img class="blur-image ibis-image__image" alt="Placeholder" loaded-src="/media/afgjx53u/medium-gettyimages-16.jpg?rmode=min&amp;width=80&amp;height=80&amp;format=webp&amp;quality=50" src="/media/afgjx53u/medium-gettyimages-16.jpg?rmode=min&amp;width=80&amp;height=80&amp;&amp;format=webp&amp;quality=25" loading="lazy" />
+                </div>
+            </div>
+
+        <header class="ibis-signpost__header">
+                <strong class="ibis-heading ibis-heading--small-subtitle ibis-signpost__heading">
+                    Beyond the mid-career plateau: Redefining progress and finding momentum 
+                </strong>
+        </header>
+
+            <div class="ibis-prose ibis-signpost__body">
+                <time datetime="16/11/2026 13:46:35">16 November 2026</time>
+            </div>
+
+            <div class="ibis-signpost__body">
+                <p>How do project managers progress beyond mid-career? Explore leadership development, mentoring and strategies for long-term career growth.</p>
+            </div>
+
+            <footer class="ibis-signpost__footer">
+                <a class="ibis-signpost__link" href="/blog/beyond-the-mid-career-plateau-redefining-progress-and-finding-momentum/">
+                    <span class="ibis-signpost__link-text">Read more</span>
+                    <svg class="ibis-icon ibis-icon--arrow-right ibis-signpost__link-icon" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                </a>
+            </footer>
+    </article>
+</div>
+            </div>
+            <div class="ibis-blog-feed__slider-controls">
+                <button type="button" class="ibis-blog-feed__slider-control ibis-blog-feed__slider-control--prev">
+                    <svg class="ibis-icon ibis-icon--arrow-left" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-left"></use></svg>
+                    <span class="iu-sr">Previous slide</span>
+                </button>
+                <button type="button" class="ibis-blog-feed__slider-control ibis-blog-feed__slider-control--next">
+                    <svg class="ibis-icon ibis-icon--arrow-right" focusable="false" role="presentation"><use xlink:href="/Ibis/dist/images/icons.svg#arrow-right"></use></svg>
+                    <span class="iu-sr">Next slide</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+<script type="module">
+    loadCss("/Ibis/dist/css/blogfeed.css");
+    loadScript('/Ibis/dist/js/blogfeed.js', () => { window.blogfeed.initBlogFeed(); });
+</script>
+</div>
+        </div>
+    </div>
+    </div>
+</div>
+
+            </main>
+
+<footer data-module="ibis-global-footer" class="ibis-global-footer">
+    <div class="ibis-global-footer__inner">
+        <nav class="ibis-global-footer__social" aria-label="Social media links">
+            <strong class="ibis-global-footer__social-title">Follow us for the latest updates</strong>
+            <ul class="ibis-global-footer__social-list">
+                        <li class="ibis-global-footer__social-item">
+                            <a class="ibis-global-footer__social-link" href="https://www.facebook.com/AssociationForProjectManagement" title="Facebook" target="_blank" rel="noreferrer noopener">
+                                <img width="33" height="33" class="blur-image " alt="" loaded-src="/media/dgeb4mza/facebook-white.png?format=webp&amp;quality=100" src="/media/dgeb4mza/facebook-white.png?width=100&amp;format=webp&amp;quality=25" loading="lazy" />
+                            </a>
+                        </li>
+                        <li class="ibis-global-footer__social-item">
+                            <a class="ibis-global-footer__social-link" href="https://www.linkedin.com/company/association-for-project-management/?trk=cws-cpw-coname-0-0" title="LinkedIn" target="_blank" rel="noreferrer noopener">
+                                <img width="33" height="33" class="blur-image " alt="" loaded-src="/media/1vdptmfy/linked-in-white.png?format=webp&amp;quality=100" src="/media/1vdptmfy/linked-in-white.png?width=100&amp;format=webp&amp;quality=25" loading="lazy" />
+                            </a>
+                        </li>
+                        <li class="ibis-global-footer__social-item">
+                            <a class="ibis-global-footer__social-link" href="https://www.slideshare.net/assocpm" title="SlideShare" target="_blank" rel="noreferrer noopener">
+                                <img width="33" height="33" class="blur-image " alt="" loaded-src="/media/zaupgzhl/slide-share-200x200-rgb-white.svg?" src="/media/zaupgzhl/slide-share-200x200-rgb-white.svg?width=100" loading="lazy" />
+                            </a>
+                        </li>
+                        <li class="ibis-global-footer__social-item">
+                            <a class="ibis-global-footer__social-link" href="https://www.youtube.com/user/APMProjectMgmt" title="YouTube" target="_blank" rel="noreferrer noopener">
+                                <img width="33" height="33" class="blur-image " alt="" loaded-src="/media/cwmh1tgp/youtube-200x200-rgb-white.svg?" src="/media/cwmh1tgp/youtube-200x200-rgb-white.svg?width=100" loading="lazy" />
+                            </a>
+                        </li>
+                        <li class="ibis-global-footer__social-item">
+                            <a class="ibis-global-footer__social-link" href="https://www.tiktok.com/@apmprojectmanagement" title="TikTok" target="_blank" rel="noreferrer noopener">
+                                <img width="33" height="33" class="blur-image " alt="" loaded-src="/media/bprifl3v/tiktok-white-40x40.png?format=webp&amp;quality=100" src="/media/bprifl3v/tiktok-white-40x40.png?width=100&amp;format=webp&amp;quality=25" loading="lazy" />
+                            </a>
+                        </li>
+                        <li class="ibis-global-footer__social-item">
+                            <a class="ibis-global-footer__social-link" href="https://www.instagram.com/apmprojectmgmt/?hl=en" title="Instagram" target="_blank" rel="noreferrer noopener">
+                                <img width="33" height="33" class="blur-image " alt="" loaded-src="/media/nvmdpewt/white-instagram-logo.png?format=webp&amp;quality=100" src="/media/nvmdpewt/white-instagram-logo.png?width=100&amp;format=webp&amp;quality=25" loading="lazy" />
+                            </a>
+                        </li>
+            </ul>
+        </nav>
+        <nav class="ibis-global-footer__links" aria-label="Footer navigation">
+            <ul class="ibis-global-footer__links-list">
+                        <li class="ibis-global-footer__links-item">
+                            <a class="ibis-global-footer__links-link" href="https://www.apm.org.uk/about-us/">
+                                About us
+                            </a>
+                        </li>
+                        <li class="ibis-global-footer__links-item">
+                            <a class="ibis-global-footer__links-link" href="https://www.apm.org.uk/contact-us/">
+                                Contact us
+                            </a>
+                        </li>
+                        <li class="ibis-global-footer__links-item">
+                            <a class="ibis-global-footer__links-link" href="/community/volunteering/">
+                                Volunteering
+                            </a>
+                        </li>
+                        <li class="ibis-global-footer__links-item">
+                            <a class="ibis-global-footer__links-link" href="https://www.apm.org.uk/membership/benefits/">
+                                Member benefits
+                            </a>
+                        </li>
+                        <li class="ibis-global-footer__links-item">
+                            <a class="ibis-global-footer__links-link" href="https://www.apm.org.uk/resources/research/">
+                                Research
+                            </a>
+                        </li>
+                        <li class="ibis-global-footer__links-item">
+                            <a class="ibis-global-footer__links-link" href="https://careers.apm.org.uk/" target="_blank">
+                                APM careers
+                            </a>
+                        </li>
+                        <li class="ibis-global-footer__links-item">
+                            <a class="ibis-global-footer__links-link" href="/corporate-partnership-programme/" target="_blank">
+                                Corporate partnership
+                            </a>
+                        </li>
+                        <li class="ibis-global-footer__links-item">
+                            <a class="ibis-global-footer__links-link" href="/about-us/accessibility/">
+                                Accessibility
+                            </a>
+                        </li>
+                        <li class="ibis-global-footer__links-item">
+                            <a class="ibis-global-footer__links-link" href="/apm-body-of-knowledge/">
+                                Body of Knowledge
+                            </a>
+                        </li>
+                        <li class="ibis-global-footer__links-item">
+                            <a class="ibis-global-footer__links-link" href="/about-us/media-centre/" target="">
+                                Media centre
+                            </a>
+                        </li>
+                        <li class="ibis-global-footer__links-item">
+                            <a class="ibis-global-footer__links-link" href="/about-us/apm-privacy-statement/">
+                                Privacy Statement and Cookies
+                            </a>
+                        </li>
+                        <li class="ibis-global-footer__links-item">
+                            <a class="ibis-global-footer__links-link" href="/about-us/terms-and-conditions/">
+                                Terms and Conditions
+                            </a>
+                        </li>
+            </ul>
+        </nav>
+        <div aria-label="Accreditations">
+            <ul class="ibis-global-footer__accreditation-list">
+<li class="ibis-global-footer__accreditation-item">
+	<a class="ibis-global-footer__accreditation-link" href="https://registry.blockmarktech.com/certificates/89b9bfab-ee85-446f-bde2-629405aeaa01/?source=WEB" target="_blank" rel="noreferrer noopener">
+			<img class="blur-image ibis-global-footer__accreditation-image" alt="Footer logo" loaded-src="/media/lvff2e4x/cyber-essentials-plus-logo.png?width=86&amp;amp;height=86&amp;amp;v=1dd362fdcdeba90&amp;format=webp&amp;quality=50" src="/media/lvff2e4x/cyber-essentials-plus-logo.png?width=86&amp;amp;height=86&amp;amp;v=1dd362fdcdeba90&amp;&amp;format=webp&amp;quality=25" loading="lazy" style="width: 86px; height: 86px;" />
+	</a>
+</li><li class="ibis-global-footer__accreditation-item">
+	<a class="ibis-global-footer__accreditation-link" href="https://investinginvolunteers.co.uk/" target="_blank" rel="noreferrer noopener">
+			<img class="blur-image ibis-global-footer__accreditation-image" alt="Footer logo" loaded-src="/media/zrgdbpli/2.gif?width=86&amp;amp;height=86&amp;amp;v=1db287463531bf0&amp;format=webp&amp;quality=50" src="/media/zrgdbpli/2.gif?width=86&amp;amp;height=86&amp;amp;v=1db287463531bf0&amp;&amp;format=webp&amp;quality=25" loading="lazy" style="width: 86px; height: 86px;" />
+	</a>
+</li>            </ul>
+        </div>
+        <small class="ibis-global-footer__boilerplate">
+            &#xA9; 2026 Association for Project Management
+        </small>
+    </div>
+</footer>        </div>
+    </div>
+
+    <script src="/Ibis/dist/js/all.js?v=9gnAusou0FYSpiGrW77nIyW5ej1lmd_IqF32xcWMTmM"></script>
+<script>
+    window.ibis.initAll();
+</script>
+
+
+<script>
+    var dataValRequiredAttribute = "data-val-required";
+    var requiredInputUmbracoDictionaryItem = 'Please fill out this field.'
+    var requiredSelectUmbracoDictionaryItem = 'Please choose an option from the dropdown.'
+
+    // you can pass in any attribute, allows for further extension
+    // we check ahead if a dev has specified the dataVal attribute on the element directly
+    function setElementDataValAttribute(element, attributeKey, dictionaryItem) {
+        var attributeDoesNotExist = element.getAttribute(attributeKey) === null;
+        if (attributeDoesNotExist) {
+            element.setAttribute(attributeKey, dictionaryItem);
+        }
+    }
+
+    function setRequiredDataValAttributeElements(elements, dictionaryItem = requiredInputUmbracoDictionaryItem) {
+        for (let i = 0; i < elements.length; i++) {
+            var element = elements[i];
+            if (element.required === true) {
+                setElementDataValAttribute(element, dataValRequiredAttribute, dictionaryItem)
+            }
+        }
+    }
+
+    var allInputs = document.getElementsByTagName("input");
+    var allSelects = document.getElementsByTagName("select");
+
+    setRequiredDataValAttributeElements(allInputs);
+    setRequiredDataValAttributeElements(allSelects, requiredSelectUmbracoDictionaryItem);
+
+</script>
+<script src="/scripts/common/image-lazyloader.js?v=eR06kCcRlZWY2JB3NntQaIqFk72nNcMevkATejL5ZU0"></script>
+
+</body>
+</html>

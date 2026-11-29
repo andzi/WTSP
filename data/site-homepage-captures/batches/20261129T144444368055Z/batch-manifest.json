@@ -1,0 +1,372 @@
+{
+  "batch_id": "20261129T144444368055Z",
+  "created_utc": "2026-11-29T14:44:51.847718+00:00",
+  "cursor_start": 320,
+  "cursor_end": 330,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.amazon.com/",
+      "final_url": "https://www.amazon.com/",
+      "http_status": 200,
+      "content_type": "",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 3171292,
+      "sha256": "291284803620d358e1c731ffc9c22bcd578d36b3bba8857292fd4e2eb6232385",
+      "attempts": 1,
+      "batch_id": "20261129T144444368055Z",
+      "target_index": 320,
+      "source_occurrence_count": 5,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:019",
+          "source_code": "",
+          "site_name_raw": "Amazon",
+          "site_url_raw": "https://www.amazon.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-19",
+          "source_code": "TN2A-19",
+          "site_name_raw": "Amazon",
+          "site_url_raw": "https://www.amazon.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-10",
+          "source_code": "TN3A2-10",
+          "site_name_raw": "Amazon",
+          "site_url_raw": "https://www.amazon.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-11",
+          "source_code": "TN3D-11",
+          "site_name_raw": "Amazon",
+          "site_url_raw": "https://www.amazon.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-02",
+          "source_code": "TN3E-02",
+          "site_name_raw": "Amazon",
+          "site_url_raw": "https://www.amazon.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 3171292,
+      "response_sha256": "291284803620d358e1c731ffc9c22bcd578d36b3bba8857292fd4e2eb6232385",
+      "secret_redactions": [],
+      "archive_byte_count": 3171292,
+      "archive_sha256": "291284803620d358e1c731ffc9c22bcd578d36b3bba8857292fd4e2eb6232385",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144444368055Z/responses/www.amazon.com/77b186a302352fa8.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.amazon.de/",
+      "final_url": "https://www.amazon.de/",
+      "http_status": 200,
+      "content_type": "",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 5869428,
+      "sha256": "10eb256f9b077048053b607c1247fb393ceaf3ee9a3889aecb4ae70419f8d490",
+      "attempts": 1,
+      "batch_id": "20261129T144444368055Z",
+      "target_index": 321,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-04",
+          "source_code": "DE-04",
+          "site_name_raw": "Amazon.de",
+          "site_url_raw": "https://www.amazon.de/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ],
+      "response_byte_count": 5869428,
+      "response_sha256": "10eb256f9b077048053b607c1247fb393ceaf3ee9a3889aecb4ae70419f8d490",
+      "secret_redactions": [],
+      "archive_byte_count": 5869428,
+      "archive_sha256": "10eb256f9b077048053b607c1247fb393ceaf3ee9a3889aecb4ae70419f8d490",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144444368055Z/responses/www.amazon.de/088d38145b375963.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.ansys.com/",
+      "final_url": "https://ansys.synopsys.com/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 13:59:27 GMT",
+      "etag": null,
+      "byte_count": 1101054,
+      "sha256": "2c588d4acd2ac4fd9a718145a17243d7503e079feb8b7a22e80644c5b0fa701c",
+      "attempts": 1,
+      "batch_id": "20261129T144444368055Z",
+      "target_index": 322,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-125",
+          "source_code": "TN3D-125",
+          "site_name_raw": "ANSYS",
+          "site_url_raw": "https://www.ansys.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 1101054,
+      "response_sha256": "2c588d4acd2ac4fd9a718145a17243d7503e079feb8b7a22e80644c5b0fa701c",
+      "secret_redactions": [],
+      "archive_byte_count": 1101054,
+      "archive_sha256": "2c588d4acd2ac4fd9a718145a17243d7503e079feb8b7a22e80644c5b0fa701c",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144444368055Z/responses/ansys.synopsys.com/3585459dd7b5ee36.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.apeiron-triz.org/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T144444368055Z",
+      "target_index": 323,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:022",
+          "source_code": "",
+          "site_name_raw": "Apeiron (Association for Reason-based Innovation)",
+          "site_url_raw": "https://www.apeiron-triz.org",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-22",
+          "source_code": "TN2A-22",
+          "site_name_raw": "Apeiron (Association for Reason-based Innovation, Italy)",
+          "site_url_raw": "https://www.apeiron-triz.org",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.apiweb.org/",
+      "final_url": "https://www.apiweb.org/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12112,
+      "sha256": "899b492a671279612425fe93617e9393cba827c40aa9625922dcb7365980eeb6",
+      "attempts": 1,
+      "batch_id": "20261129T144444368055Z",
+      "target_index": 324,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-59",
+          "source_code": "TN3A2-59",
+          "site_name_raw": "API (Associates in Process Improvement)",
+          "site_url_raw": "https://www.apiweb.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 12112,
+      "response_sha256": "899b492a671279612425fe93617e9393cba827c40aa9625922dcb7365980eeb6",
+      "secret_redactions": [],
+      "archive_byte_count": 12112,
+      "archive_sha256": "899b492a671279612425fe93617e9393cba827c40aa9625922dcb7365980eeb6",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144444368055Z/responses/www.apiweb.org/3faa56a7aa0875b1.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.apm.org.uk/",
+      "final_url": "https://www.apm.org.uk/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 85939,
+      "sha256": "4a2bc5374b6a8efbc30fcbd636557f782558ea2f1ead029161c11b7b4f826235",
+      "attempts": 1,
+      "batch_id": "20261129T144444368055Z",
+      "target_index": 325,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-06",
+          "source_code": "UK-06",
+          "site_name_raw": "APM (Association for Project Management)",
+          "site_url_raw": "https://www.apm.org.uk/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html"
+        }
+      ],
+      "response_byte_count": 85939,
+      "response_sha256": "4a2bc5374b6a8efbc30fcbd636557f782558ea2f1ead029161c11b7b4f826235",
+      "secret_redactions": [],
+      "archive_byte_count": 85939,
+      "archive_sha256": "4a2bc5374b6a8efbc30fcbd636557f782558ea2f1ead029161c11b7b4f826235",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144444368055Z/responses/www.apm.org.uk/2df2c61964fcfa8f.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.appian.com/",
+      "final_url": "https://appian.com/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": "Sat, 28 Nov 2026 18:26:44 GMT",
+      "etag": "\"57f24-6615a51a2cd1d\"",
+      "byte_count": 360228,
+      "sha256": "1f8fd2a8d023ca8af192882b5b49a38b42a6ab0a538bd233741dcdfcfbb98903",
+      "attempts": 1,
+      "batch_id": "20261129T144444368055Z",
+      "target_index": 326,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-39",
+          "source_code": "TN3D-39",
+          "site_name_raw": "Appian",
+          "site_url_raw": "https://www.appian.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 360228,
+      "response_sha256": "1f8fd2a8d023ca8af192882b5b49a38b42a6ab0a538bd233741dcdfcfbb98903",
+      "secret_redactions": [],
+      "archive_byte_count": 360228,
+      "archive_sha256": "1f8fd2a8d023ca8af192882b5b49a38b42a6ab0a538bd233741dcdfcfbb98903",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144444368055Z/responses/appian.com/90654e8ade5c3633.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.appleyardlees.com/",
+      "final_url": "https://www.appleyardlees.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 08:06:13 GMT",
+      "etag": null,
+      "byte_count": 152953,
+      "sha256": "ca8e8cc5c0ea835c9b645894a6822b12ced1fd69d60e50a56367a3cd625f6641",
+      "attempts": 1,
+      "batch_id": "20261129T144444368055Z",
+      "target_index": 327,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-53",
+          "source_code": "TN3E-53",
+          "site_name_raw": "Appleyard Lees - Flexible IP expertise",
+          "site_url_raw": "https://www.appleyardlees.com",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 152953,
+      "response_sha256": "ca8e8cc5c0ea835c9b645894a6822b12ced1fd69d60e50a56367a3cd625f6641",
+      "secret_redactions": [],
+      "archive_byte_count": 152953,
+      "archive_sha256": "ca8e8cc5c0ea835c9b645894a6822b12ced1fd69d60e50a56367a3cd625f6641",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144444368055Z/responses/www.appleyardlees.com/250b1420e995ccba.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.apptio.com/",
+      "final_url": "https://www.apptio.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 1819831,
+      "sha256": "4ecbea57341aaf0740e67608172b60730dc135e1067f52af06b784635193eb93",
+      "attempts": 1,
+      "batch_id": "20261129T144444368055Z",
+      "target_index": 328,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-49",
+          "source_code": "TN3D-49",
+          "site_name_raw": "Apptio",
+          "site_url_raw": "https://www.apptio.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 1819831,
+      "response_sha256": "4ecbea57341aaf0740e67608172b60730dc135e1067f52af06b784635193eb93",
+      "secret_redactions": [],
+      "archive_byte_count": 1819831,
+      "archive_sha256": "4ecbea57341aaf0740e67608172b60730dc135e1067f52af06b784635193eb93",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144444368055Z/responses/www.apptio.com/48a4ac2d70e041ed.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.apqc.org/",
+      "final_url": "https://www.apqc.org/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5541,
+      "error_body_sha256": "a4d1831d95274ce22b88c620f3c11ace1d3ed81a68a15c880f8673401d6923f0",
+      "attempts": 1,
+      "batch_id": "20261129T144444368055Z",
+      "target_index": 329,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-19",
+          "source_code": "TN3D-19",
+          "site_name_raw": "APQC (American Productivity & Quality Center)",
+          "site_url_raw": "https://www.apqc.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    }
+  ]
+}
