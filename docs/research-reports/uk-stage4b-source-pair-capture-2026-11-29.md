@@ -34,3 +34,12 @@ All Index evaluation strings are preserved, including L◎?, G◎, ◎〇 and �
 - Cross-catalog references should be mapped to existing TN2A/TN2F/TN3 codes; do not create duplicate canonical entities.
 - Capture the 50 external-code rows separately, preserving repeated entries where the same code appears in both TRIZ and Around-TRIZ sections.
 - Recheck current websites and roles in a separate research pass.
+
+## 6. Index/Sites component differences
+
+The Index-UK and Sites-UK pages are captured independently. Notable differences include:
+- UK-01: Index evaluation is `L◎？`; Sites page shows `◎？` and lists only role (a2), while the Index also lists (a1).
+- UK-04 and UK-05: Index uses `G◎`; Sites page shows `◎` and the Index notes global (USA) reach.
+- UK-20: Index uses `○`; Sites page uses `〇`.
+- UK-22: Index shows `(e1) Method developers ?`; Sites page leaves Roles blank and notes access may be restricted.
+These are preserved in separate component records; no normalization is applied.
