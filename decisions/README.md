@@ -149,3 +149,19 @@ Consequences:
 - Keep raw composite evaluation notation as source strings.
 - Record interpretations separately with evidence and date.
 - Preserve the original WTSP symbol meanings and distinguish them from current editorial judgments.
+
+
+### D-014 — Historical cross-references are not automatic identity merges
+
+**Status:** Accepted (2026-11-29T02:03:44+02:00).
+
+**Decision:** Preserve cross-references between historical WTSP records as explicit, typed relationships. A reference such as “See TN3B-07” or “Including TN2A-14” establishes source lineage/association; it does not by itself prove duplicate identity, authorize merging records, or justify deleting either source observation.
+
+**Context:** The TN2A and TN3B source pairs explicitly refer to the same websites across TRIZ and Around-TRIZ survey cases, while retaining distinct source codes, grades, descriptions and dates.
+
+**Rationale:** Cross-catalog references can represent complementary classification, separate survey observations or a related site; their semantics must not be guessed.
+
+**Consequences:**
+- Store cross-references as typed relationship records with source evidence.
+- Preserve both historical records and their separate evaluations.
+- Make any canonical-site identity reconciliation separately, with evidence and a dated decision.
