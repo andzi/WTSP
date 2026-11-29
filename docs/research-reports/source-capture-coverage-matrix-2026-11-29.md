@@ -201,3 +201,23 @@ All five source anchors (MY-01, MY-02, MY-05, MY-06 and MY-07) match the five ex
 ## Linked-asset primary-host recovery quality check — 29 November 2026
 
 The 29 Nov primary-host recovery batch contains 13 HTTP-200 responses with no transport failures. Twelve responses are valid linked assets (six GIFs, two PDFs, three DOCX files and one PNG). The remaining response is not an asset: the requested `Index-TN3E_clip_image002.png` redirected to `https://www.ogu.ac.jp/404.html` and returned the university's Japanese not-found page with HTTP 200. Its response bytes are retained as evidence, but the manifest now marks it `http_200_not_found_html` and `valid_linked_asset: false`. Do not count it as a recovered PNG. The 12 valid assets and their original source-page/link references remain preserved.
+
+
+## Post-matrix catalog imports and current repository counts (29 Nov 2026)
+
+The source-case table above is the earlier matrix snapshot. Subsequent source-first work has imported the CN, RUL, X1BZ and X2TL source cases, so the earlier folder/file/artifact counts must not be presented as current.
+
+| Added case | Source observations | Index rows | Sites anchors | Pair reconciliation |
+|---|---:|---:|---:|---|
+| CN — China country team (A) | Original submitted source and later outputs copy preserved separately | 15 | 15 | 15/15 codes match; CN-01 and CN-04 detailed forms |
+| RUL — Russian-language country team (A) | Original source, 2020 revision and later outputs copy preserved separately | 40 | 40 | 40/40 codes match; source header says 35 but 40 visible rows/anchors |
+| X1BZ — Business-oriented SIG (C mapping) | 2 | 2 | 2 | 2/2 codes match; tentative grades and source differences retained |
+| X2TL — Tools SIG (A/C row-level mapping) | 14 | 7 | 7 | 7/7 Index/Sites codes match; 5 cross-references and 2 ∆－ source observations remain in source dataset |
+
+Current repository counts at the post-import snapshot:
+- 19 case folders under `data/historical-records/`;
+- 57 historical-record JSONL files;
+- 79 source-artifact manifest records, 73 with a `raw_archive.path`;
+- 93 source-register entries (S01–S93).
+
+These are repository inventory counts, not unique-site counts and not website-homepage capture counts. The earlier baseline values (15 folders, 31 JSONL files, 64 artifact records and 63 source-register entries) describe the pre-import matrix snapshot only.
