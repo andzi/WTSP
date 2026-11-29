@@ -1,0 +1,116 @@
+name: Archive TN3D original source pages
+
+on:
+  push:
+    paths:
+      - ".github/workflows/archive-tn3d-source-pages.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Download original WTSP source files without transformation
+        shell: bash
+        run: |
+          python - <<'PY'
+          from datetime import datetime, timezone
+          from zoneinfo import ZoneInfo
+          from urllib.request import Request, urlopen
+          from urllib.parse import urljoin, urlparse
+          from html.parser import HTMLParser
+          from pathlib import Path
+          import hashlib, json
+
+          SOURCES = {
+              "Index-TN3D.html": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html",
+              "Sites-TN3D.html": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Sites-TN3D.html",
+          }
+
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.hrefs = []
+              def handle_starttag(self, tag, attrs):
+                  if tag.lower() == "a":
+                      href = dict(attrs).get("href")
+                      if href:
+                          self.hrefs.append(href)
+
+          now_utc = datetime.now(timezone.utc)
+          now_local = now_utc.astimezone(ZoneInfo("Europe/Vilnius"))
+          capture_id = now_utc.strftime("%Y%m%dT%H%M%SZ")
+          root = Path("data/source-captures/tn3d") / capture_id
+          root.mkdir(parents=True, exist_ok=False)
+          manifest = {
+              "capture_id": capture_id,
+              "captured_at_utc": now_utc.isoformat(),
+              "captured_at_europe_vilnius": now_local.isoformat(),
+              "team_code": "TN3D",
+              "attribution": "Toru Nakagawa / original WTSP source pages",
+              "capture_method": "HTTP response body saved byte-for-byte; no HTML rewriting, normalization, or editorial changes",
+              "files": []
+          }
+
+          headers = {"User-Agent": "WTSP-World-Catalog-Archive/1.0 (+https://github.com/andzi/WTSP)"}
+          docx_urls = set()
+
+          def download(url):
+              req = Request(url, headers=headers)
+              with urlopen(req, timeout=90) as response:
+                  body = response.read()
+                  info = {
+                      "requested_url": url,
+                      "final_url": response.geturl(),
+                      "http_status": response.status,
+                      "content_type": response.headers.get("Content-Type"),
+                      "last_modified": response.headers.get("Last-Modified"),
+                      "etag": response.headers.get("ETag"),
+                      "bytes": len(body),
+                      "sha256": hashlib.sha256(body).hexdigest(),
+                  }
+                  return body, info
+
+          for filename, url in SOURCES.items():
+              body, info = download(url)
+              (root / filename).write_bytes(body)
+              info["path"] = str(root / filename)
+              manifest["files"].append(info)
+              parser = Links()
+              parser.feed(body.decode("utf-8", errors="replace"))
+              for href in parser.hrefs:
+                  absolute = urljoin(info["final_url"], href)
+                  if urlparse(absolute).path.lower().endswith(".docx"):
+                      docx_urls.add(absolute)
+
+          for n, url in enumerate(sorted(docx_urls), start=1):
+              body, info = download(url)
+              filename = f"linked-document-{n}.docx"
+              (root / filename).write_bytes(body)
+              info["path"] = str(root / filename)
+              info["discovered_from"] = "TN3D Index/Sites page anchor"
+              manifest["files"].append(info)
+
+          manifest["docx_links_found"] = len(docx_urls)
+          manifest["note"] = "Original response bodies are preserved as downloaded. This is a source snapshot, not a claim that the pages are still current."
+          (root / "capture-manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(json.dumps(manifest, ensure_ascii=False, indent=2))
+          PY
+
+      - name: Commit archived source files
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/source-captures/tn3d/
+          if git diff --cached --quiet; then
+            echo "No new source files to commit."
+          else
+            git commit -m "Archive original TN3D source pages"
+            git push
+          fi
