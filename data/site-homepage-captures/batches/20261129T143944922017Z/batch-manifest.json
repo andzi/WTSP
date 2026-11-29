@@ -1,0 +1,321 @@
+{
+  "batch_id": "20261129T143944922017Z",
+  "created_utc": "2026-11-29T14:39:59.229346+00:00",
+  "cursor_start": 230,
+  "cursor_end": 240,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://metispartners.com/",
+      "final_url": "https://metispartners.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 14:35:32 GMT",
+      "etag": null,
+      "byte_count": 196346,
+      "sha256": "c3a533b37aca035b2f6b9bd997d4e22b740322b9e96c195bb54a79aea4fccadb",
+      "attempts": 1,
+      "batch_id": "20261129T143944922017Z",
+      "target_index": 230,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-56",
+          "source_code": "TN3E-56",
+          "site_name_raw": "Metis Partners",
+          "site_url_raw": "https://metispartners.com/"
+        }
+      ],
+      "response_byte_count": 196346,
+      "response_sha256": "c3a533b37aca035b2f6b9bd997d4e22b740322b9e96c195bb54a79aea4fccadb",
+      "secret_redactions": [],
+      "archive_byte_count": 196346,
+      "archive_sha256": "c3a533b37aca035b2f6b9bd997d4e22b740322b9e96c195bb54a79aea4fccadb",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143944922017Z/responses/metispartners.com/b5c4be3376ed2e06.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://mindwerx.com/",
+      "final_url": "https://mindwerx.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Sun, 22 Nov 2026 09:50:18 GMT",
+      "etag": "W/\"19309d-6b02bada-350797f3e3cc478c;gz\"",
+      "byte_count": 1650845,
+      "sha256": "48692d482b500c82cb95c8b67bd255ce4f78e81186e52f8412c68cdb9102287d",
+      "attempts": 1,
+      "batch_id": "20261129T143944922017Z",
+      "target_index": 231,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-78",
+          "source_code": "TN3A2-78",
+          "site_name_raw": "Mind Werx International",
+          "site_url_raw": "https://mindwerx.com/"
+        }
+      ],
+      "response_byte_count": 1650845,
+      "response_sha256": "48692d482b500c82cb95c8b67bd255ce4f78e81186e52f8412c68cdb9102287d",
+      "secret_redactions": [],
+      "archive_byte_count": 1650845,
+      "archive_sha256": "48692d482b500c82cb95c8b67bd255ce4f78e81186e52f8412c68cdb9102287d",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143944922017Z/responses/mindwerx.com/97e4e78e76d3f1a7.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://minesoft.com/",
+      "final_url": "https://minesoft.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12024,
+      "sha256": "3e86d16177b4b6e164f8dd5cd2934ba5ed935d3ea577d5bdcf012a65f7091843",
+      "attempts": 1,
+      "batch_id": "20261129T143944922017Z",
+      "target_index": 232,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-18",
+          "source_code": "TN3E-18",
+          "site_name_raw": "Minesoft",
+          "site_url_raw": "https://minesoft.com/"
+        }
+      ],
+      "response_byte_count": 12024,
+      "response_sha256": "3e86d16177b4b6e164f8dd5cd2934ba5ed935d3ea577d5bdcf012a65f7091843",
+      "secret_redactions": [],
+      "archive_byte_count": 12024,
+      "archive_sha256": "3e86d16177b4b6e164f8dd5cd2934ba5ed935d3ea577d5bdcf012a65f7091843",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143944922017Z/responses/minesoft.com/4027a7244fad786f.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://missionbarns.com/",
+      "final_url": "https://missionbarns.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": "\"d453318f9aaead9bdd799a29e1b1d0f5-ssl\"",
+      "byte_count": 269976,
+      "sha256": "f5ca3dd7f1c1b05301a8c7c0a09dc396e22382b2d1b8276a0cdf00bc4af9f8bb",
+      "attempts": 1,
+      "batch_id": "20261129T143944922017Z",
+      "target_index": 233,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-62",
+          "source_code": "TN3E-62",
+          "site_name_raw": "Mission Barns (by Robert Yaman)",
+          "site_url_raw": "https://missionbarns.com"
+        }
+      ],
+      "response_byte_count": 269976,
+      "response_sha256": "f5ca3dd7f1c1b05301a8c7c0a09dc396e22382b2d1b8276a0cdf00bc4af9f8bb",
+      "secret_redactions": [],
+      "archive_byte_count": 269976,
+      "archive_sha256": "f5ca3dd7f1c1b05301a8c7c0a09dc396e22382b2d1b8276a0cdf00bc4af9f8bb",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143944922017Z/responses/missionbarns.com/68dba6bf97c9ff06.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://mymkc.com/",
+      "final_url": "https://mymkc.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 252306,
+      "sha256": "9abdba0271d2ff614dabb1c93d089767d5327fe5523a721b222269899ed637b1",
+      "attempts": 1,
+      "batch_id": "20261129T143944922017Z",
+      "target_index": 234,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-30",
+          "source_code": "TW-30",
+          "site_name_raw": "myMKC (my Management Knowledge Center)",
+          "site_url_raw": "https://mymkc.com/"
+        }
+      ],
+      "response_byte_count": 252306,
+      "response_sha256": "9abdba0271d2ff614dabb1c93d089767d5327fe5523a721b222269899ed637b1",
+      "secret_redactions": [],
+      "archive_byte_count": 252306,
+      "archive_sha256": "9abdba0271d2ff614dabb1c93d089767d5327fe5523a721b222269899ed637b1",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143944922017Z/responses/mymkc.com/c8c1cce602e7ae0f.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://ndltd.ncl.edu.tw/",
+      "final_url": "https://ndltd.ncl.edu.tw/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Wed, 18 Sep 2024 02:34:35 GMT",
+      "etag": null,
+      "byte_count": 3322,
+      "sha256": "b8879851e38a642d3675bfcab5685b241315b0c2b1f465ed163903b806890004",
+      "attempts": 1,
+      "batch_id": "20261129T143944922017Z",
+      "target_index": 235,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-05",
+          "source_code": "TW-05",
+          "site_name_raw": "NCL (National Central Library) : NDLTD (National Digital Library of Theses and Dissertations in Taiwan)",
+          "site_url_raw": "https://ndltd.ncl.edu.tw/"
+        }
+      ],
+      "response_byte_count": 3322,
+      "response_sha256": "b8879851e38a642d3675bfcab5685b241315b0c2b1f465ed163903b806890004",
+      "secret_redactions": [],
+      "archive_byte_count": 3322,
+      "archive_sha256": "b8879851e38a642d3675bfcab5685b241315b0c2b1f465ed163903b806890004",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143944922017Z/responses/ndltd.ncl.edu.tw/5f0f6b01daa91799.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://new.siemens.com/",
+      "final_url": "https://www.siemens.com/en-us/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Fri, 27 Nov 2026 17:43:21 GMT",
+      "etag": null,
+      "byte_count": 295038,
+      "sha256": "260c08d1d285536855e67e5c38b006e431d997387d12ea2950fe532f042f4390",
+      "attempts": 1,
+      "batch_id": "20261129T143944922017Z",
+      "target_index": 236,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-41",
+          "source_code": "TN3C-41",
+          "site_name_raw": "Siemens",
+          "site_url_raw": "https://new.siemens.com"
+        }
+      ],
+      "response_byte_count": 295038,
+      "response_sha256": "260c08d1d285536855e67e5c38b006e431d997387d12ea2950fe532f042f4390",
+      "secret_redactions": [],
+      "archive_byte_count": 295038,
+      "archive_sha256": "260c08d1d285536855e67e5c38b006e431d997387d12ea2950fe532f042f4390",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143944922017Z/responses/www.siemens.com/99ed26df48f21d24.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://ocpatentlawyer.com/",
+      "final_url": "https://ocpatentlawyer.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Fri, 27 Nov 2026 20:58:16 GMT",
+      "etag": null,
+      "byte_count": 546338,
+      "sha256": "db34328521065288e77da757450b0266cc9587c55156b57a8551d2fb3f131c5d",
+      "attempts": 1,
+      "batch_id": "20261129T143944922017Z",
+      "target_index": 237,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-39",
+          "source_code": "TN3E-39",
+          "site_name_raw": "OC Patent Lawyer (James Young)",
+          "site_url_raw": "https://ocpatentlawyer.com/"
+        }
+      ],
+      "response_byte_count": 546338,
+      "response_sha256": "db34328521065288e77da757450b0266cc9587c55156b57a8551d2fb3f131c5d",
+      "secret_redactions": [],
+      "archive_byte_count": 546338,
+      "archive_sha256": "db34328521065288e77da757450b0266cc9587c55156b57a8551d2fb3f131c5d",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143944922017Z/responses/ocpatentlawyer.com/0fb6b0cc86917c7f.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://ohlermichael.de/",
+      "final_url": "https://ohlermichael.de/",
+      "http_status": 500,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 500: Internal Server Error",
+      "error_body_byte_count": 2743,
+      "error_body_sha256": "8da568c62e24f542f32229a3d7708de04ee441416b63b618b17d22556b4b319f",
+      "attempts": 2,
+      "batch_id": "20261129T143944922017Z",
+      "target_index": 238,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-24",
+          "source_code": "DE-24",
+          "site_name_raw": "Michael Ohler Consulting",
+          "site_url_raw": "https://ohlermichael.de/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://oi-net.eu/",
+      "final_url": "https://oi-net.eu/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 49601,
+      "sha256": "0b0cad868931aeca98a3bab261d36e97ce8f7d7e5edd54a04eba9160f0790906",
+      "attempts": 1,
+      "batch_id": "20261129T143944922017Z",
+      "target_index": 239,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-03",
+          "source_code": "TN3A2-03",
+          "site_name_raw": "OI-net (The Open Innovation Network)",
+          "site_url_raw": "https://oi-net.eu/"
+        }
+      ],
+      "response_byte_count": 49601,
+      "response_sha256": "0b0cad868931aeca98a3bab261d36e97ce8f7d7e5edd54a04eba9160f0790906",
+      "secret_redactions": [],
+      "archive_byte_count": 49601,
+      "archive_sha256": "0b0cad868931aeca98a3bab261d36e97ce8f7d7e5edd54a04eba9160f0790906",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143944922017Z/responses/oi-net.eu/bb7eedd1ba35b7ba.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
