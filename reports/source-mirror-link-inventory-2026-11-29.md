@@ -1454,3 +1454,23 @@ This report lists the source URLs recorded in the mirror manifests and links eac
 | 39 | [source](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.cambridgeconsultants.com/) | 200 | 1 | http_200_not_found_html |
 | 40 | [source](http://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf) | — | 3 | <urlopen error [Errno -2] Name or service not known> |
 | 41 | [source](https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf) | — | 3 | <urlopen error timed out> |
+
+
+---
+
+# Final manifest batch — remaining committed manifests
+
+| Batch ID | HTML records | Asset records | Failed records | Manifest |
+|---|---:|---:|---:|---|
+
+**This batch:** 0 HTML records; 0 asset records; 0 failed capture records.
+
+## Successful captures
+
+| # | Type | Original source URL | HTTP | Content type | Bytes | Archived copy |
+|---:|---|---|---:|---|---:|---|
+
+## Failed capture records
+
+| # | Requested source URL | HTTP | Attempts | Error |
+|---:|---|---:|---:|---|
