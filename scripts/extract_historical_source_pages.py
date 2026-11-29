@@ -133,6 +133,46 @@ def sites_records(case, source_path):
         })
     return out
 
+def map_index_fields(case, rows):
+    mapped = []
+    for row in rows:
+        cells = row["cells_raw"]
+        html_cells = row["cells_html"]
+        def cell(i):
+            return cells[i] if len(cells) > i else ""
+        url_href = None
+        if len(html_cells) > 4:
+            url_anchor = BeautifulSoup(html_cells[4], "html.parser").find("a", href=True)
+            if url_anchor:
+                url_href = url_anchor.get("href")
+        roles_text = cell(7)
+        roles = [x.strip() for x in re.split(r",\\s*(?=\\([a-z]\\d+\\))", roles_text) if x.strip()]
+        mapped.append({
+            "record_id": row["record_id"],
+            "case_code": case,
+            "source_type": "Index",
+            "source_file": row["source_file"],
+            "source_row_order": row["source_row_order"],
+            "original_site_code": row["original_site_code"],
+            "source_section_anchor_raw": row["source_section_anchor_raw"],
+            "raw_record": {
+                "evaluation_raw": cell(2),
+                "site_name": cell(3),
+                "site_url_raw": cell(4),
+                "site_url_href_raw": url_href,
+                "site_location_raw": cell(5),
+                "site_language_raw": cell(6),
+                "roles_text_raw": roles_text,
+                "roles_raw": roles,
+                "description_raw": cell(8),
+                "note_raw": cell(9),
+                "site_search_pages_raw": cell(10),
+            },
+            "cells_raw": cells,
+            "row_html": row["row_html"],
+        })
+    return mapped
+
 def main():
     summary = {"method": "BeautifulSoup HTML extraction; source snapshots are unchanged",
                "records": {}, "warnings": []}
@@ -142,6 +182,7 @@ def main():
         if idx.exists():
             rows = index_records(case, idx)
             write_jsonl(OUT / case.lower() / "index-records.jsonl", rows)
+            write_jsonl(OUT / case.lower() / "index-fields.jsonl", map_index_fields(case, rows))
             summary["records"][case] = {"index": len(rows)}
         else:
             summary["warnings"].append(f"{case}: missing Index source {idx}")
@@ -167,3 +208,5 @@ if __name__ == "__main__":
 # Re-extraction trigger for source-section anchors.
 
 # Index parser also detects unlinked plain-text code cells.
+
+# Additive named-field mapping; raw row HTML and cell arrays remain preserved.
