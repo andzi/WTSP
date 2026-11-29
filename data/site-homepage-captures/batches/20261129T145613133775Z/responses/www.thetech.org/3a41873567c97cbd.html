@@ -1,0 +1,893 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>The Tech Interactive | San Jose&#x27;s Science Center &amp; IMAX</title>
+        <meta name="description" content="Discover The Tech Interactive, San Jose&#x27;s hands-on science and technology museum featuring interactive exhibits, family activities, and an IMAX&#xAE; Dome Theater.">
+        <meta property="og:description" content="Discover The Tech Interactive, San Jose&#x27;s hands-on science and technology museum featuring interactive exhibits, family activities, and an IMAX&#xAE; Dome Theater." />
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="The Tech Interactive | San Jose&#x27;s Science Center &amp; IMAX" />
+    <meta property="og:url" content="https://www.thetech.org/" />
+    <link rel="canonical" href="https://www.thetech.org/" />
+
+    <link rel="icon" sizes="32x32" href="https://www.thetech.org/Static/img/the-tech-favicon.ico">
+    
+<style>
+    @font-face {
+        font-family: GT Walsheim;
+        font-style: normal;
+        font-weight: 400;
+        src: url('https://www.thetech.org/Static/fonts/GT-Walsheim-Medium.woff') format('woff');
+        src: url('https://www.thetech.org/Static/fonts/GT-Walsheim-Medium.woff2') format('woff2'), url('https://www.thetech.org/Static/fonts/GT-Walsheim-Medium.ttf') format('truetype');
+    }
+
+    @font-face {
+        font-family: GT Walsheim;
+        font-style: italic;
+        font-weight: 400;
+        src: url('https://www.thetech.org/Static/fonts/GT-Walsheim-Medium-Oblique.woff') format('woff');
+        src: url('https://www.thetech.org/Static/fonts/GT-Walsheim-Medium-Oblique.woff2') format('woff2'), url('https://www.thetech.org/Static/fonts/GT-Walsheim-Medium-Oblique.ttf') format('truetype');
+    }
+
+    /*//Font weight 700*/
+    @font-face {
+        font-family: GT Walsheim;
+        font-style: normal;
+        font-weight: 700;
+        src: url('https://www.thetech.org/Static/fonts/GT-Walsheim-Bold.woff') format('woff');
+        src: url('https://www.thetech.org/Static/fonts/GT-Walsheim-Bold.woff2') format('woff2'), url('https://www.thetech.org/Static/fonts/GT-Walsheim-Bold.ttf') format('truetype');
+    }
+
+    @font-face {
+        font-family: GT Walsheim;
+        font-style: italic;
+        font-weight: 700;
+        src: url('https://www.thetech.org/Static/fonts/GT-Walsheim-Bold-Oblique.woff') format('woff');
+        src: url('https://www.thetech.org/Static/fonts/GT-Walsheim-Bold-Oblique.woff2') format('woff2'), url('https://www.thetech.org/Static/fonts/GT-Walsheim-Bold-Oblique.ttf') format('truetype');
+    }
+
+    /*//Font weight 900*/
+    @font-face {
+        font-family: GT Walsheim;
+        font-style: normal;
+        font-weight: 900;
+        src: url('https://www.thetech.org/Static/fonts/GT-Walsheim-Condensed-Ultra-Bold.woff') format('woff');
+        src: url('https://www.thetech.org/Static/fonts/GT-Walsheim-Condensed-Ultra-Bold.woff2') format('woff2'), url('https://www.thetech.org/Static/fonts/GT-Walsheim-Condensed-Ultra-Bold.ttf') format('truetype');
+    }
+
+    @font-face {
+        font-family: GT Walsheim;
+        font-style: italic;
+        font-weight: 900;
+        src: url('https://www.thetech.org/Static/fonts/GT-Walsheim-Condensed-Ultra-Bold-Oblique.woff') format('woff');
+        src: url('https://www.thetech.org/Static/fonts/GT-Walsheim-Condensed-Ultra-Bold-Oblique.woff2') format('woff2'), url('https://www.thetech.org/Static/fonts/GT-Walsheim-Condensed-Ultra-Bold-Oblique.ttf') format('truetype');
+    }
+
+    /*//Body Fonts*/
+    @font-face {
+        font-family: Graphik;
+        font-style: normal;
+        font-weight: 400;
+        src: url('https://www.thetech.org/Static/fonts/GraphikRegular.otf') format('opentype');
+    }
+
+    @font-face {
+        font-family: Graphik;
+        font-style: italic;
+        font-weight: 400;
+        src: url('https://www.thetech.org/Static/fonts/GraphikRegularItalic.otf') format('opentype');
+    }
+
+    @font-face {
+        font-family: Graphik;
+        font-style: normal;
+        font-weight: 600;
+        src: url('https://www.thetech.org/Static/fonts/GraphikSemibold.otf') format('opentype');
+    }
+
+
+    @font-face {
+        font-family: Graphik;
+        font-style: italic;
+        font-weight: 600;
+        src: url('https://www.thetech.org/Static/fonts/GraphikSemiboldItalic.otf') format('opentype');
+    }
+
+</style>
+    
+    <link rel="stylesheet" href="https://www.thetech.org/Static/dist/main.css?v=63931532174577" />
+	<script>
+        window.sharedSessionUrl = 'https://www.thetech.org/?info';
+        window.isTnew = false;
+        window.absoluteUrl = 'https://www.thetech.org';
+    </script>
+     
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.21.0/jquery.validate.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/4.0.0/jquery.validate.unobtrusive.min.js"></script>
+    
+    <!-- Redirect /climate-education-dnu to root -->
+<script>
+	(function () {  
+		const path = window.location.pathname.replace(/\/$/, "");
+		if (path === "/climate-education-dnu") {
+ 			window.location.replace("https://www.climateeducationca.org/");
+  		}
+	})();
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-3290036-2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-3290036-2');
+</script>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '861151871392344');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=861151871392344&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PCRN');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Wishpond pop-up code -->
+<script async="async" src="//cdn.wishpond.net/connect.js?merchantId=1824403&amp;writeKey=6d5aca17e8b8" type="text/javascript"></script>
+<!-- End Wishpond pop-up code -->
+
+<!-- Pixel Premion Attribution code -->
+<img src=https://pt.ispot.tv/v2/TC-5137-2.gif?app=web&type=visit&refid=87210&url=URL_PLACEHOLDER style="display:none" alt="" />
+<!-- End Premion Attribution code -->
+
+
+<!-- ACCENTURE Google tag (gtag.js) -->
+
+<script async src=https://www.googletagmanager.com/gtag/js?id=G-BWVF9MW7R8></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-BWVF9MW7R8'); </script>
+
+<!-- ACCENTURE Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TFKKBPMF');</script>
+<!-- End ACCENTURE Google Tag Manager -->
+    <!-- Sojern Tag v6_js, Pixel Version: 1 --> <script src='https://static.sojern.com/utils/sjrn_autocx.js'></script> <script> (function () { var params = {}; /* Please do not modify the below code. */ try{params = Object.assign({}, sjrn_params, params);}catch(e){} var cid = []; var paramsArr = []; var cidParams = []; var pl = document.createElement('iframe'); var defaultParams = {"vid":"tou"}; for(key in defaultParams) { params[key] = defaultParams[key]; }; for(key in cidParams) { cid.push(params[cidParams[key]]); }; params.cid = cid.join('|'); for(key in params) { paramsArr.push(key + '=' + encodeURIComponent(params[key])) }; pl.type = 'text/html'; pl.setAttribute('style','height:0; width: 0; display:none;'); pl.async = true; pl.src = 'https://static.sojern.com/cip/w/s?id=390328&f_v=v6_js&p_v=1&' + paramsArr.join('&'); (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(pl); })(); </script> <!-- End Sojern Tag -->
+
+<script id="mcjs">!function(c,h,i,m,p){m=c.createElement(h),p=c.getElementsByTagName(h)[0],m.async=1,m.src=i,p.parentNode.insertBefore(m,p)}(document,"script","https://chimpstatic.com/mcjs-connected/js/users/c66492165fab35e07d15cca1f/31ad4cbebf4259724e051a7ab.js");</script>
+
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+          new google.translate.TranslateElement({
+            includedLanguages: 'en,es,zh-CN,zh-TW,vi,tl,ko,fr,ar,de,ru,hi,pa,te,fa,ja,pt,it',
+            layout: google.translate.TranslateElement.InlineLayout
+          }, 'google_translate_element');
+        }
+    </script>
+<script type="text/javascript">!function(T,l,y){var S=T.location,k="script",D="instrumentationKey",C="ingestionendpoint",I="disableExceptionTracking",E="ai.device.",b="toLowerCase",w="crossOrigin",N="POST",e="appInsightsSDK",t=y.name||"appInsights";(y.name||T[e])&&(T[e]=t);var n=T[t]||function(d){var g=!1,f=!1,m={initialize:!0,queue:[],sv:"5",version:2,config:d};function v(e,t){var n={},a="Browser";return n[E+"id"]=a[b](),n[E+"type"]=a,n["ai.operation.name"]=S&&S.pathname||"_unknown_",n["ai.internal.sdkVersion"]="javascript:snippet_"+(m.sv||m.version),{time:function(){var e=new Date;function t(e){var t=""+e;return 1===t.length&&(t="0"+t),t}return e.getUTCFullYear()+"-"+t(1+e.getUTCMonth())+"-"+t(e.getUTCDate())+"T"+t(e.getUTCHours())+":"+t(e.getUTCMinutes())+":"+t(e.getUTCSeconds())+"."+((e.getUTCMilliseconds()/1e3).toFixed(3)+"").slice(2,5)+"Z"}(),iKey:e,name:"Microsoft.ApplicationInsights."+e.replace(/-/g,"")+"."+t,sampleRate:100,tags:n,data:{baseData:{ver:2}}}}var h=d.url||y.src;if(h){function a(e){var t,n,a,i,r,o,s,c,u,p,l;g=!0,m.queue=[],f||(f=!0,t=h,s=function(){var e={},t=d.connectionString;if(t)for(var n=t.split(";"),a=0;a<n.length;a++){var i=n[a].split("=");2===i.length&&(e[i[0][b]()]=i[1])}if(!e[C]){var r=e.endpointsuffix,o=r?e.location:null;e[C]="https://"+(o?o+".":"")+"dc."+(r||"services.visualstudio.com")}return e}(),c=s[D]||d[D]||"",u=s[C],p=u?u+"/v2/track":d.endpointUrl,(l=[]).push((n="SDK LOAD Failure: Failed to load Application Insights SDK script (See stack for details)",a=t,i=p,(o=(r=v(c,"Exception")).data).baseType="ExceptionData",o.baseData.exceptions=[{typeName:"SDKLoadFailed",message:n.replace(/\./g,"-"),hasFullStack:!1,stack:n+"\nSnippet failed to load ["+a+"] -- Telemetry is disabled\nHelp Link: https://go.microsoft.com/fwlink/?linkid=2128109\nHost: "+(S&&S.pathname||"_unknown_")+"\nEndpoint: "+i,parsedStack:[]}],r)),l.push(function(e,t,n,a){var i=v(c,"Message"),r=i.data;r.baseType="MessageData";var o=r.baseData;return o.message='AI (Internal): 99 message:"'+("SDK LOAD Failure: Failed to load Application Insights SDK script (See stack for details) ("+n+")").replace(/\"/g,"")+'"',o.properties={endpoint:a},i}(0,0,t,p)),function(e,t){if(JSON){var n=T.fetch;if(n&&!y.useXhr)n(t,{method:N,body:JSON.stringify(e),mode:"cors"});else if(XMLHttpRequest){var a=new XMLHttpRequest;a.open(N,t),a.setRequestHeader("Content-type","application/json"),a.send(JSON.stringify(e))}}}(l,p))}function i(e,t){f||setTimeout(function(){!t&&m.core||a()},500)}var e=function(){var n=l.createElement(k);n.src=h;var e=y[w];return!e&&""!==e||"undefined"==n[w]||(n[w]=e),n.onload=i,n.onerror=a,n.onreadystatechange=function(e,t){"loaded"!==n.readyState&&"complete"!==n.readyState||i(0,t)},n}();y.ld<0?l.getElementsByTagName("head")[0].appendChild(e):setTimeout(function(){l.getElementsByTagName(k)[0].parentNode.appendChild(e)},y.ld||0)}try{m.cookie=l.cookie}catch(p){}function t(e){for(;e.length;)!function(t){m[t]=function(){var e=arguments;g||m.queue.push(function(){m[t].apply(m,e)})}}(e.pop())}var n="track",r="TrackPage",o="TrackEvent";t([n+"Event",n+"PageView",n+"Exception",n+"Trace",n+"DependencyData",n+"Metric",n+"PageViewPerformance","start"+r,"stop"+r,"start"+o,"stop"+o,"addTelemetryInitializer","setAuthenticatedUserContext","clearAuthenticatedUserContext","flush"]),m.SeverityLevel={Verbose:0,Information:1,Warning:2,Error:3,Critical:4};var s=(d.extensionConfig||{}).ApplicationInsightsAnalytics||{};if(!0!==d[I]&&!0!==s[I]){var c="onerror";t(["_"+c]);var u=T[c];T[c]=function(e,t,n,a,i){var r=u&&u(e,t,n,a,i);return!0!==r&&m["_"+c]({message:e,url:t,lineNumber:n,columnNumber:a,error:i}),r},d.autoExceptionInstrumented=!0}return m}(y.cfg);function a(){y.onInit&&y.onInit(n)}(T[t]=n).queue&&0===n.queue.length?(n.queue.push(a),n.trackPageView({})):a()}(window,document,{
+src: "https://js.monitor.azure.com/scripts/b/ai.2.min.js", // The SDK URL Source
+crossOrigin: "anonymous", 
+cfg: { // Application Insights Configuration
+    connectionString: 'InstrumentationKey=ca9d507a-030d-47ef-80b7-692d6ea6c73f;IngestionEndpoint=https://westus-0.in.applicationinsights.azure.com/;LiveEndpoint=https://westus.livediagnostics.monitor.azure.com/;ApplicationId=856e8f41-7b98-490b-98d4-ee6e07b9e127'
+}});</script></head>
+<body>
+    
+    
+
+    <a class="skip-link" href="#main">Skip Navigation</a>
+    
+
+
+
+    
+
+<header id="header" class="mheader">
+	<div class="mheader-bar">
+		<div class="mheader-inner">
+			<div class="mheader-logo">
+					<a href="https://www.thetech.org">
+						<img src="https://www.thetech.org/media/po2p3e0u/logo-web.png" alt="The Tech Interactive" />
+					</a>
+			</div>
+
+			<div class="mheader-middle">
+					<div class="mheader-hours">
+						<h3 class="mheader-hours-intro"><span>Today’s Hours: </span><span class="mheader-hours-text mheader-hours-text-lower">11AM - 5PM</span></h3>
+							<a class="btn-link-small mheader-hours-link" href="https://www.thetech.org/visit/daily-schedule/">Daily Schedule</a>
+					</div>
+			</div>
+
+			<div class="mheader-navsearch">
+				<nav class="unav" aria-labelledby="utilityNavigationLabel">
+					<h2 class="visually-hidden" id="utilityNavigationLabel">Utility Navigation</h2>
+					<ul class="unav-list">
+			<li class="unav-item  unav-item-buttondisplay ">
+		<a class="unav-list-button" href="https://tickets.thetech.org/events/">
+					<span class="unav-svg" style="mask: url(https://www.thetech.org/media/5j4b2nph/tickets-icon.svg) no-repeat center;"></span>
+			<span class="unav-item-text">Tickets</span>
+		</a>
+		<a class="unav-list-link" href="https://tickets.thetech.org/events/">
+					<span class="unav-svg" style="mask: url(https://www.thetech.org/media/5j4b2nph/tickets-icon.svg) no-repeat center;"></span>
+			<span class="unav-item-text">Tickets</span>
+		</a>
+			</li>
+			<li class="unav-item mheader-desktop  ">
+		<a class="unav-list-button" href="https://www.thetech.org/support/membership-options/">
+			<span class="unav-item-text">Membership</span>
+		</a>
+		<a class="unav-list-link" href="https://www.thetech.org/support/membership-options/">
+			<span class="unav-item-text">Membership</span>
+		</a>
+			</li>
+			<li class="unav-item   mheader-desktop">
+		<a class="unav-list-button" href="https://give.thetech.org/campaign/817757/donate" target="_blank">
+			<span class="unav-item-text">Donate</span>
+		</a>
+		<a class="unav-list-link" href="https://give.thetech.org/campaign/817757/donate" target="_blank">
+			<span class="unav-item-text">Donate</span>
+		</a>
+			</li>
+					</ul>
+				</nav>
+				<div class="mheader-mobile mheader-toggles">
+					<button aria-expanded="false" aria-controls="mnavSearch" type="button" class="mheader-toggler mheader-search-toggle">
+						<span class="visually-hidden" data-search-toggle-text></span>
+					</button>
+					<button class="mheader-toggler mheader-toggler-nav" aria-expanded="false" aria-controls="mnavPanel" type="button">
+						<span class="visually-hidden">Toggle Navigation</span>
+					</button>
+				</div>
+	<div class="mheader-search mheader-desktop" data-search-form data-search-close-text="Close Search" data-search-open-text="Open Search" data-redirect-url="https://www.thetech.org/search/">
+		<form class="inline-input-form search-form-inline">
+			<label for="searchForm" class="visually-hidden">Search</label>
+			<input id="searchForm" class="search-form-inline-input" placeholder="Search" type="text" data-search-form-input>
+			<button class="search-form-inline-button"><span class="visually-hidden">Submit Search</span></button>
+		</form>
+	</div>
+			</div>
+		
+		</div>
+	</div>
+
+	<div class="mheader-mobile" hidden inert id="mnavSearch">
+	<div class="mheader-search mheader-mobile" data-search-form data-search-close-text="Close Search" data-search-open-text="Open Search" data-redirect-url="https://www.thetech.org/search/">
+		<form class="inline-input-form search-form-inline">
+			<label for="searchFormMobile" class="visually-hidden">Search</label>
+			<input id="searchFormMobile" class="search-form-inline-input" placeholder="Search" type="text" data-search-form-input>
+			<button class="search-form-inline-button"><span class="visually-hidden">Submit Search</span></button>
+		</form>
+	</div>
+	</div>
+	<div id="mnavPanel" class="mheader-panel">
+		
+
+
+<nav class="mnav" aria-labelledby="navigationLabel" data-nav>
+	<h2 class="visually-hidden" id="navigationLabel">Main Navigation</h2>
+	<div class="mnav-inner">
+		<ul class="mnav-list">
+				<li class="mnav-list-item">
+						<div data-sub-nav>
+							<button type="button" class="mnav-list-button" data-subnav-button aria-expanded="false" aria-controls="navItem_0">Visit</button>
+							<div id="navItem_0" hidden inert class="mnav-subnav mnav-subnav-full">
+								<div class="stack">
+											<h3 class="h5-style mnav-subnav-title ">
+											<a href="https://www.thetech.org/visit/" class="mnav-subnav-link">Visit</a>
+											</h3>
+									
+									<ul class="mnav-subnav-list">
+											<li class="mnav-subnav-item">
+												<a href="https://tickets.thetech.org/events/" class="h6-style mnav-subnav-link">
+													<span>Tickets</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/visit/directions-parking/" class="h6-style mnav-subnav-link">
+													<span>Directions &amp; Parking</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/visit/daily-schedule/" class="h6-style mnav-subnav-link">
+													<span>Daily Schedule</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/visit/frequently-asked-questions-before-your-visit/" class="h6-style mnav-subnav-link">
+													<span>Visitor FAQ</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/visit/event-rentals/" class="h6-style mnav-subnav-link">
+													<span>Event Rentals</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/explore/upcoming-events/atnite/" class="h6-style mnav-subnav-link">
+													<span>Tech at Nite</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/visit/kids-birthday-parties-in-san-jose/" class="h6-style mnav-subnav-link">
+													<span>Birthday Parties</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/visit/discounts-promotions/" class="h6-style mnav-subnav-link">
+													<span>Discounts &amp; Promotions</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/visit/accessibility/" class="h6-style mnav-subnav-link">
+													<span>Accessibility</span>
+												</a>
+											</li>
+									</ul>
+								</div>
+									<div class="stack mnav-desktop">
+											<div class="mnav-desktop">
+												<img src="https://www.thetech.org/media/wxzctwk1/getting-to-the-tech-interactive.jpg?width=632&amp;amp;height=284&amp;amp;rnd=133249841601530000" alt="The Tech Interactive building.">
+											</div>
+											<h3 class="h5-style">Today at The Tech Interactive</h3>
+											<div class="rich-text">
+												<p>Check out up-to-date information for all showings, events, activities, and happenings this week.</p>
+											</div>
+											<div>
+												<a href="https://www.thetech.org/visit/daily-schedule/" class="btn-link">
+													<span>View Info</span>
+												</a>
+											</div>
+									</div>
+							</div>
+						</div>
+				</li>
+				<li class="mnav-list-item">
+						<div data-sub-nav>
+							<button type="button" class="mnav-list-button" data-subnav-button aria-expanded="false" aria-controls="navItem_1">Explore</button>
+							<div id="navItem_1" hidden inert class="mnav-subnav mnav-subnav-full">
+								<div class="stack">
+											<h3 class="h5-style mnav-subnav-title ">
+											<a href="https://www.thetech.org/explore/" class="mnav-subnav-link">Explore</a>
+											</h3>
+									
+									<ul class="mnav-subnav-list">
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/explore/exhibits/" class="h6-style mnav-subnav-link">
+													<span>Exhibits</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/explore/imax-dome-theater/" class="h6-style mnav-subnav-link">
+													<span>IMAX Dome Theater</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/explore/upcoming-events/" class="h6-style mnav-subnav-link">
+													<span>Upcoming Events</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/explore/floor-maps/" class="h6-style mnav-subnav-link">
+													<span>Floor Maps</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/the-tech-insider-blog/" class="h6-style mnav-subnav-link">
+													<span>The Tech Insider Blog</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/explore/sensory-resources/" class="h6-style mnav-subnav-link">
+													<span>Sensory Resources</span>
+												</a>
+											</li>
+									</ul>
+								</div>
+									<div class="stack mnav-desktop">
+											<div class="mnav-desktop">
+												<img src="https://www.thetech.org/media/vstllwll/lasers-2.png?width=632&amp;amp;height=284&amp;amp;rnd=133830479044770000" alt="">
+											</div>
+											<h3 class="h5-style">LASERS! at The Tech</h3>
+											<div class="rich-text">
+												<p>These dazzling laser shows are set to hit music that light up the Bay Area’s only IMAX Dome Theater every week!</p>
+											</div>
+											<div>
+												<a href="https://www.thetech.org/explore/upcoming-events/lasers-at-the-tech-interactive/" class="btn-link">
+													<span>Learn More</span>
+												</a>
+											</div>
+									</div>
+							</div>
+						</div>
+				</li>
+				<li class="mnav-list-item">
+						<div data-sub-nav>
+							<button type="button" class="mnav-list-button" data-subnav-button aria-expanded="false" aria-controls="navItem_2">Education</button>
+							<div id="navItem_2" hidden inert class="mnav-subnav mnav-subnav-full">
+								<div class="stack">
+											<h3 class="h5-style mnav-subnav-title ">
+											<a href="https://www.thetech.org/education/" class="mnav-subnav-link">Education</a>
+											</h3>
+									
+									<ul class="mnav-subnav-list">
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/education/fieldtrips/" class="h6-style mnav-subnav-link">
+													<span>Field Trips</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/education/education-resources/" class="h6-style mnav-subnav-link">
+													<span>Education Resources</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/education/tech-challenge/" class="h6-style mnav-subnav-link">
+													<span>The Tech Challenge</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/education/global-education/" class="h6-style mnav-subnav-link">
+													<span>Global Education</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/education/education-resources/educator-advisory-committee/" class="h6-style mnav-subnav-link">
+													<span>Educator Advisory Committee</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/education/girl-scout-programs/" class="h6-style mnav-subnav-link">
+													<span>Girl Scout Programs</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/explore/upcoming-events/homeschool-days-at-the-tech-interactive/" class="h6-style mnav-subnav-link">
+													<span>Homeschool Days</span>
+												</a>
+											</li>
+									</ul>
+								</div>
+									<div class="stack mnav-desktop">
+											<div class="mnav-desktop">
+												<img src="https://www.thetech.org/media/vcwmeysr/electricity-lab-15.jpg?width=632&amp;amp;height=284&amp;amp;rnd=134309209908700000" alt="hands-on science lab san jose">
+											</div>
+											<h3 class="h5-style">Save on Winter Field Trips!</h3>
+											<div class="rich-text">
+												<p>Book your class field trip this January and save 50% on hands-on lab programming.* From chemistry to biology to physics, students will get a unique learning experience they won't find in the classroom.<br /><sub><em>*Offer applies to January field trips only.</em></sub></p>
+											</div>
+											<div>
+												<a href="https://tickets.thetech.org/events/38971aba-90b7-c6c1-06ad-6be5fa7b9965" class="btn-link" target="_blank">
+													<span>Book Your Field Trip!</span>
+												</a>
+											</div>
+									</div>
+							</div>
+						</div>
+				</li>
+				<li class="mnav-list-item">
+						<div data-sub-nav>
+							<button type="button" class="mnav-list-button" data-subnav-button aria-expanded="false" aria-controls="navItem_3">Support</button>
+							<div id="navItem_3" hidden inert class="mnav-subnav mnav-subnav-full">
+								<div class="stack">
+											<h3 class="h5-style mnav-subnav-title ">
+											<a href="https://www.thetech.org/support/" class="mnav-subnav-link">Support</a>
+											</h3>
+									
+									<ul class="mnav-subnav-list">
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/support/ways-to-give/" class="h6-style mnav-subnav-link">
+													<span>Ways to Give</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/support/volunteer-innovator-program/" class="h6-style mnav-subnav-link">
+													<span>Become a Volunteer</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/support/membership-options/" class="h6-style mnav-subnav-link">
+													<span>Membership</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/support/our-supporters/" class="h6-style mnav-subnav-link">
+													<span>Our Supporters</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/support/donate-now/" class="h6-style mnav-subnav-link">
+													<span>Donate Now!</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/support/the-tech-for-global-good/" class="h6-style mnav-subnav-link">
+													<span>The Tech for Global Good</span>
+												</a>
+											</li>
+									</ul>
+								</div>
+									<div class="stack mnav-desktop">
+											<div class="mnav-desktop">
+												<img src="https://www.thetech.org/media/uisdhgo2/ttc40-web-event.png?width=632&amp;amp;height=284&amp;amp;rnd=134357475012030000" alt="">
+											</div>
+											<h3 class="h5-style">Unleash the Power of Play!</h3>
+											<div class="rich-text">
+												<p>This year's theme invites students in Grades 4 through 12 to step into the shoes of game designers.</p>
+											</div>
+											<div>
+												<a href="https://www.thetech.org/education/tech-challenge/tech-challenge-2027/" class="btn-link">
+													<span>Tech Challenge</span>
+												</a>
+											</div>
+									</div>
+							</div>
+						</div>
+				</li>
+				<li class="mnav-list-item">
+						<div data-sub-nav>
+							<button type="button" class="mnav-list-button" data-subnav-button aria-expanded="false" aria-controls="navItem_4">About</button>
+							<div id="navItem_4" hidden inert class="mnav-subnav ">
+								<div class="stack">
+											<h3 class="h5-style mnav-subnav-title ">
+											<a href="https://www.thetech.org/about-us/" class="mnav-subnav-link">About</a>
+											</h3>
+									
+									<ul class="mnav-subnav-list">
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/about-us/leadership-team/" class="h6-style mnav-subnav-link">
+													<span>Leadership Team</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/about-us/careers/" class="h6-style mnav-subnav-link">
+													<span>Careers</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/about-us/press-office/" class="h6-style mnav-subnav-link">
+													<span>Press Office</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/about-us/contact/" class="h6-style mnav-subnav-link">
+													<span>Contact</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/about-us/financial-reports/" class="h6-style mnav-subnav-link">
+													<span>Financial Reports</span>
+												</a>
+											</li>
+											<li class="mnav-subnav-item">
+												<a href="https://www.thetech.org/about-us/publications/" class="h6-style mnav-subnav-link">
+													<span>Publications</span>
+												</a>
+											</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+				</li>
+
+			<li class="mnav-list-item mnav-list-item-language">
+				<div id="google_translate_element"></div>
+			</li>
+		</ul>
+    </div>
+</nav>
+
+		<nav class="unav-aux mheader-mobile" aria-labelledby="auxNav">
+			<h2 id="auxNav" class="visually-hidden">Additional links</h2>
+			<ul class="unav-aux-list">
+		<a class="unav-aux-link" href="https://give.thetech.org/campaign/817757/donate">
+			<span>Donate</span>
+		</a>
+				
+			</ul>
+		</nav>
+	</div>
+	
+	
+</header>
+
+
+
+
+    <main id="main">
+    
+
+<div class="blocks flush-top">
+	<div class="homepage-hero-flush block homepage-hero theme-polarisblue ">
+		<div class="block-inner homepage-hero-inner">
+				<div class="homepage-hero-image">
+					<div class="homepage-hero-image-container">
+						<img src="/media/2gspbjoo/polarplaydays_thetech_fullset-114.jpg?width=700&amp;height=700&amp;rnd=134381089686230000" alt="" />
+					</div>
+				</div>
+			<div class="homepage-hero-content">
+				<div class="homepage-hero-content-inner stack-lg">
+						<h1 class="homepage-hero-title">Cozy up with Curiosity</h1>
+						<div class="homepage-hero-content-buttons">
+								<a href="/explore/upcoming-events/polar-play-days/" class="homepage-hero-btn-primary" target="_blank">Polar Play Days 2026</a>
+						</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+<section class="block cta-block theme-techorange">
+	<div class="cta-block-inner ">
+				<div class="cta-full-width"> 
+
+
+					<div class="cta-content-container">
+						<div class="cta-content cta-content-padded stack">
+							<div>
+								<h2 class="h4-style">Welcome to The Tech Interactive</h2>
+							</div>
+							<div class="stack">
+									<div class="rich-text">
+										<p>The Tech Interactive is a family-friendly science and technology center in the heart of downtown San Jose. Our hands-on activities, experimental labs and design challenge experiences empower people to innovate with creativity, curiosity and compassion.</p>
+									</div>
+									<div>
+										<p><a class="btn-link" href="/visit/">Plan Your Visit</a></p>
+									</div>
+							</div>
+
+						</div>
+					</div>
+				</div>
+	</div>
+</section><section class="block wysiwyg-block theme-polarisblue  ">
+	<div class="block-inner wysiwyg-block-inner">
+		<div class="wysiwyg-block-grid wysiwyg-block-grid-2">
+			<div class="rich-text   wysiwyg-block-grid-item">
+				<p><a rel="noopener" href="/at-nite" target="_blank"><img src="/media/a32pijzj/tan-dec26-website.png?rmode=max&amp;width=630&amp;height=567" alt="Tech at Nite: Snowed In" width="630" height="567"></a></p>
+			</div>
+			<div class="rich-text   wysiwyg-block-grid-item">
+				<h3><strong>Tech at Nite: Snowed In! Thursday, Dec. 17</strong></h3>
+<h5>Pajama party meets field trip meets fun night out!</h5>
+<p>The Tech Interactive is open late for adults only - and this time, cozy fits and PJs are encouraged. Engineer a Hot Buttered Rum cocktail with Haberdasher, hit the dance floor with resident DJs Chale Brown and Zuri Alexa of Universal Grammar, snag the perfect holiday gift at our holiday vendor market and more! 21+. </p>
+<p><strong>Date:</strong> Thursday, Dec. 17 <br /><strong>Time:</strong> 7-11 p.m.<br />Tickets on sale now!</p>
+<p><a rel="noopener" href="https://tickets.thetech.org/events/01a1a8d8-c204-7610-4cf6-621ce768d57d" target="_blank" title="Buy Tickets" class="btn-primary">Buy Tickets</a> <a rel="noopener" href="/at-nite" target="_blank" title="More Info" class="btn-secondary">More Info</a></p>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="block block-full-bleed fiftyfifty theme-solaryellow shape-horizontalrectangle reversed">
+	<div class="block-inner">
+		<div class="fiftyfifty-inner">
+			<div class="fiftyfifty-item fiftyfifty-item-image">
+				<div class="fiftyfifty-item-image-inner">
+					<div class="fiftyfifty-item-frame ">
+							<img src="/media/eisjecwz/earthquakes-platform-seismic-valley.png?width=500&amp;height=364&amp;rnd=134364683496530000" alt="">
+					</div>
+				</div>
+			</div>
+		<div class="fiftyfifty-item fiftyfifty-content">
+			<div class="stack-md-to-sm">
+					<h2 class="h3-style">Be Part of The Tech&#x2019;s Next Big Thing!</h2>
+				<div class="stack-md">
+						<div class="rich-text">
+							<p>We're shaking things up! Seismic Valley: The Earthquake Experience is coming next summer 2027! Support our work and honor someone special with a custom book that will become a permanent part of one of our most anticipated new exhibits!</p>
+						</div>
+						<p>
+							<a class="btn-primary" href="/explore/exhibits/seismic-valley-the-earthquake-experience/" target="_blank">Make Your Impact Seismic!</a>
+						</p>
+				</div>
+			</div>
+		</div>
+		</div>
+	</div>
+</section>
+
+<section class="block wysiwyg-block theme-techpurple  ">
+	<div class="block-inner wysiwyg-block-inner">
+		<div class="wysiwyg-block-grid wysiwyg-block-grid-2">
+			<div class="rich-text   wysiwyg-block-grid-item">
+				<p><img style="display: block; margin-left: auto; margin-right: auto;" src="/media/uisdhgo2/ttc40-web-event.png?rmode=max&amp;width=735&amp;height=441" alt="" width="735" height="441"></p>
+			</div>
+			<div class="rich-text   wysiwyg-block-grid-item">
+				<h3><strong>The Tech Challenge 40: Game On!</strong></h3>
+<h5><em><strong>Unleash the Power of Play!</strong></em></h5>
+<p>Welcome to the 40th anniversary season of The Tech Challenge, the signature youth engineering program of The Tech Interactive.</p>
+<p>This year's theme invites students in Grades 4 through 12 to step into the shoes of game designers. Gather a team of 2 to 6 friends to create physical, mechanical games with parts that push, pull, spin, and swing. Everything culminates at an inspiring two-day Showcase event at The Tech Interactive.</p>
+<p><a href="/education/tech-challenge/tech-challenge-2027/" title="Learn More" class="btn-primary">Learn More</a>  <a rel="noopener" href="https://tickets.thetech.org/events/d5fe86e4-3f92-659a-cd5b-1cd82effed4d" target="_blank" title="Register Your Team" class="btn-primary btn-secondary">Register Your Team</a></p>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="block block-full-bleed fiftyfifty theme-voltgreen shape-default ">
+	<div class="block-inner">
+		<div class="fiftyfifty-inner">
+			<div class="fiftyfifty-item fiftyfifty-item-image">
+				<div class="fiftyfifty-item-image-inner">
+					<div class="fiftyfifty-item-frame ">
+							<img src="/media/omchesb4/exhibits-2025_hr-13.jpeg?width=410&amp;height=410&amp;rnd=134338631889200000" alt="">
+					</div>
+				</div>
+			</div>
+		<div class="fiftyfifty-item fiftyfifty-content">
+			<div class="stack-md-to-sm">
+					<h2 class="h3-style">Body Worlds Decoded closes in 2027</h2>
+				<div class="stack-md">
+						<div class="rich-text">
+							<p>Real (yes, REAL!) human bodies, on display, showing how the inside of you actually works. If it's been on your list, now's the time. If you've already seen it, it's worth going back before it's gone.</p>
+						</div>
+						<p>
+							<a class="btn-primary" href="https://tickets.thetech.org/events">Get Tickets</a>
+						</p>
+				</div>
+			</div>
+		</div>
+		</div>
+	</div>
+</section>
+
+
+</div>
+
+    </main>
+
+    
+
+
+
+<footer class="footer" id="footer">
+	<div class="footer-primary">
+		<div class="footer-grid footer-grid-large">
+			<div>
+					<picture>
+							<source srcset="https://www.thetech.org/media/iqikjfly/footer-logo-mobile.svg" media="(max-width: 1024px)">
+						<img src="https://www.thetech.org/media/wdxkdpup/footer-logo-svg.svg" alt="">
+					</picture>
+			</div>
+			<div class="stack-md-lg">
+					<div class="rich-text">
+						<table border="1" style="height: 49px; width: 100%; border-collapse: collapse; border-style: hidden;">
+<tbody>
+<tr style="height: 18px;">
+<td style="width: 50%; border-style: hidden; height: 12px;"><span class="selectivesmall"><a href="//www.thetech.org/about-us/" title="About Us">About Us</a></span></td>
+<td style="width: 50%; border-style: hidden; height: 12px;"><span class="selectivesmall"><a href="//www.thetech.org/about-us/contact/" title="Contact">Contact</a></span></td>
+</tr>
+<tr style="height: 18px;">
+<td style="width: 50%; border-style: hidden; height: 12px;"><span class="selectivesmall"><a href="//www.thetech.org/visit/accessibility" title="Accessibility">Accessibility</a></span></td>
+<td style="width: 50%; border-style: hidden; height: 12px;"><a href="https://give.thetech.org/campaign/817757/donate"><span class="selectivesmall">Donate</span></a></td>
+</tr>
+<tr style="height: 18px;">
+<td style="width: 50%; border-style: hidden; height: 13px;"><span class="selectivesmall"><a href="//www.thetech.org/the-tech-insider-blog/" title="The Tech Insider Blog">The Tech Insider Blog</a></span></td>
+<td style="width: 50%; border-style: hidden; height: 13px;"><span class="selectivesmall"><a href="//www.thetech.org/visit/event-rentals/meeting-event-spaces/" title="Event Rentals">Event Rentals</a></span></td>
+</tr>
+<tr style="height: 18px;">
+<td style="width: 50%; border-style: hidden; height: 12px;"><span class="selectivesmall"><a href="//www.thetech.org/about-us/careers/" title="Careers">Careers</a></span></td>
+<td style="width: 50%; border-style: hidden; height: 12px;"><span class="selectivesmall"><a href="//www.thetech.org/about-us/press-office/" title="Press Office">Press Office</a></span></td>
+</tr>
+</tbody>
+</table>
+					</div>
+				<div class="stack-sm">
+						<h3 class="h6-style">Connect</h3>
+					<ul class="footer-social-list">
+			<li class="footer-social-item">
+				<a class="footer-social-link footer-social-link-facebook" href="https://www.facebook.com/TheTechInteractive" target="_blank">
+					<span class="visually-hidden">Find The Tech on Facebook</span>
+				</a>
+			</li>
+			<li class="footer-social-item">
+				<a class="footer-social-link footer-social-link-instagram" href="https://www.instagram.com/thetechinteractive/" target="_blank">
+					<span class="visually-hidden">Find The Tech on Instagram</span>
+				</a>
+			</li>
+			<li class="footer-social-item">
+				<a class="footer-social-link footer-social-link-tiktok" href="https://www.tiktok.com/@thetechinteractive" target="_blank">
+					<span class="visually-hidden">Find The Tech on TikTok</span>
+				</a>
+			</li>
+			<li class="footer-social-item">
+				<a class="footer-social-link footer-social-link-youtube" href="https://www.youtube.com/c/thetech" target="_blank">
+					<span class="visually-hidden">Find The Tech on Youtube</span>
+				</a>
+			</li>
+			<li class="footer-social-item">
+				<a class="footer-social-link footer-social-link-linkedin" href="https://www.linkedin.com/company/the-tech-interactive" target="_blank">
+					<span class="visually-hidden">Find The Tech on LinkedIn</span>
+				</a>
+			</li>
+			<li class="footer-social-item">
+				<a class="footer-social-link footer-social-link-pinterest" href="https://www.pinterest.com/thetechinteractive/" target="_blank">
+					<span class="visually-hidden">Find The Tech on Pinterest</span>
+				</a>
+			</li>
+					</ul>
+				</div>
+			</div>
+				<div class="rich-text">
+					<h3 class="h6-style">Contact Us</h3>
+<p>The Tech Interactive<br />201 S. Market St.<br />San Jose, CA 95113</p>
+<p>1-408-294-8324<br /><a href="/cdn-cgi/l/email-protection#741d1a121b34001c110011171c5a1b0613"><span class="__cf_email__" data-cfemail="345d5a525b74405c514051575c1a5b4653">[email&#160;protected]</span></a><br /><br /><br /><strong><a rel="noopener" href="https://mailchi.mp/thetech/mailinglist" target="_blank" title="Sign Up for Newsletters" class="btn-secondary">Join Email List</a></strong></p>
+				</div>
+		</div>
+	</div>
+	<div class="footer-secondary">
+		<div class="footer-grid">
+			<div>
+<p>The Tech Interactive 2026 ©<br />All rights reserved.</p>			</div>
+			<div>
+<p>The Tech Interactive is a 501(c)3 nonprofit organization.<br />Tax ID#: 94-2864660</p>			</div>
+			<div>
+				<ul class="stack-md">
+						<li>
+							<p class="h6-style"><a href="https://www.thetech.org/about-us/policies/">Policies</a></p>
+						</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+</footer>
+
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://www.thetech.org/Static/dist/global.js"></script>
+    
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src=https://www.googletagmanager.com/ns.html?id=GTM-PCRN
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- Start of HubSpot Embed Code --> <script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/21150173.js"></script> <!-- End of HubSpot Embed Code -->
+
+<!-- Begin TVSquared Tracking Code -->
+<script type="text/javascript">
+var _tvq = window._tvq = window._tvq || [];
+(function() {
+var u = (("https:" == document.location.protocol) ?
+"https://collector-31292.tvsquared.com/"
+:
+"http://collector-31292.tvsquared.com/"
+);
+_tvq.push(['setSiteId', "TV-6381720972-1"]);
+_tvq.push(['setTrackerUrl', u + 'tv2track.php']);
+_tvq.push([function() {
+this.deleteCustomVariable(5, 'page')
+}]);
+_tvq.push(['trackPageView']);
+var d = document,
+g = d.createElement('script'),
+s = d.getElementsByTagName('script')[0];
+g.type = 'text/javascript';
+g.defer = true;
+g.async = true;
+g.src = u + 'tv2track.js';
+s.parentNode.insertBefore(g, s);
+})();
+</script>
+<!-- End TVSquared Tracking Code -->
+    
+</body>
+</html>
+
