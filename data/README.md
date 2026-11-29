@@ -6,7 +6,7 @@ This directory contains pilot data illustrating the project's two-layer architec
 
 - `historical-records/de/sites-de-2024.jsonl` — 52 source-anchor records for DE-01–DE-36 and DEx-01–DEx-16, in source order, linked to the corresponding Germany Index records.
 - [Germany Sites-DE source-anchor capture and fidelity report](../docs/research-reports/de-sites-anchor-capture-2026-11-29.md).
-- This is a coverage/locator capture, not a full transcription of description prose. It records 46 narrative-bearing anchors, 3 editor-note-only anchors and 3 anchors without substantive description text. `raw_description` is null by design; consult the original [Sites-DE page](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/Sites-DE.html).
+- Completed 29 Nov 2026: all 52 records enriched from the archived source HTML. 51 contain narrative text; DEx-16 has no substantive narrative. Each record now includes `raw_description`, source line HTML, description paragraph HTML and complete source block HTML. See `sites-de-extraction-report.md` and [complete extraction report](../docs/research-reports/de-sites-anchor-capture-2026-11-29.md).
 - DE-03's owner-contributed Standard Form and close introduction are separate artifacts in the source manifest. DEx records remain out-of-Germany source observations.
 - `historical-records/de/de03-owner-form-2022.jsonl` captures the structured fields of the DE-03 owner-contributed form (Michael Orloff, 26 Dec 2022); the long-form introduction remains a separate HTML/PDF source artifact.
 
@@ -282,7 +282,7 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - [MY/TW Sites subset reconciliation report](../docs/research-reports/my-tw-sites-subset-reconciliation-2026-11-29.md).
 
 
-- [DE Sites-DE source discovery report](../docs/research-reports/de-sites-source-discovery-2026-11-29.md) — the source page exists and covers 36 DE + 16 DEx codes; structured Sites records remain to be transcribed.
+- [DE Sites-DE source discovery report](../docs/research-reports/de-sites-source-discovery-2026-11-29.md) — source-page discovery and original 36 DE + 16 DEx scope; full narrative transcription is now complete.
 
 
 ## TN3E Sites metadata capture (29 November 2026)
