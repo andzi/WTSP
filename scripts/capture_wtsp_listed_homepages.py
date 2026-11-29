@@ -299,13 +299,13 @@ def main():
     batch_dir.mkdir(parents=True, exist_ok=False)
     events = []
     stop = min(cursor + BATCH_SIZE, len(queue))
+    target_index = json.loads(TARGET_INDEX_FILE.read_text(encoding="utf-8"))
 
     for index in range(cursor, stop):
         url = queue[index]
         body, info = fetch(url)
         info["batch_id"] = batch_id
         info["target_index"] = index
-        target_index = json.loads(TARGET_INDEX_FILE.read_text(encoding="utf-8"))
         info["source_occurrence_count"] = len(target_index.get(url, []))
         info["source_occurrence_refs"] = target_index.get(url, [])
 
