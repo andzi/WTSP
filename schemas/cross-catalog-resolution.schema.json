@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/andzi/WTSP/blob/main/schemas/cross-catalog-resolution.schema.json",
+  "title": "WTSP Cross-Catalog Occurrence Resolution",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "resolution_id",
+    "source_occurrence_id",
+    "external_site_code",
+    "source_component",
+    "resolution_status",
+    "target_historical_record_id",
+    "target_dataset_path",
+    "target_case_coverage_status",
+    "target_match_method",
+    "identity_assessment",
+    "notes",
+    "capture_date",
+    "capture_timestamp"
+  ],
+  "properties": {
+    "resolution_id": {
+      "type": "string",
+      "pattern": "^resolve-rel-uk-index-(triz|around)-[0-9]{2}$"
+    },
+    "source_occurrence_id": {
+      "type": "string",
+      "pattern": "^rel-uk-index-(triz|around)-[0-9]{2}$"
+    },
+    "external_site_code": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_component": {
+      "type": "string",
+      "enum": [
+        "TRIZ Sites in UK",
+        "Around-TRIZ Sites in UK"
+      ]
+    },
+    "resolution_status": {
+      "type": "string",
+      "enum": [
+        "resolved_to_captured_historical_record",
+        "case_not_captured",
+        "not_found_in_captured_case_subset"
+      ]
+    },
+    "target_historical_record_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "target_dataset_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "target_case_coverage_status": {
+      "type": "string",
+      "enum": [
+        "complete_index_capture",
+        "targeted_subset_only",
+        "case_not_captured_in_historical_records",
+        "unknown_case_coverage"
+      ]
+    },
+    "target_match_method": {
+      "type": "string",
+      "enum": [
+        "exact original_site_code",
+        "none"
+      ]
+    },
+    "identity_assessment": {
+      "const": "Code-level cross-reference only; no canonical identity merge."
+    },
+    "notes": {
+      "type": "string"
+    },
+    "capture_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "capture_timestamp": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}
