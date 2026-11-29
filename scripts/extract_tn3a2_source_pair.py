@@ -22,7 +22,7 @@ def extract_index(html,url):
     for a in soup.find_all("a",href=True):
         m=re.search(r"#(TN3A2-\d{2})$",a["href"])
         if not m or "Sites-TN3A2.html" not in a["href"]: continue
-        code=m.group(1); tr=a.find_parent("tr")
+        link_target_code=m.group(1); visible_code=clean(a.get_text(" ",strip=True)); code=visible_code if CODE_RE.match(visible_code) else link_target_code; tr=a.find_parent("tr")
         if tr is None: continue
         key=(code,str(tr))
         if key in seen: continue
@@ -41,7 +41,7 @@ def extract_index(html,url):
             "site_url_raw":vals[4],"site_location":vals[5],
             "site_languages":[v.strip() for v in re.split(r"[,;/]",vals[6]) if v.strip()],
             "roles_raw":vals[7],"description_flag":vals[8],"notes_raw":vals[9],
-            "site_search_pages_count":vals[10],"raw_cells_html":[str(c) for c in cells],"raw_row_html":str(tr)},
+            "site_search_pages_count":vals[10],"index_link_target_code":link_target_code,"raw_cells_html":[str(c) for c in cells],"raw_row_html":str(tr)},
           "raw_description":None,"capture_date":NOW[:10],"capture_timestamp":NOW,
           "capture_method":"scripted_html_extraction_with_raw_row_html_preserved",
           "fidelity_status":"visible_source_row_transcribed_raw_html_preserved",
