@@ -125,7 +125,7 @@ manifest={"team_case_code":"TN3B","capture_timestamp_utc":NOW,
  "matching_codes":len(ic&sc),"index_declared_search_result_total":194,
  "index_declared_evaluation_counts":{"◎":10,"○":26,"□":64,"△":33,"irrelevant_or_neglected":56},
  "index_declared_evaluation_sum":189,
- "note":"The declared 194 Yahoo search results and evaluation subtotal 170 are distinct source claims. This extraction captures visible Index rows and Sites anchors only; it does not invent unshown records."}
+ "note":"The declared 194 Yahoo search results and evaluation subtotal 189 are distinct source claims. This extraction captures visible Index rows and Sites anchors only; it does not invent unshown records."}
 (OUT/"extraction-manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 report=["# TN3B complete visible source-pair extraction","",f"Extraction timestamp (UTC): {NOW}","",
  f"- Visible Index rows extracted: **{len(idx)}**",f"- Sites description anchors extracted: **{len(sts)}**",
@@ -135,7 +135,7 @@ report=["# TN3B complete visible source-pair extraction","",f"Extraction timesta
  f"- Duplicate Index codes: {', '.join(idxdup) or 'none'}",
  f"- Duplicate Sites codes: {', '.join(stsdup) or 'none'}","",
  "## Historical count statements retained","",
- "The Index page says Yahoo Japan returned 194 sites. Its displayed evaluation subtotals are 10 ◎ + 26 ○ + 64 □ + 33 △ + 56 irrelevant/neglected = 189. The 24-count difference is unresolved and is not filled by inference.",
+ "The Index page says Yahoo Japan returned 194 sites. Its displayed evaluation subtotals are 10 ◎ + 26 ○ + 64 □ + 33 △ + 56 irrelevant/neglected = 189. The 5-count difference is unresolved and is not filled by inference.",
  "",
  "The extraction counts only visible coded Index rows and named Sites anchors. Differences between Index and Sites are reported as source discrepancies, not silently repaired.","",
  "## Preservation","",
