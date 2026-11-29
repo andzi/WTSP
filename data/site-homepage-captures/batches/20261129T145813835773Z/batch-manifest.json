@@ -1,0 +1,318 @@
+{
+  "batch_id": "20261129T145813835773Z",
+  "created_utc": "2026-11-29T14:58:35.235472+00:00",
+  "cursor_start": 700,
+  "cursor_end": 710,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "http://easytriz.com/",
+      "final_url": "http://easytriz.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Tue, 18 Nov 2025 11:13:51 GMT",
+      "etag": "\"691c54ef-409\"",
+      "byte_count": 1033,
+      "sha256": "1406935d98ff1955870a59bd141a5ff729aea566256055cd8de3d80e192891ef",
+      "attempts": 1,
+      "batch_id": "20261129T145813835773Z",
+      "target_index": 700,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-09",
+          "source_code": "RUL-09",
+          "site_name_raw": "EASyTRIZ at Global Russian Academy of Modern TRIZ",
+          "site_url_raw": "http://easytriz.com",
+          "capture_url_candidate": "http://easytriz.com",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 1033,
+      "response_sha256": "1406935d98ff1955870a59bd141a5ff729aea566256055cd8de3d80e192891ef",
+      "secret_redactions": [],
+      "archive_byte_count": 1033,
+      "archive_sha256": "1406935d98ff1955870a59bd141a5ff729aea566256055cd8de3d80e192891ef",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145813835773Z/responses/easytriz.com/204c850463e5148d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://florescu.ucoz.ru/",
+      "final_url": "https://florescu.ru/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Tue, 20 Jan 2026 15:15:30 GMT",
+      "etag": null,
+      "byte_count": 39433,
+      "sha256": "ba5847897189ecf7ba4c56b14186530a0c4f01513fd9ab87b2b5cb79017af61d",
+      "attempts": 1,
+      "batch_id": "20261129T145813835773Z",
+      "target_index": 701,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-20",
+          "source_code": "RUL-20",
+          "site_name_raw": "TRIZ-Art school of Roman Florescu \"TRIZ-CREATIVITY\"",
+          "site_url_raw": "http://florescu.ucoz.ru",
+          "capture_url_candidate": "http://florescu.ucoz.ru",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 39433,
+      "response_sha256": "ba5847897189ecf7ba4c56b14186530a0c4f01513fd9ab87b2b5cb79017af61d",
+      "secret_redactions": [],
+      "archive_byte_count": 39433,
+      "archive_sha256": "ba5847897189ecf7ba4c56b14186530a0c4f01513fd9ab87b2b5cb79017af61d",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145813835773Z/responses/florescu.ru/475e92493fa92362.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://gbtriz.com/products",
+      "final_url": "http://gbtriz.com/products",
+      "http_status": 444,
+      "content_type": "",
+      "status": "http_error",
+      "error": "HTTP Error 444: ",
+      "error_body_byte_count": 0,
+      "error_body_sha256": null,
+      "attempts": 1,
+      "batch_id": "20261129T145813835773Z",
+      "target_index": 702,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/x2tl/index-x2tl.jsonl",
+          "historical_record_id": "src-x2tl-index-html-2020:index-row:X2TL-14",
+          "source_code": "X2TL-14",
+          "site_name_raw": "GB .TRIZ (Guided Brainstorming LLC)",
+          "site_url_raw": "http://gbtriz.com/products",
+          "capture_url_candidate": "http://gbtriz.com/products",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/Index-X2TL.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://jlproj.org/",
+      "final_url": "https://jlproj.org/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Tue, 07 Feb 2017 14:55:24 GMT",
+      "etag": "\"375-547f1f0146bf2\"",
+      "byte_count": 885,
+      "sha256": "db97703a40f886ad07de90b7119e3a912efeaa38e61e7e1b9c5e44c1fb980355",
+      "attempts": 1,
+      "batch_id": "20261129T145813835773Z",
+      "target_index": 703,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-22",
+          "source_code": "RUL-22",
+          "site_name_raw": "Dedicated to Jonathan Livingston Project after Nikolai Khomenko",
+          "site_url_raw": "http://jlproj.org",
+          "capture_url_candidate": "http://jlproj.org",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 885,
+      "response_sha256": "db97703a40f886ad07de90b7119e3a912efeaa38e61e7e1b9c5e44c1fb980355",
+      "secret_redactions": [],
+      "archive_byte_count": 885,
+      "archive_sha256": "db97703a40f886ad07de90b7119e3a912efeaa38e61e7e1b9c5e44c1fb980355",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145813835773Z/responses/jlproj.org/be975c80855fb7a3.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://jlprojmoodle.org/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T145813835773Z",
+      "target_index": 704,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-21",
+          "source_code": "RUL-21",
+          "site_name_raw": "Site for schoolchildren and teachers on the base of OTSM-TRIZ",
+          "site_url_raw": "http://jlprojmoodle.org",
+          "capture_url_candidate": "http://jlprojmoodle.org",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://meetsys.com/en",
+      "final_url": "https://www.meetsys-i2kn.com/en",
+      "http_status": 404,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 404: Not Found",
+      "error_body_byte_count": 78016,
+      "error_body_sha256": "fa42ec783cb5c8f0a212a8bf4b244fed5823cdec56ac1104cf974186fbed5330",
+      "attempts": 1,
+      "batch_id": "20261129T145813835773Z",
+      "target_index": 705,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/x2tl/index-x2tl.jsonl",
+          "historical_record_id": "src-x2tl-index-html-2020:index-row:X2TL-09",
+          "source_code": "X2TL-09",
+          "site_name_raw": "MeetSys",
+          "site_url_raw": "http://meetsys.com/en",
+          "capture_url_candidate": "http://meetsys.com/en",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/Index-X2TL.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://ratriz.ru/",
+      "final_url": "https://ratriz.ru/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 85384,
+      "sha256": "5cf70e0830567c5dfb144c00d11326ef1cf31f7504c7060b32f843252a309e44",
+      "attempts": 1,
+      "batch_id": "20261129T145813835773Z",
+      "target_index": 706,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-18",
+          "source_code": "RUL-18",
+          "site_name_raw": "Association of Russian Developers, Teachers and Users of TRIZ – RA TRIZ.",
+          "site_url_raw": "http://ratriz.ru",
+          "capture_url_candidate": "http://ratriz.ru",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 85384,
+      "response_sha256": "5cf70e0830567c5dfb144c00d11326ef1cf31f7504c7060b32f843252a309e44",
+      "secret_redactions": [],
+      "archive_byte_count": 85384,
+      "archive_sha256": "5cf70e0830567c5dfb144c00d11326ef1cf31f7504c7060b32f843252a309e44",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145813835773Z/responses/ratriz.ru/b2121341f6e31e08.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://rus.triz-guide.com/",
+      "final_url": "https://triz-guide.com/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 229720,
+      "sha256": "4d14edcd35989f591f207693037ed553097438c125d6f3263ab9a724426319cd",
+      "attempts": 1,
+      "batch_id": "20261129T145813835773Z",
+      "target_index": 707,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-12",
+          "source_code": "RUL-12",
+          "site_name_raw": "Institute of Innovative Design",
+          "site_url_raw": "http://rus.triz-guide.com/",
+          "capture_url_candidate": "http://rus.triz-guide.com/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 229720,
+      "response_sha256": "4d14edcd35989f591f207693037ed553097438c125d6f3263ab9a724426319cd",
+      "secret_redactions": [],
+      "archive_byte_count": 229720,
+      "archive_sha256": "4d14edcd35989f591f207693037ed553097438c125d6f3263ab9a724426319cd",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145813835773Z/responses/triz-guide.com/90ddad31c0c11cf2.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://triz-guide.com/",
+      "final_url": "https://triz-guide.com/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 229720,
+      "sha256": "4d14edcd35989f591f207693037ed553097438c125d6f3263ab9a724426319cd",
+      "attempts": 1,
+      "batch_id": "20261129T145813835773Z",
+      "target_index": 708,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-12",
+          "source_code": "RUL-12",
+          "site_name_raw": "Institute of Innovative Design",
+          "site_url_raw": "http://triz-guide.com",
+          "capture_url_candidate": "http://triz-guide.com",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 229720,
+      "response_sha256": "4d14edcd35989f591f207693037ed553097438c125d6f3263ab9a724426319cd",
+      "secret_redactions": [],
+      "archive_byte_count": 229720,
+      "archive_sha256": "4d14edcd35989f591f207693037ed553097438c125d6f3263ab9a724426319cd",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145813835773Z/responses/triz-guide.com/ea63a443ed7be879.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://triz-summit.ru/",
+      "final_url": "https://triz-summit.ru/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 22879,
+      "sha256": "662ec29378fbd7f8676fec7ccfe1b153e46777aa3f189fbfac327d19bb9fbc59",
+      "attempts": 1,
+      "batch_id": "20261129T145813835773Z",
+      "target_index": 709,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-36",
+          "source_code": "RUL-36",
+          "site_name_raw": "TRIZ Summit / TDS",
+          "site_url_raw": "http://triz-summit.ru/",
+          "capture_url_candidate": "http://triz-summit.ru/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 22879,
+      "response_sha256": "662ec29378fbd7f8676fec7ccfe1b153e46777aa3f189fbfac327d19bb9fbc59",
+      "secret_redactions": [],
+      "archive_byte_count": 22879,
+      "archive_sha256": "662ec29378fbd7f8676fec7ccfe1b153e46777aa3f189fbfac327d19bb9fbc59",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145813835773Z/responses/triz-summit.ru/4838ba2c912140be.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
