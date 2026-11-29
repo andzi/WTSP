@@ -289,4 +289,4 @@ The 50 external UK Index occurrences have been resolved against the historical r
 
 ## TN3A2 Creative Think Method — targeted cross-reference capture
 
-The TN3A2 World Index (194 sites; latest update 31 May 2022) has one targeted record imported: TN3A2-14, Skills You Need. It resolves the matching UK Index cross-reference. The full TN3A2 index remains unimported; see [targeted capture report](research-reports/tn3a2-14-targeted-capture-2026-11-29.md).
+The TN3A2 World Index (194 sites; latest update 31 May 2022) has two targeted records imported: TN3A2-14 (Skills You Need) and TN3A2-22 (Mind Tools), both relevant to UK Index cross-references. The full TN3A2 index remains unimported; see [targeted capture report](research-reports/tn3a2-14-targeted-capture-2026-11-29.md).
