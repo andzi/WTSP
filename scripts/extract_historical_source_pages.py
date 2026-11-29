@@ -33,26 +33,23 @@ def write_jsonl(path, rows):
 
 def index_records(case, source_path):
     soup = BeautifulSoup(source_path.read_text(encoding="utf-8", errors="replace"), "html.parser")
-    rows, section = [], None
+    rows = []
+    section_names = {"MostImportant", "Important", "WorthyWorld", "WorthyWOrld", "Deleted", "Irrelevant"}
     for tr in soup.find_all("tr"):
         cells = tr.find_all("td", recursive=False)
-        text = clean_text(tr)
         codes = []
         for a in tr.find_all("a", href=True):
             m = CODE_RE.match(clean_text(a))
             if m and m.group(1).startswith(case + "-"):
                 codes.append(m.group(1))
         if not codes:
-            low = text.lower()
-            if "most important" in low:
-                section = text
-            elif "important" in low and "most important" not in low:
-                section = text
-            elif "worthy world" in low or "worthy in world" in low:
-                section = text
-            elif "deleted from" in low or "irrelevant" in low:
-                section = text
             continue
+        section_anchor = None
+        for previous in tr.find_all_previous("a"):
+            value = previous.get("name") or previous.get("id")
+            if value in section_names:
+                section_anchor = value
+                break
         for code in codes:
             rows.append({
                 "record_id": f"{case}:index:{code}",
@@ -61,7 +58,7 @@ def index_records(case, source_path):
                 "source_file": str(source_path),
                 "source_row_order": len(rows) + 1,
                 "original_site_code": code,
-                "source_section_raw": section,
+                "source_section_anchor_raw": section_anchor,
                 "cell_count": len(cells),
                 "cells_raw": [clean_text(c) for c in cells],
                 "cells_html": [str(c) for c in cells],
@@ -158,3 +155,5 @@ if __name__ == "__main__":
 # Extraction workflow trigger revision: 2026-11-29.
 
 # Re-extraction revision: capture metadata paragraphs following record anchors.
+
+# Preserve original Index section-anchor references rather than page-navigation text.
