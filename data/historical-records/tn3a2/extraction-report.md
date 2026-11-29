@@ -1,13 +1,13 @@
 # TN3A2 complete visible source-pair extraction
 
-Extraction timestamp (UTC): 2026-11-29T04:18:22.696595+00:00
+Extraction timestamp (UTC): 2026-11-29T04:18:34.367366+00:00
 
 - Visible Index rows extracted: **95**
-- Sites description anchors extracted: **95**
-- Matching source codes: **94**
+- Sites description anchors extracted: **96**
+- Matching source codes: **95**
 - Index-only codes: none
 - Sites-only codes: TN3A2-07
-- Duplicate Index codes: TN3A2-20
+- Duplicate Index codes: none
 - Duplicate Sites codes: none
 
 ## Historical count statements retained
