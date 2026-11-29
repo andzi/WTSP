@@ -10,7 +10,7 @@
 ## 1. Captured local UK records
 
 - `data/historical-records/uk/index-uk-local-2022.jsonl`: 29 UK-coded rows — 15 TRIZ and 14 Around-TRIZ.
-- `data/historical-records/uk/sites-uk-2022.jsonl`: 29 matching site-description records; 26 have concise editorial summaries (164 words total), while five have no substantive description in the source page or only an access note. No long source prose is reproduced.
+- `data/historical-records/uk/sites-uk-2022.jsonl`: 29 matching historical site-description records; 26 concise non-verbatim editorial summaries (164 words total) are stored separately in `data/research-notes/uk-site-description-summaries.jsonl`. Six records have no substantive site description (three editor/access notes only, three no narrative text). No long source prose is reproduced.
 - Local code sequence: UK-01 through UK-29. Index order is preserved within the TRIZ and Around-TRIZ groups.
 
 ## 2. Important distinction: published Index-UK contains external cross-references
