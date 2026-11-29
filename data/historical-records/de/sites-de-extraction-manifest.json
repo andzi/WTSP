@@ -1,0 +1,18 @@
+{
+  "source_artifact_id": "src-de-sites-html-2024",
+  "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/Sites-DE.html",
+  "source_path": "data/source-captures/unarchived-html/20261129T035758Z/DE/src-de-sites-html-2024/Sites-DE.html",
+  "capture_timestamp_utc": "2026-11-29T04:41:04.563929+00:00",
+  "existing_record_count": 52,
+  "source_anchor_count": 52,
+  "unique_source_codes": 52,
+  "enriched_existing_records": 52,
+  "missing_existing_codes_in_source": [],
+  "source_codes_without_existing_record": [],
+  "duplicate_source_anchors": [],
+  "records_with_narrative": 51,
+  "records_without_substantive_narrative": 1,
+  "de_codes": 36,
+  "dex_codes": 16,
+  "note": "Existing historical record IDs and source order are preserved. Description prose, line HTML, description paragraph HTML and complete source block HTML are added without replacing prior index cross-references or source classification."
+}
