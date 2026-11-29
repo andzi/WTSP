@@ -79,32 +79,40 @@ def sites_records(case, source_path):
             if CODE_RE.match(value) and value.startswith(case + "-"):
                 anchors.append((a, value))
                 break
-    # De-duplicate an anchor that has both name and id.
     seen, unique = set(), []
     for a, code in anchors:
         if code not in seen:
             seen.add(code); unique.append((a, code))
     out = []
     for anchor, code in unique:
-        meta = anchor.find_parent("p")
-        if meta is None:
-            meta = anchor.parent
+        anchor_p = anchor.find_parent("p") or anchor.parent
+        following = []
+        metadata = None
         blockquote = None
-        # The description/note block is normally the first blockquote after the metadata paragraph.
-        for node in meta.next_elements:
-            if isinstance(node, Tag) and node.name == "blockquote":
-                blockquote = node
-                break
-            if isinstance(node, Tag) and node.name == "a":
-                value = node.get("name") or node.get("id") or ""
-                if CODE_RE.match(value) and value.startswith(case + "-") and value != code:
+        for node in anchor_p.next_siblings:
+            if isinstance(node, Tag):
+                # Stop before the next record's code anchor.
+                next_code = None
+                for candidate in node.find_all("a"):
+                    for attr in ("name", "id"):
+                        val = candidate.get(attr, "")
+                        if CODE_RE.match(val) and val.startswith(case + "-") and val != code:
+                            next_code = val
+                            break
+                    if next_code:
+                        break
+                if next_code:
                     break
+                following.append(node)
+                if metadata is None and node.name == "p" and clean_text(node):
+                    metadata = node
+                if node.name == "blockquote" and blockquote is None:
+                    blockquote = node
         links = []
-        for a in (meta.find_all("a") if isinstance(meta, Tag) else []):
-            links.append({"text": clean_text(a), "href_raw": a.get("href")})
-        if blockquote:
-            for a in blockquote.find_all("a"):
-                links.append({"text": clean_text(a), "href_raw": a.get("href")})
+        for container in [metadata, blockquote]:
+            if isinstance(container, Tag):
+                for a in container.find_all("a"):
+                    links.append({"text": clean_text(a), "href_raw": a.get("href")})
         out.append({
             "record_id": f"{case}:sites:{code}",
             "case_code": case,
@@ -112,10 +120,12 @@ def sites_records(case, source_path):
             "source_file": str(source_path),
             "source_record_order": len(out) + 1,
             "original_site_code": code,
-            "metadata_text_raw": clean_text(meta),
-            "metadata_html": str(meta) if isinstance(meta, Tag) else "",
+            "anchor_html": str(anchor_p) if isinstance(anchor_p, Tag) else "",
+            "metadata_text_raw": clean_text(metadata),
+            "metadata_html": str(metadata) if isinstance(metadata, Tag) else "",
             "description_and_notes_text_raw": clean_text(blockquote),
             "description_and_notes_html": str(blockquote) if blockquote else "",
+            "following_source_fragments_html": [str(node) for node in following],
             "links": links,
         })
     return out
