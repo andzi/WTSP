@@ -1,3 +1,5 @@
+> **Superseded on 2026-11-29:** A complete re-open of the primary Index exposed 63 rows across four tables (6/21/30/6), not 60. See [TN3E Index complete rendered-table audit](tn3e-index-complete-rendered-table-audit-2026-11-29.md). The analysis below records the earlier incomplete rendering observation and must not be used as the current row count.
+
 # TN3E Index rendered-row visibility audit
 
 **Audit timestamp:** 2026-11-29T04:09:00+02:00  
