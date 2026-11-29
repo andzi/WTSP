@@ -1,0 +1,1 @@
+<script> alert('jenis keanggotaan anda tidak diperbolehkan men-download dokumen ini');</script>
