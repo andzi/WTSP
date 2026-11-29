@@ -27,7 +27,7 @@
 
 - 15 case folders under `data/historical-records`.
 - 31 historical-record JSONL files.
-- 61 source-artifact manifest records (61 unique IDs).
+- 64 source-artifact manifest records (64 unique IDs); 58 records have primary raw-archive pointers, with 61 archive file references including copies and six failed mirror aliases.
 - 63 source-register entries.
 - UK external-code relationship set: 50 occurrences, 49 unique codes; 49 occurrences resolve to 48 unique captured records; TN3A-04 remains unresolved as an exact coded record.
 - UK Sites editorial summaries are separate from historical raw records: 26 summaries, 164 words total, stored in `data/research-notes/uk-site-description-summaries.jsonl`.
@@ -117,19 +117,19 @@ The 8-file capture was committed by GitHub Actions (archive commit `1248f0c`); t
 
 ## Repository-wide raw HTML source archive — 29 November 2026
 
-A second batch archived 37 additional registered HTML source URLs byte-for-byte at `data/source-captures/unarchived-html/20261129T035758Z/`. It covers JP, TN2A, TN2F, TN3A, TN3E, MY, DE, KR, TW, UK, RUL and WORLD/WORLD-A. All 37 archived paths are present in the Git tree and their tree byte sizes match the capture manifest. The artifact register now contains 55 unique IDs, of which 47 have raw archive references. Two TN3D ogjc mirror URLs failed TLS hostname verification; the equivalent primary www-host pages were archived separately and the mirror failures are explicitly recorded. Six remaining unarchived artifact records are non-HTML formats. See [repository-wide HTML source archive report](tn3-remaining-original-source-archive-2026-11-29.md) and [repository-wide raw HTML archive report](repository-wide-html-source-archive-2026-11-29.md).
+A second batch archived 37 additional registered HTML source URLs byte-for-byte at `data/source-captures/unarchived-html/20261129T035758Z/`. It covers JP, TN2A, TN2F, TN3A, TN3E, MY, DE, KR, TW, UK, RUL and WORLD/WORLD-A. All 37 archived paths are present in the Git tree and their tree byte sizes match the capture manifest. At this capture-sequence checkpoint, the artifact register contained 55 unique IDs, of which 47 had raw archive references. Two TN3D ogjc mirror URLs failed TLS hostname verification; the equivalent primary www-host pages were archived separately and the mirror failures are explicitly recorded. Six remaining unarchived artifact records are non-HTML formats. See [repository-wide HTML source archive report](tn3-remaining-original-source-archive-2026-11-29.md) and [repository-wide raw HTML archive report](repository-wide-html-source-archive-2026-11-29.md).
 
 
 ## Remaining binary-source archive — 29 November 2026
 
 Five additional registered DOCX/PDF sources were archived byte-for-byte at `data/source-captures/unarchived-binary/20261129T040029Z/`: TN2A preliminary DOCX, TN3A preliminary DOCX, DE-03 PDF and two Korea WTSP PDFs. All five returned HTTP 200; their capture-manifest byte counts match Git tree sizes. The TN2A and TN3A preliminary DOCX files were previously marked unavailable but are now captured. Six additional linked survey manuscripts were registered from earlier TN3 capture batches (TN3A2, TN3B, TN3C, TN3D, TN3E and the shared French preliminary source).
 
-Current artifact register: 61 unique records; 59 have raw archive references. Only two records remain without raw bytes: TN3D ogjc mirror aliases (TLS hostname mismatch; primary www-host equivalents are archived separately). The Taiwan LinkedIn announcement page was subsequently captured byte-for-byte at `data/source-captures/unarchived-html/20261129T040157Z/`; all 61 archived file paths, including duplicate manuscript copies, are present in the Git tree and their byte sizes match. See [remaining DOCX/PDF source archive report](remaining-docx-pdf-source-archive-2026-11-29.md).
+At this capture-sequence checkpoint, the artifact register had 61 unique records; 59 had raw archive references. Only two records remain without raw bytes: TN3D ogjc mirror aliases (TLS hostname mismatch; primary www-host equivalents are archived separately). The Taiwan LinkedIn announcement page was subsequently captured byte-for-byte at `data/source-captures/unarchived-html/20261129T040157Z/`; all 61 archived file paths, including duplicate manuscript copies, are present in the Git tree and their byte sizes match. See [remaining DOCX/PDF source archive report](remaining-docx-pdf-source-archive-2026-11-29.md).
 
 
 ## Final registered source-archive check — 29 November 2026
 
-The public Taiwan Stage 3a LinkedIn announcement was captured as a raw `text/html` response (197,628 bytes; HTTP 200) at `data/source-captures/unarchived-html/20261129T040157Z/`. The source-artifact register now has 61 unique records, 59 with raw archive references, and two failed TN3D mirror aliases whose primary-host equivalents are preserved separately. A repository-wide integrity check found all 61 raw archive paths in the Git tree with matching byte sizes. No further registered source artifacts remain without an original-response archive except the two mirror aliases, which are explicitly documented as failures.
+The public Taiwan Stage 3a LinkedIn announcement was captured as a raw `text/html` response (197,628 bytes; HTTP 200) at `data/source-captures/unarchived-html/20261129T040157Z/`. At this capture-sequence checkpoint, the source-artifact register had 61 unique records, 59 with raw archive references, and two failed TN3D mirror aliases whose primary-host equivalents were preserved separately. A repository-wide integrity check found all 61 raw archive paths in the Git tree with matching byte sizes. No further registered source artifacts remain without an original-response archive except the two mirror aliases, which are explicitly documented as failures.
 
 
 ## TN3A2 complete visible source-pair extraction — 29 November 2026
@@ -159,3 +159,10 @@ The preserved primary-host Index HTML exposes 62 coded rows; the Sites HTML expo
 ## TN3C/TN3E source-host provenance correction — 29 November 2026
 
 The 8-file TN3 source-pair capture manifest shows TN3C Index/Sites and TN3E Index/Sites were downloaded from the primary `www.osaka-gu.ac.jp` host, although the initial source-artifact rows still referenced the old `www.ogjc.osaka-gu.ac.jp` URLs. The registry now separates those failed ogjc aliases from primary-host source artifacts. TN3E Sites primary artifact has both capture copies recorded. TN3C extraction records now reference the primary artifact IDs. No raw bytes are attributed to the failed ogjc requests.
+
+
+## Current source-artifact register and extraction status — 29 November 2026
+
+The source-artifact register now contains 64 unique records. There are 58 records with a primary `raw_archive` pointer and 3 additional copy pointers, for 61 source-artifact archive file references; all 61 paths exist in the Git tree and their byte sizes match the registered values. Six old-host aliases remain explicitly unarchived: TN3C Index/Sites, TN3D Index/Sites and TN3E Index/Sites. Their corresponding primary-host pages are preserved under separate artifact IDs; TN3E Sites has two preserved primary-host copies.
+
+Complete visible source-pair extraction now exists for TN3A2 (95 Index / 96 Sites), TN3B (97 / 99), TN3C (99 / 99), and TN3D (139 / 140). TN3E has a separate raw source-visible layer (62 Index / 63 Sites) and its earlier structured 63/63 datasets remain intact. TN3A has not yet been imported as a complete final source pair. The source-pair extraction reports preserve every count discrepancy rather than reconciling by inference.
