@@ -1,6 +1,6 @@
 {
   "generated_on": "2026-11-29",
-  "snapshot_utc": "2026-11-29T14:33:50.468539+00:00",
+  "snapshot_utc": "2026-11-29T14:34:31.089464+00:00",
   "queue_parts": [
     "data/research-queues/homepage-capture-occurrences-part1.json",
     "data/research-queues/homepage-capture-occurrences-part2.json",
@@ -12,13 +12,14 @@
   "duplicate_valid_occurrences": 237,
   "rejected_url_occurrences": 64,
   "capture_checkpoint": {
-    "processed_targets": 120,
+    "processed_targets": 130,
     "total_targets": 761,
-    "remaining_targets": 641,
-    "captured_html_candidates": 79,
-    "failures": 41,
+    "remaining_targets": 631,
+    "captured_html_candidates": 87,
+    "failures": 43,
+    "non_html_responses": 0,
     "redacted_response_bodies": 1,
     "redacted_token_occurrences": 1
   },
-  "interpretation": "Occurrence-level queue from the currently imported historical Index/preliminary datasets. Targets are grouped by normalized HTTP(S) URL while every historical source occurrence remains linked. These are not unique canonical websites. Malformed source URLs remain in the manual-review file. Homepage captures are candidates until final URL/host/content and archive integrity are reviewed."
+  "interpretation": "Occurrence-level queue from currently imported historical Index/preliminary datasets. Targets are grouped by normalized HTTP(S) URL while every historical source occurrence remains linked. These are not unique canonical websites. Malformed source URLs remain in the manual-review file. Homepage captures are candidates until final URL/host/content and archive integrity are reviewed."
 }
