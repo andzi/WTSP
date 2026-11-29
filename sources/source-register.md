@@ -93,3 +93,8 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 
 
 | S56 | Germany TRIZ and Around-TRIZ Sites — country manuscript (Index, descriptions and neglected sites) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html | Toru Nakagawa; posted 16 Dec 2022, updated 29 Dec 2022; 52 Index rows and 14 neglected-site rows captured; detailed site descriptions pending |
+
+
+| S57 | UK TRIZ and Around-TRIZ Sites — Index-UK.html (updated 16 Dec 2022) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html | Toru Nakagawa; posted 2 Mar 2022, updated 16 Dec 2022; 29 local UK-coded records captured; 50 external-code cross-reference rows pending |
+| S58 | UK TRIZ and Around-TRIZ Sites — Sites-UK.html | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Sites-UK.html | Toru Nakagawa; posted and last updated 2 Mar 2022; 29 local site-description records captured as concise summaries |
+| S59 | UK TRIZ and Around-TRIZ Sites — first manuscript page | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/eWTSP-Output-A-uk-UK-220301.html | Toru Nakagawa; posted 2 Mar 2022, updated 16 Dec 2022; editor requests UK colleagues to revise and enhance the first manuscript |
