@@ -424,3 +424,12 @@ The workflow `.github/workflows/archive-linked-source-assets.yml` scans every ar
 - `historical-records/tn3a2/extraction-manifest.json` and `extraction-report.md` — code-level comparison and source count statements.
 
 95 codes match between Index and Sites; TN3A2-07 appears only in Sites. The Index's visible TN3A2-20a row is retained as its own record even though its hyperlink target points to TN3A2-20. The page's Yahoo search-result total (194) and displayed evaluation subtotal (170) remain separate unresolved source claims. Raw HTML row/block fragments are retained in the extracted records, and original response bodies remain in the source-capture archive. This is a historical transcription, not current website verification.
+
+
+## TN3B complete visible source-pair extraction
+
+- `historical-records/tn3b/index-tn3b.jsonl` — 97 visible historical Index rows.
+- `historical-records/tn3b/sites-tn3b.jsonl` — 99 visible Sites anchors and description blocks.
+- `historical-records/tn3b/extraction-manifest.json` and `extraction-report.md` — code-level comparison and source count statements.
+
+All 97 Index codes match Sites anchors; TN3B-09 and TN3B-15 appear only in Sites. The Index's Yahoo search-result total (194) and displayed evaluation subtotal (189) differ by five; this source-level discrepancy remains unresolved. Raw HTML row/block fragments are retained alongside extracted text. This is a historical transcription, not current website verification.
