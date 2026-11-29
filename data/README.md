@@ -260,3 +260,6 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - `relationships/tn3a-preliminary-mindtools-to-tn3a-04-candidate.jsonl` — candidate linkage from a no-code preliminary TN3A MindTools row to the later TN3A-04 UK Index occurrence; exact-code resolution remains unresolved.
 - `schemas/preliminary-code-candidate.schema.json` validates this candidate relationship type.
 - `historical-records/tn3a/preliminary-cross-reference-records.jsonl` preserves the preliminary row without inventing a code.
+
+
+- [Repository-wide source-capture coverage matrix](../docs/research-reports/source-capture-coverage-matrix-2026-11-29.md) — dated snapshot of case-level historical-record and source-artifact coverage.
