@@ -1,0 +1,327 @@
+{
+  "batch_id": "20261129T144506860281Z",
+  "created_utc": "2026-11-29T14:45:32.826862+00:00",
+  "cursor_start": 340,
+  "cursor_end": 350,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.bbs.unibo.eu/",
+      "final_url": "https://www.bbs.unibo.it/en/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 63199,
+      "sha256": "a0c31f73f6d59938504fda7f14aedc23ad68ce5bec26fb978ca3948d4036452b",
+      "attempts": 1,
+      "batch_id": "20261129T144506860281Z",
+      "target_index": 340,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-46",
+          "source_code": "TN3C-46",
+          "site_name_raw": "University of Bologna : BBS (Bologna Business School)",
+          "site_url_raw": "https://www.bbs.unibo.eu/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 63199,
+      "response_sha256": "a0c31f73f6d59938504fda7f14aedc23ad68ce5bec26fb978ca3948d4036452b",
+      "secret_redactions": [],
+      "archive_byte_count": 63199,
+      "archive_sha256": "a0c31f73f6d59938504fda7f14aedc23ad68ce5bec26fb978ca3948d4036452b",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144506860281Z/responses/www.bbs.unibo.it/236e9b0fbc5550a1.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.bcg.com/",
+      "final_url": "https://www.bcg.com/",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 1005872,
+      "sha256": "2ec2f088863c04e13fc3d288018bcaee980513815aa6854b3b0578b64ccc7221",
+      "attempts": 1,
+      "batch_id": "20261129T144506860281Z",
+      "target_index": 341,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-38",
+          "source_code": "TN3E-38",
+          "site_name_raw": "BCG (Boston Consulting Group)",
+          "site_url_raw": "https://www.bcg.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 1005872,
+      "response_sha256": "2ec2f088863c04e13fc3d288018bcaee980513815aa6854b3b0578b64ccc7221",
+      "secret_redactions": [],
+      "archive_byte_count": 1005872,
+      "archive_sha256": "2ec2f088863c04e13fc3d288018bcaee980513815aa6854b3b0578b64ccc7221",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144506860281Z/responses/www.bcg.com/04017eec0d6ea354.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.bdc.ca/",
+      "final_url": "https://www.bdc.ca/en",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 329743,
+      "sha256": "7b835e28bdcd3f3568ae8b516e8477ef37926d1c9b12ef9027ee0d206bec5fd3",
+      "attempts": 1,
+      "batch_id": "20261129T144506860281Z",
+      "target_index": 342,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/preliminary-country-worthy-candidates-2019.jsonl",
+          "historical_record_id": "src-tn3e-preliminary-html-2019:row:06",
+          "source_code": "",
+          "site_name_raw": "BDC (Business Development Bank of Canada)",
+          "site_url_raw": "https://www.bdc.ca/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre3E-Patent-190919.html"
+        }
+      ],
+      "response_byte_count": 329743,
+      "response_sha256": "7b835e28bdcd3f3568ae8b516e8477ef37926d1c9b12ef9027ee0d206bec5fd3",
+      "secret_redactions": [],
+      "archive_byte_count": 329743,
+      "archive_sha256": "7b835e28bdcd3f3568ae8b516e8477ef37926d1c9b12ef9027ee0d206bec5fd3",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144506860281Z/responses/www.bdc.ca/ad21561fb350b43f.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.bigthinkedge.com/",
+      "final_url": "https://bigthink.com/plus/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 334658,
+      "sha256": "95e6b7160107fef6913cffa62496865c1a72590f663240bb437a8c933c09d847",
+      "attempts": 1,
+      "batch_id": "20261129T144506860281Z",
+      "target_index": 343,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-57",
+          "source_code": "TN3A2-57",
+          "site_name_raw": "Big Think Edge",
+          "site_url_raw": "https://www.bigthinkedge.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 334658,
+      "response_sha256": "95e6b7160107fef6913cffa62496865c1a72590f663240bb437a8c933c09d847",
+      "secret_redactions": [],
+      "archive_byte_count": 334658,
+      "archive_sha256": "95e6b7160107fef6913cffa62496865c1a72590f663240bb437a8c933c09d847",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144506860281Z/responses/bigthink.com/d4a2da0119c025fa.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.blueoceanstrategy.com/",
+      "final_url": "https://www.blueoceanstrategy.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 214302,
+      "sha256": "2960498819d51552935654adc14338ca181f528925ea7d8cb5161f5965af5a65",
+      "attempts": 1,
+      "batch_id": "20261129T144506860281Z",
+      "target_index": 344,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-40",
+          "source_code": "TN3D-40",
+          "site_name_raw": "Blue Ocean",
+          "site_url_raw": "https://www.blueoceanstrategy.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 214302,
+      "response_sha256": "2960498819d51552935654adc14338ca181f528925ea7d8cb5161f5965af5a65",
+      "secret_redactions": [],
+      "archive_byte_count": 214302,
+      "archive_sha256": "2960498819d51552935654adc14338ca181f528925ea7d8cb5161f5965af5a65",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144506860281Z/responses/www.blueoceanstrategy.com/43975d5b8ff58c4a.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.bmc.com/",
+      "final_url": "https://www.bmc.com/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": "Tue, 24 Nov 2026 10:22:41 GMT",
+      "etag": null,
+      "byte_count": 124917,
+      "sha256": "fc783fd3392b874859c6a7d7e0ebbaaffca60927253a347f0fc02d86a9fab0a7",
+      "attempts": 1,
+      "batch_id": "20261129T144506860281Z",
+      "target_index": 345,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-108",
+          "source_code": "TN3D-108",
+          "site_name_raw": "BMC",
+          "site_url_raw": "https://www.bmc.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 124917,
+      "response_sha256": "fc783fd3392b874859c6a7d7e0ebbaaffca60927253a347f0fc02d86a9fab0a7",
+      "secret_redactions": [],
+      "archive_byte_count": 124917,
+      "archive_sha256": "fc783fd3392b874859c6a7d7e0ebbaaffca60927253a347f0fc02d86a9fab0a7",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144506860281Z/responses/www.bmc.com/bb738e96e218005e.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.bmj.com/",
+      "final_url": "https://www.bmj.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5546,
+      "error_body_sha256": "dbb7ac9edd92a84e5798be20c587f520895efe7a0fc403a9a4cbaa8cd0031028",
+      "attempts": 1,
+      "batch_id": "20261129T144506860281Z",
+      "target_index": 346,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-98",
+          "source_code": "TN3C-98",
+          "site_name_raw": "BMJ (the BMJ）",
+          "site_url_raw": "https://www.bmj.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.boardofinnovation.com/",
+      "final_url": "https://www.boardofinnovation.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 13721,
+      "sha256": "413657833a176fd3300e8c7388e1c4a14cc5a4c5363dffd23ba37dff522c6ab2",
+      "attempts": 1,
+      "batch_id": "20261129T144506860281Z",
+      "target_index": 347,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-16",
+          "source_code": "TN3A2-16",
+          "site_name_raw": "Board of Innovation",
+          "site_url_raw": "https://www.boardofinnovation.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-62",
+          "source_code": "TN3C-62",
+          "site_name_raw": "Board of Innovation",
+          "site_url_raw": "https://www.boardofinnovation.com",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 13721,
+      "response_sha256": "413657833a176fd3300e8c7388e1c4a14cc5a4c5363dffd23ba37dff522c6ab2",
+      "secret_redactions": [],
+      "archive_byte_count": 13721,
+      "archive_sha256": "413657833a176fd3300e8c7388e1c4a14cc5a4c5363dffd23ba37dff522c6ab2",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144506860281Z/responses/www.boardofinnovation.com/7538314999fc5d59.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.brainstorming.co.uk/",
+      "final_url": "https://www.brainstorming.co.uk/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 52,
+      "error_body_sha256": "889403e5cfbb7981f7a26aced0d7492524e5397d6996f7fccd67562d2a4a71a3",
+      "attempts": 1,
+      "batch_id": "20261129T144506860281Z",
+      "target_index": 348,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-12",
+          "source_code": "TN3A2-12",
+          "site_name_raw": "Brainstorming.co.uk",
+          "site_url_raw": "https://www.brainstorming.co.uk/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.business-online-learning.com/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "attempts": 2,
+      "batch_id": "20261129T144506860281Z",
+      "target_index": 349,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-61",
+          "source_code": "TN3D-61",
+          "site_name_raw": "Business Online Learning （by Martha Begley Schade）",
+          "site_url_raw": "https://www.business-online-learning.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    }
+  ]
+}
