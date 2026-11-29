@@ -206,7 +206,7 @@ The 29 Nov primary-host recovery batch contains 13 HTTP-200 responses with no tr
 
 ## Post-matrix catalog imports and current repository counts (29 Nov 2026)
 
-The source-case table above is the earlier matrix snapshot. Subsequent source-first work has imported the CN, RUL, X1BZ and X2TL source cases, so the earlier folder/file/artifact counts must not be presented as current.
+The source-case table above is the earlier matrix snapshot. Subsequent source-first work has imported the CN, RUL, X1BZ, X2TL and final TN3A source cases, so the earlier folder/file/artifact counts must not be presented as current.
 
 | Added case | Source observations | Index rows | Sites anchors | Pair reconciliation |
 |---|---:|---:|---:|---|
