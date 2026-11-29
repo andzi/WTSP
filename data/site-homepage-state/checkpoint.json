@@ -765,7 +765,7 @@
     "https://www.trizland.ru/",
     "https://www.wallstreetmojo.com/"
   ],
-  "cursor": 140,
+  "cursor": 150,
   "occurrences_by_url": {
     "https://etria.eu/portal/": [
       {
@@ -18723,9 +18723,9 @@
     "source_url_occurrences": 1062,
     "valid_unique_targets": 761,
     "rejected_occurrences": 64,
-    "captured_html_candidates": 93,
+    "captured_html_candidates": 102,
     "non_html_responses": 0,
-    "failures": 47,
+    "failures": 48,
     "redacted_response_bodies": 1,
     "redacted_token_occurrences": 1
   },
@@ -22467,9 +22467,329 @@
       "archive_path": "data/site-homepage-captures/batches/20261129T143433751593Z/responses/www.atos.ai/da55c825b6be01e1.html",
       "homepage_root_path": true,
       "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://avidinvent.com/",
+      "final_url": "https://avidinvent.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": "\"259fe8f27772f0d6ae1529b552c7e083-ssl\"",
+      "byte_count": 4883,
+      "sha256": "36f9a6b67022fe78c5a60f5412407525665134f7a08b1121e5fcca04313aa3ae",
+      "attempts": 1,
+      "batch_id": "20261129T143515227755Z",
+      "target_index": 140,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/preliminary-country-worthy-candidates-2019.jsonl",
+          "historical_record_id": "src-tn3e-preliminary-html-2019:row:09",
+          "source_code": "",
+          "site_name_raw": "Avid Invent",
+          "site_url_raw": "https://avidinvent.com/"
+        }
+      ],
+      "response_byte_count": 4883,
+      "response_sha256": "36f9a6b67022fe78c5a60f5412407525665134f7a08b1121e5fcca04313aa3ae",
+      "secret_redactions": [],
+      "archive_byte_count": 4883,
+      "archive_sha256": "36f9a6b67022fe78c5a60f5412407525665134f7a08b1121e5fcca04313aa3ae",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143515227755Z/responses/avidinvent.com/bbdf4a323ec64ff3.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://azrights.com/",
+      "final_url": "https://www.azrights.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"c01081cb101d55504dadc11538022311\"",
+      "byte_count": 101958,
+      "sha256": "c01081cb101d55504dadc11538022311ce9fbeb556af95b70a35cc08af84d692",
+      "attempts": 1,
+      "batch_id": "20261129T143515227755Z",
+      "target_index": 141,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/preliminary-country-worthy-candidates-2019.jsonl",
+          "historical_record_id": "src-tn3e-preliminary-html-2019:row:14",
+          "source_code": "",
+          "site_name_raw": "Azrights",
+          "site_url_raw": "https://azrights.com/"
+        }
+      ],
+      "response_byte_count": 101958,
+      "response_sha256": "c01081cb101d55504dadc11538022311ce9fbeb556af95b70a35cc08af84d692",
+      "secret_redactions": [],
+      "archive_byte_count": 101958,
+      "archive_sha256": "c01081cb101d55504dadc11538022311ce9fbeb556af95b70a35cc08af84d692",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143515227755Z/responses/www.azrights.com/213e71bb13bd2067.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://balaramadurai.net/",
+      "final_url": "https://balaramadurai.net/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Wed, 30 Sep 2026 04:31:06 GMT",
+      "etag": "\"61bfb9be3a958207dc31abe8cf07a7f2eb20789c99427d3b9f275a7c4c0bdf4f\"",
+      "byte_count": 43991,
+      "sha256": "3660e657f00032a13505bbc5c382c7e3508c98bcefb7c76c29aaeecce320c511",
+      "attempts": 1,
+      "batch_id": "20261129T143515227755Z",
+      "target_index": 142,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:67",
+          "source_code": "",
+          "site_name_raw": "Dr. Bala Ramadurai",
+          "site_url_raw": "https://balaramadurai.net/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:67",
+          "source_code": "",
+          "site_name_raw": "Dr. Bala Ramadurai",
+          "site_url_raw": "https://balaramadurai.net/"
+        }
+      ],
+      "response_byte_count": 43991,
+      "response_sha256": "3660e657f00032a13505bbc5c382c7e3508c98bcefb7c76c29aaeecce320c511",
+      "secret_redactions": [],
+      "archive_byte_count": 43991,
+      "archive_sha256": "3660e657f00032a13505bbc5c382c7e3508c98bcefb7c76c29aaeecce320c511",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143515227755Z/responses/balaramadurai.net/c49425728a461b34.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://betterhumans.coach.me/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T143515227755Z",
+      "target_index": 143,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-11",
+          "source_code": "TN3A2-11",
+          "site_name_raw": "Better Human (in Medium）",
+          "site_url_raw": "https://betterhumans.coach.me"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://bia.ca/",
+      "final_url": "https://bia.ca/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 62993,
+      "sha256": "2ab1703da4bf75a2dd6470f36824abcae8fc74535fc0225601a45a52678e8630",
+      "attempts": 1,
+      "batch_id": "20261129T143515227755Z",
+      "target_index": 144,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-86",
+          "source_code": "TN3D-86",
+          "site_name_raw": "BIA (Business Improvement Architects)",
+          "site_url_raw": "https://bia.ca/"
+        }
+      ],
+      "response_byte_count": 62993,
+      "response_sha256": "2ab1703da4bf75a2dd6470f36824abcae8fc74535fc0225601a45a52678e8630",
+      "secret_redactions": [],
+      "archive_byte_count": 62993,
+      "archive_sha256": "2ab1703da4bf75a2dd6470f36824abcae8fc74535fc0225601a45a52678e8630",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143515227755Z/responses/bia.ca/60edefcb62c308ad.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://blog.ed.ted.com/",
+      "final_url": "https://ed.ted.com/blog/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"fd4fcced71d3c2c581eda15ed0625d9d\"",
+      "byte_count": 160051,
+      "sha256": "fd4fcced71d3c2c581eda15ed0625d9dfdc476d0d755b588572a7b006ee9fe21",
+      "attempts": 1,
+      "batch_id": "20261129T143515227755Z",
+      "target_index": 145,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-62",
+          "source_code": "TN3A2-62",
+          "site_name_raw": "TED - Ideas Worth Spreading ： TED-ED Blog",
+          "site_url_raw": "https://blog.ed.ted.com/"
+        }
+      ],
+      "response_byte_count": 160051,
+      "response_sha256": "fd4fcced71d3c2c581eda15ed0625d9dfdc476d0d755b588572a7b006ee9fe21",
+      "secret_redactions": [],
+      "archive_byte_count": 160051,
+      "archive_sha256": "fd4fcced71d3c2c581eda15ed0625d9dfdc476d0d755b588572a7b006ee9fe21",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143515227755Z/responses/ed.ted.com/bc12b0d74ce7cb5b.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://blog.hypeinnovation.com/",
+      "final_url": "https://www.hypeinnovation.com/blog",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Fri, 27 Nov 2026 13:22:51 GMT",
+      "etag": null,
+      "byte_count": 162963,
+      "sha256": "9f58d77a12cc4eb79eb4511ae2ebc551cdc57f8d46ca7bdaa268d67422c1077e",
+      "attempts": 1,
+      "batch_id": "20261129T143515227755Z",
+      "target_index": 146,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:66",
+          "source_code": "",
+          "site_name_raw": "HYPE Innovation Blog",
+          "site_url_raw": "https://blog.hypeinnovation.com/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:66",
+          "source_code": "",
+          "site_name_raw": "HYPE Innovation Blog",
+          "site_url_raw": "https://blog.hypeinnovation.com/"
+        }
+      ],
+      "response_byte_count": 162963,
+      "response_sha256": "9f58d77a12cc4eb79eb4511ae2ebc551cdc57f8d46ca7bdaa268d67422c1077e",
+      "secret_redactions": [],
+      "archive_byte_count": 162963,
+      "archive_sha256": "9f58d77a12cc4eb79eb4511ae2ebc551cdc57f8d46ca7bdaa268d67422c1077e",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143515227755Z/responses/www.hypeinnovation.com/7cf3e1f50176d353.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://blog.iqmatrix.com/",
+      "final_url": "https://blog.iqmatrix.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12116,
+      "sha256": "33771f5746f9ef47fc8291ccfd9fbc3269582d77cd7d1e4ae7e5026fdaed67b5",
+      "attempts": 1,
+      "batch_id": "20261129T143515227755Z",
+      "target_index": 147,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-42",
+          "source_code": "TN3A2-42",
+          "site_name_raw": "IQ Matrix (by Adam Sicinski)",
+          "site_url_raw": "https://blog.iqmatrix.com/"
+        }
+      ],
+      "response_byte_count": 12116,
+      "response_sha256": "33771f5746f9ef47fc8291ccfd9fbc3269582d77cd7d1e4ae7e5026fdaed67b5",
+      "secret_redactions": [],
+      "archive_byte_count": 12116,
+      "archive_sha256": "33771f5746f9ef47fc8291ccfd9fbc3269582d77cd7d1e4ae7e5026fdaed67b5",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143515227755Z/responses/blog.iqmatrix.com/cb77240e9a398f5d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://blog.naver.com/PostList.naver?blogId=sh1080&categoryNo=28&parentCategoryNo=28&skinType=&skinId=&from=menu",
+      "final_url": "https://blog.naver.com/PostList.naver?blogId=sh1080&categoryNo=28&parentCategoryNo=28&skinType=&skinId=&from=menu",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 517368,
+      "sha256": "eda8d9fd33a16dbbbdd051b7845689ed9fd6f3e02e8a3f898378c78a7c62cf66",
+      "attempts": 1,
+      "batch_id": "20261129T143515227755Z",
+      "target_index": 148,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-19",
+          "source_code": "KR-19",
+          "site_name_raw": "TRIZ Q Creative Center",
+          "site_url_raw": "https://blog.naver.com/PostList.naver?blogId=sh1080&categoryNo=28&parentCategoryNo=28&skinType=&skinId=&from=menu"
+        }
+      ],
+      "response_byte_count": 517368,
+      "response_sha256": "eda8d9fd33a16dbbbdd051b7845689ed9fd6f3e02e8a3f898378c78a7c62cf66",
+      "secret_redactions": [],
+      "archive_byte_count": 517368,
+      "archive_sha256": "eda8d9fd33a16dbbbdd051b7845689ed9fd6f3e02e8a3f898378c78a7c62cf66",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143515227755Z/responses/blog.naver.com/bca91eb556212902.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://blogs.microsoft.com/",
+      "final_url": "https://blogs.microsoft.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 147555,
+      "sha256": "842ce5c58d4449801a694666dc5245907a17453fe7046b9f47f68a209b7090db",
+      "attempts": 1,
+      "batch_id": "20261129T143515227755Z",
+      "target_index": 149,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-51",
+          "source_code": "TN3E-51",
+          "site_name_raw": "Microsoft : Official Blog",
+          "site_url_raw": "https://blogs.microsoft.com/"
+        }
+      ],
+      "response_byte_count": 147555,
+      "response_sha256": "842ce5c58d4449801a694666dc5245907a17453fe7046b9f47f68a209b7090db",
+      "secret_redactions": [],
+      "archive_byte_count": 147555,
+      "archive_sha256": "842ce5c58d4449801a694666dc5245907a17453fe7046b9f47f68a209b7090db",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143515227755Z/responses/blogs.microsoft.com/6bb864602986d830.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
     }
   ],
-  "updated_utc": "2026-11-29T14:34:59.883506+00:00",
-  "last_batch_id": "20261129T143433751593Z",
+  "updated_utc": "2026-11-29T14:35:22.488191+00:00",
+  "last_batch_id": "20261129T143515227755Z",
   "complete": false
 }
