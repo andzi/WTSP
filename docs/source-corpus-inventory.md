@@ -310,3 +310,8 @@ The targeted TN3C Index subset now contains 18 records: two earlier captures plu
 ### TN3D cross-reference subset update (2026-11-29)
 
 The targeted TN3D Index subset now contains seven records, including TN3D-04 (Project Smart) and TN3D-43 (MindTools) added from the UK Index audit. TN3D-43's current source note includes TN3A2-22 and TN3B-34; the older UK Index points to TN3A-04 and TN3B-34. The TN3D import remains partial. See the [UK cross-catalog resolution report](research-reports/uk-index-cross-catalog-resolution-2026-11-29.md).
+
+
+### TN3E cross-reference subset update (2026-11-29)
+
+The targeted TN3E Index subset now contains 13 records: one earlier capture plus 12 added from the UK Index audit. TN3E-45 and TN3E-54 are in the source's deleted-from-World-Catalogs section with `△←□`, while the UK Index retains `□`. TN3E-53 also has an evaluation transition. The full TN3E import remains pending; see the [UK cross-catalog resolution report](research-reports/uk-index-cross-catalog-resolution-2026-11-29.md).
