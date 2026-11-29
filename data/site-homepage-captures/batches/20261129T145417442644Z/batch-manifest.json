@@ -1,0 +1,331 @@
+{
+  "batch_id": "20261129T145417442644Z",
+  "created_utc": "2026-11-29T14:54:28.901519+00:00",
+  "cursor_start": 570,
+  "cursor_end": 580,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.project-management-prepcast.com/",
+      "final_url": "https://www.project-management-prepcast.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 14:54:17 GMT",
+      "etag": null,
+      "byte_count": 166801,
+      "sha256": "a1e18d0e3cad85b557164d7fca98e010dc8b5d29d14117e490033b7c83b80b91",
+      "attempts": 1,
+      "batch_id": "20261129T145417442644Z",
+      "target_index": 570,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-117",
+          "source_code": "TN3D-117",
+          "site_name_raw": "PM (Project Management) PrepCast (OSP International LLC)",
+          "site_url_raw": "https://www.project-management-prepcast.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 166801,
+      "response_sha256": "a1e18d0e3cad85b557164d7fca98e010dc8b5d29d14117e490033b7c83b80b91",
+      "secret_redactions": [],
+      "archive_byte_count": 166801,
+      "archive_sha256": "a1e18d0e3cad85b557164d7fca98e010dc8b5d29d14117e490033b7c83b80b91",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145417442644Z/responses/www.project-management-prepcast.com/0131aaea4cf3c8a8.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.project-management-skills.com/",
+      "final_url": "https://www.project-management-skills.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 17837,
+      "sha256": "182f3bc04d05034db82dd6bb49573cb05b138aec160ae108e342c1edc6f2fbcc",
+      "attempts": 1,
+      "batch_id": "20261129T145417442644Z",
+      "target_index": 571,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-89",
+          "source_code": "TN3D-89",
+          "site_name_raw": "Project Management Skills (Michael Martinez)",
+          "site_url_raw": "https://www.project-management-skills.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 17837,
+      "response_sha256": "182f3bc04d05034db82dd6bb49573cb05b138aec160ae108e342c1edc6f2fbcc",
+      "secret_redactions": [],
+      "archive_byte_count": 17837,
+      "archive_sha256": "182f3bc04d05034db82dd6bb49573cb05b138aec160ae108e342c1edc6f2fbcc",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145417442644Z/responses/www.project-management-skills.com/a5456fb9e78c0d99.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.projectmanager.com/",
+      "final_url": "https://www.projectmanager.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 137730,
+      "sha256": "c26bbf5d1b5c831b4f69f4f02a9dcaf24f5ceb62545dd305086387aedcf420d7",
+      "attempts": 1,
+      "batch_id": "20261129T145417442644Z",
+      "target_index": 572,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-37",
+          "source_code": "TN3D-37",
+          "site_name_raw": "Project Manager",
+          "site_url_raw": "https://www.projectmanager.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 137730,
+      "response_sha256": "c26bbf5d1b5c831b4f69f4f02a9dcaf24f5ceb62545dd305086387aedcf420d7",
+      "secret_redactions": [],
+      "archive_byte_count": 137730,
+      "archive_sha256": "c26bbf5d1b5c831b4f69f4f02a9dcaf24f5ceb62545dd305086387aedcf420d7",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145417442644Z/responses/www.projectmanager.com/7001740fb9efff05.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.projectsmart.co.uk/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T145417442644Z",
+      "target_index": 573,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-04",
+          "source_code": "TN3D-04",
+          "site_name_raw": "Project Smart",
+          "site_url_raw": "https://www.projectsmart.co.uk/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.prv.se/",
+      "final_url": "https://www.prv.se/sv/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 14:54:21 GMT",
+      "etag": null,
+      "byte_count": 214313,
+      "sha256": "8b2a5fa5e653ec4ab9fabfc187f66332893336edeccdd5d3b7f3c09c2233cdc5",
+      "attempts": 1,
+      "batch_id": "20261129T145417442644Z",
+      "target_index": 574,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-29",
+          "source_code": "TN3E-29",
+          "site_name_raw": "PRV (Swedish Intellectual Property Office)",
+          "site_url_raw": "https://www.prv.se/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 214313,
+      "response_sha256": "8b2a5fa5e653ec4ab9fabfc187f66332893336edeccdd5d3b7f3c09c2233cdc5",
+      "secret_redactions": [],
+      "archive_byte_count": 214313,
+      "archive_sha256": "8b2a5fa5e653ec4ab9fabfc187f66332893336edeccdd5d3b7f3c09c2233cdc5",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145417442644Z/responses/www.prv.se/5d3742ac25a77469.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.pyx4.com/",
+      "final_url": "https://pyx4.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 06:09:19 GMT",
+      "etag": null,
+      "byte_count": 366488,
+      "sha256": "c62f3521deb02a5027221836761db75df1fee2202155733878ef9758bbbec256",
+      "attempts": 1,
+      "batch_id": "20261129T145417442644Z",
+      "target_index": 575,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-75",
+          "source_code": "TN3D-75",
+          "site_name_raw": "PYX4",
+          "site_url_raw": "https://www.pyx4.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 366488,
+      "response_sha256": "c62f3521deb02a5027221836761db75df1fee2202155733878ef9758bbbec256",
+      "secret_redactions": [],
+      "archive_byte_count": 366488,
+      "archive_sha256": "c62f3521deb02a5027221836761db75df1fee2202155733878ef9758bbbec256",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145417442644Z/responses/pyx4.com/9c0c77d975d60797.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.qad.com/",
+      "final_url": "https://www.qad.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Thu, 26 Nov 2026 13:02:22 GMT",
+      "etag": null,
+      "byte_count": 200579,
+      "sha256": "eabc0524e6bd369c98f52fca0b335f1d2fd648ba13d2bbd09da1513d9fe2ff59",
+      "attempts": 1,
+      "batch_id": "20261129T145417442644Z",
+      "target_index": 576,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-103",
+          "source_code": "TN3D-103",
+          "site_name_raw": "QAD",
+          "site_url_raw": "https://www.qad.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 200579,
+      "response_sha256": "eabc0524e6bd369c98f52fca0b335f1d2fd648ba13d2bbd09da1513d9fe2ff59",
+      "secret_redactions": [],
+      "archive_byte_count": 200579,
+      "archive_sha256": "eabc0524e6bd369c98f52fca0b335f1d2fd648ba13d2bbd09da1513d9fe2ff59",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145417442644Z/responses/www.qad.com/9c0d96c6c9fb1dea.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.qbyv.com/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.qbyv.com'. (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T145417442644Z",
+      "target_index": 577,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-90",
+          "source_code": "TN3D-90",
+          "site_name_raw": "Quality by Vision",
+          "site_url_raw": "https://www.qbyv.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.qfdi.org/",
+      "final_url": "https://www.qfdi.org/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"42c15fb8e20a7d7f6eada88f57cc674c\"",
+      "byte_count": 84185,
+      "sha256": "7c04d25d8cc2d9000962667ca4ad6a596ee581da3961c2e4c7905a0cebe3ba3a",
+      "attempts": 1,
+      "batch_id": "20261129T145417442644Z",
+      "target_index": 578,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:041",
+          "source_code": "",
+          "site_name_raw": "The QFD (Quality Functional Deployment) Institute",
+          "site_url_raw": "https://www.qfdi.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-41",
+          "source_code": "TN2A-41",
+          "site_name_raw": "QFDI (The Quality Functional Deployment Institute",
+          "site_url_raw": "https://www.qfdi.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        }
+      ],
+      "response_byte_count": 84185,
+      "response_sha256": "7c04d25d8cc2d9000962667ca4ad6a596ee581da3961c2e4c7905a0cebe3ba3a",
+      "secret_redactions": [],
+      "archive_byte_count": 84185,
+      "archive_sha256": "7c04d25d8cc2d9000962667ca4ad6a596ee581da3961c2e4c7905a0cebe3ba3a",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145417442644Z/responses/www.qfdi.org/56ca32650eebc60c.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.qima.com/",
+      "final_url": "https://www.qima.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "\"17t8t2ip5v47kn4\"",
+      "byte_count": 353472,
+      "sha256": "be46030389b0297709f11c003dea4a76fb6e4a90c75d0a511eeb8226320bf17f",
+      "attempts": 1,
+      "batch_id": "20261129T145417442644Z",
+      "target_index": 579,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-62",
+          "source_code": "TN3D-62",
+          "site_name_raw": "QIMA",
+          "site_url_raw": "https://www.qima.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 353472,
+      "response_sha256": "be46030389b0297709f11c003dea4a76fb6e4a90c75d0a511eeb8226320bf17f",
+      "secret_redactions": [],
+      "archive_byte_count": 353472,
+      "archive_sha256": "be46030389b0297709f11c003dea4a76fb6e4a90c75d0a511eeb8226320bf17f",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145417442644Z/responses/www.qima.com/af5d94e83a3a4146.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
