@@ -59,3 +59,8 @@ See the [MY/TW Sites subset reconciliation report](my-tw-sites-subset-reconcilia
 
 
 See the [DE Sites-DE source discovery report](de-sites-source-discovery-2026-11-29.md) for the verified source page and its 52-code coverage statement.
+
+
+## TN3B–TN3E Index source re-access checkpoint
+
+The primary WTSP HTML Index pages are now reachable for TN3B, TN3C, TN3D and TN3E; TN3C/D/E required switching from the registered ogjc host to the corresponding www host. Full row-level imports remain pending. The source pages expose count arithmetic differences (TN3B: 172 stated vs 171 interim grade total; TN3C: 207 vs 206; TN3D: 223 preliminary vs 217 interim grades, of which 140 are ◎/○/□; TN3E: 95 visited/used vs 92 interim grade total). See [TN3B–TN3E Index source re-access report](tn3bcde-index-source-reaccess-2026-11-29.md).
