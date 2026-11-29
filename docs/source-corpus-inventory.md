@@ -276,7 +276,7 @@ The Germany manuscript's separate neglected-sites table contains 14 visible rows
 
 ## UK TRIZ and Around-TRIZ source pair — Stage 4b (2022)
 
-The published Index-UK page has 79 table rows: 29 UK-coded entries (15 TRIZ, 14 Around-TRIZ) plus 50 rows carrying external TN2A/TN2F/TN3 codes. The 29 local UK records and their 29 Sites-UK descriptions are captured separately. The external-code rows are captured separately as cross-catalog occurrences; they are not merged into UK identities.
+The published Index-UK page has 79 table rows: 29 UK-coded entries (15 TRIZ, 14 Around-TRIZ) plus 50 rows carrying external TN2A/TN2F/TN3 codes. The 29 local UK records and their 29 Sites-UK historical description records are captured separately. The 26 concise non-verbatim editorial summaries (164 words total) are stored in `data/research-notes/uk-site-description-summaries.jsonl`, outside the historical raw records. The external-code rows are captured separately as cross-catalog occurrences; they are not merged into UK identities.
 
 Index-UK was updated 16 Dec 2022; Sites-UK footer says 2 Mar 2022. Several evaluation/role differences between the components are preserved. See [UK Stage 4b capture report](research-reports/uk-stage4b-source-pair-capture-2026-11-29.md).
 
