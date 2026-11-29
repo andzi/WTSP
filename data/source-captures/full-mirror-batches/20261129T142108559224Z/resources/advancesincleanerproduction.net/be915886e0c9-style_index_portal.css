@@ -1,0 +1,325 @@
+/* ========================================
+   ESTILOS GLOBAIS
+   ======================================== */
+
+/* Aplica box-sizing globalmente */
+* {
+    box-sizing: border-box;
+}
+
+/* Estilo global do body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff; /* Fundo branco */
+    overflow-x: hidden; /* Impede rolagem horizontal */
+}
+
+/* ========================================
+   CABEÇALHOS
+   ======================================== */
+
+/* Estilo dos cabeçalhos */
+.header {
+    width: 100%;
+    background-color: #fff; /* Fundo branco */
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px dotted #ccc; /* Linha pontilhada cinza */
+}
+
+.header-item img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Fonte do cabeçalho (Call for Papers) */
+.header-font {
+    font-family: Verdana, Geneva, sans-serif;
+    line-height: 0.2em;
+    font-size: 40px;
+    font-weight: bold;
+    color: #F00; /* Vermelho */
+}
+
+/* ========================================
+   TABELA VÍDEO/IMAGEM - 70% COM PROPORÇÃO 16:9
+   COM COLUNA CENTRAL DE SEPARAÇÃO
+   ======================================== */
+
+/* Container da tabela - AJUSTE AUTOMÁTICO AO CONTEÚDO */
+.video-image-table {
+    width: auto; /* ← MUDADO de 70% para auto */
+    max-width: 1200px; /* Largura máxima */
+    margin: 0 auto; /* Centraliza a tabela na página */
+    border-collapse: collapse;
+}
+
+.video-image-table td {
+    vertical-align: middle; /* Centraliza verticalmente */
+    padding: 0; /* Remove padding padrão */
+}
+
+/* ========================================
+   VÍDEO - PROPORÇÃO 16:9
+   ======================================== */
+
+/* Estilo do vídeo embed - Proporção 16:9 */
+.embed-container { 
+    position: relative; 
+    padding-bottom: 56.25%; /* Proporção 16:9 */
+    height: 0; 
+    overflow: hidden; 
+    width: 100%; /* Ocupa toda a largura da célula */
+    margin: 0 auto; /* Centraliza */
+    background-color: #000; /* Fundo preto */
+} 
+
+.embed-container iframe,
+.embed-container object,
+.embed-container embed { 
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    width: 100%;
+    height: 100%;
+}
+
+/* ========================================
+   IMAGEM - PROPORÇÃO 16:9
+   ======================================== */
+
+/* Container da imagem - MESMA ESTRUTURA EXATA DO VÍDEO */
+.image-container {
+    position: relative;
+    padding-bottom: 56.25%; /* MESMA proporção 16:9 do vídeo */
+    height: 0;
+    overflow: hidden;
+    width: 100%; /* Ocupa toda a largura da célula */
+    margin: 0 auto; /* Centraliza */
+    background-color: #000; /* Fundo preto igual ao vídeo */
+}
+
+.image-container a {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.image-container img {
+    width: 100%; /* Largura total */
+    height: 100%; /* Altura total */
+    object-fit: cover; /* Preenche o espaço mantendo proporção */
+    object-position: center; /* Centraliza a imagem */
+}
+
+/* ========================================
+   SEÇÕES PRINCIPAIS (4 COLUNAS)
+   ======================================== */
+
+/* Layout das seções */
+.sections-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 colunas */
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Estilo das seções */
+.section {
+    padding: 20px;
+    border-radius: 5px;
+    background-color: #f5f5f5; /* Fundo cinza claro */
+}
+
+/* Estilo da barra de título da seção */
+.section-title {
+    color: #fff; /* Letras brancas */
+    font-size: 1.2rem;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Cores para cada seção */
+#section1 .section-title { background-color: #28a745; } /* Verde */
+#section2 .section-title { background-color: #dc3545; } /* Vermelho */
+#section3 .section-title { background-color: #ff7f00; } /* Laranja */
+#section4 .section-title { background-color: #007BFF; } /* Azul */
+#section5 .section-title { background-color: #28a745; } /* Verde */
+
+/* Ajustando a cor do texto e dos links de cada seção */
+#section1 .content, #section1 .content a { color: #28a745; }
+#section2 .content, #section2 .content a { color: #dc3545; }
+#section3 .content, #section3 .content a { color: #ff7f00; }
+#section4 .content, #section4 .content a { color: #007BFF; }
+#section5 .content, #section5 .content a { color: #28a745; }
+
+/* Estilo do conteúdo de cada seção */
+.content {
+    font-size: 1rem;
+    line-height: 1.5;
+    padding-left: 2%;
+}
+
+/* Ajuste para os links */
+.content a {
+    text-decoration: none; /* Remove sublinhado */
+}
+
+.content a:hover {
+    text-decoration: underline; /* Sublinhado ao passar o mouse */
+    opacity: 0.8;
+}
+
+/* ========================================
+   SEÇÃO FINAL (GALERIA)
+   ======================================== */
+
+/* Seção final */
+.final-section {
+    width: 100%;
+    background-color: #fff;
+    padding: 5px 0 30px 0;
+    text-align: center;
+    border-top: 2px dotted #ccc;
+    border-bottom: 2px dotted #ccc;
+}
+
+.final-section-font {
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 1.8em;
+    font-weight: bold;
+    margin-bottom: 2em;
+    color: #006; /* Azul escuro */
+}
+
+.fonte_preta {
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 1.5em;
+    font-weight: normal;
+    color: #000;
+    line-height: 1em;
+}
+
+/* Galeria de imagens */
+.gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    width: 70%;
+    margin: 0 auto;
+}
+
+.row img {
+    width: 120px;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* ========================================
+   RODAPÉ
+   ======================================== */
+
+/* Estilo do footer */
+footer {
+    margin-top: 30px;
+    padding: 3px;
+    background-color: #090; /* Verde */
+    color: white;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+   ======================================== */
+
+/* Media Query para telas menores que 768px */
+@media (max-width: 768px) {
+    /* Seções em 2 colunas */
+    .sections-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* Tabela vídeo/imagem volta para 100% em telas pequenas */
+    .video-image-table {
+        width: 100% !important;
+    }
+    
+    /* Tabela vídeo/imagem empilhada verticalmente */
+    .video-image-table,
+    .video-image-table tbody,
+    .video-image-table tr,
+    .video-image-table td {
+        display: block;
+        width: 100% !important;
+    }
+    
+    .video-image-table td {
+        margin-bottom: 20px;
+    }
+    
+    /* Esconde a coluna central em mobile */
+    .video-image-table td:nth-child(2) {
+        display: none;
+    }
+    
+    /* Ajuste da fonte do cabeçalho */
+    .header-font {
+        font-size: 30px;
+        line-height: 1em;
+    }
+    
+    /* Ajuste da fonte da seção final */
+    .final-section-font {
+        font-size: 1.4em;
+        margin-bottom: 1.5em;
+    }
+    
+    /* Galeria vertical */
+    .gallery {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .gallery .row {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .gallery img {
+        width: 80%;
+    }
+}
+
+/* Media Query para telas menores que 480px */
+@media (max-width: 480px) {
+    /* Seções em 1 coluna */
+    .sections-container {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Ajuste da fonte do cabeçalho */
+    .header-font {
+        font-size: 20px;
+        line-height: 1.2em;
+    }
+    
+    /* Galeria com imagens em largura total */
+    .gallery img {
+        width: 100%;
+    }
+}
