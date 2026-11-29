@@ -5,23 +5,24 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 
 | Country | HTML pages captured | Queue remaining | Failures | Unresolved local HTML links | Complete |
 |---|---:|---:|---:|---:|---|
+| China P.R. (CN) | 2 | 0 | 0 | 0 | YES |
 | Japan (JP) | 5 | 0 | 0 | 0 | YES |
 
 ## Current batch
 
-- Country: Japan (JP)
+- Country: China P.R. (CN)
 - Batch size: 5
-- Captured HTML pages: 5
+- Captured HTML pages: 2
 - Remaining in this country queue: 0
 - Failures: 0
 - Unresolved same-country HTML links: 0
-- Skipped dead source links (404): 1
+- Skipped dead source links (404): 0
 - Complete: YES
 
 ## Source record
 
-- Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/
-- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Index-JP.html, https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Sites-JP.html
+- Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/
+- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html, https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Sites-CN.html
 
 ## Failed URLs
 
@@ -29,4 +30,4 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 
 ## Skipped dead source links (404)
 
-- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/World-A-TRIZSites-Catalogs.html — obsolete empty placeholder anchor; source returns 404
+- None
