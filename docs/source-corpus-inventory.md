@@ -148,7 +148,7 @@ The TN2A final index references TN3B-04 (SlideShare), TN3B-07 (The TRIZ Journal)
 
 ## TN2A preliminary/final comparison
 
-The 62 visible preliminary 2A rows and 49 visible final TN2A rows have been compared by hostname for research purposes: 47 matches, 15 visible preliminary-only △ records, and two later-inserted final records (TN2A-47 and TN2A-48). The preliminary page declares 81 top-ranked sites, leaving 19 rows not visible (1 □, 18 △). The missing preliminary □ may be the same underlying record implied by the final Index's one-row □ discrepancy; this is a plausible arithmetic reconciliation, not a verified identity. See [TN2A preliminary-to-final comparison report](research-reports/tn2a-preliminary-final-comparison-2026-11-29.md). This comparison does not merge or delete source records.
+The 62 visible preliminary 2A rows and 49 visible final TN2A rows have been compared using normalized hostnames (scheme/www/embedded whitespace removed for comparison only): 47 matches, 15 visible preliminary-only △ records, and two later-inserted final records (TN2A-47 and TN2A-48). The 47 matches are stored in data/relationships/tn2a-preliminary-to-final-crosswalk.jsonl. The preliminary page declares 81 top-ranked sites, leaving 19 rows not visible (1 □, 18 △). The missing preliminary □ may be the same underlying record implied by the final Index's one-row □ discrepancy; this is a plausible arithmetic reconciliation, not a verified identity. See [TN2A preliminary-to-final comparison report](research-reports/tn2a-preliminary-final-comparison-2026-11-29.md). This comparison does not merge or delete source records.
 
 ## TN2A preliminary survey artifact
 
