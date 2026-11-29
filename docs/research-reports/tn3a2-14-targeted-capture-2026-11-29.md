@@ -1,4 +1,4 @@
-# TN3A2-14 targeted cross-reference capture
+# TN3A2 targeted cross-reference captures
 
 **Capture timestamp:** 2026-11-29T03:11:10+02:00  
 **Source:** TN3A2 World Index — Creative Think Method (English, worldwide).  
