@@ -1,0 +1,319 @@
+{
+  "batch_id": "20261129T143715266328Z",
+  "created_utc": "2026-11-29T14:37:25.983196+00:00",
+  "cursor_start": 170,
+  "cursor_end": 180,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://drewboyd.com/",
+      "final_url": "https://drewboyd.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 05:42:16 GMT",
+      "etag": null,
+      "byte_count": 281076,
+      "sha256": "00249b0aabac799fac3699ad97912766bea3f9513f9a2238760ab512f9314026",
+      "attempts": 1,
+      "batch_id": "20261129T143715266328Z",
+      "target_index": 170,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-89",
+          "source_code": "TN3A2-89",
+          "site_name_raw": "Drew Boyd Innovator",
+          "site_url_raw": "https://drewboyd.com/"
+        }
+      ],
+      "response_byte_count": 281076,
+      "response_sha256": "00249b0aabac799fac3699ad97912766bea3f9513f9a2238760ab512f9314026",
+      "secret_redactions": [],
+      "archive_byte_count": 281076,
+      "archive_sha256": "00249b0aabac799fac3699ad97912766bea3f9513f9a2238760ab512f9314026",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143715266328Z/responses/drewboyd.com/f4b08c7d50776f52.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://dschool.stanford.edu/",
+      "final_url": "https://dschool.stanford.edu/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 339588,
+      "sha256": "951094ee4da002bcbf881d895991850fe357e34af42514f7edace2a8ae5c8447",
+      "attempts": 1,
+      "batch_id": "20261129T143715266328Z",
+      "target_index": 171,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-01",
+          "source_code": "TN3A2-01",
+          "site_name_raw": "Stanford d.school",
+          "site_url_raw": "https://dschool.stanford.edu/"
+        }
+      ],
+      "response_byte_count": 339588,
+      "response_sha256": "951094ee4da002bcbf881d895991850fe357e34af42514f7edace2a8ae5c8447",
+      "secret_redactions": [],
+      "archive_byte_count": 339588,
+      "archive_sha256": "951094ee4da002bcbf881d895991850fe357e34af42514f7edace2a8ae5c8447",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143715266328Z/responses/dschool.stanford.edu/a9aa234b9de0b135.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://dspace.lib.cranfield.ac.uk/",
+      "final_url": "https://dspace.lib.cranfield.ac.uk/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 404017,
+      "sha256": "b9b578a5c19b4c0993ea85fcb2a29e2866b3feed339ad91673be0b9db4748aef",
+      "attempts": 1,
+      "batch_id": "20261129T143715266328Z",
+      "target_index": 172,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-12",
+          "source_code": "UK-12",
+          "site_name_raw": "Cranfield University: CERES (Research Repository)",
+          "site_url_raw": "https://dspace.lib.cranfield.ac.uk/"
+        }
+      ],
+      "response_byte_count": 404017,
+      "response_sha256": "b9b578a5c19b4c0993ea85fcb2a29e2866b3feed339ad91673be0b9db4748aef",
+      "secret_redactions": [],
+      "archive_byte_count": 404017,
+      "archive_sha256": "b9b578a5c19b4c0993ea85fcb2a29e2866b3feed339ad91673be0b9db4748aef",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143715266328Z/responses/dspace.lib.cranfield.ac.uk/72a866e7dd1b58ea.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://ec.europa.eu/jrc/en",
+      "final_url": "https://joint-research-centre.ec.europa.eu/select-language?destination=/node/10050",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 17676,
+      "sha256": "d6c47ba50ed1f053cd8ad63b95b7b36c5132813ba35f329b6c9832638cadf175",
+      "attempts": 1,
+      "batch_id": "20261129T143715266328Z",
+      "target_index": 173,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-52",
+          "source_code": "TN3E-52",
+          "site_name_raw": "JRC (European Commission's Joint Research Centre) : EU Science Hub",
+          "site_url_raw": "https://ec.europa.eu/jrc/en"
+        }
+      ],
+      "response_byte_count": 17676,
+      "response_sha256": "d6c47ba50ed1f053cd8ad63b95b7b36c5132813ba35f329b6c9832638cadf175",
+      "secret_redactions": [],
+      "archive_byte_count": 17676,
+      "archive_sha256": "d6c47ba50ed1f053cd8ad63b95b7b36c5132813ba35f329b6c9832638cadf175",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143715266328Z/responses/joint-research-centre.ec.europa.eu/a5a51e2ef12dd05b.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://edu-sg.org/",
+      "final_url": "https://edu-sg.org/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 52,
+      "error_body_sha256": "889403e5cfbb7981f7a26aced0d7492524e5397d6996f7fccd67562d2a4a71a3",
+      "attempts": 1,
+      "batch_id": "20261129T143715266328Z",
+      "target_index": 174,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:53",
+          "source_code": "",
+          "site_name_raw": "EDU Outdoor Activities",
+          "site_url_raw": "https://edu-sg.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:53",
+          "source_code": "",
+          "site_name_raw": "EDU Outdoor Activities",
+          "site_url_raw": "https://edu-sg.org/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://edu.epfl.ch/",
+      "final_url": "https://edu.epfl.ch/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 04:58:05 GMT",
+      "etag": "\"6b0bb0dd-4f64\"",
+      "byte_count": 20324,
+      "sha256": "7758b0c57dd7093bf359e7232da036fcd34cd11bbb517d8efbcd30f499ed8589",
+      "attempts": 1,
+      "batch_id": "20261129T143715266328Z",
+      "target_index": 175,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-87",
+          "source_code": "TN3C-87",
+          "site_name_raw": "EPFL (L'Ecole Polytechnique Fédérale de Lausanne)",
+          "site_url_raw": "https://edu.epfl.ch/"
+        }
+      ],
+      "response_byte_count": 20324,
+      "response_sha256": "7758b0c57dd7093bf359e7232da036fcd34cd11bbb517d8efbcd30f499ed8589",
+      "secret_redactions": [],
+      "archive_byte_count": 20324,
+      "archive_sha256": "7758b0c57dd7093bf359e7232da036fcd34cd11bbb517d8efbcd30f499ed8589",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143715266328Z/responses/edu.epfl.ch/80af7dc32b08eb69.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://edu.tcfst.org.tw/",
+      "final_url": "https://edu.tcfst.org.tw/web/index.asp",
+      "http_status": 200,
+      "content_type": "text/html; Charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 64726,
+      "sha256": "d604d7ce8e22b603705c31f645ee03462e7d38278d92f6ff6d745bb7746360d8",
+      "attempts": 1,
+      "batch_id": "20261129T143715266328Z",
+      "target_index": 176,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-25",
+          "source_code": "TW-25",
+          "site_name_raw": "TCFST (Tze-Chiang Foundation of Science and Technology)",
+          "site_url_raw": "https://edu.tcfst.org.tw/"
+        }
+      ],
+      "response_byte_count": 64726,
+      "response_sha256": "d604d7ce8e22b603705c31f645ee03462e7d38278d92f6ff6d745bb7746360d8",
+      "secret_redactions": [],
+      "archive_byte_count": 64726,
+      "archive_sha256": "d604d7ce8e22b603705c31f645ee03462e7d38278d92f6ff6d745bb7746360d8",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143715266328Z/responses/edu.tcfst.org.tw/2fef5ca17cef85a4.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://efmdglobal.org/",
+      "final_url": "https://efmdglobal.org/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 52,
+      "error_body_sha256": "889403e5cfbb7981f7a26aced0d7492524e5397d6996f7fccd67562d2a4a71a3",
+      "attempts": 1,
+      "batch_id": "20261129T143715266328Z",
+      "target_index": 177,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-113",
+          "source_code": "TN3D-113",
+          "site_name_raw": "EFMD Global Network",
+          "site_url_raw": "https://efmdglobal.org/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://eie.org/",
+      "final_url": "https://yes.mos.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Wed, 25 Nov 2026 15:58:57 GMT",
+      "etag": null,
+      "byte_count": 108122,
+      "sha256": "b9ee21d2e9fbc4c9dd4288bd0419e5b7322daa9bb24822bbe1fdd5e797081dc6",
+      "attempts": 1,
+      "batch_id": "20261129T143715266328Z",
+      "target_index": 178,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-71",
+          "source_code": "TN3B-71",
+          "site_name_raw": "NCTL (National Center for Technological Literacy) : EiE (Engineering is Elementary)",
+          "site_url_raw": "https://eie.org/"
+        }
+      ],
+      "response_byte_count": 108122,
+      "response_sha256": "b9ee21d2e9fbc4c9dd4288bd0419e5b7322daa9bb24822bbe1fdd5e797081dc6",
+      "secret_redactions": [],
+      "archive_byte_count": 108122,
+      "archive_sha256": "b9ee21d2e9fbc4c9dd4288bd0419e5b7322daa9bb24822bbe1fdd5e797081dc6",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143715266328Z/responses/yes.mos.org/fb910321576ebf52.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://eit.europa.eu/",
+      "final_url": "https://www.eit.europa.eu/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 14:16:47 GMT",
+      "etag": "W/\"1795961807-gzip\"",
+      "byte_count": 75164,
+      "sha256": "3bf12b6e01ddca1a7977e5938fceaaccd28f67a1554cb4a55c9dacfa945eefa6",
+      "attempts": 1,
+      "batch_id": "20261129T143715266328Z",
+      "target_index": 179,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-32",
+          "source_code": "TN3C-32",
+          "site_name_raw": "EIT (European Institute of Innovation & Technology)",
+          "site_url_raw": "https://eit.europa.eu/"
+        }
+      ],
+      "response_byte_count": 75164,
+      "response_sha256": "3bf12b6e01ddca1a7977e5938fceaaccd28f67a1554cb4a55c9dacfa945eefa6",
+      "secret_redactions": [],
+      "archive_byte_count": 75164,
+      "archive_sha256": "3bf12b6e01ddca1a7977e5938fceaaccd28f67a1554cb4a55c9dacfa945eefa6",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143715266328Z/responses/www.eit.europa.eu/642be49696409763.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    }
+  ]
+}
