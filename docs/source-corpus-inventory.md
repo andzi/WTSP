@@ -203,3 +203,12 @@ The page lists file formats and names; that listing is not proof that every link
 2. Toru Nakagawa, *WTSP Project Index Page*, latest update 15 May 2024: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html
 3. Toru Nakagawa, *Current Working Manuscripts of WTSP Catalogs*, latest update 30 Jun 2020: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A7-WorkingManuscripts.html
 4. Toru Nakagawa, *World WTSP Catalogs: Top Page*, active catalog version updated 17 Aug 2022: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html
+
+
+## Optional owner close introductions — seven source artifacts
+
+The 2023 Source Documents register lists seven optional close introductions: JP-01, RUL-01, MY-01, JP-10, TN2F-06, TN2F-07 and DE-03. All seven links have now been followed and their rendered pages reviewed. Their source metadata and editorial non-verbatim summaries are stored separately in `data/research-notes/owner-site-introduction-summaries.jsonl`; the corresponding artifact records are in `data/source-artifacts.jsonl`, and source-register entries S36–S41 point to the five newly registered HTML pages plus the DE-03 PDF.
+
+These contributions are not homogeneous. JP-01 is an editor-authored selected-articles overview; JP-10 combines third-party and owner-authored Japanese material; RUL-01 includes the Foundation's reference-work and access statement; MY-01 adds a 2023 progress update and annual-report reference; TN2F-06 is a practical tool/learning introduction; TN2F-07 is a presentation on TRIZ promotion and services; DE-03 is an owner-authored Modern TRIZ essay. Preserve authorship, language, date and component boundaries.
+
+The DE-03 HTML page links to a revised PDF dated 25 Jan 2024. The PDF exposes 28 pages through browser text extraction, whereas the source-document register describes it as 26 pages. This discrepancy is retained. The binary has not been downloaded or checksummed. All seven source pages remain partial captures rather than archived raw files. See [owner close-introduction capture report](research-reports/owner-site-introduction-capture-2026-11-29.md).
