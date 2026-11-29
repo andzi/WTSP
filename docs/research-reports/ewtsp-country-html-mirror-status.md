@@ -19,12 +19,13 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 | Malaysia (MY) | 3 | 0 | 0 | 0 | YES |
 | Russia Region (RUL) | 3 | 0 | 0 | 0 | YES |
 | Belgium (4th-round survey) (S4-A-BELGIUM) | 1 | 0 | 0 | 0 | YES |
+| Denmark (4th-round survey) (S4-A-DENMARK) | 1 | 0 | 0 | 0 | YES |
 | Taiwan (TW) | 1 | 0 | 0 | 0 | YES |
 | United Kingdom (UK) | 3 | 0 | 0 | 0 | YES |
 
 ## Current batch
 
-- Country: Belgium (4th-round survey) (S4-A-BELGIUM)
+- Country: Denmark (4th-round survey) (S4-A-DENMARK)
 - Batch size: 5
 - Captured HTML pages: 1
 - Remaining in this country queue: 0
@@ -36,7 +37,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 ## Source record
 
 - Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/
-- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Belgium-210608.html
+- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Denmark-210802.html
 
 ## Failed URLs
 
