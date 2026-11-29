@@ -119,12 +119,19 @@ idx,idxdup=extract_index(read(ROOT/"Index-TN3E.html"),index_url)
 sts,stsdup=extract_sites(read(ROOT/"Sites-TN3E.html"),sites_url)
 write_jsonl(OUT/"index-tn3e.jsonl",idx); write_jsonl(OUT/"sites-tn3e.jsonl",sts)
 ic={x["original_site_code"] for x in idx}; sc={x["original_site_code"] for x in sts}
+def existing_codes(path):
+    if not path.exists(): return set()
+    return {json.loads(line).get("original_site_code") for line in path.read_text(encoding="utf-8").splitlines() if line.strip()}
+existing_index_codes=existing_codes(OUT.parent/"index-tn3e.jsonl")
+existing_sites_codes=existing_codes(OUT.parent/"sites-tn3e.jsonl")
+existing_index_only=sorted(existing_index_codes-ic)
+existing_sites_only=sorted(existing_sites_codes-sc)
 manifest={"team_case_code":"TN3E","capture_timestamp_utc":NOW,
  "source_artifacts":["src-tn3e-index-primary-html-2022","src-tn3e-sites-primary-html-2022"],
  "index_visible_rows":len(idx),"sites_visible_anchors":len(sts),
  "index_duplicate_codes":idxdup,"sites_duplicate_codes":stsdup,
  "codes_only_in_index":sorted(ic-sc),"codes_only_in_sites":sorted(sc-ic),
- "matching_codes":len(ic&sc),"index_declared_search_result_total":186,
+ "matching_codes":len(ic&sc),"existing_index_record_codes_not_in_visible_source":existing_index_only,"existing_sites_record_codes_not_in_visible_source":existing_sites_only,"index_declared_search_result_total":186,"index_declared_top_sites_used":96,
  "index_declared_evaluation_counts":{"◎":5,"○":18,"□":37,"△":15,"irrelevant_or_neglected":17},
  "index_declared_evaluation_sum":92,
  "note":"The declared 186 Yahoo search results, top-96 selection, and evaluation subtotal 92 are distinct source claims. This extraction captures visible Index rows and Sites anchors only; it does not invent unshown records."}
@@ -135,11 +142,11 @@ report=["# TN3E complete visible source-pair extraction","",f"Extraction timesta
  f"- Index-only codes: {', '.join(sorted(ic-sc)) or 'none'}",
  f"- Sites-only codes: {', '.join(sorted(sc-ic)) or 'none'}",
  f"- Duplicate Index codes: {', '.join(idxdup) or 'none'}",
- f"- Duplicate Sites codes: {', '.join(stsdup) or 'none'}","",
+ f"- Duplicate Sites codes: {', '.join(stsdup) or 'none'}",\n f"- Existing Index dataset codes not visible in current Index HTML: {', '.join(existing_index_only) or 'none'}","",
  "## Historical count statements retained","",
  "The Index page says Yahoo Japan returned 186 sites, and states that the top 96 are used. Its displayed evaluation subtotals are 5 ◎ + 18 ○ + 37 □ + 15 △ + 17 irrelevant/neglected = 92. The 4-count gap against the top-96 statement is unresolved and is not filled by inference.",
  "",
- "The extraction counts only visible coded Index rows and named Sites anchors. Differences between Index and Sites are reported as source discrepancies, not silently repaired.","",
+ "The extraction counts only visible coded Index rows and named Sites anchors. The pre-existing 63-row Index dataset includes TN3E-20, which is not visible in this captured Index HTML; that existing record is retained separately and is not deleted or silently inserted into the source-visible extraction. Differences between Index and Sites are reported as source discrepancies, not silently repaired.","",
  "## Preservation","",
  "Every extracted record contains the original row/block HTML (plus raw cell/description fragments where applicable). The complete original response bodies remain preserved separately in the TN3E source-capture directory.","",
  "## Output files","",
