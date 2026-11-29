@@ -41,7 +41,7 @@ jobs:
           python-version: "3.x"
       - name: Mirror one country's HTML pages in small durable batches
         env:
-          EWTSP_COUNTRY: ${{ inputs.country || 'KR' }}
+          EWTSP_COUNTRY: ${{ inputs.country || 'TW' }}
           EWTSP_HTML_BATCH_SIZE: ${{ inputs.batch_size || '5' }}
         shell: bash
         run: |
@@ -56,7 +56,7 @@ jobs:
             set -e
             rm -rf scripts/__pycache__
             git add -A
-            if ! git diff --cached --quiet; then git commit -m "Mirror ${{ inputs.country || 'KR' }} WTSP HTML checkpoint"; fi
+            if ! git diff --cached --quiet; then git commit -m "Mirror ${{ inputs.country || 'TW' }} WTSP HTML checkpoint"; fi
             pushed=0
             for attempt in 1 2 3; do
               git pull --rebase origin main
