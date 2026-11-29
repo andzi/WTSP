@@ -1,6 +1,7 @@
 # UK Index-UK cross-catalog rows — resolution against captured WTSP datasets
 
-**Resolution timestamp:** 2026-11-29T03:08:55+02:00  
+**Initial resolution pass:** 2026-11-29T03:08:55+02:00  
+**Last updated:** 2026-11-29T03:19:20+02:00  
 **Input:** 50 external-code occurrences in `data/relationships/uk-index-cross-catalog-occurrences-2022.jsonl`.
 
 ## 1. Resolution outcome
@@ -20,7 +21,7 @@ Resolved codes: TN2A-04, TN2A-47, TN2A-09, TN2A-33, TN2A-08, TN2A-17, TN2A-35, T
 
 - TN2A and TN2F are represented by complete final Index captures in this repository; the referenced codes listed above resolve exactly.
 - TN3B, TN3C, TN3D and TN3E are represented only by targeted cross-reference subsets, not complete case imports. Codes absent from those subsets remain unresolved; absence from a targeted subset does not prove that the original WTSP case never contained the code.
-- TN3A2-14 has now been captured as a targeted one-record subset and resolves exactly; the full TN3A2 index (194 sites) is still not imported. TN3A-04 remains unresolved because no corresponding TN3A source record is present in the current historical-records tree.
+- TN3A2-14 and TN3A2-22 have now been captured as targeted records; TN3A2-14 resolves exactly. The full TN3A2 index (194 sites) is still not imported. TN3A-04 remains unresolved because no corresponding TN3A source record is present in the current historical-records tree.
 
 ## 3. Resolution rules
 
