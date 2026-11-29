@@ -37,3 +37,6 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 
 | S20 | TN2A final source index (Index-TN2A.html) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html | Final TN2A index; posted 26 Jul 2019, page footer updated 22 Mar 2023; 49 visible rows vs declared 50 entries across sections |
 | S21 | TN2A final site descriptions (Sites-TN2A.html) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Sites-TN2A.html | Final TN2A site-description file; posted 4 Aug 2019, page footer updated 26 May 2022; description completeness varies by site |
+
+| S22 | TN3B Index (Index-TN3B.html) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/Index-TN3B.html | Final TN3B index; four records cross-referenced from TN2A captured; full index not yet imported |
+| S23 | TN3B Site Descriptions (Sites-TN3B.html) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/Sites-TN3B.html | Final TN3B site descriptions; four cross-referenced records captured; full descriptions dataset not yet imported |
