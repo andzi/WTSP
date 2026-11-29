@@ -1,0 +1,293 @@
+{
+  "batch_id": "20261129T143525260876Z",
+  "created_utc": "2026-11-29T14:36:20.038876+00:00",
+  "cursor_start": 150,
+  "cursor_end": 160,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://bura.brunel.ac.uk/",
+      "status": "network_error",
+      "error": "<urlopen error timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T143525260876Z",
+      "target_index": 150,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-11",
+          "source_code": "UK-11",
+          "site_name_raw": "Brunel University London: BURA (Brunel University Research Archive)",
+          "site_url_raw": "https://bura.brunel.ac.uk/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://business.leeds.ac.uk/",
+      "final_url": "https://business.leeds.ac.uk/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 69997,
+      "sha256": "90f2c8ff84d7f8494f15956c74e2fab13359e92a92e88475959a2805eda76810",
+      "attempts": 1,
+      "batch_id": "20261129T143525260876Z",
+      "target_index": 151,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-81",
+          "source_code": "TN3C-81",
+          "site_name_raw": "Leeds University Business School",
+          "site_url_raw": "https://business.leeds.ac.uk/"
+        }
+      ],
+      "response_byte_count": 69997,
+      "response_sha256": "90f2c8ff84d7f8494f15956c74e2fab13359e92a92e88475959a2805eda76810",
+      "secret_redactions": [],
+      "archive_byte_count": 69997,
+      "archive_sha256": "90f2c8ff84d7f8494f15956c74e2fab13359e92a92e88475959a2805eda76810",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143525260876Z/responses/business.leeds.ac.uk/abf85385d3d549a0.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://businessperspectives.org/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T143525260876Z",
+      "target_index": 152,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DEx-15",
+          "source_code": "DEx-15",
+          "site_name_raw": "Business Perspectives (LLC Consulting Publishing Company 'Business Perspectives')",
+          "site_url_raw": "https://businessperspectives.org/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://capptions.com/",
+      "final_url": "https://www.capptions.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 105456,
+      "sha256": "39716c415561e95182aed3f8a2a8d2584fb3273f9db4dc3138c4b68a4bedc392",
+      "attempts": 1,
+      "batch_id": "20261129T143525260876Z",
+      "target_index": 153,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-91",
+          "source_code": "TN3D-91",
+          "site_name_raw": "Capptions",
+          "site_url_raw": "https://capptions.com/"
+        }
+      ],
+      "response_byte_count": 105456,
+      "response_sha256": "39716c415561e95182aed3f8a2a8d2584fb3273f9db4dc3138c4b68a4bedc392",
+      "secret_redactions": [],
+      "archive_byte_count": 105456,
+      "archive_sha256": "39716c415561e95182aed3f8a2a8d2584fb3273f9db4dc3138c4b68a4bedc392",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143525260876Z/responses/www.capptions.com/9d9ec818f4e74b3d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://cesie.org/",
+      "final_url": "https://cesie.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12097,
+      "sha256": "4c7902cee1163471439e40de48d351f5176e38b29f315670aeb55f3aedbf3026",
+      "attempts": 1,
+      "batch_id": "20261129T143525260876Z",
+      "target_index": 154,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-93",
+          "source_code": "TN3A2-93",
+          "site_name_raw": "CESIE",
+          "site_url_raw": "https://cesie.org/"
+        }
+      ],
+      "response_byte_count": 12097,
+      "response_sha256": "4c7902cee1163471439e40de48d351f5176e38b29f315670aeb55f3aedbf3026",
+      "secret_redactions": [],
+      "archive_byte_count": 12097,
+      "archive_sha256": "4c7902cee1163471439e40de48d351f5176e38b29f315670aeb55f3aedbf3026",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143525260876Z/responses/cesie.org/87f6f59363e89c6c.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://cf-conferences.com/",
+      "final_url": "https://cf-conferences.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 183884,
+      "sha256": "2af4e8ed8fd283404c046daf6b58e019c9f004b7d324db127d15c469c8a61bb6",
+      "attempts": 1,
+      "batch_id": "20261129T143525260876Z",
+      "target_index": 155,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-41",
+          "source_code": "TN3E-41",
+          "site_name_raw": "CenterForce",
+          "site_url_raw": "https://cf-conferences.com/"
+        }
+      ],
+      "response_byte_count": 183884,
+      "response_sha256": "2af4e8ed8fd283404c046daf6b58e019c9f004b7d324db127d15c469c8a61bb6",
+      "secret_redactions": [],
+      "archive_byte_count": 183884,
+      "archive_sha256": "2af4e8ed8fd283404c046daf6b58e019c9f004b7d324db127d15c469c8a61bb6",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143525260876Z/responses/cf-conferences.com/ff34b8462123528f.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://cipher.ai/",
+      "final_url": "https://cipher.ai/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 146,
+      "error_body_sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+      "attempts": 1,
+      "batch_id": "20261129T143525260876Z",
+      "target_index": 156,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-43",
+          "source_code": "TN3E-43",
+          "site_name_raw": "Cipher (Aistemos Ltd.)",
+          "site_url_raw": "https://cipher.ai/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://clarivate.com/",
+      "final_url": "https://clarivate.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 476957,
+      "sha256": "79a8bf0f8fb535697a5f2e4fce214c7a75c1a205a8ff4b4d6069b516d82e5fa1",
+      "attempts": 1,
+      "batch_id": "20261129T143525260876Z",
+      "target_index": 157,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-15",
+          "source_code": "TN3E-15",
+          "site_name_raw": "Clarivate Analytics",
+          "site_url_raw": "https://clarivate.com/"
+        }
+      ],
+      "response_byte_count": 476957,
+      "response_sha256": "79a8bf0f8fb535697a5f2e4fce214c7a75c1a205a8ff4b4d6069b516d82e5fa1",
+      "secret_redactions": [],
+      "archive_byte_count": 476957,
+      "archive_sha256": "79a8bf0f8fb535697a5f2e4fce214c7a75c1a205a8ff4b4d6069b516d82e5fa1",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143525260876Z/responses/clarivate.com/7358fe5fdaaa4755.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://college.itri.org.tw/",
+      "final_url": "https://college.itri.org.tw/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 223612,
+      "sha256": "cd63b8316fc2a70c28c6a8e856d6673fbf5c3430bf99be95ad430e591258be97",
+      "attempts": 1,
+      "batch_id": "20261129T143525260876Z",
+      "target_index": 158,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-22",
+          "source_code": "TW-22",
+          "site_name_raw": "ITRI (Industrial Technology Research Institute) : College",
+          "site_url_raw": "https://college.itri.org.tw/"
+        }
+      ],
+      "response_byte_count": 223612,
+      "response_sha256": "cd63b8316fc2a70c28c6a8e856d6673fbf5c3430bf99be95ad430e591258be97",
+      "secret_redactions": [],
+      "archive_byte_count": 223612,
+      "archive_sha256": "cd63b8316fc2a70c28c6a8e856d6673fbf5c3430bf99be95ad430e591258be97",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143525260876Z/responses/college.itri.org.tw/d429f3b0a73999f8.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://core.ac.uk/",
+      "final_url": "https://core.ac.uk/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 91662,
+      "sha256": "eba4fbb5f47d5da0d8df109f2d8aea916b1b6c10bc33c1068c3bded6895648f3",
+      "attempts": 1,
+      "batch_id": "20261129T143525260876Z",
+      "target_index": 159,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-03",
+          "source_code": "UK-03",
+          "site_name_raw": "CORE",
+          "site_url_raw": "https://core.ac.uk/"
+        }
+      ],
+      "response_byte_count": 91662,
+      "response_sha256": "eba4fbb5f47d5da0d8df109f2d8aea916b1b6c10bc33c1068c3bded6895648f3",
+      "secret_redactions": [],
+      "archive_byte_count": 91662,
+      "archive_sha256": "eba4fbb5f47d5da0d8df109f2d8aea916b1b6c10bc33c1068c3bded6895648f3",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143525260876Z/responses/core.ac.uk/10b420d89363a745.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
