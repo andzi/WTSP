@@ -2,7 +2,7 @@
   "source_artifact_id": "src-jp-sites-html-2021",
   "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Sites-JP.html",
   "source_path": "data/source-captures/unarchived-html/20261129T035758Z/JP/src-jp-sites-html-2021/Sites-JP.html",
-  "capture_timestamp_utc": "2026-11-29T04:45:41.612190+00:00",
+  "capture_timestamp_utc": "2026-11-29T04:47:34.049837+00:00",
   "existing_record_count": 26,
   "source_anchor_count": 26,
   "unique_source_codes": 26,
@@ -10,8 +10,8 @@
   "missing_existing_codes_in_source": [],
   "source_codes_without_existing_record": [],
   "duplicate_source_anchors": [],
-  "records_with_source_description": 5,
-  "manual_description_exact_matches_after_whitespace_normalization": 1,
+  "records_with_source_description": 26,
+  "manual_description_exact_matches_after_whitespace_normalization": 21,
   "comparison_details": [
     {
       "code": "JP-01",
@@ -40,186 +40,186 @@
     {
       "code": "JP-10",
       "status": "enriched",
-      "description_paragraphs": 123,
-      "source_chars": 20195,
+      "description_paragraphs": 54,
+      "source_chars": 4914,
       "existing_chars": 2340,
       "exact_match_after_whitespace_normalization": false
     },
     {
       "code": "JP-12",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 6,
+      "source_chars": 1322,
       "existing_chars": 1326,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-14",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 5,
+      "source_chars": 1637,
       "existing_chars": 1640,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-18",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 6,
+      "source_chars": 2426,
       "existing_chars": 2431,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-02",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 3,
+      "source_chars": 492,
       "existing_chars": 493,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-07",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 4,
+      "source_chars": 1079,
       "existing_chars": 1082,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-16",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 5,
+      "source_chars": 1636,
       "existing_chars": 1639,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-17",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 5,
+      "source_chars": 1600,
       "existing_chars": 1603,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-29",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 1,
+      "source_chars": 176,
       "existing_chars": 175,
       "exact_match_after_whitespace_normalization": false
     },
     {
       "code": "JP-36",
       "status": "enriched",
-      "description_paragraphs": 34,
-      "source_chars": 4895,
+      "description_paragraphs": 3,
+      "source_chars": 286,
       "existing_chars": 287,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-19",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 5,
+      "source_chars": 1141,
       "existing_chars": 1144,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-24",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 4,
+      "source_chars": 972,
       "existing_chars": 974,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-37",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 2,
+      "source_chars": 224,
       "existing_chars": 224,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-39",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 2,
+      "source_chars": 195,
       "existing_chars": 195,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-40",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 2,
+      "source_chars": 162,
       "existing_chars": 162,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-42",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 2,
+      "source_chars": 238,
       "existing_chars": 238,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-43",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 2,
+      "source_chars": 241,
       "existing_chars": 241,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-44",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 2,
+      "source_chars": 104,
       "existing_chars": 104,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-45",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 3,
+      "source_chars": 257,
       "existing_chars": 258,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-48",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 2,
+      "source_chars": 237,
       "existing_chars": 237,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-58",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 2,
+      "source_chars": 286,
       "existing_chars": 285,
       "exact_match_after_whitespace_normalization": false
     },
     {
       "code": "JP-59",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 2,
+      "source_chars": 208,
       "existing_chars": 208,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     },
     {
       "code": "JP-60",
       "status": "enriched",
-      "description_paragraphs": 0,
-      "source_chars": 0,
+      "description_paragraphs": 1,
+      "source_chars": 318,
       "existing_chars": 318,
-      "exact_match_after_whitespace_normalization": false
+      "exact_match_after_whitespace_normalization": true
     }
   ],
   "note": "Existing manual raw_description and historical record IDs are preserved unchanged. The source HTML text and raw block are stored separately to permit exact comparison without replacing prior transcription."

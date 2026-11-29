@@ -1,12 +1,12 @@
 # Japan Sites-JP — raw HTML enrichment and transcription comparison
 
-Extraction timestamp (UTC): 2026-11-29T04:45:41.612190+00:00
+Extraction timestamp (UTC): 2026-11-29T04:47:34.049837+00:00
 
 - Existing records: **26**
 - Source anchors: **26**
 - Records enriched: **26**
-- Source descriptions captured: **5**
-- Existing manual descriptions matching source after whitespace normalization: **1**
+- Source descriptions captured: **26**
+- Existing manual descriptions matching source after whitespace normalization: **21**
 - Existing records missing from source: none
 - Source anchors without existing record: none
 - Duplicate anchors: none
