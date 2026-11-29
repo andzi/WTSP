@@ -1,0 +1,17 @@
+{
+  "source_artifact_id": "src-kr-stage3a-html-2024",
+  "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html",
+  "source_path": "data/source-captures/unarchived-html/20261129T035758Z/KR/src-kr-stage3a-html-2024/eWTSP-Output-D-kr-Korea-240429.html",
+  "capture_timestamp_utc": "2026-11-29T04:43:36.159486+00:00",
+  "existing_record_count": 26,
+  "source_anchor_count": 26,
+  "unique_source_codes": 26,
+  "enriched_existing_records": 26,
+  "missing_existing_codes_in_source": [],
+  "source_codes_without_existing_record": [],
+  "duplicate_source_anchors": [],
+  "records_with_narrative": 26,
+  "records_without_substantive_narrative": 0,
+  "kr14_absent_from_source": true,
+  "note": "Existing historical record IDs, row order, Index cross-reference IDs, metadata and non-verbatim summary fields are retained. The original source description text and raw HTML are added separately; no current-site verification is implied."
+}
