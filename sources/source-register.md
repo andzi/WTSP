@@ -65,3 +65,6 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 
 
 | S42 | WTSP Unfinished Source Data Manuscripts — index page | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-UnfinishedManuscripts-Index.html | Toru Nakagawa; posted 19 Jun 2023; header latest update 15 May 2024, footer 22 Oct 2023; 19 visible manuscript entries captured, child link destinations not exposed |
+
+
+| S43 | South Korea TRIZ Sites — Stage 3a manuscript (Index v1.2 and Site Descriptions) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html | Min-Gyu Lee; posted 15 May 2024; index v1.2 dated 14 May 2024; 26 index rows and 26 site descriptions captured; KR-14 absent in source |
