@@ -20,7 +20,7 @@
 | TN3C | 99 visible Index rows | 99 Sites anchors | Complete visible Index/Sites extraction | 4 | Original Index + Sites HTML and linked DOCX preserved; 99/99 codes match; declared 194 search results vs 206 evaluation subtotal (12 excess) |
 | TN3D | 139 visible Index rows | 140 Sites anchors | Complete visible Index/Sites extraction | 4 | Primary-host Index + Sites HTML and linked DOCX preserved; 139/140 codes match; TN3D-132 is Sites-only; 223 search results vs 217 evaluation subtotal |
 | TN3E | 62 visible Index rows (63 pre-existing records; TN3E-20 not visible) | 63 Sites anchors | Source-visible raw HTML extraction + existing 63/63 structured pair | 5 | Primary-host Index/Sites and linked DOCX preserved; 62/63 visible codes match; TN3E-20 is Sites-only in current HTML; existing 63-record Index/Sites datasets retained with 48/63 field matches and 15 differences; 186 search results, top 96 used, 92 evaluation subtotal |
-| TW | Index 33 (11 World + 22 △) | Sites 11 | — | 2 | Eleven forms match the 11 World Catalog entries; 22 △ entries have no forms. Other source versions claim 12+22 and 11+19; TW-48 form body prints TW-15 |
+| TW | Index 33 (11 World + 22 △) | Forms 11 | All 11 source-present forms transcribed with raw HTML | 4 | 11/11 forms enriched with original narrative and raw HTML; 22 △ entries remain Index-only by source design; TW-48 anchor/form mismatch (body prints TW-15) preserved; other source versions claim 12+22 and 11+19 |
 | UK | Local Index 29 | Sites 29 | External-code occurrences 50; 49 resolved | 3 | Local pair code-aligned; 49/50 external occurrences resolve to 48 unique historical records |
 
 ## 2. Aggregate repository snapshot
@@ -186,3 +186,8 @@ All 26 existing Korea Sites records have been enriched from the archived combine
 ## Japan Sites-JP raw HTML enrichment — 29 November 2026
 
 All 26 JP Sites anchors matched the existing 26 historical records, with no missing/extra codes or duplicate anchors. Original source line HTML, description paragraphs, complete source blocks and source description text are now preserved alongside the earlier manual `raw_description` transcription. 21/26 manual descriptions match the source text after whitespace normalization. Five differences remain visible and are not overwritten: JP-01 (source 3,854 chars vs manual 1,506), JP-09 (1,660 vs 1,664), JP-10 (4,914 vs 2,340), JP-29 (176 vs 175), JP-58 (286 vs 285). See `data/historical-records/jp/sites-jp-html-enrichment-report.md`.
+
+
+## Taiwan Stage 3a source-form transcription — 29 November 2026
+
+All 11 source-present site forms were enriched from the archived combined Taiwan Stage 3a HTML. All 11 anchors match the existing 11 form records; no missing or extra codes and no duplicate anchors. Each record now includes source description text, line HTML, description paragraph HTML and complete source block HTML. The 22 △ Index entries have no source forms and remain Index-only; no form was invented. The TW-48 anchor is retained as TW-48 while its form body prints TW-15; the mismatch is explicitly recorded. See `data/historical-records/tw/sites-tw-extraction-report.md`.
