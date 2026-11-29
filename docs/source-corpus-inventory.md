@@ -325,3 +325,8 @@ A targeted row from the 14 May 2019 preliminary TN3A HTML survey is captured wit
 ## Dated source-capture coverage matrix
 
 The repository-wide case/file coverage snapshot is maintained in [Source-capture coverage matrix — 29 Nov 2026](research-reports/source-capture-coverage-matrix-2026-11-29.md). It distinguishes paired captures, partial pairs, targeted cross-reference subsets, preliminary-only material and outstanding source gaps.
+
+
+## MY and TW Sites subset reconciliation
+
+The MY and TW Sites page counts are description-form subsets of their Index pages, not simple missing-row gaps. MY's five forms correspond to its one ◎ and four □ records; the 13 △ entries have no forms, although the editor note says six top entries (one-count discrepancy). TW's 11 forms match its 11 World Catalog entries; 22 △ Country Catalog entries have no forms. Other TW source versions report 12+22 and 11+19, and the TW-48 form body prints TW-15. See [MY/TW reconciliation report](research-reports/my-tw-sites-subset-reconciliation-2026-11-29.md).
