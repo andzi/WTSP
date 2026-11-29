@@ -50,3 +50,16 @@ Every one of the 158 newly archived paths is present in the Git tree. For every 
 - Source-page artifact register: `data/source-artifacts.jsonl`
 
 The linked-asset manifest is a separate provenance layer from the 61 registered source-page artifacts. This prevents a PDF or image linked from a page from being confused with the page itself. The manifest is the authoritative inventory for these 180 discovered URLs and their source-page relationships.
+
+
+## Primary-host recovery of old-host failures — 29 November 2026
+
+A follow-up workflow retried all 13 failed `www.ogjc.osaka-gu.ac.jp` asset paths by substituting the primary `www.osaka-gu.ac.jp` hostname while retaining the original failed URL in the recovery manifest.
+
+- 12 assets returned valid non-HTML responses with HTTP 200 and are preserved as alternate-host copies at `data/source-captures/linked-assets-primary-host-recovery/20261129T041216Z/`.
+- One PNG URL returned a soft 404: HTTP 200 but redirected to `https://www.ogu.ac.jp/404.html` with `text/html`. It is not treated as a recovered image.
+- All 13 response paths (including the soft-404 diagnostic HTML) are present in the Git tree and their byte sizes match the recovery manifest.
+- The 12 valid recovered assets include the French preliminary DOCX, TN3C and TN3E survey manuscript DOCX files, shared WTSP PDFs and shared navigation GIFs. The manuscript DOCX checksums match previously archived copies where duplicates exist.
+- `data/linked-assets.jsonl` now records the original URL, primary-host recovery URL, capture metadata and explicit soft-404 status. The original ogjc URL remains recorded as a failed TLS alias; the alternate host is not substituted into source provenance.
+
+Thus the linked-asset crawl has 158 original-host captures plus 12 valid alternate-host recoveries. One asset remains unresolved (the TN3E image soft-404); the two hostnames are retained as separate observations.
