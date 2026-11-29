@@ -1,0 +1,350 @@
+{
+  "batch_id": "20261129T144155733081Z",
+  "created_utc": "2026-11-29T14:42:07.522843+00:00",
+  "cursor_start": 250,
+  "cursor_end": 260,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://pothi.com/",
+      "final_url": "https://pothi.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "\"125a000059623b962ab282408864176c\"",
+      "byte_count": 90036,
+      "sha256": "66922fb4b736408b0901bda8621a86659d01c7db0fdaae54c4c5e3861cf44a91",
+      "attempts": 1,
+      "batch_id": "20261129T144155733081Z",
+      "target_index": 250,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DEx-11",
+          "source_code": "DEx-11",
+          "site_name_raw": "Pothi.com",
+          "site_url_raw": "https://pothi.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ],
+      "response_byte_count": 90036,
+      "response_sha256": "66922fb4b736408b0901bda8621a86659d01c7db0fdaae54c4c5e3861cf44a91",
+      "secret_redactions": [],
+      "archive_byte_count": 90036,
+      "archive_sha256": "66922fb4b736408b0901bda8621a86659d01c7db0fdaae54c4c5e3861cf44a91",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144155733081Z/responses/pothi.com/66654440245a796a.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://proinnconsultancy.com/",
+      "final_url": "https://www.proinnconsultancy.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 468643,
+      "sha256": "6526a114a358440b413b289bbc9d8b98cf41e66ac913091d1e42caf2b4d9cc14",
+      "attempts": 1,
+      "batch_id": "20261129T144155733081Z",
+      "target_index": 251,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:52",
+          "source_code": "",
+          "site_name_raw": "Proinn Consultancy",
+          "site_url_raw": "https://proinnconsultancy.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:52",
+          "source_code": "",
+          "site_name_raw": "Proinn Consultancy",
+          "site_url_raw": "https://proinnconsultancy.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 468643,
+      "response_sha256": "6526a114a358440b413b289bbc9d8b98cf41e66ac913091d1e42caf2b4d9cc14",
+      "secret_redactions": [],
+      "archive_byte_count": 468643,
+      "archive_sha256": "6526a114a358440b413b289bbc9d8b98cf41e66ac913091d1e42caf2b4d9cc14",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144155733081Z/responses/www.proinnconsultancy.com/fd9ae6c622b77802.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://projectmanagementacademy.net/",
+      "final_url": "https://projectmanagementacademy.net/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 143728,
+      "sha256": "2e42f45b3f61e74e11f2d203f513f80811c3c50a3461d25432e58ed9c8e8eeb9",
+      "attempts": 1,
+      "batch_id": "20261129T144155733081Z",
+      "target_index": 252,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-77",
+          "source_code": "TN3D-77",
+          "site_name_raw": "Project Management Academy",
+          "site_url_raw": "https://projectmanagementacademy.net/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 143728,
+      "response_sha256": "2e42f45b3f61e74e11f2d203f513f80811c3c50a3461d25432e58ed9c8e8eeb9",
+      "secret_redactions": [],
+      "archive_byte_count": 143728,
+      "archive_sha256": "2e42f45b3f61e74e11f2d203f513f80811c3c50a3461d25432e58ed9c8e8eeb9",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144155733081Z/responses/projectmanagementacademy.net/5cf2004bb418c35a.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://psycnet.apa.org/",
+      "final_url": "https://psycnet.apa.org/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 961,
+      "error_body_sha256": "a4670d7d5028fe46472a2f65bfcd8e796fddb03a48eede62d705dffe720e1dea",
+      "attempts": 1,
+      "batch_id": "20261129T144155733081Z",
+      "target_index": 253,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-39",
+          "source_code": "TN3A2-39",
+          "site_name_raw": "APA PsycNET (American Psychological Association)",
+          "site_url_raw": "https://psycnet.apa.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://qiroadmap.org/",
+      "final_url": "https://qiroadmap.org/qi-roadmap/qi-home",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 62909,
+      "sha256": "aab91715934990ef4781a05c9f11fa4078178da33e5c6360dd610ec65ec17e3e",
+      "attempts": 1,
+      "batch_id": "20261129T144155733081Z",
+      "target_index": 254,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-64",
+          "source_code": "TN3D-64",
+          "site_name_raw": "NACCHO ((US) National Association of County and City Health Officials) : QI Roadmap (Quality Improvement Roadmap)",
+          "site_url_raw": "https://qiroadmap.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 62909,
+      "response_sha256": "aab91715934990ef4781a05c9f11fa4078178da33e5c6360dd610ec65ec17e3e",
+      "secret_redactions": [],
+      "archive_byte_count": 62909,
+      "archive_sha256": "aab91715934990ef4781a05c9f11fa4078178da33e5c6360dd610ec65ec17e3e",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144155733081Z/responses/qiroadmap.org/6716d71db30fedea.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://quality-one.com/",
+      "final_url": "https://quality-one.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 199729,
+      "sha256": "aebe240ce454844090430f6564d94167f19599c5eb08e7ecbafbeb1fe57c60cf",
+      "attempts": 1,
+      "batch_id": "20261129T144155733081Z",
+      "target_index": 255,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-60",
+          "source_code": "TN3D-60",
+          "site_name_raw": "Q-1 (Quality-One International)",
+          "site_url_raw": "https://quality-one.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 199729,
+      "response_sha256": "aebe240ce454844090430f6564d94167f19599c5eb08e7ecbafbeb1fe57c60cf",
+      "secret_redactions": [],
+      "archive_byte_count": 199729,
+      "archive_sha256": "aebe240ce454844090430f6564d94167f19599c5eb08e7ecbafbeb1fe57c60cf",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144155733081Z/responses/quality-one.com/f23adb944784e438.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://qualityinspection.org/",
+      "final_url": "https://qualityinspection.org/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12112,
+      "sha256": "440d506c7ed2df208e4ded2c3b281cb78b18dffbc51c9ebd7d9b2633ade4a162",
+      "attempts": 1,
+      "batch_id": "20261129T144155733081Z",
+      "target_index": 256,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-67",
+          "source_code": "TN3D-67",
+          "site_name_raw": "QualityInspection.org (by Renaud Anjoran)",
+          "site_url_raw": "https://qualityinspection.org",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 12112,
+      "response_sha256": "440d506c7ed2df208e4ded2c3b281cb78b18dffbc51c9ebd7d9b2633ade4a162",
+      "secret_redactions": [],
+      "archive_byte_count": 12112,
+      "archive_sha256": "440d506c7ed2df208e4ded2c3b281cb78b18dffbc51c9ebd7d9b2633ade4a162",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144155733081Z/responses/qualityinspection.org/430248efd75f12ae.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://refubium.fu-berlin.de/",
+      "final_url": "https://refubium.fu-berlin.de/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 7507,
+      "sha256": "c2e2c197a28ad4e924d4b20d362eaeb8ad130d00c7bf6d8d17bbf88e03acaecb",
+      "attempts": 1,
+      "batch_id": "20261129T144155733081Z",
+      "target_index": 257,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-32",
+          "source_code": "DE-32",
+          "site_name_raw": "Freie Universität Berlin : Refubium (Institutional Repository)",
+          "site_url_raw": "https://refubium.fu-berlin.de/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ],
+      "response_byte_count": 7507,
+      "response_sha256": "c2e2c197a28ad4e924d4b20d362eaeb8ad130d00c7bf6d8d17bbf88e03acaecb",
+      "secret_redactions": [],
+      "archive_byte_count": 7507,
+      "archive_sha256": "c2e2c197a28ad4e924d4b20d362eaeb8ad130d00c7bf6d8d17bbf88e03acaecb",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144155733081Z/responses/refubium.fu-berlin.de/6b5711c6167aeaf1.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://repository.kulib.kyoto-u.ac.jp/",
+      "final_url": "https://repository.kulib.kyoto-u.ac.jp/home",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Wed, 11 Nov 2026 22:04:23 GMT",
+      "etag": "W/\"bf2-1a1cca4059d\"",
+      "byte_count": 3058,
+      "sha256": "7cd8f6f546325297ec5718e466a5e8ff3ff0c2d9cb75bdbae5de7f70c210eacc",
+      "attempts": 1,
+      "batch_id": "20261129T144155733081Z",
+      "target_index": 258,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:053",
+          "source_code": "",
+          "site_name_raw": "Kyoto University Research Information Repository (KURENAI)",
+          "site_url_raw": "https://repository.kulib.kyoto-u.ac.jp/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        }
+      ],
+      "response_byte_count": 3058,
+      "response_sha256": "7cd8f6f546325297ec5718e466a5e8ff3ff0c2d9cb75bdbae5de7f70c210eacc",
+      "secret_redactions": [],
+      "archive_byte_count": 3058,
+      "archive_sha256": "7cd8f6f546325297ec5718e466a5e8ff3ff0c2d9cb75bdbae5de7f70c210eacc",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144155733081Z/responses/repository.kulib.kyoto-u.ac.jp/fd687f9410617406.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://research.utwente.nl/en/",
+      "final_url": "https://research.utwente.nl/en/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5664,
+      "error_body_sha256": "c9d6a985b45cf49075780d286799e8009b096417f723d8b97fbcec87f6dcd702",
+      "attempts": 1,
+      "batch_id": "20261129T144155733081Z",
+      "target_index": 259,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:025",
+          "source_code": "",
+          "site_name_raw": "University of Twente Research Information",
+          "site_url_raw": "https://research.utwente.nl/en/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-25",
+          "source_code": "TN2A-25",
+          "site_name_raw": "University of Twente Research Information",
+          "site_url_raw": "https://research.utwente.nl/en/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        }
+      ]
+    }
+  ]
+}
