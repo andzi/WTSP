@@ -394,3 +394,12 @@ See [the dated extraction log](../logs/2026-11-29.md) for the capture references
 - The capture manifest contains source URLs, final URLs, HTTP response metadata, byte counts and SHA-256 checksums. Every archived path and byte count was checked against the Git tree.
 - `source-artifacts.jsonl` now has 55 unique records; 47 have a `raw_archive` reference. Two old TN3D ogjc mirror URLs failed TLS hostname verification; their equivalent primary www-host pages are archived separately, and the failed aliases are explicitly recorded as such.
 - Six remaining unarchived artifact records are non-HTML (DOCX/PDF/web article) and require their own source-preserving capture path. See [repository-wide HTML source archive report](../docs/research-reports/repository-wide-html-source-archive-2026-11-29.md).
+
+
+## Remaining DOCX/PDF original source archive (29 November 2026)
+
+- `source-captures/unarchived-binary/20261129T040029Z/` preserves five additional DOCX/PDF response bodies byte-for-byte; all five requests returned HTTP 200.
+- The previously inaccessible TN2A preliminary DOCX and TN3A preliminary DOCX were successfully retrieved in this batch.
+- The DE-03 owner-introduction PDF and two Korea WTSP project PDFs are also preserved as original binaries.
+- The artifact register now has 61 unique records, 58 with raw archive references. The only remaining non-archived non-HTML item is the LinkedIn announcement page; two TN3D ogjc mirror aliases are separately marked as failed while their primary-host equivalents are archived.
+- See [remaining DOCX/PDF source archive report](../docs/research-reports/remaining-docx-pdf-source-archive-2026-11-29.md).
