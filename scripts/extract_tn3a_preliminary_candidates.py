@@ -28,14 +28,16 @@ for order,heading in enumerate(candidates,1):
             break
         following.append(block)
     text=heading.get("text") or ""
-    parts=[p.strip() for p in text.split("\t")]
-    evaluation=parts[0] if parts else ""
-    name=parts[1] if len(parts)>1 else ""
     um=URL_RE.search(text)
-    url=um.group(0).rstrip(".,;)")
-    if not name and um:
-        name=re.sub(r"^(?:◎|○|□|☐|△|－|-|〇|◯)[^\w]*","",text[:um.start()]).strip()
-    extra=" | ".join(p for p in parts[3:] if p)
+    url=um.group(0).rstrip(".,;)") if um else ""
+    prefix=text[:um.start()].strip() if um else text.strip()
+    em=re.match(r"^([◎○□☐△－\-〇◯](?:\s*(?:or|←|→|[◎○□☐△－\-〇◯?？]))*)\s+(.+)$",prefix,re.I)
+    if em:
+        evaluation=em.group(1).strip(); name=em.group(2).strip()
+    else:
+        parts=[p.strip() for p in text.split("\t")]
+        evaluation=parts[0] if parts else ""; name=parts[1] if len(parts)>1 else ""
+    extra=text[um.end():].strip() if um else ""
     segment=[heading]+following
     records.append({
         "preliminary_candidate_id":f"{SOURCE_ID}:candidate-{order:03d}",
