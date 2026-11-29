@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>ERROR PAGE</title>
+</head>
+<style>
+.error { width: 90%; max-width: 800px; margin: 0 auto; margin-top: 15%; text-align: center; }
+.txt1 { font-size: 24px; font-weight: bold; margin-top: 20px; color: #202429; }
+.txt2 { font-size: 16px; margin-top: 8px; color: #202429; }
+.link { display: block; width: 100%; max-width: 327px; margin: 0 auto; height: 52px; line-height: 50px; border-radius: 4px; background-color: #0be6c1; font-size: 16px; font-weight: bold; text-align: center; color: #fff; margin-top: 24px; text-decoration: none; }
+</style>
+<body>
+	<div class="error">
+		<img src="/resources/images/error_404.jpg" class="img" />
+		<div class="txt1">Page not found.</div>
+		<div class="txt2">The link is incorrect or the page has been deleted.</div>
+		<a href="/kor/index.do" class="link">Home</a>
+	</div>
+</body>
+</html>
