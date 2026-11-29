@@ -181,3 +181,23 @@ Consequences:
 - Preserve the 24 △ candidates in a separate preliminary-survey dataset, linked to the 2019 source artifact and without synthetic TN2F site codes. Do not mix them into the later 44-row coded Index/Sites pair.
 - Preserve both grade-count statements as historical source evidence.
 - Link the interpretation to the TN2F full visible-pair quality report.
+
+
+### D-016 — Model external-code rows in country indexes as cross-catalog occurrences (2026-11-29T03:25:10+02:00)
+
+**Status:** Accepted.
+
+**Decision:** When a country-specific WTSP Index includes rows carrying codes assigned by another WTSP survey/country case (for example TN2A, TN2F or TN3B–TN3E codes in Index-UK), capture each row as a source-preserving cross-catalog occurrence in `data/relationships`, not as a new local country site identity. Resolve the occurrence only by an exact match to an existing `original_site_code` in a captured historical record. Keep unresolved targets null.
+
+**Context:** The UK Index contains 29 local UK codes and 50 external-code row occurrences. Several codes repeat across TRIZ/Around-TRIZ sections or are linked by source notes. Source evaluation, role, name and location fields sometimes differ between the country Index and the referenced case Index.
+
+**Rationale:** Duplicating external codes as local site identities would inflate counts, obscure original provenance and risk false canonical merges. Exact-code resolution is reproducible; name/URL similarity and source “See/Including” notes are evidence for relationships, not automatic identity proof.
+
+**Consequences:**
+- Preserve one occurrence per source row, including repeated external codes and source component/row order.
+- Preserve the raw evaluation, name, URL, location, language, roles, notes and source count fields.
+- Record target case coverage (complete Index capture, targeted subset, or case not captured).
+- Treat exact code matches as links to historical records, not canonical entity merges.
+- Keep source-referenced identity candidates in a separate reviewable dataset with no canonical ID until editorial approval.
+- Do not interpret absence from a targeted subset as proof that the original WTSP case never contained the code.
+- Apply this rule first to the UK Stage 4b Index; use it for future country-index imports unless a documented decision supersedes it.
