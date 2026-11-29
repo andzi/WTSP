@@ -56,14 +56,22 @@ This is a targeted subset, not a complete TN3B import.
 
 This is a targeted subset, not complete imports of these survey cases. Some description fields are partial because full-page retrieval timed out.
 
+## TN2F full visible source pair
+
+- `historical-records/tn2f/index-tn2f.jsonl` — all 44 visible Index rows, TN2F-01 through TN2F-44, in source order.
+- `historical-records/tn2f/sites-tn2f.jsonl` — all 44 matching Sites anchors, TN2F-01 through TN2F-44, in source order. Metadata is captured; narrative/form transcription remains partial.
+- [TN2F full visible-pair import quality report](../docs/research-reports/tn2f-full-import-quality-2026-11-29.md).
+
+**Count clarification:** the source page's aggregate 68 includes 24 △ country-worthy candidates, but the paired World Catalog Index/Sites tables display only 44 ◎/○/□ records (7 ◎, 10 ○, 27 □). The Index top summary instead states 6 ◎ and 11 ○. Preserve both counts and do not invent 24 missing anchors.
+
 ## TN2F cross-reference subset
 
-- historical-records/tn2f/cross-referenced-index-records.jsonl — six TN2F index records referenced by TN3B/TN3C/TN3D/TN3E.
-- historical-records/tn2f/cross-referenced-site-descriptions.jsonl — six matching TN2F site-description records.
-- relationships/tn3bcde-tn2f-cross-references.jsonl — six explicit historical cross-reference relationships.
-- TN3B/TN3C/TN3D/TN3E–TN2F cross-reference report: ../docs/research-reports/tn3bcde-tn2f-cross-reference-capture-2026-11-29.md.
+- `historical-records/tn2f/cross-referenced-index-records.jsonl` — six TN2F index records referenced by TN3B/TN3C/TN3D/TN3E.
+- `historical-records/tn2f/cross-referenced-site-descriptions.jsonl` — six matching TN2F site-description records.
+- Six explicit historical cross-reference relationships are retained separately.
+- [TN3B/TN3C/TN3D/TN3E–TN2F cross-reference report](../docs/research-reports/tn3bcde-tn2f-cross-reference-capture-2026-11-29.md).
 
-This is a targeted subset, not a complete TN2F import.
+The targeted subset is preserved as an earlier research product and is not a substitute for the 44-row paired import.
 
 ## Pilot: Japan (JP-01)
 
