@@ -49,8 +49,11 @@ for match_index,match in enumerate(matches):
     if record is None:
         comparisons.append({"code":code,"status":"missing_existing_record","line":line}); continue
     raw=record.setdefault("raw_record",{})
+    body_codes=sorted(set(CODE_RE.findall(block.get_text(" ",strip=True))))
+    recorded_form_code=raw.get("form_site_code_as_printed")
     raw.update({"source_line_text":line,"source_line_html":str(line_el) if line_el else None,
-      "source_line_code_as_printed":printed_code,"source_line_links":urls,
+      "source_line_code_as_printed":printed_code,"source_block_site_code_mentions":body_codes,
+      "form_site_code_as_printed_from_existing_record":recorded_form_code,"source_line_links":urls,
       "description_blocks_html":[str(b) for b in top_blockquotes],
       "description_paragraphs":desc_paragraphs,"source_block_html":fragment,
       "source_block_text":norm(block.get_text(" ",strip=True)),
@@ -60,8 +63,8 @@ for match_index,match in enumerate(matches):
     record["capture_method"]="scripted_html_extraction_with_raw_form_block_preserved"
     record["fidelity_status"]="original_site_form_narrative_and_raw_html_preserved"
     record["notes"]=(record.get("notes","")+" Original Taiwan Stage 3a site-form narrative and raw HTML block preserved from the archived combined source response on 29 Nov 2026; existing summaries remain separate.").strip()
-    if printed_code and printed_code!=code:
-        printed_mismatches.append({"anchor_code":code,"printed_form_code":printed_code})
+    if recorded_form_code and recorded_form_code!=code:
+        printed_mismatches.append({"anchor_code":code,"printed_form_code":recorded_form_code,"source_block_site_code_mentions":body_codes})
     comparisons.append({"code":code,"status":"enriched","description_paragraphs":len(desc_paragraphs),
                         "source_chars":len(desc_text),"printed_form_code":printed_code})
 
