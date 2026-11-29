@@ -95,7 +95,7 @@ Those 12 records (7 Index + 5 Sites) are a cross-reference subset, not a complet
 4. Transcribe the Sites page metadata and source narrative into a separate dataset, preserving raw text, editor notes, author/date attribution and exact source anchors.
 5. Compare Index and Sites by code and field; explicitly report absent, duplicate, reordered or conflicting rows.
 6. Resolve the 223/217 gap and the 2022 deleted-record discrepancies only with source evidence. Do not invent missing rows or force totals to match.
-7. Recover the exact attached DOCX link if possible; the browser-readable page currently shows “Download the .docx file” but does not expose a numbered destination URL.
+7. Check the official [World Source Documents register](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-SourceDocuments.html). Its TN3D row lists the preliminary HTML and the Index/Sites pair but no separate DOCX filename or direct attachment URL. This does not prove the page-level DOCX link is absent; its exact destination remains unresolved.
 
 ## 7. Source citations and access record
 
@@ -113,3 +113,8 @@ The simplified statement “140 sites (evaluated as ◎○□)” matches the ar
 This does not resolve the distinct 223-vs-217 survey-stage gap. The 223 value is the stated Yahoo Japan search-result count; 217 is the sum of the initial grade allocations and also the sum of the interim grade allocations. The 140 value is the stated interim ◎/○/□ World Catalog subset. These are three different measures and must not be conflated.
 
 **Evidence checked:** Index lines 19–29 (223 and initial grades), 96–115 (interim grades), 130–136 (140-site simplified statement), 141–142, 160–162 and 211–213 (section headings), plus the visible 2022 evaluation changes. Source: [TN3D Index](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html).
+
+
+## 9. Official source-document register cross-check
+
+The WTSP [World Source Documents](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-SourceDocuments.html) page (Toru Nakagawa; latest update 2 April 2023) describes the source-document workflow and lists the TN3D preliminary HTML file plus the published Index-TN3D.html / Sites-TN3D.html set. It does not list a separate TN3D DOCX filename or direct attachment URL. This is corroborating provenance for the HTML pair, not evidence that the page-level “Download the .docx file” link is absent. The exact DOCX destination remains unresolved; no guessed filename or URL has been used.
