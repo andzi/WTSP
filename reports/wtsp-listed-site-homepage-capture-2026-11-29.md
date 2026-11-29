@@ -1,6 +1,6 @@
 # WTSP listed-site homepage capture — 29 November 2026
 
-**Snapshot:** 2026-11-29T14:43:01.954436+00:00  
+**Snapshot:** 2026-11-29T14:48:05.124828+00:00  
 **Workflow:** [Capture websites listed in WTSP — run 46273290753](https://github.com/andzi/WTSP/actions/runs/46273290753)  
 **Status:** in progress; this is a durable interim snapshot, not completion.
 
@@ -14,12 +14,13 @@ The queue is built from historical WTSP Index/preliminary records, preserving ea
 | Valid unique HTTP(S) targets | 773 |
 | Repeated valid occurrences | 245 |
 | Rejected raw URL occurrences for manual review | 64 |
-| Targets processed | 290 / 773 |
-| Targets remaining | 483 |
-| HTTP-200 HTML response candidates archived | 202 |
-| Failed HTTP/network captures | 88 |
+| Targets processed | 420 / 773 |
+| Targets remaining | 353 |
+| HTTP-200 HTML response candidates archived | 300 |
+| HTTP errors | 73 |
+| Network errors | 47 |
 | Other archived responses | 0 |
-| Response bodies with token redaction | 1 |
+| Response bodies with token redaction | 2 |
 
 ## Detailed register and provenance
 
@@ -29,7 +30,7 @@ The [CSV register](../data/site-homepage-captures/site-homepage-capture-register
 - exact archived path and a direct GitHub link to the archived response;
 - whether the requested URL was a root path and whether the final host matches;
 - secret-redaction count;
-- links to the historical Index JSONL files, record IDs, original site codes and original WTSP Index URLs.
+- links to historical Index JSONL files, record IDs, original site codes and original WTSP Index URLs.
 
 The [compact live checkpoint](../data/site-homepage-state/checkpoint.json) tracks progress. The separate [target index](../data/site-homepage-state/target-index.json) maps every normalized target to all historical source occurrences without inflating the checkpoint. Individual batch manifests and response bodies are stored under [data/site-homepage-captures/batches](../data/site-homepage-captures/batches).
 
@@ -37,33 +38,37 @@ The [compact live checkpoint](../data/site-homepage-state/checkpoint.json) track
 
 | Response classification | Count |
 |---|---:|
-| HTTP-200 HTML candidates, same requested host | 162 |
-| HTTP-200 HTML candidates, redirected to another host | 40 |
+| HTTP-200 HTML candidates, same requested host | 237 |
+| HTTP-200 HTML candidates, redirected to another host | 63 |
 | Wayback snapshots among cross-host redirects | 2 |
-| HTTP errors | 52 |
-| Network errors | 36 |
+| HTTP errors | 73 |
+| Network errors | 47 |
 
-Host-changing redirects include both legitimate domain changes and Wayback snapshots. They are retained with their final URLs and are not automatically treated as proof of a currently live homepage. Of the same-host HTML candidates, 147 were requested at the URL root; paths such as `/portal` or `/en` remain distinct targets.
+Host-changing redirects include both legitimate domain changes and Wayback snapshots. They are retained with their final URLs and are not automatically treated as proof of a currently live homepage. Of the same-host HTML candidates, 214 were requested at the URL root; paths such as `/portal` or `/en` remain distinct targets.
 
 ## Archive integrity check at this snapshot
 
-- 202 response bodies have archive paths in the checkpoint.
-- An independent recursive Git-tree check found all 202 paths present and every stored file size equal to `archive_byte_count` (or `byte_count` for pre-redaction events).
+- 300 response bodies have archive paths in the checkpoint.
+- An independent recursive Git-tree check found all 300 paths present and every stored file size equal to `archive_byte_count` (or `byte_count` for pre-redaction events).
 - This establishes path existence and byte-size agreement. It does not claim independent SHA-256 recomputation from every Git blob.
 
-## Redaction exception
+## Redaction exceptions
 
-GitHub push protection blocked an earlier attempt to publish `http://www.mpc.gov.my/` because the HTML contained a Mapbox access token. The token was not pushed. The capture worker stores a sanitized response with the token replaced by `[REDACTED_MAPBOX_TOKEN]` and preserves the original response's size/SHA-256 separately from the sanitized archive's size/SHA-256. One response body has one such redaction. See the [dated project log](../logs/2026-11-29.md).
+GitHub push protection blocked an earlier attempt to publish two homepage responses because their HTML contained Mapbox access tokens. The tokens were not pushed. The capture worker stores sanitized responses with tokens replaced by `[REDACTED_MAPBOX_TOKEN]` and preserves original response sizes/SHA-256 separately from sanitized archive sizes/SHA-256. Two response bodies have one token redaction each:
+- `http://www.mpc.gov.my/` — original 171,916 bytes; sanitized archive 171,847 bytes.
+- `https://www.6kare.com/` — original 195,442 bytes; sanitized archive 195,373 bytes.
+
+Exact original/archive hashes and byte offsets are in the checkpoint, batch manifests and [dated project log](../logs/2026-11-29.md). No push-protection bypass was used.
 
 ## Interpretation and limitations
 
 An HTTP-200 HTML response is a **capture candidate**, not proof that the current live website is the correct site or that the page is a homepage. Cross-host redirects, Wayback snapshots, error pages, parked domains, access-denied pages and deep paths require separate classification. The detailed register exposes final URLs and host-match flags so these are not silently counted as successful live-homepage captures.
 
-This queue covers the historical Index/preliminary datasets currently imported, not every official WTSP contribution. It now includes CN, RUL, X1BZ, X2TL and the recovered TN3A final Index rows. More source sets must be added before claiming catalog-wide homepage coverage.
+This queue covers the historical Index/preliminary datasets currently imported, not every official WTSP contribution. It includes CN, RUL, X1BZ, X2TL and the recovered TN3A final Index rows. More source sets must be added before claiming catalog-wide homepage coverage.
 
 ## Next steps
 
-1. Finish the remaining 483 targets in checkpointed batches.
+1. Finish the remaining 353 targets in checkpointed batches.
 2. Classify redirects, Wayback snapshots, non-homepage paths, error pages and access denials separately.
 3. Reconcile the 64 malformed/ambiguous raw URL occurrences in the [manual-review file](../data/research-queues/homepage-url-manual-review.jsonl).
 4. Add remaining source cases and their Index occurrences before declaring catalog-wide coverage.
