@@ -62,8 +62,7 @@ def normalize(url):
             return None
         # Quote literal spaces/control characters while preserving existing escapes.
         raw_path = re.sub(r"%(?![0-9A-Fa-f]{2})", "%25", p.path or "/")
-        path = quote(raw_path, safe="/%:@!        path = quote(p.path or "/", safe="/%:@!$&'()*+,;=-._~")
-'()*+,;=-._~")
+        path = quote(raw_path, safe="/%:@!$&'()*+,;=-._~")
         query = quote(p.query, safe="=&?/:@!$'()*+,;%-._~")
         return urlunsplit((p.scheme.lower(), p.netloc.lower(), path, query, ""))
     except Exception:
