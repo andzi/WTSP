@@ -37,7 +37,7 @@
 1. Equal Index/Sites row counts do not by themselves prove field-level completeness. JP and KR still need source-to-record audits.
 2. MY and TW Sites counts are subsets of their Indexes, not automatically missing captures: MY's five forms cover its 1 ◎ + 4 □ rows; TW's 11 forms cover its 11 World Catalog rows. Preserve the remaining editor/version discrepancies and TW-48/TW-15 form-code mismatch.
 3. DE has an Index and neglected-sites file plus a verified Sites-DE page covering DE-01–36 and DEx-01–16; the 52 Sites description records have not yet been transcribed into JSONL.
-4. TN3B/C/D/E datasets are targeted cross-reference subsets, not complete imports. Their row counts must not be presented as full case totals.
+4. TN3A2, TN3B, TN3C and TN3D now have complete visible Index/Sites source-pair transcriptions with raw row/block HTML preserved. TN3E has a separate source-visible raw extraction (62 Index rows / 63 Sites anchors) alongside its earlier 63/63 structured datasets. TN3A and other country cases still require assessment for complete source-pair extraction.
 5. TN3A has only a preliminary no-code MindTools record; TN3A-04 remains a candidate linkage, not an exact-code resolution.
 6. TN2A and TN3A preliminary source count discrepancies and inaccessible DOCX links remain documented in their case reports.
 7. Historical evaluations, source locations and naming differences remain source-specific. No canonical identity merge is implied by exact code matching.
