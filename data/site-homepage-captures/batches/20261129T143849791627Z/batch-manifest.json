@@ -1,0 +1,315 @@
+{
+  "batch_id": "20261129T143849791627Z",
+  "created_utc": "2026-11-29T14:38:55.493543+00:00",
+  "cursor_start": 210,
+  "cursor_end": 220,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://jamesclear.com/",
+      "final_url": "https://jamesclear.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Tue, 24 Nov 2026 14:09:13 GMT",
+      "etag": null,
+      "byte_count": 51940,
+      "sha256": "e63fb2f453a72cf23f3349111e1bef40d1a99bba510d54c0f40884b72dcf056b",
+      "attempts": 1,
+      "batch_id": "20261129T143849791627Z",
+      "target_index": 210,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-90",
+          "source_code": "TN3A2-90",
+          "site_name_raw": "James Clear",
+          "site_url_raw": "https://jamesclear.com/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-137",
+          "source_code": "TN3D-137",
+          "site_name_raw": "James Clear",
+          "site_url_raw": "https://jamesclear.com/"
+        }
+      ],
+      "response_byte_count": 51940,
+      "response_sha256": "e63fb2f453a72cf23f3349111e1bef40d1a99bba510d54c0f40884b72dcf056b",
+      "secret_redactions": [],
+      "archive_byte_count": 51940,
+      "archive_sha256": "e63fb2f453a72cf23f3349111e1bef40d1a99bba510d54c0f40884b72dcf056b",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143849791627Z/responses/jamesclear.com/25596b705ac65fb2.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://japan.kantei.go.jp/",
+      "final_url": "https://japan.kantei.go.jp/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Fri, 27 Nov 2026 05:26:53 GMT",
+      "etag": "\"3b9762bcf953b40775c2fa42eb6511a6\"",
+      "byte_count": 17751,
+      "sha256": "9627affe04f296bcdbde68a7e1beb8dedacd4030af21f8e5e2411c214b979634",
+      "attempts": 1,
+      "batch_id": "20261129T143849791627Z",
+      "target_index": 211,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-60",
+          "source_code": "TN3E-60",
+          "site_name_raw": "Prime Minister of Japan and His Cabinet",
+          "site_url_raw": "https://japan.kantei.go.jp/"
+        }
+      ],
+      "response_byte_count": 17751,
+      "response_sha256": "9627affe04f296bcdbde68a7e1beb8dedacd4030af21f8e5e2411c214b979634",
+      "secret_redactions": [],
+      "archive_byte_count": 17751,
+      "archive_sha256": "9627affe04f296bcdbde68a7e1beb8dedacd4030af21f8e5e2411c214b979634",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143849791627Z/responses/japan.kantei.go.jp/c1828a8d92257e65.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://jobs-to-be-done.com/",
+      "final_url": "https://jobs-to-be-done.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5569,
+      "error_body_sha256": "5bf9fa7fb234f672ea3cee8044c13776b71b2362c1fb2f9007cd983d989bda25",
+      "attempts": 1,
+      "batch_id": "20261129T143849791627Z",
+      "target_index": 212,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-19",
+          "source_code": "TN3C-19",
+          "site_name_raw": "JTBD (Jobs-to-be-Done)（Tony Ulwick)",
+          "site_url_raw": "https://jobs-to-be-done.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://journals.sagepub.com/",
+      "final_url": "https://journals.sagepub.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5613,
+      "error_body_sha256": "8455baa41acfa96d34f830736248326cac5ac96450fcd5611eaaf8ac60b857be",
+      "attempts": 1,
+      "batch_id": "20261129T143849791627Z",
+      "target_index": 213,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-40",
+          "source_code": "TN2F-40",
+          "site_name_raw": "SAGE Publishing",
+          "site_url_raw": "https://journals.sagepub.com/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:40",
+          "source_code": "",
+          "site_name_raw": "SAGE Publishing",
+          "site_url_raw": "https://journals.sagepub.com/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:40",
+          "source_code": "",
+          "site_name_raw": "SAGE Publishing",
+          "site_url_raw": "https://journals.sagepub.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://kestrelmanagement.com/",
+      "final_url": "https://goktl.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 14:38:51 GMT",
+      "etag": null,
+      "byte_count": 177690,
+      "sha256": "01e435e0fe4fb4c15efcc2a21242ba805d5f3eb9052a6cbff0e07b729e866171",
+      "attempts": 1,
+      "batch_id": "20261129T143849791627Z",
+      "target_index": 214,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-88",
+          "source_code": "TN3D-88",
+          "site_name_raw": "KTL (Kestrel Management)",
+          "site_url_raw": "https://kestrelmanagement.com/"
+        }
+      ],
+      "response_byte_count": 177690,
+      "response_sha256": "01e435e0fe4fb4c15efcc2a21242ba805d5f3eb9052a6cbff0e07b729e866171",
+      "secret_redactions": [],
+      "archive_byte_count": 177690,
+      "archive_sha256": "01e435e0fe4fb4c15efcc2a21242ba805d5f3eb9052a6cbff0e07b729e866171",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143849791627Z/responses/goktl.com/02e4b37a50f0190d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://lateralaction.com/",
+      "final_url": "https://lateralaction.com/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 52,
+      "error_body_sha256": "889403e5cfbb7981f7a26aced0d7492524e5397d6996f7fccd67562d2a4a71a3",
+      "attempts": 1,
+      "batch_id": "20261129T143849791627Z",
+      "target_index": 215,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-64",
+          "source_code": "TN3A2-64",
+          "site_name_raw": "Lateral Action (Blog by Mark McGuinness)",
+          "site_url_raw": "https://lateralaction.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://learn.marsdd.com/",
+      "final_url": "https://learn.marsdd.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 14:28:21 GMT",
+      "etag": null,
+      "byte_count": 74238,
+      "sha256": "98c60f368475d5b01f60b55d9b33dbc6d591a82a5b18152a688ac437ea98890a",
+      "attempts": 1,
+      "batch_id": "20261129T143849791627Z",
+      "target_index": 216,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/preliminary-country-worthy-candidates-2019.jsonl",
+          "historical_record_id": "src-tn3e-preliminary-html-2019:row:03",
+          "source_code": "",
+          "site_name_raw": "MaRS",
+          "site_url_raw": "https://learn.marsdd.com"
+        }
+      ],
+      "response_byte_count": 74238,
+      "response_sha256": "98c60f368475d5b01f60b55d9b33dbc6d591a82a5b18152a688ac437ea98890a",
+      "secret_redactions": [],
+      "archive_byte_count": 74238,
+      "archive_sha256": "98c60f368475d5b01f60b55d9b33dbc6d591a82a5b18152a688ac437ea98890a",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143849791627Z/responses/learn.marsdd.com/69ce870dc59fbe3e.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://learn.saylor.org/",
+      "final_url": "https://learn.saylor.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 14:38:52 GMT",
+      "etag": null,
+      "byte_count": 135092,
+      "sha256": "0dd9f4f60914a9ddcd681534960f678968e2a74784ed0301da0b02d053e652ec",
+      "attempts": 1,
+      "batch_id": "20261129T143849791627Z",
+      "target_index": 217,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-110",
+          "source_code": "TN3D-110",
+          "site_name_raw": "Saylor.org : Saylor Academy",
+          "site_url_raw": "https://learn.saylor.org/"
+        }
+      ],
+      "response_byte_count": 135092,
+      "response_sha256": "0dd9f4f60914a9ddcd681534960f678968e2a74784ed0301da0b02d053e652ec",
+      "secret_redactions": [],
+      "archive_byte_count": 135092,
+      "archive_sha256": "0dd9f4f60914a9ddcd681534960f678968e2a74784ed0301da0b02d053e652ec",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143849791627Z/responses/learn.saylor.org/cd8f628d166aba55.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://legalvision.com.au/",
+      "final_url": "https://legalvision.com.au/",
+      "http_status": 403,
+      "content_type": "text/html; charset=utf-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 31480,
+      "error_body_sha256": "1ef1eda3b9665f5ac69b57266e45ef08cac8311ec58b20bc49da1aa547585009",
+      "attempts": 1,
+      "batch_id": "20261129T143849791627Z",
+      "target_index": 218,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-13",
+          "source_code": "TN3E-13",
+          "site_name_raw": "LV (Legal Vision)",
+          "site_url_raw": "https://legalvision.com.au/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://leibniz-institut.de/en/",
+      "final_url": "https://leibniz-institut.de/en/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 46718,
+      "sha256": "fd6c2e0020774e6df52573903a17b610393524636ffdeb92a8ef180270715b3c",
+      "attempts": 1,
+      "batch_id": "20261129T143849791627Z",
+      "target_index": 219,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-34",
+          "source_code": "DE-34",
+          "site_name_raw": "LIFIS (The Leibniz Institute for Interdisciplinary Studies e.V.)",
+          "site_url_raw": "https://leibniz-institut.de/en/"
+        }
+      ],
+      "response_byte_count": 46718,
+      "response_sha256": "fd6c2e0020774e6df52573903a17b610393524636ffdeb92a8ef180270715b3c",
+      "secret_redactions": [],
+      "archive_byte_count": 46718,
+      "archive_sha256": "fd6c2e0020774e6df52573903a17b610393524636ffdeb92a8ef180270715b3c",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143849791627Z/responses/leibniz-institut.de/fd7c848dbd3006a2.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    }
+  ]
+}
