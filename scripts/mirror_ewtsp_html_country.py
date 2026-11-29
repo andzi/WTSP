@@ -69,7 +69,7 @@ def local_path(url, folder_path):
     rel = unquote(p.path[len(folder_path):]).lstrip("/")
     if not rel:
         rel = "index.html"
-    dest = OUT / Path(urlsplit(BASE).path.lstrip("/")) / Path(folder_path[len(urlsplit(BASE).path):]) / rel
+    dest = OUT / Path(folder_path[len(urlsplit(BASE).path):]) / rel
     if OUT.resolve() not in dest.resolve().parents:
         raise ValueError("unsafe output path")
     return dest
