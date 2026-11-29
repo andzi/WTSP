@@ -14,7 +14,7 @@
 | MY | Index 18 (1 ◎, 4 □, 13 △) | Sites 5 (MY-01, -02, -05, -06, -07) | — | 3 | Five forms match all 1 ◎ + 4 □ records; 13 △ entries have no forms. Sites editor note says six, but five render (one-count discrepancy) |
 | TN2A | Final Index 49 | Sites 49 | Preliminary HTML 62 | 5 | Final pair code-aligned; preliminary HTML exposes 62 vs 81 declared; linked DOCX remains unavailable |
 | TN2F | Final Index 44 | Sites 44 | Preliminary 2019: 68; 2020 copy: 68 | Cross-reference Index 6; description subset 6 | Final pair captured; preliminary versions kept separate; 24 △ records remain preliminary-only |
-| TN3A | — | — | Preliminary targeted row 1 (no code) | 2 | One MindTools row captured; original coded TN3A Index/Sites pair not captured; linked DOCX unavailable |
+| TN3A | — | — | Preliminary targeted row 1 (no code) | 2 | Preliminary HTML and linked DOCX byte-preserved; one MindTools row captured without an original code; original coded TN3A Index/Sites pair remains unavailable |
 | TN3A2 | — | — | Targeted Index subset 2 | 3 | Original Index + Sites HTML pair and linked DOCX byte-preserved; only two targeted Index records structured; source Index lists 194 sites |
 | TN3B | — | — | Targeted Index subset 10; description subset 4 | 3 | Original Index + Sites HTML pair and linked DOCX byte-preserved; structured records remain targeted subsets |
 | TN3C | — | — | Targeted Index subset 18; description subset 2 | 3 | Original Index + Sites HTML pair and linked DOCX byte-preserved; structured records remain targeted subsets |
