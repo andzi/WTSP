@@ -2,6 +2,13 @@
 
 This directory contains pilot data illustrating the project's two-layer architecture.
 
+## Germany Sites-DE source-anchor capture (2024 page)
+
+- `historical-records/de/sites-de-2024.jsonl` — 52 source-anchor records for DE-01–DE-36 and DEx-01–DEx-16, in source order, linked to the corresponding Germany Index records.
+- [Germany Sites-DE source-anchor capture and fidelity report](../docs/research-reports/de-sites-anchor-capture-2026-11-29.md).
+- This is a coverage/locator capture, not a full transcription of description prose. It records 46 narrative-bearing anchors, 3 editor-note-only anchors and 3 anchors without substantive description text. `raw_description` is null by design; consult the original [Sites-DE page](https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/Sites-DE.html).
+- DE-03's owner-contributed Standard Form and close introduction are separate artifacts in the source manifest. DEx records remain out-of-Germany source observations.
+
 ## Structure
 
 - `source-artifacts.jsonl` — source artifact manifest. Each line is one original source artifact.
