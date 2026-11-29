@@ -7,8 +7,8 @@
 
 ## 1. Captured original source pages
 
-- [Index-TN3A.html](../../data/source-captures/full-mirror-batches/20261129T120917831392Z/resources/www.osaka-gu.ac.jp/a34046314c68-Index-TN3A.html) — 44,787 bytes; SHA-256 `d4a2f65f0b842f7c4685deb134a0eb5aa07905055f054cca229672099a68de0f`.
-- [Sites-TN3A.html](../../data/source-captures/full-mirror-batches/20261129T120917831392Z/resources/www.osaka-gu.ac.jp/c50210f2683b-Sites-TN3A.html) — 31,448 bytes; SHA-256 `6c22ed3e311978ed5862f8e83eda22ef80577572daf6e2412d0c1e75894a5c16`.
+- [Index-TN3A.html](../../source-captures/full-mirror-batches/20261129T120917831392Z/resources/www.osaka-gu.ac.jp/a34046314c68-Index-TN3A.html) — 44,787 bytes; SHA-256 `d4a2f65f0b842f7c4685deb134a0eb5aa07905055f054cca229672099a68de0f`.
+- [Sites-TN3A.html](../../source-captures/full-mirror-batches/20261129T120917831392Z/resources/www.osaka-gu.ac.jp/c50210f2683b-Sites-TN3A.html) — 31,448 bytes; SHA-256 `6c22ed3e311978ed5862f8e83eda22ef80577572daf6e2412d0c1e75894a5c16`.
 
 Both original response bodies are separately registered in `data/source-artifacts.jsonl` and `sources/source-register.md` as S94–S95.
 
@@ -63,7 +63,7 @@ The preliminary May 2019 survey contains a no-code MindTools row (Important sect
 The site name and hyperlink target match the preliminary observation. The former candidate linkage is therefore confirmed as a historical relationship to the final TN3A-04 record. The original preliminary row remains unchanged and separately stored; no synthetic code was added to it.
 
 Machine-readable confirmation:
-- [Confirmed relationship record](../../data/relationships/tn3a-preliminary-mindtools-to-tn3a-04-confirmed.jsonl)
+- [Confirmed relationship record](../../relationships/tn3a-preliminary-mindtools-to-tn3a-04-confirmed.jsonl)
 - Historical preliminary record: [preliminary-cross-reference-records.jsonl](preliminary-cross-reference-records.jsonl)
 - Original candidate-stage report retained with a dated correction: [TN3A preliminary MindTools report](../../../docs/research-reports/tn3a-preliminary-mindtools-candidate-2026-11-29.md)
 
