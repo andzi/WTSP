@@ -23,9 +23,9 @@
   },
   "failures": [],
   "skipped_links": [],
-  "updated_utc": "2026-11-29T22:28:30.171460+00:00",
+  "updated_utc": "2026-11-29T22:32:06.414065+00:00",
   "last_batch": {
-    "processed": 1,
+    "processed": 0,
     "remaining": 0,
     "captured_html": 1,
     "failures": 0
