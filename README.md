@@ -37,6 +37,7 @@ This repository is an independent working project informed by the original WTSP.
 - [TN3B/TN3C/TN3D/TN3E–TN2F cross-reference report](docs/research-reports/tn3bcde-tn2f-cross-reference-capture-2026-11-29.md)
 - [TN2F full visible-pair import quality report](docs/research-reports/tn2f-full-import-quality-2026-11-29.md)
 - [Optional owner close-introduction capture report](docs/research-reports/owner-site-introduction-capture-2026-11-29.md)
+- [Unfinished WTSP source-manuscript register capture report](docs/research-reports/unfinished-manuscripts-register-2026-11-29.md)
 - [JSON Schemas](schemas/)
 - [Pilot historical and current data](data/README.md)
 - [Source register](sources/source-register.md)
