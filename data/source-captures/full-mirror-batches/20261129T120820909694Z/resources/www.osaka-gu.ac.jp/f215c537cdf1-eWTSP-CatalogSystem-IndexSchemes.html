@@ -1,0 +1,1052 @@
+<!DOCTYPE html PUBLIC "-//w3c//dtd html 4.0 transitional//en">
+<html>
+<head>
+<meta http-equiv="Content-Type"
+ content="text/html; charset=iso-8859-1">
+<meta name="Author" content="Toru Nakagawa">
+<meta name="GENERATOR"
+ content="Mozilla/4.7 [ja] (Win98; I) [Netscape]">
+<title>WTSP Catalog System: Indexing Schemes (Toru Nakagawa, May24, 2019, Updated Nov. 20 2020)</title>
+<link href="../../eforum/eTRIZHPStyle.css" rel="stylesheet" type="text/css">
+<link href="../../eTRIZHPStyle.css" rel="stylesheet" type="text/css">
+<style type="text/css">
+<!--
+p.MsoNormal {
+margin:0mm;
+margin-bottom:.0001pt;
+text-indent:10.0pt;
+line-height:120%;
+layout-grid-mode:char;
+font-size:10.5pt;
+font-family:"Century","serif";
+}
+span.msoIns {
+text-decoration:underline;
+text-underline:single;
+color:teal;
+}
+-->
+</style>
+</head>
+<body bgcolor="#FFFFFF">
+<p><a name="Top"></a></p>
+<table width="100%"  border="0" cellpadding="5">
+  <tr>
+    <td valign="top" class="style10bBK"><img src="../../Item2.GIF"  
+ height="15" width="15" align="texttop">&nbsp; WTSP Catalog System: Indexing Schemes<br>
+     &nbsp;<span class="style10sBK">(Formerly: WTSP Database System: Indexing Scheme)</span></td>
+    <td rowspan="4"><p align="center"><img src="../TRIZSites-Logo-Q-171125.gif" width="327" height="179"></p>
+      <p align="center"><img src="../../eforum/e2017Forum/eNaka-WorldTRIZSitesProject2017/Banner-WorldTRIZSitesProject.png" width="204" height="53"></p></td>
+  </tr>
+  <tr>
+    <td class="style14bR"><p class="style12bR">Multiple Sets of Indexing Schemes for the WTSP Catalog System<br>
+        <span class="style10bR">(Formerly: Multiple Sets of Indexing Schemes for the WTSP Database System) </span></p></td>
+  </tr>
+  <tr>
+    <td class="style12bR"><blockquote>
+      <p>      Toru Nakagawa (WTSP Project Leader, OGU)<br>
+May 21, 2019; <br>
+Latest update:&nbsp; <span class="style12bBL">Aug. 29, 2023</span></p>
+    </blockquote></td>
+  </tr>
+  <tr>
+    <td class="style10sBK"><p>Posted:&nbsp; May 24,  2019; <br>
+    Updated: Jul. 6; Sept. 30, 2019; Nov. 20, 2020; Feb. 25; Nov. 25, 2022; Aug. 29, 2023</p></td>
+  </tr>
+</table>
+<p align="right" class="style9sG">For going to Japanese&nbsp;pages, press&nbsp;<a
+ href="../../../WTSP/WTSP-DBSystem/WTSP-DBSystem-Proposal-190524.html"><img src="../../Jap.GIF"
+ hspace="5"  
+ style="border: 0px solid ; height: 16px; width: 24px;"  alt=""
+ align="absmiddle" width="24" height="16" border="0"></a><a
+ href="../../../WTSP/WTSP-B2-News2018-index.html"></a><a
+ href="../../../WTSP/WTSP-B2-News2018/WTSP-Trial-Japan1-180125.html"></a><a
+ href="../../../WTSP/WTSP-index.html"></a><a
+ href="../../../jforum/2017Forum/Naka-WorldTRIZSitesProject2017/Naka-WTSP-Invitation-171207.htm"></a><a
+ href="../../../jforum/2017Forum/Naka-TFC2016-PersonalReport/Naka-TFC2016-Report-170206.htm"></a><a
+ href="../../jforum/2017Forum/Naka-TFC2016-PersonalReport/Naka-TFC2016-Report-170206.htm"></a><a
+ href="../../jforum/2013Forum/ETRIATFC2013/ETRIATFC2013-NakaReport-131109.htm"></a><a
+ href="../../jforum/2013Forum/JapanTRIZSymp2013/JapanTRIZSymp2013-NakaReport-131107.htm"></a><a
+ href="../../jforum/2011Forum/TRIZSymp2011Rep/jTRIZSymp2011RepTN.html"></a>buttons.&nbsp;</p>
+<p class="style12bR" style="font-family: Century;"><span class="style12bR" style="font-family: Century;"><img src="../../Item2.GIF" width="15" height="15"> </span><span class="style12bBL" style="font-family: Century;">Editor's Note (Toru Nakagawa, Nov. 20, 2020) </span></p>
+<blockquote>
+  <p class="style10sBL" style="font-family: Century;">This page was originally posted in May 24, 2019 as a part of the proposal of the 'WTSP Database System' <a href="eWTSP-DBSystem-Proposal-190522.html"><span class="style10bBK"><img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></span></a>, but the idea of building the DB software system was not chosen for practical reasons.&nbsp; Nevertheless the contents of this page itself are used fully in the current WTSP Catalogs.&nbsp; Every site in the WTSP Catalogs is requested (as explained in the (A4) Guidelines<a href="../eWTSP-A4-Guidelines.html"><span class="style10bBK"><img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></span></a>) to write its characteristics in the multiple aspects by using the category codes as specified in this page. <br>
+    (Thus the file name has been changed from 
+  'eWTSP-CatalogSystem-IndexSchemes.htm' into 'eWTSP-CatalogSystem-IndexSchemes.html'.)</p>
+  <blockquote>
+    <p class="style10sBL" style="font-family: Century;">A. Location&nbsp; (Site Location)  <a href="#A-Location"><img src="../../Eng16.GIF" width="16" height="13" hspace="2" border="0" align="absmiddle"></a><br>
+    B. Language  (Site description language) <a href="#B-Language"><img src="../../Eng16.GIF" width="16" height="13" hspace="2" border="0" align="absmiddle"></a><br>
+    C. Roles  (Roles of the site or the site owner)  <a href="#C-Roles"><img src="../../Eng16.GIF" width="16" height="13" hspace="2" border="0" align="absmiddle"></a><br>
+    D. Application phases (along the problem solving) <a href="#D-AppPhases"><img src="../../Eng16.GIF" width="16" height="13" hspace="2" border="0" align="absmiddle"></a>,<br>
+    E. Application fields    <a href="#E-AppFields"><img src="../../Eng16.GIF" width="16" height="13" hspace="2" border="0" align="absmiddle"></a><br>
+    F. Methods    <a href="#F-Methods"><img src="../../Eng16.GIF" width="16" height="13" hspace="2" border="0" align="absmiddle"></a><br>
+    X.&nbsp;Evaluation    <a href="#X-Evaluation"><img src="../../Eng16.GIF" width="16" height="13" hspace="2" border="0" align="absmiddle"></a></p>
+  </blockquote>
+  <p class="style10sBL" style="font-family: Century;">&nbsp;</p>
+</blockquote>
+<p class="style12bR" style="font-family: Century;"><img src="../../Item2.GIF" width="15" height="15"> Editor's Note (Toru Nakagawa, May 23, 2019)</p>
+<blockquote>
+  <p class="style10sG" style="font-family: Century;">This page posts the definitions of Multiple Sets of Indexing Schemes for the newly proposed <a href="eWTSP-DBSystem-Proposal-190522.html"><span class="style10bBK">WTSP Database System <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle">.</span></a></p>
+  <p class="style10sG" style="font-family: Century;">Please refer to <a href="eWTSP-DBSystem-Proposal-190522.html#IndexScheme">Section 2. of the Proposal paper <span class="style10bBK"><img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></span></a>.&nbsp;&nbsp;Here are some excerpts from it:</p>
+  <blockquote>
+    <p class="style10sG"><span class="style10bBK">Indexing Scheme</span> means a system of categories in one aspect of users&rsquo; interest.&nbsp; </p>
+    <p class="style10sG">In each aspect, we  should have <span class="style10bBK">a system of categories</span> (or answers to users&rsquo; questions) in which we  can characterize and   classify the individual sites.&nbsp; Each category should be clear in the   meaning,  should be distinguishable from other categories, while all the   categories as a  whole can cover the full range of views in the   aspect.&nbsp; </p>
+    <p class="style10sG"><span class="style10bBK">Defining the aspects  and defining the system of categories</span> in each aspect appropriately are very  important.&nbsp; If such definitions   are poor  or instable, it is difficult for us to characterize individual   sites properly;  any mistakes (due to misunderstanding) and any changes   afterward would cause a  lot of confusions in building the WTSP   Database and in using the outputs of the  WTSP DB System. </p>
+<p class="style10sG">With all these  understandings, the present proposal has defined the Multiple sets of Indexing  Schemes.&nbsp; </p>
+<p class="style10sG">All the details of  these Indexing Schemes<span class="style10bBK"> should be discussed further and revised as soon as  possible,</span> because they have to be used in the description of individual  sites.&nbsp; </p>
+  </blockquote>
+  <p class="style10bBL">Please send me questions, comments, and revision proposals. </p>
+  <p class="style10sG"><span class="style10bR">Note (TN, Jul. 6, 2019):</span> <span class="style10sBL">Minor addition in C. </span></p>
+  <p class="style10sG"><span class="style10bR">Note (TN, Sept. 30, 2019):</span> <span class="style10sBL">Minor additions in C (Roles of sites)</span></p>
+</blockquote>
+<table width="100%" border="1" cellspacing="1" cellpadding="3">
+  <tr class="style9sBL">
+    <td><p><a href="#Top">Top of this page</a></p></td>
+    <td><p><a href="#A-Location">A. Location</a></p></td>
+    <td><p><a href="#B-Language">B. Language</a></p></td>
+    <td><p><a href="#C-Roles">C. Roles</a></p></td>
+    <td><p><a href="#D-AppPhases">D. Application phases</a></p></td>
+    <td><p><a href="#E-AppFields">E. Application fields</a></p></td>
+    <td><p><a href="#F-Methods">F. Methods</a></p></td>
+    <td><p><a href="#X-Evaluation">X. Evaluation</a></p></td>
+    <td>&nbsp;</td>
+    <td>Japanese page</td>
+  </tr>
+</table>
+<br>
+<table width="100%" border="1" cellspacing="1" cellpadding="3">
+  <tr class="style9sBL">
+    <td><p><a href="eWTSP-DBSystem-Proposal-190522.html">WTSP DB System Proposal <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p><a href="eWTSP-DBSystem-Figure-190518.pdf">Figure <img src="../../EnglPDF.GIF" width="33" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p><a href="eWTSP-CatalogSystem-IndexSchemes.html">Indexing Schemes <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p><a href="eWTSP-DBSystem-SiteRegForm-190522.pdf">Site Registration Form <img src="../../EnglPDF.GIF" width="33" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p>&nbsp;</p></td>
+    <td><p>&nbsp;</p></td>
+    <td bgcolor="#FFFFCC"><p class="style9sBL"><a href="../eWTSP-A4-Guidelines.html">(A4) Guidelines <span class="style10bBK"><img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></span></a></p></td>
+    <td><p>&nbsp;</p></td>
+  </tr>
+</table>
+<p class="style10sBL">&nbsp;</p>
+<hr>
+<p><a name="Paper" id="Paper"></a>&nbsp;</p>
+<blockquote>
+  <p align="center" class="style12bR">Multiple Sets of Indexing Schemes for the WTSP Catalog System</p>
+  <p align="center" class="style12bR">Toru Nakagawa  (WTSP Project Leader, OGU)<br>
+    May 21, 2019</p>
+  <p align="center" class="style10sBK">First    Draft&nbsp; by Toru Nakagawa&nbsp; Apr. 30, 2019&nbsp;&nbsp;&nbsp;&nbsp;<br>
+    Revisions:   TN, May 18, 2019; <span class="style10sBL">May 23, 2019</span>;<br>
+  <span class="style10sBL">Revision: TN, Nov. 20, 2020 </span></p>
+
+  <p>&nbsp;</p>
+   <hr>
+  <p><a name="A-Location"></a> </p>
+</blockquote>
+<p class="style12bR"><img src="../../Item2.GIF" width="15" height="15">&nbsp; Index Scheme&nbsp; A. Location&nbsp; (Site Location)</p>
+<blockquote>
+  <p class="style10sBK">The 'Location' intends to locate the site in terms of countries.&nbsp;<br>
+  Use the Country code which are used to specify URL.&nbsp; Ref. WTSP Guideline (A4) page <a href="../eWTSP-A4-Guidelines.html"><img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a>.&nbsp;<br>
+  Answers should be written as:  (in the case of Region)  A-Europe,  (in the case of Country) A-at-Austria . 
+  <br>
+  Multiple answers may be necessary, because a site may be operated in multiple countries often with subsidiary sites in different languages.
+  </p>
+</blockquote>
+<table width="95%" border="1" align="center" cellpadding="5" cellspacing="1">
+  <col width="43">
+  <col width="92">
+  <col width="172">
+  <col width="347">
+  <col width="288">
+  <tr class="style10bBK">
+    <td width="15%" bgcolor="#FFCCFF"><p>Main category</p></td>
+    <td width="60%" bgcolor="#FFCCFF"><p>Sub-categories</p></td>
+    <td width="25%" bgcolor="#FFCCFF">&nbsp;    <p>Note</p></td>
+  </tr>
+  <tr>
+    <td width="15%"></td>
+    <td width="60%"></td>
+    <td width="25%"></td>
+  </tr>
+  <tr class="style10bBK">
+    <td width="15%" bgcolor="#99FFFF"><p>Region</p></td>
+    <td width="60%" bgcolor="#99FFFF"><p>Country</p></td>
+    <td width="25%" bgcolor="#99FFFF">&nbsp;Note</td>
+  </tr>
+  <tr>
+    <td width="15%">A-Europe</td>
+    <td width="60%">at-Austria,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; be-Belgium,&nbsp; <br>
+      ch-Switzerland,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    cz-Czech, &nbsp;<br>
+      de-Germany,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    dk-Denmark,&nbsp; <br>
+      ee-Estonia,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    es-Spain,&nbsp; <br>
+      eu-EU,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    fi-Finland,&nbsp; <br>
+      fr-France,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    gr-Greece,&nbsp; <br>
+      hu-Hungary,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    ie-Ireland,&nbsp; <br>
+      it-Italy,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    nl-Netherlands,&nbsp; <br>
+      no-Norway,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    pl-Poland,&nbsp; <br>
+      pt-Portugal,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    ro-Romania, &nbsp; <br>
+      se-Sweden,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    sk-Slovakia,&nbsp; <br>
+      uk-United Kingdom,&nbsp;&nbsp; yu-Yugoslavia</td>
+    <td width="25%"></td>
+  </tr>
+  <tr>
+    <td width="15%">B-Russia and    exUSSR</td>
+    <td width="60%">az-Azerbijian,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; by-Belarus,&nbsp; <br>
+      md-Moldova,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    ru-Russia,&nbsp; <br>
+      ua-Ukraine&nbsp;</td>
+    <td width="25%"></td>
+  </tr>
+  <tr>
+    <td width="15%">C-Middle East</td>
+    <td width="60%">il-Israel,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ir-Iran,&nbsp; <br>
+      jo-Jordan,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    lb-Lebanon,&nbsp; <br>
+      ps-Palestine,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; sa-Saudi    Arabia,&nbsp; <br>
+      tr-Turkey<br>
+      <span class="style10sR">ae-UAE,&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;iq-Iraq,<br>
+      kw-Kuwait,&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp; qa-Qatar</span></td>
+    <td width="25%"><br>
+    <br>
+    <br>
+    <br>
+    <span class="style10sR">4 countries added (TN, Aug. 29, 2023)</span></td>
+  </tr>
+  <tr>
+    <td width="15%">D-Asia</td>
+    <td width="60%">cn-China,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; hk-Hong Kong,&nbsp; <br>
+      id-Indonasia,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    in-India,&nbsp; <br>
+      jp-Japan,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    kr-Korea,&nbsp; <br>
+      my-Malaysia, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    ph-Philippines,&nbsp; <br>
+      pk-Pakistan,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    sg-Singapore,&nbsp; <br>
+      th-Thailand,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    tw-Taiwan,&nbsp; <br>
+      vn-Vietnam</td>
+    <td width="25%"></td>
+  </tr>
+  <tr>
+    <td width="15%">E-Oceania&nbsp;</td>
+    <td width="60%">au-Australia,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; nz-New Zealand&nbsp;</td>
+    <td width="25%"></td>
+  </tr>
+  <tr>
+    <td width="15%">F-North America</td>
+    <td width="60%">ca-Canada,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; us-United States of America&nbsp;</td>
+    <td width="25%"></td>
+  </tr>
+  <tr>
+    <td width="15%">G-Central and    South America</td>
+    <td width="60%">ar-Argentina,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; br-Brazil,&nbsp; <br>
+      <span class="style10bR">co-Columbia,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cl-Chile,<br>
+      </span>      mx-Mexico,&nbsp;     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ni-Nicaragua&nbsp;&nbsp;&nbsp;</td>
+    <td width="25%" class="style10sR">Corrected for Columbia and Chile (TN, Jun. 8, 2022)</td>
+  </tr>
+  <tr>
+    <td width="15%">H-Africa</td>
+    <td width="60%">eg-Egypt,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ma-Morocco, <br>
+      za-South Africa,&nbsp; &nbsp;&nbsp; <span class="style10sR">dz-Algeria</span></td>
+    <td width="25%"><p class="style10sR">Algeria added (TN, Aug. 29, 2023)</p></td>
+  </tr>
+  <tr>
+    <td width="15%">I-Others</td>
+    <td width="60%">int-International,&nbsp;&nbsp;&nbsp;&nbsp; global-Global, <br>
+      notclear-Not clear</td>
+    <td width="25%">There are various cases where    the site(s) are operated in multiple countires without specifying the main    center.&nbsp;</td>
+  </tr>
+</table>
+<p>&nbsp;</p>
+<blockquote>
+  <hr>
+<a name="B-Language"></a> </blockquote>
+<p class="style12bR"><img src="../../Item2.GIF" width="15" height="15">&nbsp; Index Scheme&nbsp; B. Language  (Site description language)</p>
+<blockquote>
+  <p class="style10sBK">Language(s) used in the site    itself are to be shown here.&nbsp; <br>
+  Multiple      answers should be expected in this scheme, because some sites are   operated in    multiple languages.&nbsp;<br>
+  Answer the languages in the order of usage inside the site. 
+  </p>
+</blockquote>
+<table width="95%" border="1" align="center" cellpadding="5" cellspacing="1">
+  <col width="43">
+  <col width="92">
+  <col width="172">
+  <col width="347">
+  <col width="288">
+  <tr class="style10bBK">
+    <td width="20%" bgcolor="#FFCCFF"><p><span class="style10bBK">Main category</span></p></td>
+    <td width="50%" bgcolor="#FFCCFF"><p><span class="style10bBK">Sub-categories</span></p></td>
+    <td width="30%" bgcolor="#FFCCFF"><span class="style10bBK">&nbsp;Note</span></td>
+  </tr>
+  <tr>
+    <td width="20%" bgcolor="#99FFFF"><p><span class="style10bBK">Major language</span></p></td>
+    <td width="50%" bgcolor="#99FFFF"><p><span class="style10bBK">Other languages</span></p></td>
+    <td width="30%" bgcolor="#99FFFF"><span class="style10bBK">&nbsp;Note</span></td>
+  </tr>
+  <tr>
+    <td width="20%"><p><span class="style10sBK">en-English</span></p></td>
+    <td width="50%"><span class="style10sBK">&#12288; </span></td>
+    <td width="30%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="20%"><p><span class="style10sBK">ru-Russian</span></p></td>
+    <td width="50%">&nbsp;</td>
+    <td width="30%">&nbsp;</td>
+  </tr>
+  <tr>
+    <td width="20%"><p><span class="style10sBK">de-German</span></p></td>
+    <td width="50%">&nbsp;</td>
+    <td width="30%">&nbsp;</td>
+  </tr>
+  <tr>
+    <td width="20%"><p><span class="style10sBK">fr-French</span></p></td>
+    <td width="50%">&nbsp;</td>
+    <td width="30%">&nbsp;</td>
+  </tr>
+  <tr>
+    <td width="20%"><p><span class="style10sBK">es-Spanish</span></p></td>
+    <td width="50%"><p>&nbsp;</p></td>
+    <td width="30%">&nbsp;</td>
+  </tr>
+  <tr>
+    <td width="20%"><p><span class="style10sBK">jp-Japanese</span></p></td>
+    <td width="50%"><p>&nbsp;</p></td>
+    <td width="30%">&nbsp;</td>
+  </tr>
+  <tr>
+    <td width="20%"><p><span class="style10sBK">kr-Korean</span></p></td>
+    <td width="50%">&nbsp;</td>
+    <td width="30%">&nbsp;</td>
+  </tr>
+  <tr>
+    <td width="20%"><p><span class="style10sBK">cn-Chinese</span></p></td>
+    <td width="50%">&nbsp;</td>
+    <td width="30%">&nbsp;</td>
+  </tr>
+  <tr>
+    <td class="style10sR">ar-Arabic</td>
+    <td>&nbsp;</td>
+    <td class="style10sR">Added (TN, Aug. 29, 2023)</td>
+  </tr>
+  <tr>
+    <td width="20%"><p><span class="style10bBK">xx-Others</span></p></td>
+    <td width="50%">it-Italian,&nbsp;&nbsp; -Dutch,&nbsp; pl-Polish, &nbsp; </td>
+    <td width="30%"><p><span class="style10sBK">Many other (minor) languages are    grouped in this xx-Others and are to be specified individually using (mostly)    the 2-digit country code</span></p></td>
+  </tr>
+</table>
+<p class="style10sG">&nbsp;</p>
+<blockquote>
+  <hr>
+  <a name="C-Roles" id="C-Roles"></a></blockquote>
+<p class="style12bR"><img src="../../Item2.GIF" width="15" height="15">&nbsp; Index Scheme&nbsp; C. Roles  (Roles of the site or the site owner) &nbsp;<span class="style10sG">
+(May 24; Jun. 6; Sept. 30, 2019)</span></p>
+<blockquote>
+  <p class="style10sBK">Roles of the sites (or roles of    the site owners) are to be shown here.&nbsp;<br>
+  Multiple answers need to be expected both in the main categories and    in the sub-categories.&nbsp;<br>
+  Desirable to answer in terms of sub-categories:  e.g.  (a1) Dedicated for information sending,  
+  (d4) Consultants, etc.<br>
+  If any sub-category does not cover the role well, use the category as the answer: e.g., (h) User organizations<br>
+  In case of multiple answers, write them in the order of importance for the site.</p>
+</blockquote>
+<table width="95%" border="1" align="center" cellpadding="5" cellspacing="1">
+  <col width="43">
+  <col width="92">
+  <col width="172">
+  <col width="347">
+  <col width="288">
+  <tr class="style10bBK">
+    <td width="20%" bgcolor="#99FFFF"><p>Main category</p></td>
+    <td width="50%" bgcolor="#99FFFF"><p>Sub-categories</p></td>
+    <td width="30%" bgcolor="#99FFFF">&nbsp;Note</td>
+  </tr>
+  <tr>
+    <td width="20%"><p><span class="style10sBK">(a) Information sending sites</span></p></td>
+    <td width="50%"><p><span class="style10sBK">(a1) Dedicated    for information sending, <br>
+      (a2) Public Web sites </span><span class="style10sR">for information sending</span><span class="style10sBK">, <br>
+    (a3) Hub sites,&nbsp;&nbsp;</span></p></td>
+    <td width="30%" valign="top"><p><span class="style10sBK">Dedicated in TRIZ-related    methodologies</span><br>
+        <span class="style10sR">Modified (a2) for clarification (Apr. 14, 2022) </span></p></td>
+  </tr>
+  <tr>
+    <td width="20%"><p><span class="style10sBK">(b) Promoter    organizations</span></p></td>
+    <td width="50%"><p><span class="style10sBK">(b1)    Dedicated associations, <br>
+      (b2) Dedicated (academic) societies, <br>
+      (b3) International conferences, <br>
+    (b4) Domestic conferences,&nbsp;<br>
+    </span><span class="style10sR">(b5) Dedicated regional/domestic associations </span></p></td>
+    <td width="30%" valign="top"><p><span class="style10sBK">Dedicated in TRIZ-related    methodologies</span><br>
+      <br>
+      <br>
+      <br>
+      <span class="style10sR">Added (b5) (Dec. 19, 2022)</span></p></td>
+  </tr>
+  <tr>
+    <td width="20%"><p><span class="style10sBK">(c) Public    organizations</span></p></td>
+    <td width="50%" valign="top"><p><span class="style10sBK">(c1)    International organizations, <br>
+      (c2) National organizations, <br>
+      (c3) Municipal organizations, <br>
+    (c4) Professional organizations (Patent offices, etc.), ...</span><br>
+    <span class="style10sBL">(c5) Funding organizations </span></p></td>
+    <td width="30%" valign="top"><p><span class="style10sBK"><br>
+      <br>
+      <br>
+      Either dedicated/promoting TRIZ,    or user site in TRIZ</span><br>
+      <span class="style10sBL">Added (c5) (Sept. 30, 2019)</span></p></td>
+  </tr>
+  <tr>
+    <td width="20%"><p><span class="style10sBK">(d) Academia</span></p></td>
+    <td width="50%" valign="top"><p class="style10sR"><span class="style10sBK">(d1)    Universities,&nbsp; <br>
+      (d2) Research institutes, <br>
+      (d3) Laboratories, <br>
+    (d4) Academic societies (in general fields), ...&nbsp;<br>
+    </span><span class="style10sBL">(d5) Research projects </span><br>
+    <span class="style10sR">(d6&#65289;Dedicated education courses </span><br>
+    <span class="style10sR">(d7) Open education (MOOC etc.) </span><br>
+    <span class="style10sR">(d8)
+    Public education </span><br>
+    (d9)  Extension Schools
+    </p></td>
+    <td width="30%" valign="top"><p class="style10sR"><span class="style10sBK"><br>
+    Dedicated in TRIZ-related    methodologies</span><br>
+    <br>
+    <br>
+    <span class="style10sBL">Added (d5) (Sept. 30, 2019)</span>    <br>
+    <span class="style10sR">Added (d6) (Feb. 25, 2022)<br>
+    Added (d7) (Feb. 25, 2022)    </span><br>
+    <span class="style10sR">Added (d8) (Mar. 21, 2022)</span> <br>
+    Added (d9) (Apr. 22, 2022)
+    </p></td>
+  </tr>
+  <tr>
+    <td width="20%"><p><span class="style10sBK">(e) Developer    organizations</span></p></td>
+    <td width="50%" valign="top"><p><span class="style10sBK">(e1)    Method developers, <br>
+      (e2) Software</span><span class="style10sBL">/tool</span><span class="style10sBK"> developers, <br>
+      (e3) Dealers,&nbsp; <br>
+      (e4) Consultants, <br>
+      (e5) Training organizations, <br>
+    (e6) Seminar organizations,&nbsp; ...</span><br>
+    <span class="style10sBL">(e7) Networking/matching organizations </span><br>
+    <span class="style10sBL">(e8) Solution providers, <br>
+    (e9) Financial organizations
+    </span><br>
+    <span class="style10sR">(e10) Software/Tool services (free or charged) </span><br>
+    <span class="style10sR">(e11)  Think Tanks </span></p></td>
+    <td width="30%" valign="top"><p class="style10sBL"><span class="style10sBK">Dedicated in TRIZ-related    methodologies</span><br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        Added (e7)&nbsp; (Jul. 6, 2019)<br>
+    <span class="style10sBL">Added (e8) (e9) (Sept. 30, 2019)</span>    <br>
+    <br>
+    <span class="style10sR">Added (e10) (Mar. 20, 2022)<br>
+    Added (e11) (Mar. 26, 2022
+    </span></p></td>
+  </tr>
+  <tr>
+    <td width="20%"><p><span class="style10sBK">(f) Publishing    organizations</span></p></td>
+    <td width="50%" valign="top"><p><span class="style10sBK">(f1)    Journals,&nbsp; <br>
+      (f2) Publishers, <br>
+      (f3) Repository, <br>
+    (f4) Book sellers, ...</span><br>
+    <span class="style10sBL">(f5) Information retrieval,<br>
+    (f6) Software/tool/application sellers<br>
+    (f7) Patent/IP databases,<br>
+    (f8) Handbooks 
+    </span><br>
+    <span class="style10sR">(f9) Open access publishing </span><br>
+    <span class="style10sR">(f10) Self-publishing </span><br>
+    <span class="style10sR">(f11) Book/video recommendation </span></p></td>
+    <td width="30%" valign="top"><p><br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <span class="style10sBL">Added (f5)(f6)(f7)(f8) (Sept. 30,2019) </span><br>
+      <br>
+      <br>
+      <span class="style10sR">Added (f9) (Apr. 20, 2022)</span><br>
+      <span class="style10sR">Added (f10) (Nov. 18, 2022) </span><br>
+      <span class="style10sR">Added (f11) (Nov. 25, 2022) </span></p></td>
+  </tr>
+  <tr>
+    <td width="20%"><p><span class="style10sBK">(g) Information    sharing</span></p></td>
+    <td width="50%" valign="top"><p><span class="style10sBK">(g1)    Mass media, <br>
+      (g2) Technology news, <br>
+      (g3) Knowledge sharing, <br>
+      (g4) Social network</span><span class="style10sR">ing</span><span class="style10sBK">, <br>
+    (g5) </span><span class="style10sR">Encyclopedia, </span><span class="style10sBK">Term dictionaries, <br>
+      </span><span class="style10sBL">(g6) Museums, exhibitions,</span><br>
+    <span class="style10sR">(g7) Libraries </span><br>
+    <span class="style10sR">(g8) (electric) Magazines </span><br>
+    <span class="style10sR">(g9) Multimedia presenters (voice, movies, etc.)</span> </p></td>
+    <td width="30%" valign="top"><p class="style10sR"><br>
+      <br>
+      <br>
+(g4) revised from Social networks (Mar. 27, 2022)<br>
+       (g5) revised (Apr. 27, 2022)<br>
+    Added (g6) (Jul. 6, 2019)<br>
+Addedd (g7) (Feb. 25, 2022) <br>
+Addedd (g8) (Mar. 22, 2022)     <br>
+    Added (g9) (Apr. 2, 2022) 
+    </p></td>
+  </tr>
+  <tr>
+    <td width="20%"><p><span class="style10sBK">(h) User    organizations</span></p></td>
+    <td width="50%"><p><span class="style10sBK">(h1)    Industrial organizations, <br>
+      (h2) Companies, <br>
+      (h3) Educational organizations, <br>
+    </span><span class="style10sBL">(h4) User organizations, <br>
+    (h5)</span><span class="style10sBK"> User groups,
+    &nbsp; <br>
+    </span><span class="style10sR">(h6) Start-up 
+    companies, </span><span class="style10sBK">...</span></p></td>
+    <td width="30%" valign="top"><p class="style10sBL"><br>
+      <br>
+      <br>
+      Inserted (h4) (Sept. 30, 2019)
+      <br>
+      <br>
+    <span class="style10sR">Added (h6) (May 17, 2022)</span></p></td>
+  </tr>
+  <tr>
+    <td width="20%"><p><span class="style10sBK">(i) Personal</span></p></td>
+    <td width="50%"><p><span class="style10sBK">(i1)    Individual researchers, <br>
+      (i2) User persons, <br>
+      (i3) Personal Web sites, <br>
+    (i4) Personal Blog sites, ...</span></p></td>
+    <td width="30%" valign="top"><p>&nbsp;</p></td>
+  </tr>
+</table>
+<p class="style10sG">&nbsp;</p>
+<blockquote>
+  <hr>
+  <a name="D-AppPhases" id="D-AppPhases"></a></blockquote>
+<p class="style12bR"><img src="../../Item2.GIF" width="15" height="15">&nbsp; Index Scheme&nbsp; D. Application phases (along the problem solving)</p>
+<blockquote>
+  <p class="style10sBK">Along the the process of problem    solving (in a general sense), the phase(s) of interests are to be shown    here.&nbsp; Answers may be generic (in terms of main categories) or    specific (in terms of sub-categories). &nbsp; <span class="style10sBL">If necessary, you may add a new sub-category, or add a note at a sub-category. </span><br>
+Multiple answers need to be expected both in the main categories and in the    sub-categories.&nbsp;&nbsp;&nbsp;</p>
+</blockquote>
+<table width="95%" border="1" align="center" cellpadding="5" cellspacing="1">
+  <col width="43">
+  <col width="92">
+  <col width="172">
+  <col width="347">
+  <col width="288">
+  <tr class="style10bBK">
+    <td width="25%" bgcolor="#99FFFF"><p><span class="style10sBK">Main category</span></p></td>
+    <td width="60%" bgcolor="#99FFFF"><p><span class="style10sBK">Sub-categories</span></p></td>
+    <td width="15%" bgcolor="#99FFFF"><p class="style10sBK">&nbsp;    <span class="style10sBK">Note</span></p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(a) General preparation phase</span></p></td>
+    <td width="60%"><p><span class="style10sBK">(a1) Capability    building,<br>
+      (a2) Team and Organization building,<br>
+      (a3) Business and market planning</span></p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(b) Problem    finding and analysis phase</span></p></td>
+    <td width="60%"><p><span class="style10sBK">(b1)    Situation finding and analysis,<br>
+      (b2) Needs finding and technology finding<br>
+      (b3) Problem finding and analysis,<br>
+      (b4) Direction and goal finding,</span></p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(c) Solution    generation phase</span></p></td>
+    <td width="60%"><p><span class="style10sBK">(c1)    Idea generation,<br>
+      (c2) Solution building,<br>
+      (c3) Solution evaluation and selection</span></p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(d) Solution    implementation phase</span></p></td>
+    <td width="60%" valign="top"><p><span class="style10sBK">(d1)    Improving and implementing solutions,<br>
+      (d2) Implementation evaluation and feedback,</span><br>
+      <span class="style10sBL">(d3) Production, manufacturing, real application of solutions, etc. </span></p></td>
+    <td width="15%" valign="top"><p><br>
+      <br>
+      <span class="style10sBL">(d3) added (Nov. 20, 2020) </span><br>
+      <br>
+    </p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(e) Intellectual    properties</span></p></td>
+    <td width="60%"><p class="style10sBK">&#12288;
+    </p>
+    <p>&nbsp;</p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(f) Business and    market operation</span></p></td>
+    <td width="60%"><p class="style10sBK">&#12288;
+    </p>
+    <p>&nbsp;</p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(g) Others</span></p></td>
+    <td width="60%"><p class="style10sBK">&#12288;
+    </p>
+    <p>&nbsp;</p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+</table>
+<p class="style10sG">&nbsp;</p>
+<blockquote>
+  <hr>
+  <a name="E-AppFields" id="E-AppFields"></a></blockquote>
+<p class="style12bR"><img src="../../Item2.GIF" width="15" height="15">&nbsp; <span class="style12bR">Index Scheme&nbsp; E. Application fields</span></p>
+<blockquote>
+  <p class="style10sG">Fields of application are    categorized here.&nbsp; <br>
+    Answers may be    generic (in terms of main categories) or specific (in terms of sub-categories). <br>
+  Multiple answers need to be expected both in the main categories and in the    sub-categories.&nbsp;&nbsp;<br>
+  In case of multiple answers, write most important ones (for the site) first.
+  &nbsp;</p>
+</blockquote>
+<table width="95%" border="1" align="center" cellpadding="5" cellspacing="1">
+  <col width="43">
+  <col width="92">
+  <col width="172">
+  <col width="347">
+  <col width="288">
+  <tr class="style10bBK">
+    <td width="25%" bgcolor="#99FFFF"><p class="style10bBK">Main category</p></td>
+    <td width="60%" bgcolor="#99FFFF"><p class="style10bBK">Sub-categories</p></td>
+    <td width="15%" bgcolor="#99FFFF"><p class="style10bBK">&nbsp;Note</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(a) General/universal</span></p></td>
+    <td width="60%"><span class="style10sBK">&#12288; </span>
+      <p>&nbsp;</p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(b) Science</span></p></td>
+    <td width="60%"><span class="style10sBK">&#12288; </span>
+      <p>&nbsp;</p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(c) Engineering</span></p></td>
+    <td width="60%"><p><span class="style10sBK">(c1)    Engineering in general,<br>
+      (c2) Mechanical engineering,<br>
+      (c3) Electrical/Electronic engineering,<br>
+      (c4) Communication and digital engineering,<br>
+      (c5) System and software engineering,<br>
+      (c6) Chemical and material engineering<br>
+      (c7) Architecture and civil engineering<br>
+      (c8) Transportation engineering (car, railroad, ship, airplane, etc.)<br>
+      (c9) Other specific fields of engineering</span></p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(d) Biological    and medical fields</span></p></td>
+    <td width="60%"><p><span class="style10sBK">(d1)    Biology and its application fields<br>
+      (d2) Pharmaceutical, medical and health-related&nbsp; fields<br>
+      (d3) Agriculture, forestry, and fishery fields</span></p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(e) Business    fields</span></p></td>
+    <td width="60%"><span class="style10sBK">&#12288; </span>
+      <p>&nbsp;</p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(f) Social    problems</span></p></td>
+    <td width="60%"><span class="style10sBK">&#12288; </span>
+      <p>&nbsp;</p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(g) Humanity    fields</span></p></td>
+    <td width="60%"><span class="style10sBK">&#12288; </span>
+      <p>&nbsp;</p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+</table>
+<p class="style10sG">&nbsp;</p>
+<blockquote>
+  <hr>
+  <a name="F-Methods" id="F-Methods"></a></blockquote>
+<p class="style12bR"><img src="../../Item2.GIF" width="15" height="15">&nbsp; Indexing Scheme&nbsp; F. Methods </p>
+<blockquote>
+  <p class="style10sG">Various methods to be applied in    each stage of problem solving.&nbsp; <br>
+    Methods    are listed here in generic terms instead of names of individual methods. <br>
+Answers may be generic or specific. <br>
+Multiple answers need to be expected both in the main categories and in the    sub-categories.&nbsp;<br>
+<span class="style10sBL">Names of specific menthods may be added just after  sub-categories.  (Nov. 20, 2020)</span> &nbsp;&nbsp;<br>
+<span class="style10sBL">Main categories (m) Classical TRIZ methods and (n) Modernized TRIZ methods are added in cases some of you prefer to mention those terms. (May 23, 2019, TN) </span></p>
+</blockquote>
+<table width="95%" border="1" align="center" cellpadding="5" cellspacing="1">
+  <col width="43">
+  <col width="92">
+  <col width="172">
+  <col width="347">
+  <col width="288">
+  <tr class="style10bBK">
+    <td width="25%" bgcolor="#99FFFF"><p><span class="style10sBK">Main category</span></p></td>
+    <td width="60%" bgcolor="#99FFFF"><p><span class="style10sBK">Sub-categories</span></p></td>
+    <td width="15%" bgcolor="#99FFFF"><p class="style10sBK">&nbsp;    <span class="style10sBK">Note</span></p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(a) Team formation,&nbsp;</span></p></td>
+    <td width="60%"><p><span class="style10sBK">(a1)    Communication methods,<br>
+      (a2) Team formation methods,<br>
+      (a3) Facilitation methods, <br>
+      (a4) Training methods, <br>
+      (a5) Coaching methods,&nbsp;</span></p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(b) Needs and    problem finding</span></p></td>
+    <td width="60%"><p><span class="style10sBK">(b1)    Gathering and analyzing Voice of customers, <br>
+      (b2) Quality Function Deployment    (QFD),<br>
+      (b3) Analysis of products and processes, <br>
+      (b4) Voice of technology (Evolution of technologies)</span></p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(c) Statistical,    logical, and systematic thinking</span></p></td>
+    <td width="60%" valign="top"><p><span class="style10sBK">(c1)    Statistical analysis of current situations,<br>
+      (c2) Cause-effect analysis of problem situations,&nbsp; <br>
+      (c3) Logical and critical thinking, <br>
+      (c4) Systematic thinking&nbsp;</span><br>
+    </p></td>
+    <td width="15%" valign="top"><p><br>
+      <br>
+      <br>
+      <br>
+    </p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(d) Creative    thinking</span></p></td>
+    <td width="60%"><p><span class="style10sBK">(d1)    Creativity training, <br>
+      (d2) Lateral thinking, <br>
+      (d3) Multi-aspect thinking, <br>
+      (d4) Breaking psychological inertia, <br>
+      (d5) Animation thinking,&nbsp;</span></p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(e) Systems    analysis</span></p></td>
+    <td width="60%"><p><span class="style10sBK">(e1)    Functions and attributes, <br>
+      (e2) Functional analysis, <br>
+      (e3) Analysis of root causes, <br>
+      (e4) System representation, <br>
+      (e5) Physical mechanism of the system, <br>
+      (e6) Hierarchical structure of systems, <br>
+      (e7) Evolution of the system&nbsp;</span></p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(f) Use of    knowledge</span></p></td>
+    <td width="60%"><p><span class="style10sBK">(f1)    Survey of technologies, <br>
+      (f2) Use of scientific and technical knowledge, <br>
+      (f3) Use of scientific references, <br>
+      (f4) Use of patent information, <br>
+      (f5) Use of knowledge of technology evolution,&nbsp;&nbsp;</span></p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(g) Idea    generation tools</span></p></td>
+    <td width="60%" valign="top"><p><span class="style10sBK">(g1)    Use of typical patterns of idea generation, <br>
+      (g2) Use of contradiction analysis for guiding toward  possibly    effective idea generation principles,&nbsp;</span><br>
+      <span class="style10sBL">(g3) Other idea generation methods, </span></p></td>
+    <td width="15%" valign="top"><br>
+    <br>    
+    <span class="style10sBL">(g3) added, (May 23, 2019)</span></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(h) Solution    building methods</span></p></td>
+    <td width="60%"><p><span class="style10sBK">(h1)    Design methods, <br>
+      (h2) CAD and CAE tools,&nbsp;</span></p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(i) Solution    evaluation methods</span></p></td>
+    <td width="60%"><p><span class="style10sBK">(i1)    Evaluation criteria, <br>
+      (i2) Comparison of solutions, <br>
+      (i3) Simulations, <br>
+      (i4) Testing, <br>
+      (i5) Quality engineering (Taguchi method)</span></p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(j) Solution    implementation methods</span></p></td>
+    <td width="60%"><p><span class="style10sBK">(j1)    Pilot project, <br>
+      (j2) Process design, <br>
+      (j3) Mass production,</span></p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(k) Intellectual    properties</span></p></td>
+    <td width="60%"><p><span class="style10sBK">(k1) Patent analysis ,<br>
+      (k2) Patent application, <br>
+(k3)    Patent circumvention, <br>
+      (k4) Patent protection</span></p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td width="25%"><p><span class="style10sBK">(l) Business and    market operation</span></p></td>
+    <td width="60%"><p class="style10sBK">&#12288;
+    </p>
+    <p>&nbsp;</p></td>
+    <td width="15%"><p>&nbsp;</p></td>
+  </tr>
+  <tr>
+    <td class="style10sBL"><p>(m) Classical TRIZ methods</p></td>
+    <td>&nbsp;</td>
+    <td><span class="style10sBL">(m) added (May 23, 2019)</span></td>
+  </tr>
+  <tr>
+    <td class="style10sBL"><p>(n) Modernized TRIZ methods</p></td>
+    <td>&nbsp;</td>
+    <td>(n) <span class="style10sBL">added (May 23, 2019)</span></td>
+  </tr>
+</table>
+<p>&nbsp;</p>
+<blockquote>
+  <hr>
+<a name="X-Evaluation" id="X-Evaluation"></a></blockquote>
+<p class="style12bR"><img src="../../Item2.GIF" width="15" height="15">&nbsp; Indexing Scheme&nbsp; X.&nbsp;Evaluation</p>
+<blockquote>
+  <p class="style10sBL">Note (TN, Nov. 20, 2020):&nbsp; Please refer '(A4) Guidelines (4) Evaluate each site (tentatively)'&nbsp; <a href="../eWTSP-A4-Guidelines.html"><img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a>&nbsp;about Principal criteria for evaluation and various points of consideration necessary for evaluation.&nbsp;As a result of such considerations, each site has to be shown (even tentatively) in the 5 grades as follows.&nbsp; </p>
+  <p class="style10sBK">Evaluation of individual    sites are shown here in the 5 grades.&nbsp;    <br>
+    The answer should be either one of the 5 grades shown in the    'Main-category column'.&nbsp;<br>
+    <span class="style10sBL">(For practical reasons) Intermediate or uncertain evaluation may be shown 
+    temporarily as shown in the sub-categories.&nbsp; (TN, May 23, 2019) </span></p>
+</blockquote>
+<table width="95%" border="1" align="center" cellpadding="5" cellspacing="1">
+  <col width="43">
+  <col width="92">
+  <col width="172">
+  <col width="347">
+  <col width="288">
+  <tr class="style10bBK">
+    <td width="40%" bgcolor="#99FFFF"><p><span class="style10bBK">Main category</span></p></td>
+    <td width="30%" bgcolor="#99FFFF"><p>Sub-categories</p></td>
+    <td width="30%" bgcolor="#99FFFF"><p class="style10sBK">&nbsp;    Note</p></td>
+  </tr>
+  <tr>
+    <td width="40%"><p><span class="style10sBK">(5) &#9678;&nbsp; Most important in the World WTSP Catalog</span></p></td>
+    <td width="30%"><p class="style10sBK">(5) &#9678;<br>
+        <span class="style10sBL">(5-4) 
+      &#9678;
+    &#9675; (Either &#9678; or 
+    &#9675;) <br>
+    (5?) 
+    &#9678;?&nbsp; (&#9678; but not certain)</span></p></td>
+    <td width="30%"><p><br>
+        <span class="style10sBL">For temporary 
+    evaluation (TN, May 23, 2019)</span></p></td>
+  </tr>
+  <tr>
+    <td width="40%"><p><span class="style10sBK">(4) &#9675;&nbsp; Important in the World WTSP Catalog</span></p></td>
+    <td width="30%"><p class="style10sBK">(4) &#9675;<br>
+        <span class="style10sBL">(4-3) 
+&#9675;    &#9633; (Either &#9675; or 
+    &#9633;) <br>
+(4?) 
+    &#9675;?&nbsp; (&#9675; but not certain)</span></p></td>
+    <td width="30%"><p><br>
+        <span class="style10sBL">For temporary 
+    evaluation (TN, May 23, 2019)</span></p></td>
+  </tr>
+  <tr>
+    <td width="40%"><p><span class="style10sBK">(3) &#9633;&nbsp; Worthy in the World WTSP Catalog</span></p></td>
+    <td width="30%"><p class="style10sBK">(3) &#9633;<br>
+        <span class="style10sBL">(3-2) 
+&#9633;    &#9651; (Either &#9633; or 
+    &#9651;) <br>
+(3?) 
+    &#9633;?&nbsp; (&#9633; but not certain)</span>&#12288;</p></td>
+    <td width="30%"><p><br>
+        <span class="style10sBL">For temporary 
+    evaluation (TN, May 23, 2019)</span></p></td>
+  </tr>
+  <tr>
+    <td width="40%"><p><span class="style10sBK">(2) &#9651;&nbsp; Worthy in the Country WTSP Catalog</span></p></td>
+    <td width="30%"><p class="style10sBK">(2) &#9651;<br>
+        <span class="style10sBL">(2-1) 
+&#9651;    &#65293; (Either &#9651; or 
+    &#65293;) <br>
+(2?) 
+    &#9651;?&nbsp; (&#9651; but not certain)</span>&#12288;</p></td>
+    <td width="30%"><p><br>
+        <span class="style10sBL">For temporary 
+    evaluation (TN, May 23, 2019)</span></p></td>
+  </tr>
+  <tr>
+    <td width="40%"><p><span class="style10sBK">(1) &#65293;    Non-relevant, Neglected in the WTSP Catalog</span></p></td>
+    <td width="30%"><p class="style10sBK">(1) &#65293;<br>
+        <span class="style10sBL"><br>
+(1?) 
+    &#65293;?&nbsp; (&#65293; but not certain)</span>&#12288;</p></td>
+    <td width="30%"><p><br>
+        <span class="style10sBL">For temporary 
+    evaluation (TN, May 23, 2019)</span></p></td>
+  </tr>
+  <tr>
+    <td width="40%" class="style10sBL"><p>(?) Uncertain in    evaluation</p></td>
+    <td width="30%"><p class="style10sBK">&#12288;
+    </p>
+    <p>&nbsp;</p></td>
+    <td width="30%"><p><span class="style10sBL">For temporary 
+    evaluation (TN, May 23, 2019)</span></p></td>
+  </tr>
+  <tr>
+    <td width="40%" class="style10sBL"><p>(L) Follow the    evaluation listed elsewhere</p></td>
+    <td width="30%"><p class="style10sBK">&#12288;
+    </p>
+    <p>&nbsp;</p></td>
+    <td width="30%"><p><span class="style10sBL">For temporary 
+    evaluation (TN, May 23, 2019)</span></p></td>
+  </tr>
+  <tr>
+    <td width="40%"><p><span class="style10sBK">(&nbsp; ) Not yet evaluated</span></p></td>
+    <td width="30%"><p class="style10sBK">&#12288;
+    </p>
+    <p>&nbsp;</p></td>
+    <td width="30%"><p><span class="style10sBK">Blank means 'Not yet evaluated'</span></p></td>
+  </tr>
+</table>
+<p class="style10sBK">&nbsp;</p>
+<table width="100%" border="1" cellspacing="1" cellpadding="3">
+  <tr class="style9sBL">
+    <td><p><a href="#Top">Top of this page</a></p></td>
+    <td><p><a href="#A-Location">A. Location</a></p></td>
+    <td><p><a href="#B-Language">B. Language</a></p></td>
+    <td><p><a href="#C-Roles">C. Roles</a></p></td>
+    <td><p><a href="#D-AppPhases">D. Application phases</a></p></td>
+    <td><p><a href="#E-AppFields">E. Application fields</a></p></td>
+    <td><p><a href="#F-Methods">F. Methods</a></p></td>
+    <td><p><a href="#X-Evaluation">X. Evaluation</a></p></td>
+    <td>&nbsp;</td>
+    <td>Japanese page</td>
+  </tr>
+</table>
+<br>
+<table width="100%" border="1" cellspacing="1" cellpadding="3">
+  <tr class="style9sBL">
+    <td><p><a href="eWTSP-DBSystem-Proposal-190522.html">WTSP DB System Proposal <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p><a href="eWTSP-DBSystem-Figure-190518.pdf">Figure <img src="../../EnglPDF.GIF" width="33" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p><a href="eWTSP-CatalogSystem-IndexSchemes.html">Indexing Schemes <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p><a href="eWTSP-DBSystem-SiteRegForm-190522.pdf">Site Registration Form <img src="../../EnglPDF.GIF" width="33" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p>&nbsp;</p></td>
+    <td><p>&nbsp;</p></td>
+    <td><p>&nbsp;</p></td>
+    <td><p>&nbsp;</p></td>
+  </tr>
+</table>
+<p class="style10sG">&nbsp;</p>
+<table width="100%" border="1" cellspacing="1" cellpadding="3">
+  <tr>
+    <td><p class="style9sBL"><a href="eWTSP-WorldCatalogsIntroduction-220123.html">Intorduction to WTSP Catalogs <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td bgcolor="#FFFF99"><p class="style9sBL"><a href="../eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-Catalog-TopPage.html">World WTSP Catalogs&nbsp; Top page <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-A-TRIZSites-Catalogs.html">(A) World TRIZ Sites Catalogs<img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-A1-TRIZTop-Index.html">(A1) Index &#9678;<img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-A2-TRIZBasic-Index.html">&#65288;A2) Index &#9678;&#12295;<img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-A1P-TRIZTop-Catalog.html">&#65288;A1P) Catalog for Print &#9678;<img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a><a href="../World-A-TRIZSites-Catalogs.html"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-A2P-TRIZBasic-Catalog.html">&#65288;A2P) Catalog for Print &#9678;&#12295;<img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-C-AroundTRIZSites-Catalogs.html">(C) World&#12288;Around- TRIZ Sites Catalogs<img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-C1-AroundTRIZTop-Index.html">(C1) Index &#9678;<img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-C2-AroundTRIZBasic-Index.html">&#65288;C2) Index &#9678;&#12295;<img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a><a href="../World-A-TRIZSites-Catalogs.html"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-C3-AroundTRIZExtended-Index.html">(C3) Index&#12288;&#9633; <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-C1P-AroundTRIZTop-Catalog.html">&#65288;C1P) Catalog for Print &#9678;<img src="../../Engl.GIF" alt="" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-C2P-AroundTRIZBasic-Catalog.html">&#65288;C2P) Catalog for Print &#9678;&#12295;<img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+  </tr>
+</table>
+<p align="left" class="style10sG">&nbsp;</p>
+<table width="100%" border="1" cellspacing="1" cellpadding="3">
+  <tr>
+    <td><p><span class="style9sBL"><a href="#Top">Top of this page</a></span></p></td>
+    <td bgcolor="#66FF00"><p class="style9sBL"><a href="../index.html">WTSP&#12288;Project  Welcome page <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td bgcolor="#CCFFCC"><p><span class="style9sBL"><a href="../eWTSP-index.html">WTSP Index page <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></span></p></td>
+    <td><p><span class="style9sBL"><a href="../eWTSP-A1-Policies.html">(A1) Policies</a></span> <a href="../eWTSP-A1-Policies.html"><img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-A2-Organization.html">(A2) Organization <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-A3-Platform.html">(A3) Platform <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-A4-Guidelines.html">(A4) Guidelines <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-A5-Accesses.html">(A5) Access to the Project Outputs <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-A6-Outputs.html">(A6) Publicized Outputs <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td bgcolor="#FFFFFF" class="style9sBL"><a href="../eWTSP-A7-WorkingManuscripts.html">(A7) Current Working Manuscripts of WTSP Catalogs&nbsp; <span class="style12bBL"><img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></span></a></td>
+    <td class="style9sBL"><a href="../eWTSP-A8-World WTSPCatalogs.html">(A8) World WTSP Catalogs (Current Active Version) <span class="style12bBL"><img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></span></a></td>
+    <td class="style9sBL"><p class="style9sBL"><a href="../eWTSP-A9-IntroductionCatalogs-ForUsers.html">(A9) Introductions to  WTSP Catalogs&nbsp; <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td bgcolor="#FFFF99" class="style9sBL"><a href="../eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-Catalog-TopPage.html">World WTSP Catalogs Top Page &#12288;<img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a><a href="../../../WTSP/WTSP-index.html"></a></td>
+  </tr>
+  <tr>
+    <td><a href="../eWTSP-B3-News2019-index.html" class="style9sBL">(B3)  WTSP News 2019<img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></td>
+    <td><a href="../eWTSP-B4-News2020-index.html" class="style9sBL">(B4)  WTSP News 2020<img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></td>
+    <td><a href="../eWTSP-B5-News2021-index.html" class="style9sBL">(B5)  WTSP News 2021<img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></td>
+    <td><p class="style9sBL"><a href="../eWTSP-B6-News2022-index.html">(B6) WTSP News 2022 <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p><a href="../eWTSP-B7-News2023-index.html" class="style9sBL">(B7) WTSP News 2023 <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td>&nbsp;</td>
+    <td><p class="style9sBL"><a href="../eWTSP-B2-News2018/eWTSP-News2018-Appeal-180625.html">WTSP Appeal (Jun. 2018) <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p><a href="../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf" class="style9sBL">Summary slides (TFC 2019) <img src="../../EnglPDF.GIF" width="33" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP-Presen-ETRIA-TFC2020-WTSP3-201106.html">WTSP Paper (3) ETRIA TFC2020 <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-B5-News2021/eWTSP-Appeal-ETRIATFC2021-210927.html">WTSP Paper (4) ETRIA TFC2021 <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p><a href="eWTSP-ETRIA-TFC2022-WTSP5-220930.html" class="style9sBL">WTSP Paper (5) ETRIA TFC2022 <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><a href="eTFC2022-Nakagawa-WTSP5-220914.pdf" class="style9sBL">Presentation  slides (TFC 2022) <img src="../../EnglPDF.GIF" width="33" height="16" hspace="2" border="0" align="absmiddle"></a></td>
+    <td><p><a href="../../../WTSP/WTSP-index.html" class="style9sBL">Japanese page of WTSP Index page<a href="../../WTSP/WTSP-index.html"><img src="../../Jap.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+  </tr>
+</table>
+<p><br>
+</p>
+<table border="1" cellpadding="2" width="100%">
+  <tbody>
+    <tr >
+      <td class="style9sG"><a href="../../indexGeneral.html">General Index&nbsp;<img src="../../Engl.GIF" nosave=""
+ style="border: 0px solid ; height: 16px; width: 24px;" title="" alt=""></a></td>
+      <td class="style9sG"><a
+ href="../../indexGeneral.html#editorial0">(A) Editorial</a></td>
+      <td class="style9sBL"><a
+ href="../../indexGen-LinkRef.html#ref0">(B) References</a></td>
+      <td class="style9sG"><a
+ href="../../indexGen-LinkRef.html#links0">Links</a></td>
+      <td class="style9sG"><a
+ href="../../indexGen-LinkRef.html#news0">News &amp; activities</a></td>
+      <td class="style9sG"><a
+ href="../../indexGen-LinkRef.html#soft0">Software tools</a></td>
+      <td class="style9sG"><a
+ href="../../indexGen-Paper.html#papers0">(C) Papers, case studies, articles, </a></td>
+      <td class="style9sG" style="vertical-align: top;"><a
+ href="../../indexGen-Paper.html#lec0">Lectures, course materials</a></td>
+      <td class="style9sG" style="vertical-align: top;"><a
+ href="../../indexGen-Forum.html#forum0">(D) Forum</a></td>
+      <td bgcolor="#DDCC99" class="style9sG"><a href="../../eTRIZJapan-Search.html">Search in this site</a><a
+ href="../../indexGen-Forum.html#forum0"></a></td>
+      <td class="style9sG"><a href="../../../indexGeneral.html">General Index&nbsp;<img
+ src="../../Jap.GIF" hspace="5" nosave=""
+ style="border: 0px solid ; height: 16px; width: 24px;" title="" alt=""></a></td>
+    </tr>
+    <tr class="style9sBL">
+      <td class="style9sG"><a href="../../index.html">Home Page<img src="../../Engl.GIF" alt=""
+ hspace="2" border="0" align="absmiddle"
+ style="border: 0px solid ; height: 16px; width: 24px;" title="" nosave=""></a></td>
+      <td class="style9sBL"><a href="../../eTRIZinfo.html">New Information<img src="../../Engl.GIF" alt=""
+ hspace="2" border="0" align="absmiddle"
+ style="border: 0px solid ; height: 16px; width: 24px;" title="" nosave=""></a></td>
+      <td bgcolor="#FFCCFF" onclick="window.location.href='eC/index.html'" 
+onmouseout="this.style.backgroundColor='#FFCCFF'"
+onmouseover="this.style.backgroundColor='#FF99FF'"><a href="../../eC/index.html">for children and high-school students</a></td>
+      <td  bgcolor="#FFFF99" onclick="window.location.href='eS/index.html'" 
+onmouseout="this.style.backgroundColor='#FFFF99'"
+onmouseover="this.style.backgroundColor='#FFFF33'"><a href="../../eS/index.html">for students and the general public</a></td>
+      <td bgcolor="#CCFFCC" onclick="window.location.href='eE/index.html'" 
+onmouseout="this.style.backgroundColor='#CCFFCC'"
+onmouseover="this.style.backgroundColor='#99FF99'"><a href="../../eE/index.html">for engineers (introduction)</a></td>
+      <td bgcolor="#99CCFF" onclick="window.location.href='eP/index.html'"  
+onmouseout="this.style.backgroundColor='#99CCFF'"
+onmouseover="this.style.backgroundColor='#6699FF'"><a href="../../eP/index.html">for Practitioners</a></td>
+      <td style="vertical-align: top;"><a href="../../eCrePS/eCrePS-Doc.html">CrePS System Documents</a></td>
+      <td class="style9sBL" style="vertical-align: top;"><a href="../../eCrePS/eCrePS-USIT/eCrePS-USIT-Doc.html">USIT Manual &amp; Case Studies</a></td>
+      <td bgcolor="#EEEEEE" class="style9sBL" style="vertical-align: top;"><a href="../../eSickafusMemorial/index-EdSickafus-MemorialArchives.html">Dr. Ed Sickafus Memorial Archives (USIT)</a></td>
+      <td bgcolor="#66FF00" class="style9sBL"  style="vertical-align: top;"><a href="../index.html">WTSP (World TRIZ Sites Project</a>)</td>
+      <td class="style9sG"><a href="../../../index.html">Home Page<img src="../../Jap.GIF"
+ hspace="2" nosave=""
+ style="border: 0px solid ; height: 16px; width: 24px;" title="" alt=""
+ align="middle"></a></td>
+    </tr>
+  </tbody>
+</table>
+<p class="style9sG" style="font-family: Century;"><i>Last updated on&nbsp;Aug. 29, 2023.&nbsp;&nbsp;&nbsp;&nbsp; Access point:&nbsp; Editor: </i><a href="mailto:nakagawa@ogu.ac.jp">nakagawa@ogu.ac.jp</a></p>
+<p class="style9sG" style="font-family: Century;">&nbsp;</p>
+<p class="style9sG" style="font-family: Century;">&nbsp;</p>
+</body>
+</html>
