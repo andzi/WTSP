@@ -1,0 +1,336 @@
+{
+  "batch_id": "20261129T144903923563Z",
+  "created_utc": "2026-11-29T14:49:17.926259+00:00",
+  "cursor_start": 450,
+  "cursor_end": 460,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.ijosi.org/index.php/IJOSI/",
+      "final_url": "https://www.ijosi.org/index.php/IJOSI/",
+      "http_status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "status": "http_error",
+      "error": "HTTP Error 404: Not Found",
+      "error_body_byte_count": 230703,
+      "error_body_sha256": "ab01e9748a3a8f126635debb4aec800bbead689b687344626eb51bdcf0f08833",
+      "attempts": 1,
+      "batch_id": "20261129T144903923563Z",
+      "target_index": 450,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-02",
+          "source_code": "TW-02",
+          "site_name_raw": "IJoSI (International Journal of Systematic Innovation)",
+          "site_url_raw": "https://www.ijosi.org/index.php/IJOSI/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-tw-Taiwan-230716.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.ilab.energy/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.ilab.energy'. (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T144903923563Z",
+      "target_index": 451,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-35",
+          "source_code": "DE-35",
+          "site_name_raw": "Innovation Lab",
+          "site_url_raw": "https://www.ilab.energy/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.im.i.hosei.ac.jp/gmba/",
+      "final_url": "https://www.im.i.hosei.ac.jp/gmba/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 101000,
+      "sha256": "b4c007ef99b2550008927cd21388682f5c6836febe5fa08c0feca736efa74f7f",
+      "attempts": 1,
+      "batch_id": "20261129T144903923563Z",
+      "target_index": 452,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-92",
+          "source_code": "TN3C-92",
+          "site_name_raw": "Hosei Universiy : HBS/IM/GMBA (The Hosei Business School of Innovation Management Global MBA program )",
+          "site_url_raw": "https://www.im.i.hosei.ac.jp/gmba/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 101000,
+      "response_sha256": "b4c007ef99b2550008927cd21388682f5c6836febe5fa08c0feca736efa74f7f",
+      "secret_redactions": [],
+      "archive_byte_count": 101000,
+      "archive_sha256": "b4c007ef99b2550008927cd21388682f5c6836febe5fa08c0feca736efa74f7f",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144903923563Z/responses/www.im.i.hosei.ac.jp/ca040559aef8e4fc.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.imd.org/",
+      "final_url": "https://www.imd.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 387470,
+      "sha256": "3f5eb6f92c37b61d392afb9eb9a9b937f451ea056bc56fab7a20a783219c11e9",
+      "attempts": 1,
+      "batch_id": "20261129T144903923563Z",
+      "target_index": 453,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-34",
+          "source_code": "TN3C-34",
+          "site_name_raw": "IMD (International Institute for Management Development)",
+          "site_url_raw": "https://www.imd.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 387470,
+      "response_sha256": "3f5eb6f92c37b61d392afb9eb9a9b937f451ea056bc56fab7a20a783219c11e9",
+      "secret_redactions": [],
+      "archive_byte_count": 387470,
+      "archive_sha256": "3f5eb6f92c37b61d392afb9eb9a9b937f451ea056bc56fab7a20a783219c11e9",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144903923563Z/responses/www.imd.org/31ca07506d278f21.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.imindq.com/",
+      "final_url": "https://imindq.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Tue, 11 Aug 2026 12:15:10 GMT",
+      "etag": null,
+      "byte_count": 60505,
+      "sha256": "dda4958c691ba3be678a90faf13b5b6273536f2db3d59a7e1c13f50ef83342f1",
+      "attempts": 1,
+      "batch_id": "20261129T144903923563Z",
+      "target_index": 454,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-70",
+          "source_code": "TN3A2-70",
+          "site_name_raw": "iMindQ",
+          "site_url_raw": "https://www.imindq.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 60505,
+      "response_sha256": "dda4958c691ba3be678a90faf13b5b6273536f2db3d59a7e1c13f50ef83342f1",
+      "secret_redactions": [],
+      "archive_byte_count": 60505,
+      "archive_sha256": "dda4958c691ba3be678a90faf13b5b6273536f2db3d59a7e1c13f50ef83342f1",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144903923563Z/responses/imindq.com/462cbac6f5ac7ecc.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.imp3rove.de/",
+      "final_url": "https://www.imp3rove.de/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 54539,
+      "sha256": "1809541980485596a8e1ea4a3f7630bb2978eb2bb4e2c7ef66d3214b7daee4d7",
+      "attempts": 1,
+      "batch_id": "20261129T144903923563Z",
+      "target_index": 455,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-33",
+          "source_code": "TN3C-33",
+          "site_name_raw": "Kearney : IMP³ROVE",
+          "site_url_raw": "https://www.imp3rove.de/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 54539,
+      "response_sha256": "1809541980485596a8e1ea4a3f7630bb2978eb2bb4e2c7ef66d3214b7daee4d7",
+      "secret_redactions": [],
+      "archive_byte_count": 54539,
+      "archive_sha256": "1809541980485596a8e1ea4a3f7630bb2978eb2bb4e2c7ef66d3214b7daee4d7",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144903923563Z/responses/www.imp3rove.de/d84f4b0c4f2ac2d6.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.inc.com/",
+      "final_url": "https://www.inc.com/",
+      "http_status": 403,
+      "content_type": "text/html;charset=utf-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 767,
+      "error_body_sha256": "90dfe8212f5995d4ad25e09847588d9a412c7c3e7c61b4da6a69902155fb4a66",
+      "attempts": 1,
+      "batch_id": "20261129T144903923563Z",
+      "target_index": 456,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-24",
+          "source_code": "TN3C-24",
+          "site_name_raw": "Inc.",
+          "site_url_raw": "https://www.inc.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.inderscience.com/",
+      "final_url": "https://www.inderscience.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 119968,
+      "sha256": "f322ba88f8210b46511a00ede6b8cb1304894c4d3f32d21593d65ff84f70b66a",
+      "attempts": 1,
+      "batch_id": "20261129T144903923563Z",
+      "target_index": 457,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-60",
+          "source_code": "TN3C-60",
+          "site_name_raw": "InderScience Publishers",
+          "site_url_raw": "https://www.inderscience.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 119968,
+      "response_sha256": "f322ba88f8210b46511a00ede6b8cb1304894c4d3f32d21593d65ff84f70b66a",
+      "secret_redactions": [],
+      "archive_byte_count": 119968,
+      "archive_sha256": "f322ba88f8210b46511a00ede6b8cb1304894c4d3f32d21593d65ff84f70b66a",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144903923563Z/responses/www.inderscience.com/526155f9ea18c7a0.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.infinityqs.com/",
+      "final_url": "https://www.advantive.com/products/infinity-qs-proficient/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Tue, 24 Nov 2026 15:07:57 GMT",
+      "etag": null,
+      "byte_count": 203522,
+      "sha256": "5c7850340fce025f0518ca8473a60f0ccaa48dc4cb92f44dac29cdad54e75f49",
+      "attempts": 1,
+      "batch_id": "20261129T144903923563Z",
+      "target_index": 458,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-17",
+          "source_code": "TN3D-17",
+          "site_name_raw": "Infinity QS",
+          "site_url_raw": "https://www.infinityqs.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 203522,
+      "response_sha256": "5c7850340fce025f0518ca8473a60f0ccaa48dc4cb92f44dac29cdad54e75f49",
+      "secret_redactions": [],
+      "archive_byte_count": 203522,
+      "archive_sha256": "5c7850340fce025f0518ca8473a60f0ccaa48dc4cb92f44dac29cdad54e75f49",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144903923563Z/responses/www.advantive.com/a8b351d7ebcc7263.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.informationarchitected.com/",
+      "final_url": "https://www.informationarchitected.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12204,
+      "sha256": "dd1d6bd803fe4bad049caa48693532fd0f7289708100a463ce01c4c601dc9969",
+      "attempts": 1,
+      "batch_id": "20261129T144903923563Z",
+      "target_index": 459,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-44",
+          "source_code": "TN2F-44",
+          "site_name_raw": "Information Architected",
+          "site_url_raw": "https://www.informationarchitected.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:44",
+          "source_code": "",
+          "site_name_raw": "Information Architected",
+          "site_url_raw": "https://www.informationarchitected.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:44",
+          "source_code": "",
+          "site_name_raw": "Information Architected",
+          "site_url_raw": "https://www.informationarchitected.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 12204,
+      "response_sha256": "dd1d6bd803fe4bad049caa48693532fd0f7289708100a463ce01c4c601dc9969",
+      "secret_redactions": [],
+      "archive_byte_count": 12204,
+      "archive_sha256": "dd1d6bd803fe4bad049caa48693532fd0f7289708100a463ce01c4c601dc9969",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144903923563Z/responses/www.informationarchitected.com/49bbe1f2da49668c.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}

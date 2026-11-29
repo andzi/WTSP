@@ -1,0 +1,874 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+    <head>
+    <base href="/">
+    <script>
+        (function() {
+            var protocol = window.location.protocol;
+            var path = window.location.pathname;
+            var baseTag = document.getElementsByTagName('base')[0];
+            if (protocol === 'file:') {
+                baseTag.href = './';
+            } else {
+                var match = path.match(/\/imindq\//i);
+                if (match) {
+                    baseTag.href = path.substring(0, match.index + match[0].length);
+                } else if (/\/imindq$/i.test(path)) {
+                    baseTag.href = path + '/';
+                }
+            }
+        })();
+    </script>
+    <!-- Google Consent Mode Default Settings -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        (function() {
+            var consent = localStorage.getItem('cookie_consent_preferences');
+            var prefs = consent ? JSON.parse(consent) : null;
+            gtag('consent', 'default', {
+                'analytics_storage': (prefs && prefs.analytics) ? 'granted' : 'denied',
+                'ad_storage': (prefs && prefs.marketing) ? 'granted' : 'denied',
+                'personalization_storage': (prefs && prefs.marketing) ? 'granted' : 'denied',
+                'functionality_storage': 'granted',
+                'security_storage': 'granted'
+            });
+        })();
+    </script>         
+        <meta charset="UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+        <title>iMindQ - Best Mind Mapping Software & Brainstorming Tool for Windows</title>         
+        <meta name="description" content="Discover iMindQ, the top-rated mind mapping software and brainstorming tool. Build flow charts, concept maps, and use mind map templates to boost productivity on Windows.">
+        <meta property="og:type" content="website"> 
+        <meta property="og:url" content="https://imindq.com/"> 
+        <meta property="og:title" content="iMindQ - Best Mind Mapping Software & Brainstorming Tool for Windows"> 
+        <meta property="og:description" content="Discover iMindQ, the top-rated mind mapping software and brainstorming tool. Build flow charts, concept maps, and use mind map templates to boost productivity on Windows."> 
+        <meta property="og:image" content="https://imindq.com/images/imindq-featured-image.png"> 
+        <meta property="og:image:width" content="1600"> 
+        <meta property="og:image:height" content="900"> 
+        <meta property="og:image:type" content="image/png"> 
+        <meta property="og:site_name" content="iMindQ"> 
+        <meta name="twitter:card" content="summary_large_image"> 
+        <meta name="twitter:title" content="iMindQ - Best Mind Mapping Software & Brainstorming Tool for Windows"> 
+        <meta name="twitter:description" content="Discover iMindQ, the top-rated mind mapping software and brainstorming tool. Build flow charts, concept maps, and use mind map templates to boost productivity on Windows."> 
+        <meta name="twitter:image" content="https://imindq.com/images/imindq-featured-image.png"> 
+ 
+        <link href="css/theme.css" rel="stylesheet" type="text/css"> 
+        <link rel="stylesheet" href="styles.css"> 
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> 
+        <style>
+@media (max-width: 640px) {
+  .flex.justify-center.gap-3 {
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+  .flex.justify-center.gap-3 .btn {
+    width: 100% !important;
+    max-width: 320px;
+  }
+}
+</style>         
+        <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "iMindQ",
+      "description": "Discover iMindQ, the top-rated mind mapping software and brainstorming tool. Build flow charts, concept maps, and use mind map templates to boost productivity on Windows.",
+      "url": "https://www.imindq.com",
+      "applicationCategory": "ProductivitySoftware",
+      "operatingSystem": "Windows",
+      "offers": {
+        "@type": "Offer",
+        "price": "0.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "1250"
+      }
+    }
+    </script>         
+        <!-- Google tag (gtag.js) -->         
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-H80PF64C8G"></script>         
+        <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-H80PF64C8G');
+    </script>         
+            <script type="text/javascript" src="https://crm.zoho.eu/crm/javascript/zcga.js"> </script>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>     
+    <body> 
+                <header id="site-header" class="mouse-gradient-bg">
+        <div class="nav-container">
+            <a href="./" class="logo" style="text-decoration: none;">
+                <img src="images/imindq-logo.png" alt="iMindQ" style="height: 40px; width: auto; border: none !important; box-shadow: none !important;">
+            </a>
+            <nav class="nav-links">
+                <div class="dropdown">
+                    <a href="mind-mapping-software-windows/" class="nav-link dropdown-toggle">Features <i class="fas fa-chevron-down"
+                            style="font-size:0.7em"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="mind-mapping-software-windows/" class="dropdown-item"><i class="fas fa-star mt-1"
+                                style="width:20px"></i> All Features</a>
+                        <a href="concept-mapping/" class="dropdown-item"><i class="fas fa-sitemap mt-1"
+                                style="width:20px"></i> Concept Mapping</a>
+                        <a href="brainstorming/" class="dropdown-item"><i class="fas fa-bolt mt-1"
+                                style="width:20px"></i> Brainstorming</a>
+                        <a href="mind-mapping-for-project-planning/" class="dropdown-item"><i class="fas fa-tasks mt-1"
+                                style="width:20px"></i> Project Planning</a>
+                        <a href="mind-mapping-for-remarkable-presentation/" class="dropdown-item"><i class="fas fa-desktop mt-1"
+                                style="width:20px"></i> Presentations</a>
+                        <a href="mind-mapping-for-team-collaboration/" class="dropdown-item"><i class="fas fa-users mt-1"
+                                style="width:20px"></i> Team Collaboration</a>
+                    </div>
+                </div>
+                <a href="windows-pricing/" class="nav-link">Pricing</a>
+                <div class="dropdown">
+                    <span class="nav-link dropdown-toggle">Resources <i class="fas fa-chevron-down"
+                            style="font-size:0.7em"></i></span>
+                    <div class="dropdown-menu">
+                        <a href="how-to-make-a-mind-map/" class="dropdown-item"><i class="fas fa-list-ol mt-1"
+                                style="width:20px"></i> How to Make a Mind Map in 8 Steps</a>
+                        <a href="documents/" class="dropdown-item"><i class="fas fa-file-alt mt-1"
+                                style="width:20px"></i> Documents</a>
+                        <a href="mind-map-templates/" class="dropdown-item"><i
+                                class="fas fa-project-diagram mt-1" style="width:20px"></i> Mind Map Templates</a>
+                        <div class="dropdown dropdown-submenu">
+                            <span class="dropdown-item dropdown-toggle"><i class="fas fa-briefcase mt-1" style="width:20px"></i> Use Cases <i class="fas fa-chevron-right ml-auto" style="font-size:0.7em; float: right; margin-top: 4px;"></i></span>
+                            <div class="dropdown-menu submenu-menu">
+                                <a href="hr/" class="dropdown-item"><i class="fas fa-users mt-1" style="width:20px"></i> HR</a>
+                                <a href="healthcare/" class="dropdown-item"><i class="fas fa-heartbeat mt-1" style="width:20px"></i> Healthcare</a>
+                                <a href="sales/" class="dropdown-item"><i class="fas fa-chart-line mt-1" style="width:20px"></i> Sales</a>
+                                <a href="marketing/" class="dropdown-item"><i class="fas fa-bullhorn mt-1" style="width:20px"></i> Marketing</a>
+                                <a href="individual/" class="dropdown-item"><i class="fas fa-user mt-1" style="width:20px"></i> Individual Use</a>
+                                <a href="education/" class="dropdown-item"><i class="fas fa-graduation-cap mt-1" style="width:20px"></i> Education</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="blog/" class="nav-link">Blog</a>
+                <a href="about/" class="nav-link">About</a>
+                <a href="contact/" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="mind-mapping-free-download-trial/" class="btn btn-primary">Start Trial</a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobile-menu-btn" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>         
+        <main id="main-content"> 
+            <!-- Hero Section -->             
+            <style>@keyframes heroGradient { 0% {  background-position: 0% 50%; }  50% {  background-position: 100% 50%; }  100% {  background-position: 0% 50%; } } .hero-animated-green { background: linear-gradient(-45deg, var(--bg-primary), #eefbf1, #e0f2e3, var(--bg-secondary)); background-size: 400% 400%; animation: heroGradient 15s ease infinite; }</style>             
+            <section class="hero hero-animated-green mouse-gradient-bg" style="position: relative; overflow: hidden; padding: 10rem 0 0;"> 
+                <canvas id="hero-particles" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none;"></canvas>                 
+                <div class="blob-1 bg-blob" style="opacity: 0.15; top: -10%; left: -10%;"></div>                 
+                <div class="blob-2 bg-blob" style="opacity: 0.15; bottom: -10%; right: -10%;"></div>                 
+                <div class="container animate-on-scroll text-center" style="position: relative; z-index: 1;"> 
+                    <div style="max-width: 900px; margin: 0 auto;"> 
+                        <h1 class="section-title text-gradient" style="font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 1.5rem; line-height: 1.1;">The Best
+                        Mind Mapping Software & Brainstorming Tool for Windows</h1> 
+                        <p class="section-subtitle" style="margin-bottom: 2.5rem; font-size: 1.25rem; max-width: 100%;"> 
+                        iMindQ is a premier mind mapping software tool for creative brainstorming, strategic planning,
+                        and
+                        seamless project execution. Built for teams who need to think bigger and move faster. </p> 
+                        <div class="flex justify-center gap-3" style="margin-bottom: 2rem;"> 
+                            <a href="mind-mapping-free-download-trial/" class="btn btn-primary" style="padding: 1.25rem 2.5rem; font-size: 1.1rem;"> 
+                            Download Free 15-Day Trial </a> 
+                            <a href="https://www.synamistore.com/products/imindq-subscription-single-license-windows" class="btn btn-outline" style="padding: 1.25rem 2.5rem; font-size: 1.1rem;" target="_blank"> 
+                            Buy Now </a> 
+                        </div>                         
+                    </div>                     
+                    <div class="animate-on-scroll" style="transition-delay: 0.2s;"> 
+                        <picture style="display: block; max-width: 100%; margin: 0 auto;"> 
+                            <img src="images/imindq-hero-photo" alt="iMindQ Mind Mapping Software Interface" style="max-width: 100%; height: auto; display: block; margin: 0 auto; margin-bottom: -11px;"> 
+                        </picture>                         
+                    </div>                     
+                </div>                 
+            </section>             
+            <!-- Social Proof Logos -->             
+            <section style="padding: 6rem 0 0; border-bottom: 0 solid var(--border-color); overflow: hidden;"> 
+                <div class="container text-center animate-on-scroll"> 
+                    <p class="text-secondary fw-600 mb-4" style="text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px;">Trusted by leading
+                    organizations worldwide</p> 
+                    <div class="scroller-container"> 
+                        <div class="scroller-track"> 
+                            <!-- Original Set -->                             
+                            <div class="scroller-item"> 
+                                <img src="clients/logo-clients-01.jpg" alt="Client 1"> 
+                            </div>                             
+                            <div class="scroller-item"> 
+                                <img src="clients/logo-clients-02.jpg" alt="Client 2"> 
+                            </div>                             
+                            <div class="scroller-item"> 
+                                <img src="clients/logo-clients-03.jpg" alt="Client 3"> 
+                            </div>                             
+                            <div class="scroller-item"> 
+                                <img src="clients/logo-clients-04.jpg" alt="Client 4"> 
+                            </div>                             
+                            <div class="scroller-item"> 
+                                <img src="clients/logo-clients-05.jpg" alt="Client 5"> 
+                            </div>                             
+                            <div class="scroller-item"> 
+                                <img src="clients/logo-clients-06.jpg" alt="Client 6"> 
+                            </div>                             
+                            <div class="scroller-item"> 
+                                <img src="clients/logo-clients-07.jpg" alt="Client 7"> 
+                            </div>                             
+                            <div class="scroller-item"> 
+                                <img src="clients/logo-clients-08.jpg" alt="Client 8"> 
+                            </div>                             
+                            <!-- Duplicated Set for Infinite Scroll -->                             
+                            <div class="scroller-item"> 
+                                <img src="clients/logo-clients-01.jpg" alt="Client 1"> 
+                            </div>                             
+                            <div class="scroller-item"> 
+                                <img src="clients/logo-clients-02.jpg" alt="Client 2"> 
+                            </div>                             
+                            <div class="scroller-item"> 
+                                <img src="clients/logo-clients-03.jpg" alt="Client 3"> 
+                            </div>                             
+                            <div class="scroller-item"> 
+                                <img src="clients/logo-clients-04.jpg" alt="Client 4"> 
+                            </div>                             
+                            <div class="scroller-item"> 
+                                <img src="clients/logo-clients-05.jpg" alt="Client 5"> 
+                            </div>                             
+                            <div class="scroller-item"> 
+                                <img src="clients/logo-clients-06.jpg" alt="Client 6"> 
+                            </div>                             
+                            <div class="scroller-item"> 
+                                <img src="clients/logo-clients-07.jpg" alt="Client 7"> 
+                            </div>                             
+                            <div class="scroller-item"> 
+                                <img src="clients/logo-clients-08.jpg" alt="Client 8"> 
+                            </div>                             
+                        </div>                         
+                    </div>                     
+                    <style>.scroller-container { width: 100%; overflow: hidden; position: relative; padding: 1rem 0; } .scroller-track { display: flex; width: 400%;  /* 16 items / 4 items visible = 400% */ animation: scroll-logos 30s linear infinite; } .scroller-track:hover { animation-play-state: paused; } .scroller-item { flex: 0 0 6.25%;  /* 100% / 16 items = 6.25% (which is exactly 25% of the container) */ display: flex; justify-content: center; align-items: center; padding: 0 1rem; } .scroller-item img { max-height: 60px; max-width: 100%; object-fit: contain; border: none !important; box-shadow: none !important; mix-blend-mode: multiply;  /* Helps if logos have white backgrounds on off-white section */ } @keyframes scroll-logos { 0% {  transform: translateX(0); }  100% {  transform: translateX(-50%); }  /* Scrolls exactly half the track (8 items) */ } /* Responsive behavior */@media (max-width: 768px) { .scroller-track {  width: 800%;   /* Show 2 items at a time */ }  .scroller-item {  flex: 0 0 6.25%;   /* 1/16 of track */ } } @media (max-width: 480px) { .scroller-track {  width: 1600%;   /* Show 1 item at a time */ } }</style>                     
+                </div>                 
+            </section>             
+            <!-- Use Cases Grid -->             
+            <section style="padding: 6rem 0; border-top-style: none;"> 
+                <div class="container"> 
+                    <!-- Top large card -->                     
+                    <div class="grid-2 animate-on-scroll mb-4" style="background: linear-gradient(135deg, #d5f8ec, #e3efec); border-radius: 24px; padding: 2rem; color: white; gap: 4rem; align-items: start; overflow: hidden; position: relative;"> 
+                        <div style="z-index: 2;"> 
+                            <h3 style="font-size: 2rem; margin-bottom: 1rem; color: #353535;"> AI powers
+                            smarter thinking</h3> 
+                            <p style="font-size: 1.25rem; opacity: 0.9; max-width: 400px; color: #2d2d2d;">Chat GPT powered research
+                            assistant. Generate ideas, research topics, and summarize information in an instant.</p> 
+                            <p style="font-size: 1.25rem; opacity: 0.9; max-width: 400px; color: #2d2d2d;">See all <a href="mind-mapping-software-windows/" style="color: #03792d;">features</a>.</p> 
+                        </div>                         
+                        <div> 
+                            <img src="images/AI%20powers%20smarter%20thinking_1web.png" alt="AI powers smarter thinking" style="width: 100%; height: auto; border-radius: 12px; display: block;"> 
+                        </div>                         
+                    </div>                     
+                    <!-- Bottom two cards -->                     
+                    <div class="grid-2" style="gap: 1.5rem;"> 
+                        <!-- Bottom Left -->                         
+                        <div class="animate-on-scroll" style="background: linear-gradient(135deg, #0d9488, #115e59); border-radius: 24px; padding: 2rem; color: white; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between;"> 
+                            <div style="margin-bottom: 2rem;"> 
+                                <h3 style="font-size: 1.6rem; margin-bottom: 1rem; font-weight: 700; line-height: 1.3;">Collaboration drives better teaming</h3> 
+                                <p style="font-size: 1.1rem; opacity: 0.9;">Share your maps with your colleagues and team
+                                members through Microsoft Share Point. Create tasks in iMindQ and assign them to
+                                resources via Outlook.</p> 
+                            </div>                             
+                            <img src="images/presentation/001-team.jpg" alt="Team Collaboration" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); margin-top: auto; display: block;"> 
+                        </div>                         
+                        <!-- Bottom Right -->                         
+                        <div class="animate-on-scroll" style="transition-delay: 0.2s; background: linear-gradient(135deg, #2d6a4f, #1b4332); border-radius: 24px; padding: 2rem; color: white; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between;"> 
+                            <div style="margin-bottom: 2rem;"> 
+                                <h3 style="font-size: 1.6rem; margin-bottom: 1rem; font-weight: 700; line-height: 1.3;">Structures bring clarity and ease</h3> 
+                                <p style="font-size: 1.1rem; opacity: 0.9;">From mind maps to timelines, flowcharts,
+                                matrices, and concept maps, organize ideas the way your brain works best.</p> 
+                            </div>                             
+                            <img src="images/presentation/002-team.png" alt="Structures bring clarity" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); margin-top: auto; display: block;"> 
+                        </div>                         
+                    </div>                     
+                </div>                 
+            </section>             
+            <section style="padding: 6rem 0; background-color: var(--bg-secondary);"> 
+                <div class="container bg-secondary"> 
+                    <div class="text-center animate-on-scroll mb-5"> 
+                        <h2 class="section-title">A set of advanced features, empowering business and individual use</h2> 
+                    </div>                     
+                    <div class="grid-3 bg-white-cards"> 
+                        <div class="card animate-on-scroll"> 
+                            <div class="card-icon"> 
+                                <i class="fas fa-sitemap"></i> 
+                            </div>                             
+                            <h3 class="mb-2">Diverse Diagram Types</h3> 
+                            <p class="text-secondary">Mind maps, concept maps, flowcharts, WBS, org charts, and more. A
+                            versatile toolkit for any visualization need.</p> 
+                        </div>                         
+                        <div class="card animate-on-scroll" style="transition-delay: 0.1s;"> 
+                            <div class="card-icon"> 
+                                <i class="fas fa-file-excel"></i> 
+                            </div>                             
+                            <h3 class="mb-2">MS Office Integration</h3> 
+                            <p class="text-secondary">Tight bidirectional integration. Import/Export flawlessly with Word,
+                            Project, Excel, PowerPoint, and Outlook.</p> 
+                        </div>                         
+                        <div class="card animate-on-scroll" style="transition-delay: 0.2s;"> 
+                            <div class="card-icon"> 
+                                <i class="fas fa-laptop-code"></i> 
+                            </div>                             
+                            <h3 class="mb-2">Project Planning Mode</h3> 
+                            <p class="text-secondary">Create WBS, turn your ideas into tasks and preview them with the help
+                            of the Gantt chart view. Add task information such as priorities, duration, resources and
+                            constraints.</p> 
+                        </div>                         
+                        <div class="card animate-on-scroll" style="transition-delay: 0.3s;"> 
+                            <div class="card-icon"> 
+                                <i class="fas fa-palette"></i> 
+                            </div>                             
+                            <h3 class="mb-2">Extensive Styling</h3> 
+                            <p class="text-secondary">Fully customize colors, branch styles, fonts, and layouts. Present
+                            your ideas exactly the way you envision them.</p> 
+                        </div>                         
+                        <div class="card animate-on-scroll" style="transition-delay: 0.4s;"> 
+                            <div class="card-icon"> 
+                                <i class="fas fa-magic"></i> 
+                            </div>                             
+                            <h3 class="mb-2">Smart Auto-Layout</h3> 
+                            <p class="text-secondary">Never worry about overlapping branches. iMindQ's engine automatically
+                            spaces and structures your map beautifully as you type.</p> 
+                        </div>                         
+                        <div class="card animate-on-scroll" style="transition-delay: 0.5s;"> 
+                            <div class="card-icon"> 
+                                <i class="fas fa-images"></i> 
+                            </div>                             
+                            <h3 class="mb-2">Rich Media Support</h3> 
+                            <p class="text-secondary">Attach files, embed hyperlinks, add notes, and drag-and-drop
+                            high-resolution images directly onto specific map nodes.</p> 
+                        </div>                         
+                        <div class="card animate-on-scroll" style="transition-delay: 0.3s;"> 
+                            <div class="card-icon"> 
+                                <i class="fas fa-palette"></i> 
+                            </div>                             
+                            <h3 class="mb-2">Presentation Mode</h3> 
+                            <p class="text-secondary">With a click of a button, you can visualize your mind maps and ideas.
+                            Use the many available options in the presentation mode to create your own custom
+                            presentation.</p> 
+                        </div>                         
+                        <div class="card animate-on-scroll" style="transition-delay: 0.4s;"> 
+                            <div class="card-icon"> 
+                                <i class="fas fa-magic"></i> 
+                            </div>                             
+                            <h3 class="mb-2">Research Panel</h3> 
+                            <p class="text-secondary">Search for information online at the same time as you are creating
+                            your map and streamline the mind mapping experience with the help of the research panel.</p> 
+                        </div>                         
+                        <div class="card animate-on-scroll" style="transition-delay: 0.5s;"> 
+                            <div class="card-icon"> 
+                                <i class="fas fa-images"></i> 
+                            </div>                             
+                            <h3 class="mb-2">Mind Map Templates</h3> 
+                            <p class="text-secondary">Start mind mapping with just a few clicks with the help of the mind
+                            maps templates.</p> 
+                        </div>                         
+                    </div>                     
+                    <div class="text-center mt-5 animate-on-scroll"> 
+                        <a href="mind-mapping-software-windows/" class="btn btn-outline" style="padding: 1rem 2rem;">See All Features</a> 
+                    </div>                     
+                </div>                 
+            </section>             
+            <section style="padding: 6rem 0;"> 
+                <div class="container"> 
+                    <div class="text-center animate-on-scroll mb-5"> 
+                        <span class="text-accent fw-600 mb-2" style="display: block; text-transform: uppercase; letter-spacing: 1px;">Versatile Mind Mapping
+                        Software</span> 
+                        <h2 class="section-title">Explore Use Cases</h2> 
+                        <p class="section-subtitle">iMindQ adapts to your workflow, whether you're brainstorming a new idea
+                        or managing a complex project.</p> 
+                    </div>                     
+                    <div class="grid-3"> 
+                        <!-- Concept Mapping -->                         
+                        <div class="card animate-on-scroll"> 
+                            <div class="card-icon"> 
+                                <i class="fas fa-sitemap"></i> 
+                            </div>                             
+                            <h3 class="mb-3">Concept Mapping</h3> 
+                            <p class="text-secondary mb-4">Build logical structures that mirror your mind. Create intricate
+                            networks to visualize complex relationships.</p> 
+                            <a href="concept-mapping/" class="text-accent fw-600 flex items-center gap-2" style="text-decoration: none;">Learn More <i class="fas fa-arrow-right"></i></a> 
+                        </div>                         
+                        <!-- Brainstorming -->                         
+                        <div class="card animate-on-scroll" style="transition-delay: 0.1s;"> 
+                            <div class="card-icon"> 
+                                <i class="fas fa-bolt"></i> 
+                            </div>                             
+                            <h3 class="mb-3">Brainstorming</h3> 
+                            <p class="text-secondary mb-4">Capture and organize thoughts fast. Overcome creative blocks and
+                            organize ideas organically.</p> 
+                            <a href="brainstorming/" class="text-accent fw-600 flex items-center gap-2" style="text-decoration: none;">Learn More <i class="fas fa-arrow-right"></i></a> 
+                        </div>                         
+                        <!-- Project Planning -->                         
+                        <div class="card animate-on-scroll" style="transition-delay: 0.2s;"> 
+                            <div class="card-icon"> 
+                                <i class="fas fa-tasks"></i> 
+                            </div>                             
+                            <h3 class="mb-3">Project Planning</h3> 
+                            <p class="text-secondary mb-4">Transform Work Breakdown Structures into interactive Gantt charts
+                            with task dependencies.</p> 
+                            <a href="mind-mapping-for-project-planning/" class="text-accent fw-600 flex items-center gap-2" style="text-decoration: none;">Learn More <i class="fas fa-arrow-right"></i></a> 
+                        </div>                         
+                        <!-- Presentations -->                         
+                        <!-- Team Collaboration -->                         
+                    </div>                     
+                </div>                 
+            </section>             
+            <!-- Bento Box Features -->             
+            <!-- Core Features Highlights -->             
+            <!-- Testimonials -->             
+            <section style="padding: 6rem 0;"> 
+                <div class="container"> 
+                    <div class="text-center animate-on-scroll mb-5"> 
+                        <h2 class="section-title">Loved by creative professionals</h2> 
+                    </div>                     
+                    <div class="grid-3" style="align-items: stretch;"> 
+                        <div class="card animate-on-scroll" style="display: flex; flex-direction: column;"> 
+                            <div class="flex gap-1 mb-3 text-accent"> 
+                                <i class="fas fa-star"></i> 
+                                <i class="fas fa-star"></i> 
+                                <i class="fas fa-star"></i> 
+                                <i class="fas fa-star"></i> 
+                                <i class="fas fa-star"></i> 
+                            </div>                             
+                            <p class="text-secondary mb-4" style="flex: 1; font-style: italic;">"iMindQ completely changed
+                            how we pitch campaigns. Being able to mind-map the strategy and then transition right into a
+                            presentation format with one click saves us hours."</p> 
+                            <div class="flex items-center gap-3"> 
+                                <div> 
+                                    <p class="fw-600 mb-0 font-size-sm">Sarah Jenkins</p> 
+                                    <p class="text-secondary mb-0" style="font-size: 0.8rem;">Creative Director, AdWorks</p> 
+                                </div>                                 
+                            </div>                             
+                        </div>                         
+                        <div class="card animate-on-scroll" style="display: flex; flex-direction: column; transition-delay: 0.1s;"> 
+                            <div class="flex gap-1 mb-3 text-accent"> 
+                                <i class="fas fa-star"></i> 
+                                <i class="fas fa-star"></i> 
+                                <i class="fas fa-star"></i> 
+                                <i class="fas fa-star"></i> 
+                                <i class="fas fa-star"></i> 
+                            </div>                             
+                            <p class="text-secondary mb-4" style="flex: 1; font-style: italic;">"The best WBS-to-Gantt
+                            feature I've ever seen. I brainstorm the scope visually with the client, and the schedule is
+                            practically built for me in the background."</p> 
+                            <div class="flex items-center gap-3"> 
+                                <div> 
+                                    <p class="fw-600 mb-0 font-size-sm">David Chen</p> 
+                                    <p class="text-secondary mb-0" style="font-size: 0.8rem;">Project Manager, BuildIt Tech </p> 
+                                </div>                                 
+                            </div>                             
+                        </div>                         
+                        <div class="card animate-on-scroll" style="display: flex; flex-direction: column; transition-delay: 0.2s;"> 
+                            <div class="flex gap-1 mb-3 text-accent"> 
+                                <i class="fas fa-star"></i> 
+                                <i class="fas fa-star"></i> 
+                                <i class="fas fa-star"></i> 
+                                <i class="fas fa-star"></i> 
+                                <i class="fas fa-star"></i> 
+                            </div>                             
+                            <p class="text-secondary mb-4" style="flex: 1; font-style: italic;">"In analyzing literature
+                            reviews, Concept Mapping is vital. iMindQ lets me connect papers and theories effortlessly,
+                            drastically speeding up my research synthesis."</p> 
+                            <div class="flex items-center gap-3"> 
+                                <div> 
+                                    <p class="fw-600 mb-0 font-size-sm">Dr. Emily Thorne</p> 
+                                    <p class="text-secondary mb-0" style="font-size: 0.8rem;">Research Chair, University of
+                                    Sci.</p> 
+                                </div>                                 
+                            </div>                             
+                        </div>                         
+                    </div>                     
+                </div>                 
+            </section>             
+            <!-- Objection Handling / FAQ -->             
+            <section style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-color); padding: 6rem 0;"> 
+                <div class="container"> 
+                    <div class="text-center animate-on-scroll mb-5"> 
+                        <h2 class="section-title">Common Questions</h2> 
+                        <p class="section-subtitle">Everything you need to know about getting started.</p> 
+                    </div>                     
+                    <div class="grid-2" style="max-width: 900px; margin: 0 auto; gap: 2rem;"> 
+                        <div class="animate-on-scroll"> 
+                            <h4 class="mb-2" style="font-size: 1.25rem;">Is there a free version?</h4> 
+                            <p class="text-secondary">Yes! We offer a fully functional 15-day free trial with no credit card
+                            required. After that, you can choose a plan that fits your needs.</p> 
+                        </div>                         
+                        <div class="animate-on-scroll" style="transition-delay: 0.1s;"> 
+                            <h4 class="mb-2" style="font-size: 1.25rem;">Does it sync with MS Office?</h4> 
+                            <p class="text-secondary">You can import or export your maps into one of the following formats:
+                            HTML; Excel (.xlxs); Microsoft Project (.mpp); OPML; PowerPoint (.pptx); Word (.docx); In
+                            addition, you can open mind maps created with MindManager, XMind and FreeMind.</p> 
+                        </div>                         
+                        <div class="animate-on-scroll" style="transition-delay: 0.2s;"> 
+                            <h4 class="mb-2" style="font-size: 1.25rem;">What platforms are supported?</h4> 
+                            <p class="text-secondary">iMindQ is available for the Windows OS platform.</p> 
+                        </div>                         
+                        <div class="animate-on-scroll" style="transition-delay: 0.3s;"> 
+                            <h4 class="mb-2" style="font-size: 1.25rem;">Can I collaborate with my team?</h4> 
+                            <p class="text-secondary">Absolutely. iMindQ is designed for modern teams, allowing shared map
+                            editing through MS SharePoint.</p> 
+                        </div>                         
+                    </div>                     
+                </div>                 
+            </section>             
+            <!-- CTA Section -->             
+            <section class="cta-section" style="padding: 6rem 0; background: var(--bg-secondary); border-top: 1px solid var(--border-color); text-align: center;"> 
+                <div class="container animate-on-scroll"> 
+                    <h2 class="section-title text-gradient" style="margin-bottom: 1rem; ">Ready to Bring Your Ideas to Life
+                    with Mind Maps?</h2> 
+                    <p class="section-subtitle mx-auto" style="margin-bottom: 2rem; ">Join thousands of professionals
+                    delivering results with iMindQ.</p> 
+                    <div class="flex justify-center gap-3"> 
+                        <a href="mind-mapping-free-download-trial/" class="btn btn-primary" style=" font-weight: 600; padding: 1.25rem 2.5rem;"> 
+                        Start Your 15-Day Free Trial </a> 
+                        <a href="https://www.synamistore.com/products/imindq-subscription-single-license-windows" class="btn btn-outline" style="font-weight: 600; padding: 1.25rem 2.5rem;" target="_blank"> 
+                        Buy Now </a> 
+                    </div>                     
+                </div>                 
+            </section>             
+        </main>         
+                <footer class="site-footer">
+        <div class="blob-2 bg-blob" style="bottom: 0px; left: 0px;"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="./" class="logo" style="text-decoration: none;">
+                        <img src="images/imindq-logo.png" alt="iMindQ" style="height: 40px; width: auto; border: none !important; box-shadow: none !important;">
+                    </a>
+                    <p class="footer-desc">iMindQ was developed as a productivity tool and has since benefited individuals, professionals, businesses, students and educators to better manage their personal and their professional goals, plans and activities.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/imindq/" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.youtube.com/imindq" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.linkedin.com/showcase/imindq" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Product</h4>
+                    <div class="footer-links">
+                        <a href="mind-mapping-software-windows/" class="footer-link">Features</a>
+                        <a href="windows-pricing/" class="footer-link">Pricing</a>
+                        <a href="mind-mapping-free-download-trial/" class="footer-link">Download</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Uses</h4>
+                    <div class="footer-links">
+                        <a href="concept-mapping/" class="footer-link">Concept Mapping</a>
+                        <a href="brainstorming/" class="footer-link">Brainstorming</a>
+                        <a href="mind-mapping-for-project-planning/" class="footer-link">Project Planning</a>
+                        <a href="mind-mapping-for-remarkable-presentation/" class="footer-link">Presentations</a>
+                        <a href="mind-mapping-for-team-collaboration/" class="footer-link">Team Collaboration</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Company</h4>
+                    <div class="footer-links">
+                        <a href="about/" class="footer-link">About Us</a>
+                        <a href="contact/" class="footer-link">Contact</a>
+                        <a href="blog/" class="footer-link">Blog</a>
+                        <a href="privacy-and-cookie-policy/" class="footer-link">Privacy Policy</a>
+                        <a href="terms-and-conditions/" class="footer-link">Terms & Conditions</a>
+                        <a href="#" id="open-cookie-settings" class="footer-link">Cookie Preferences</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 iMindQ. All rights reserved.</p>
+                <p>Designed for brilliant minds.</p>
+                <img src="images/iso.jpg" alt="ISO certification" style="width: 200px; height: auto; margin-top: 1rem;">
+            </div>
+        </div>
+    </footer>         
+        <script>
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('site-header');
+            if (header) {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.animate-on-scroll').forEach(elem => observer.observe(elem));
+        });
+    </script>         
+        <script>
+        // Interactive hero background particles (mind map nodes)
+        document.addEventListener('DOMContentLoaded', () => {
+            const canvas = document.getElementById('hero-particles');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+
+            let width, height;
+            let particles = [];
+
+            function resize() {
+                width = canvas.width = canvas.offsetWidth;
+                height = canvas.height = canvas.offsetHeight;
+            }
+
+            window.addEventListener('resize', resize);
+            resize();
+
+            const mouse = { x: -1000, y: -1000 };
+            document.addEventListener('mousemove', (e) => {
+                const rect = canvas.getBoundingClientRect();
+                mouse.x = e.clientX - rect.left;
+                mouse.y = e.clientY - rect.top;
+            });
+            document.addEventListener('mouseleave', () => {
+                mouse.x = -1000;
+                mouse.y = -1000;
+            });
+
+            class Particle {
+                constructor() {
+                    this.x = Math.random() * width;
+                    this.y = Math.random() * height;
+                    this.vx = (Math.random() - 0.5) * 1.5;
+                    this.vy = (Math.random() - 0.5) * 1.5;
+                    this.radius = Math.random() * 3 + 2;
+                }
+
+                update() {
+                    this.x += this.vx;
+                    this.y += this.vy;
+
+                    if (this.x < 0 || this.x > width) this.vx *= -1;
+                    if (this.y < 0 || this.y > height) this.vy *= -1;
+
+                    // Mouse interaction - repel particles away from mouse
+                    const dx = mouse.x - this.x;
+                    const dy = mouse.y - this.y;
+                    const dist = Math.sqrt(dx * dx + dy * dy);
+                    if (dist < 150) {
+                        const force = (150 - dist) / 150;
+                        this.x -= (dx / dist) * force * 3;
+                        this.y -= (dy / dist) * force * 3;
+                    }
+                }
+
+                draw() {
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+                    ctx.fillStyle = 'rgba(2, 184, 117, 0.5)';
+                    ctx.fill();
+                }
+            }
+
+            for (let i = 0; i < 50; i++) {
+                particles.push(new Particle());
+            }
+
+            function animate() {
+                ctx.clearRect(0, 0, width, height);
+
+                for (let i = 0; i < particles.length; i++) {
+                    particles[i].update();
+                    particles[i].draw();
+
+                    for (let j = i + 1; j < particles.length; j++) {
+                        const dx = particles[i].x - particles[j].x;
+                        const dy = particles[i].y - particles[j].y;
+                        const dist = Math.sqrt(dx * dx + dy * dy);
+
+                        if (dist < 180) {
+                            ctx.beginPath();
+                            ctx.moveTo(particles[i].x, particles[i].y);
+                            ctx.lineTo(particles[j].x, particles[j].y);
+                            ctx.strokeStyle = `rgba(2, 184, 117, ${0.25 * (1 - dist / 180)})`;
+                            ctx.lineWidth = 1.5;
+                            ctx.stroke();
+                        }
+                    }
+                }
+                requestAnimationFrame(animate);
+            }
+
+            animate();
+        });
+    </script>         
+                <script src="cookie-consent.js?v=1.0.1"></script>
+    <script src="mouse-effect.js"></script>
+
+        <!-- TEST FOOTER -->
+        <script type="text/javascript" src='https://crm.zoho.eu/crm/javascript/zcga.js'> </script>
+        <script>function ZFAdvLead(){
+}
+ZFAdvLead.utmPValObj = ZFAdvLead.utmPValObj || {};
+ZFAdvLead.utmPNameArr = new Array('utm_source','utm_medium','utm_campaign','utm_term','utm_content','cid','gclid');
+ZFAdvLead.utmcustPNameArr = new Array('cid','gclid');
+ZFAdvLead.isSameDomian = false;
+ZFAdvLead.prototype.zfautm_sC = function( paramName,path,domain,secure ){
+  var value = ZFAdvLead.utmPValObj[paramName];
+  if ( typeof value !== "undefined" && value !== null ){
+    var cookieStr = paramName + "=" + encodeURIComponent( value );
+    var exdate=new Date(); exdate.setDate(exdate.getDate()+7);
+    cookieStr += "; expires=" + exdate.toGMTString();
+    cookieStr += "; path=/";
+    if ( domain ) { cookieStr += "; domain=" + encodeURIComponent( domain ); }
+    if ( secure ) { cookieStr += "; secure"; }
+    document.cookie = cookieStr;
+  }
+};
+ZFAdvLead.prototype.zfautm_ini = function (){
+  this.zfautm_bscPCap();
+  var url_search = document.location.search;
+  for (var i = 0; i < ZFAdvLead.utmcustPNameArr.length ; i ++){
+    var zf_pN = ZFAdvLead.utmcustPNameArr[i]; var zf_pV;
+    if ( zf_pN == 'referrername' ) { zf_pV = ( document.location.href || '' ).slice( 0, 1500 ); }
+    else {
+      zf_pV = this.zfautm_gP(url_search, zf_pN);
+      if (zf_pV == undefined || zf_pV == ''){ zf_pV = this.zfautm_gC(zf_pN); }
+    }
+    if ( typeof zf_pV !== "undefined" && zf_pV !== null & zf_pV != "" ) {
+      ZFAdvLead.utmPValObj[ zf_pN ] = zf_pV;
+    }
+  }
+  for (var pkey in ZFAdvLead.utmPValObj) { this.zfautm_sC(pkey); }
+};
+ZFAdvLead.prototype.zfautm_bscPCap = function () {
+  var trafSrc = this.zfautm_calcTrafSrc();
+  if ( trafSrc.source != "" ) { ZFAdvLead.utmPValObj.utm_source = trafSrc.source; }
+  if ( trafSrc.medium != "" ) { ZFAdvLead.utmPValObj.utm_medium = trafSrc.medium; }
+  if ( trafSrc.campaign != "" ) { ZFAdvLead.utmPValObj.utm_campaign = trafSrc.campaign; }
+  if ( trafSrc.term != "" ) { ZFAdvLead.utmPValObj.utm_term = trafSrc.term; }
+  if ( trafSrc.content != "" ) { ZFAdvLead.utmPValObj.utm_content = trafSrc.content; }
+};
+ZFAdvLead.prototype.zfautm_calcTrafSrc = function() {
+  var u1='', u2='', u3='', u4='', u5='';
+  var search_engines = [['bing', 'q'], ['google', 'q'], ['yahoo', 'q'], ['baidu', 'q'], ['yandex', 'q'], ['ask', 'q']];
+  var ref = document.referrer;
+  ref = ref.substr(ref.indexOf('//')+2); ref_domain = ref; ref_path = '/'; ref_search = '';
+  var url_search = document.location.search;
+  if(url_search.indexOf('utm_source') > -1 || url_search.indexOf('utm_medium') > -1 || url_search.indexOf('utm_campaign') > -1 || url_search.indexOf('utm_term') > -1 || url_search.indexOf('utm_content') > -1) {
+    u1 = this.zfautm_gP(url_search, 'utm_source'); u2 = this.zfautm_gP(url_search, 'utm_medium');
+    u3 = this.zfautm_gP(url_search, 'utm_campaign'); u4 = this.zfautm_gP(url_search, 'utm_term'); u5 = this.zfautm_gP(url_search, 'utm_content');
+  } else if ( this.zfautm_gP(url_search, 'gclid')) {
+    u1 = 'Google Ads'; u2 = 'cpc'; u3 = '(not set)';
+    if ( !ZFAdvLead.utmcustPNameArr.includes('gclid') ) { ZFAdvLead.utmcustPNameArr.push('gclid'); }
+  } else if(ref) {
+    var r_u1 = this.zfautm_gC('utm_source'); var r_u2 = this.zfautm_gC('utm_medium');
+    var r_u3 = this.zfautm_gC('utm_campaign'); var r_u4 = this.zfautm_gC('utm_term'); var r_u5 = this.zfautm_gC('utm_content');
+    if ( typeof r_u1 === "undefined" && typeof r_u2 === "undefined" && typeof r_u3 === "undefined" && typeof r_u4 === "undefined" && typeof r_u5 === "undefined") {
+      if (ref.indexOf('/') > -1) { ref_domain = ref.substr(0,ref.indexOf('/')); ref_path = ref.substr(ref.indexOf('/'));
+        if (ref_path.indexOf('?') > -1) { ref_search = ref_path.substr(ref_path.indexOf('?')); ref_path = ref_path.substr(0, ref_path.indexOf('?')); } }
+      u2 = 'referral'; u1 = ref_domain;
+      for (var i=0; i<search_engines.length; i++){
+        if(ref_domain.indexOf(search_engines[i][0]) > -1){ u2 = 'organic'; u1 = search_engines[i][0]; u4 = this.zfautm_gP(ref_search, search_engines[i][1]) || '(not provided)'; break; }
+      }
+    } else {
+      if ( typeof r_u1 !== "undefined" ) { u1 = r_u1; } if ( typeof r_u2 !== "undefined" ) { u2 = r_u2; }
+      if ( typeof r_u3 !== "undefined" ) { u3 = r_u3; } if ( typeof r_u4 !== "undefined" ) { u4 = r_u4; } if ( typeof r_u5 !== "undefined" ) { u5 = r_u5; }
+    }
+  } else {
+    var r_u1 = this.zfautm_gC('utm_source'); var r_u2 = this.zfautm_gC('utm_medium');
+    var r_u3 = this.zfautm_gC('utm_campaign'); var r_u4 = this.zfautm_gC('utm_term'); var r_u5 = this.zfautm_gC('utm_content');
+    if ( typeof r_u1 === "undefined" && typeof r_u2 === "undefined" && typeof r_u3 === "undefined" && typeof r_u4 === "undefined" && typeof r_u5 === "undefined") {
+      var locRef = document.location.href; locRef = locRef.substr(locRef.indexOf('//')+2);
+      if (locRef.indexOf('/') > -1) { locRef = locRef.substr(0,locRef.indexOf('/')); } u1 = locRef; u2 = 'referral';
+    } else { if ( typeof r_u1 !== "undefined" ) { u1 = r_u1; } if ( typeof r_u2 !== "undefined" ) { u2 = r_u2; }
+      if ( typeof r_u3 !== "undefined" ) { u3 = r_u3; } if ( typeof r_u4 !== "undefined" ) { u4 = r_u4; } if ( typeof r_u5 !== "undefined" ) { u5 = r_u5; } }
+  }
+  return { 'source': u1, 'medium': u2, 'campaign': u3, 'term': u4, 'content': u5 };
+};
+ZFAdvLead.prototype.zfautm_gP = function(s, q) {
+  try{ var match = s.match('[?&]' + q + '=([^&]+)'); return match ? decodeURIComponent(match[1]) : ''; } catch(e){ return ''; }
+};
+ZFAdvLead.prototype.zfautm_gC = function( cookieName ){
+  var cookieArr = document.cookie.split('; ');
+  for ( var i = 0 ; i < cookieArr.length ; i ++ ){
+    var cookieVals = cookieArr[i].split('=');
+    if ( cookieVals[0] === cookieName && cookieVals[1] ) { return decodeURIComponent(cookieVals[1]); }
+  }
+};
+ZFAdvLead.prototype.zfautm_gC_enc = function( cookieName ){
+  var cookieArr = document.cookie.split('; ');
+  for ( var i = 0 ; i < cookieArr.length ; i ++ ){
+    var cookieVals = cookieArr[i].split('=');
+    if ( cookieVals[0] === cookieName && cookieVals[1] ) { return cookieVals[1]; }
+  }
+};
+ZFAdvLead.prototype.zfautm_iframeSprt = function () {
+  var zf_frame = document.getElementsByTagName("iframe");
+  for(var i = 0; i < zf_frame.length; ++i){
+    if((zf_frame[i].src).indexOf('formperma') > 0 ){
+      var zf_src = zf_frame[i].src;
+      for( var prmIdx = 0 ; prmIdx < ZFAdvLead.utmPNameArr.length ; prmIdx ++ ) {
+        var utmPm = ZFAdvLead.utmPNameArr[ prmIdx ];
+        utmPm = ( ZFAdvLead.isSameDomian && ( ZFAdvLead.utmcustPNameArr.indexOf(utmPm) == -1 ) ) ? "zf_" + utmPm : utmPm;
+        var utmVal = this.zfautm_gC_enc( ZFAdvLead.utmPNameArr[ prmIdx ] );
+        if ( typeof utmVal !== "undefined" ) {
+          if ( utmVal != "" ){ if(zf_src.indexOf('?') > 0){ zf_src = zf_src+'&'+utmPm+'='+ utmVal; } else { zf_src = zf_src+'?'+utmPm+'='+ utmVal; } }
+        }
+      }
+      if ( zf_frame[i].src.length < zf_src.length ) { zf_frame[i].src = zf_src; }
+    }
+  }
+};
+ZFAdvLead.prototype.zfautm_DHtmlSprt = function () {
+  var zf_formsArr = document.forms;
+  for ( var frmInd = 0 ; frmInd < zf_formsArr.length ; frmInd ++ ) {
+    var zf_form_act = zf_formsArr[frmInd].action;
+    if ( zf_form_act && zf_form_act.indexOf('formperma') > 0 ){
+      for( var prmIdx = 0 ; prmIdx < ZFAdvLead.utmPNameArr.length ; prmIdx ++ ) {
+        var utmPm = ZFAdvLead.utmPNameArr[ prmIdx ];
+        var utmVal = this.zfautm_gC( ZFAdvLead.utmPNameArr[ prmIdx ] );
+        if ( typeof utmVal !== "undefined" ) {
+          if ( utmVal != "" ) { var fieldObj = zf_formsArr[frmInd][utmPm]; if ( fieldObj ) { fieldObj.value = utmVal; } }
+        }
+      }
+    }
+  }
+};
+ZFAdvLead.prototype.zfautm_jsEmbedSprt = function ( id ) {
+  var elem = document.getElementById('zforms_iframe_id');
+  if (!elem) return; elem.removeAttribute("onload");
+  var jsEmbdFrm = document.getElementById("zforms_iframe_id");
+  var embdSrc = jsEmbdFrm.src;
+  for( var prmIdx = 0 ; prmIdx < ZFAdvLead.utmPNameArr.length ; prmIdx ++ ) {
+    var utmPm = ZFAdvLead.utmPNameArr[ prmIdx ];
+    utmPm = ( ZFAdvLead.isSameDomian && ( ZFAdvLead.utmcustPNameArr.indexOf(utmPm) == -1 ) ) ? "zf_" + utmPm : utmPm;
+    var utmVal = this.zfautm_gC_enc( ZFAdvLead.utmPNameArr[ prmIdx ] );
+    if ( typeof utmVal !== "undefined" ) {
+      if ( utmVal != "" ) { if(embdSrc.indexOf('?') > 0){ embdSrc = embdSrc+'&'+utmPm+'='+utmVal; } else { embdSrc = embdSrc+'?'+utmPm+'='+utmVal; } }
+    }
+  }
+  jsEmbdFrm.src = embdSrc;
+};
+var zfutm_zfAdvLead = new ZFAdvLead();
+zfutm_zfAdvLead.zfautm_ini();
+if( document.readyState == "complete" ){
+    zfutm_zfAdvLead.zfautm_iframeSprt(); zfutm_zfAdvLead.zfautm_DHtmlSprt();
+} else {
+  window.addEventListener('load', function (){ zfutm_zfAdvLead.zfautm_iframeSprt(); zfutm_zfAdvLead.zfautm_DHtmlSprt(); }, false);
+}
+</script>
+  <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6226af47b656e13',t:'MTc5NTk2Mzc1Mw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6226af47b656e13',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"afea1c991213477c9ebf5a158fe8b423","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>     
+</html>
