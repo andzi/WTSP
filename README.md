@@ -43,6 +43,7 @@ This repository is an independent working project informed by the original WTSP.
 - [Taiwan Stage 3a source capture report](docs/research-reports/tw-stage3a-import-quality-2026-11-29.md)
 - [Malaysia Stage 4b source capture report](docs/research-reports/my-stage4b-import-quality-2026-11-29.md)
 - [Germany Stage 4b index capture report](docs/research-reports/de-stage4b-index-capture-2026-11-29.md)
+- [Germany neglected-sites capture report](docs/research-reports/de-neglected-sites-capture-2026-11-29.md)
 - [JSON Schemas](schemas/)
 - [Pilot historical and current data](data/README.md)
 - [Source register](sources/source-register.md)
