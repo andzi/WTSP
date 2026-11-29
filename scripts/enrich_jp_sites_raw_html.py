@@ -19,6 +19,7 @@ by_code={x["original_site_code"]:x for x in records}
 source_html=HTML.read_text(encoding="utf-8",errors="replace")
 anchor_re=re.compile(r"""<a\b[^>]*(?:name|id)=["'](JP-\d{2})["'][^>]*>""",re.I)
 matches=list(anchor_re.finditer(source_html))
+anchors=matches
 seen=set(); duplicates=[]; comparisons=[]
 for match_index,match in enumerate(matches):
     code=match.group(1)
