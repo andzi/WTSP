@@ -224,3 +224,10 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - `relationships/uk-index-cross-catalog-resolution-2022.jsonl` — exact-code resolution of the 50 UK external-code occurrences against captured historical Index records. 12 occurrences map to 11 unique records; 38 remain unresolved (36 absent from targeted TN3 subsets, two in cases not yet captured).
 - `schemas/cross-catalog-resolution.schema.json` validates the resolution dataset.
 - [UK cross-catalog resolution report](../docs/research-reports/uk-index-cross-catalog-resolution-2026-11-29.md).
+
+
+## TN3A2 targeted cross-reference record
+
+- `historical-records/tn3a2/cross-referenced-index-records.jsonl` contains a targeted capture of TN3A2-14 (Skills You Need), which resolves a UK Index external-code occurrence.
+- The source TN3A2 Index lists 194 sites; only TN3A2-14 is imported at this stage. This is not a full TN3A2 dataset.
+- [TN3A2-14 targeted capture report](../docs/research-reports/tn3a2-14-targeted-capture-2026-11-29.md).
