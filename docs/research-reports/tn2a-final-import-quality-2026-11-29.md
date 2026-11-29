@@ -31,7 +31,7 @@ The Index-TN2A page declares:
 - 3 neglected sites (2 △ and 1 －);
 - 2 later-inserted sites (TN2A-47 and TN2A-48, both ◎).
 
-This implies 50 records across the sections. Only 49 rows are visible in the accessible index and description pages: 6 + 15 + 23 + 3 + 2. One □ row implied by the declared count of 24 is not visible. The missing row is unresolved; it has not been fabricated.
+This implies 50 records across the sections. Only 49 rows are visible in the accessible index and description pages: 6 + 15 + 23 + 3 + 2. One □ row implied by the declared count of 24 is not visible. The missing row is unresolved; it has not been fabricated. A cross-source arithmetic comparison suggests this may be the same underlying □ record not visible in the preliminary HTML: the preliminary source declares 29 □ but shows 28; five visible preliminary □ sites are later reclassified out of the □ section (IET and 12Manage into ○; Free Flow Partners, QFDI and KS Toolkit into the neglected section). The 28 visible preliminary □ rows minus those five reclassifications equal the 23 visible final □ rows. The declared 29 minus five equals the final section header's 24. This is consistent with one underlying missing record carried through the count, but its identity cannot be established without the original DOCX.
 
 ## 3. Historical evaluation notation
 
