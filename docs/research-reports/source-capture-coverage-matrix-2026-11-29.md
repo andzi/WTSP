@@ -19,7 +19,7 @@
 | TN3B | — | — | Targeted Index subset 10; description subset 4 | 2 | Targeted only; full Index/Sites pair not imported |
 | TN3C | — | — | Targeted Index subset 18; description subset 2 | 2 | Targeted only; full Index/Sites pair not imported |
 | TN3D | — | — | Targeted Index subset 7; description subset 5 | 2 | Targeted only; full Index/Sites pair not imported |
-| TN3E | — | — | Targeted Index subset 13; description subset 1 | 3 | Targeted Index subset only; primary Index rendering is incomplete, but companion Sites page opens and exposes coded records through TN3E-63; full row-by-row Index/Sites reconciliation pending (see both TN3E source reports) |
+| TN3E | — | — | Targeted Index subset 13; description subset 1; Sites code inventory 63 | 3 | 63 sequential Sites-page codes inventoried (TN3E-01–63; 13/13 targeted codes present); full metadata transcription and Index/Sites field reconciliation pending (see both TN3E source reports) |
 | TW | Index 33 (11 World + 22 △) | Sites 11 | — | 2 | Eleven forms match the 11 World Catalog entries; 22 △ entries have no forms. Other source versions claim 12+22 and 11+19; TW-48 form body prints TW-15 |
 | UK | Local Index 29 | Sites 29 | External-code occurrences 50; 49 resolved | 3 | Local pair code-aligned; 49/50 external occurrences resolve to 48 unique historical records |
 
@@ -73,3 +73,6 @@ The primary TN3E Index is reachable, but the browser-readable rendering exposes 
 ## TN3E companion Sites source re-access
 
 The primary Sites-TN3E page is now reachable and registered as S64 / `src-tn3e-sites-html-2022`. It is dated 18 May 2022, while Index-TN3E is dated 31 May 2022. It states that it basically corresponds to the Index and exposes coded records through TN3E-63, including historical description text, evaluation changes and owner-form material. This is complementary evidence, not yet a complete structured import; the 95/96/92 source count discrepancies remain open. See [TN3E Sites companion-source re-access](tn3e-sites-source-reaccess-2026-11-29.md).
+
+
+The TN3E companion Sites-page code inventory is stored in `data/research-notes/tn3e-sites-code-inventory.jsonl`: 63 rows, 63 unique sequential codes, and all 13 existing targeted Index codes represented. This inventory does not constitute a full field-level import.
