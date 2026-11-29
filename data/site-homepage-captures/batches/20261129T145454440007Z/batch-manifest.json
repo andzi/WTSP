@@ -1,0 +1,381 @@
+{
+  "batch_id": "20261129T145454440007Z",
+  "created_utc": "2026-11-29T14:55:01.338977+00:00",
+  "cursor_start": 600,
+  "cursor_end": 610,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.scholastic.com/",
+      "final_url": "https://www.scholastic.com/home",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Thu, 26 Nov 2026 01:03:42 GMT",
+      "etag": null,
+      "byte_count": 98366,
+      "sha256": "3444f3b2ea13609aaf7d192f7d5bae4691d2174868c23330c61a6c20df9236ab",
+      "attempts": 1,
+      "batch_id": "20261129T145454440007Z",
+      "target_index": 600,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-51",
+          "source_code": "TN3A2-51",
+          "site_name_raw": "Scholastic",
+          "site_url_raw": "https://www.scholastic.com",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 98366,
+      "response_sha256": "3444f3b2ea13609aaf7d192f7d5bae4691d2174868c23330c61a6c20df9236ab",
+      "secret_redactions": [],
+      "archive_byte_count": 98366,
+      "archive_sha256": "3444f3b2ea13609aaf7d192f7d5bae4691d2174868c23330c61a6c20df9236ab",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145454440007Z/responses/www.scholastic.com/f41cf3355f419dfd.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.schubert.group/en/",
+      "final_url": "https://www.schubert.group/en/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 307102,
+      "sha256": "6f76dcea3aade38f01df926986e32655597036f026fbfd48d9743a1da1922732",
+      "attempts": 1,
+      "batch_id": "20261129T145454440007Z",
+      "target_index": 601,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-26",
+          "source_code": "DE-26",
+          "site_name_raw": "SCHUBERT (Gerhard Schubert GmbH)",
+          "site_url_raw": "https://www.schubert.group/en/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ],
+      "response_byte_count": 307102,
+      "response_sha256": "6f76dcea3aade38f01df926986e32655597036f026fbfd48d9743a1da1922732",
+      "secret_redactions": [],
+      "archive_byte_count": 307102,
+      "archive_sha256": "6f76dcea3aade38f01df926986e32655597036f026fbfd48d9743a1da1922732",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145454440007Z/responses/www.schubert.group/2efc5e64d1688e67.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.sciencedirect.com/",
+      "final_url": "https://www.sciencedirect.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 832981,
+      "error_body_sha256": "fe987e6d0940b0274848a2fe13a78f686f1fae2c83f588300d6bb1d310338dfd",
+      "attempts": 1,
+      "batch_id": "20261129T145454440007Z",
+      "target_index": 602,
+      "source_occurrence_count": 7,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:017",
+          "source_code": "",
+          "site_name_raw": "Science Direct",
+          "site_url_raw": "https://www.sciencedirect.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-17",
+          "source_code": "TN2A-17",
+          "site_name_raw": "Science Direct",
+          "site_url_raw": "https://www.sciencedirect.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-13",
+          "source_code": "TN2F-13",
+          "site_name_raw": "ScienceDirect (Elsevier)",
+          "site_url_raw": "https://www.sciencedirect.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:13",
+          "source_code": "",
+          "site_name_raw": "ScienceDirect (Elsevier)",
+          "site_url_raw": "https://www.sciencedirect.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:13",
+          "source_code": "",
+          "site_name_raw": "ScienceDirect (Elsevier)",
+          "site_url_raw": "https://www.sciencedirect.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-22",
+          "source_code": "TN3C-22",
+          "site_name_raw": "Science Direct",
+          "site_url_raw": "https://www.sciencedirect.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-16",
+          "source_code": "TN3D-16",
+          "site_name_raw": "Science Direct",
+          "site_url_raw": "https://www.sciencedirect.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.sciencemag.org/",
+      "final_url": "https://www.sciencemag.org/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5590,
+      "error_body_sha256": "3ddbc2c2d97bab2cd4cc66ff95273ed3626355707df22f25353680aed78d2599",
+      "attempts": 1,
+      "batch_id": "20261129T145454440007Z",
+      "target_index": 603,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-14",
+          "source_code": "TN3E-14",
+          "site_name_raw": "AAAS (American Association for the Advancement of Science) : Science",
+          "site_url_raw": "https://www.sciencemag.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.scrumguides.org/",
+      "final_url": "https://scrumguides.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Mon, 27 Jan 2025 17:14:04 GMT",
+      "etag": "\"6797bedc-1e08\"",
+      "byte_count": 7688,
+      "sha256": "3eb4ebe23a42b9274b70041944e6ac9e33c1cbad896557dd5239fa0173be615d",
+      "attempts": 1,
+      "batch_id": "20261129T145454440007Z",
+      "target_index": 604,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-122",
+          "source_code": "TN3D-122",
+          "site_name_raw": "Scrum Guides",
+          "site_url_raw": "https://www.scrumguides.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 7688,
+      "response_sha256": "3eb4ebe23a42b9274b70041944e6ac9e33c1cbad896557dd5239fa0173be615d",
+      "secret_redactions": [],
+      "archive_byte_count": 7688,
+      "archive_sha256": "3eb4ebe23a42b9274b70041944e6ac9e33c1cbad896557dd5239fa0173be615d",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145454440007Z/responses/scrumguides.org/aa934aae2d93a89d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.seattletimes.com/",
+      "final_url": "https://www.seattletimes.com/",
+      "http_status": 202,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 2395,
+      "sha256": "274a3bd10704f6011f75bc3b138d6884a70d75d263e6e75d5a9309d7850e1075",
+      "attempts": 1,
+      "batch_id": "20261129T145454440007Z",
+      "target_index": 605,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-130",
+          "source_code": "TN3D-130",
+          "site_name_raw": "The Seattle Times",
+          "site_url_raw": "https://www.seattletimes.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 2395,
+      "response_sha256": "274a3bd10704f6011f75bc3b138d6884a70d75d263e6e75d5a9309d7850e1075",
+      "secret_redactions": [],
+      "archive_byte_count": 2395,
+      "archive_sha256": "274a3bd10704f6011f75bc3b138d6884a70d75d263e6e75d5a9309d7850e1075",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145454440007Z/responses/www.seattletimes.com/5fe1da11f130a4f7.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.seebo.com/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T145454440007Z",
+      "target_index": 606,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-114",
+          "source_code": "TN3D-114",
+          "site_name_raw": "Seebo",
+          "site_url_raw": "https://www.seebo.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.semanticscholar.org/",
+      "final_url": "https://www.semanticscholar.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 182402,
+      "sha256": "db1c23a7346a0ee72e31679aa428dc9623d5468f96aa5abde1c8bf1880aad20a",
+      "attempts": 1,
+      "batch_id": "20261129T145454440007Z",
+      "target_index": 607,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-46",
+          "source_code": "TN3A2-46",
+          "site_name_raw": "AI2 (Allen Institute for Artificial Intelligence) : Semantic Scholar",
+          "site_url_raw": "https://www.semanticscholar.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-18",
+          "source_code": "TN3D-18",
+          "site_name_raw": "AI2 (Allen Institute for Artificial Intelligence) : Semantic Scholar",
+          "site_url_raw": "https://www.semanticscholar.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 182402,
+      "response_sha256": "db1c23a7346a0ee72e31679aa428dc9623d5468f96aa5abde1c8bf1880aad20a",
+      "secret_redactions": [],
+      "archive_byte_count": 182402,
+      "archive_sha256": "db1c23a7346a0ee72e31679aa428dc9623d5468f96aa5abde1c8bf1880aad20a",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145454440007Z/responses/www.semanticscholar.org/5bb3d01201f0cc39.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.signavio.com/",
+      "final_url": "https://www.signavio.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 294893,
+      "sha256": "9e66dce0feaf13092ee1e5f0c86ea3e4315b8c924fc304c522b1b9bc95f5667b",
+      "attempts": 1,
+      "batch_id": "20261129T145454440007Z",
+      "target_index": 608,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-118",
+          "source_code": "TN3D-118",
+          "site_name_raw": "Signavio",
+          "site_url_raw": "https://www.signavio.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 294893,
+      "response_sha256": "9e66dce0feaf13092ee1e5f0c86ea3e4315b8c924fc304c522b1b9bc95f5667b",
+      "secret_redactions": [],
+      "archive_byte_count": 294893,
+      "archive_sha256": "9e66dce0feaf13092ee1e5f0c86ea3e4315b8c924fc304c522b1b9bc95f5667b",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145454440007Z/responses/www.signavio.com/930878b0e5c8c74d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.sitel.com/",
+      "final_url": "https://foundever.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 227164,
+      "sha256": "85dfd6cc8707e41f725b9f69477049a57f8645d04e5c62d29ed813b776c9e878",
+      "attempts": 1,
+      "batch_id": "20261129T145454440007Z",
+      "target_index": 609,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-128",
+          "source_code": "TN3D-128",
+          "site_name_raw": "Sitel Group",
+          "site_url_raw": "https://www.sitel.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 227164,
+      "response_sha256": "85dfd6cc8707e41f725b9f69477049a57f8645d04e5c62d29ed813b776c9e878",
+      "secret_redactions": [],
+      "archive_byte_count": 227164,
+      "archive_sha256": "85dfd6cc8707e41f725b9f69477049a57f8645d04e5c62d29ed813b776c9e878",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145454440007Z/responses/foundever.com/72c52b907f22f324.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    }
+  ]
+}
