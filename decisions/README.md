@@ -201,3 +201,20 @@ Consequences:
 - Keep source-referenced identity candidates in a separate reviewable dataset with no canonical ID until editorial approval.
 - Do not interpret absence from a targeted subset as proof that the original WTSP case never contained the code.
 - Apply this rule first to the UK Stage 4b Index; use it for future country-index imports unless a documented decision supersedes it.
+
+
+### D-017 — Keep editorial summaries outside historical raw records (2026-11-29T03:29:00+02:00)
+
+**Status:** Accepted.
+
+**Decision:** Historical-source records preserve only information presented by the source artifact and capture metadata. Editorial paraphrases, short summaries, annotations and current interpretations must be stored separately in `data/research-notes` or another explicitly editorial layer, linked to the exact `historical_record_id` and `source_artifact_id`. Mark summaries as non-verbatim and preserve their author/source date and capture date.
+
+**Context:** The UK Sites-UK capture initially placed non-verbatim summaries inside `raw_record`. This was corrected by moving 29 summary-note records to `data/research-notes/uk-site-description-summaries.jsonl` and removing editorial fields from the historical raw records.
+
+**Rationale:** Mixing editorial paraphrase with raw historical values blurs provenance and makes it harder to reconstruct the source. Separate files preserve the historical layer while still making descriptions useful for discovery.
+
+**Consequences:**
+- Do not place `editorial_summary_not_verbatim`, current descriptions or editorial judgments inside historical `raw_record` objects.
+- Store summaries in linked research-note records with explicit non-verbatim labeling.
+- Keep null summaries and source-description absence explicit; do not invent text where the source has none.
+- Apply this separation consistently to future country and survey captures; migrate earlier mixed records only through a logged, verified change.
