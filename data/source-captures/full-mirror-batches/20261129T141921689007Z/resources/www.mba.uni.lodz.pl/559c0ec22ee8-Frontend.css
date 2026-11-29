@@ -1,0 +1,169 @@
+.header.box-1440 h2 {
+  margin-bottom: 1rem;
+}
+.header.box-1440 p.text-block-regular {
+  margin-bottom: 0.5rem;
+}
+.header.box-1440 .rte {
+  margin-bottom: 0;
+}
+
+section.h-numbers,
+section.v-numbers {
+  margin-bottom: 4rem;
+}
+section.h-numbers.no-margin,
+section.v-numbers.no-margin {
+  margin-bottom: 0 !important;
+}
+section.h-numbers.bigger-margin,
+section.v-numbers.bigger-margin {
+  margin-bottom: 8rem !important;
+}
+
+.h-numbers .grid {
+  display: grid;
+  justify-content: center;
+  justify-items: center;
+  column-gap: 1.875rem;
+  row-gap: 1.875rem;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin: 0 auto;
+  max-width: fit-content;
+}
+.h-numbers .grid .value {
+  font-size: 6.25rem;
+  letter-spacing: 0px;
+  font-weight: 800;
+  line-height: 100%;
+  padding-top: 0.75rem;
+}
+.h-numbers .grid .value .decimal {
+  padding-left: 1rem;
+  font-size: 2.5rem;
+  letter-spacing: 0px;
+}
+.h-numbers.type--FullWidth .grid {
+  padding-top: 6.2rem;
+  padding-bottom: 5rem;
+}
+.h-numbers.type--FullWidth .value {
+  font-size: 7rem;
+  line-height: 75%;
+}
+.h-numbers.type--FullWidth .value .decimal {
+  font-size: 3rem;
+}
+.h-numbers.type--1440 .grid {
+  padding-top: 5.2rem;
+  padding-bottom: 4rem;
+}
+.h-numbers.type--1440 .grid .value {
+  line-height: 85%;
+}
+.h-numbers.type--950 .grid {
+  padding-top: 4rem;
+  padding-bottom: 3rem;
+}
+.h-numbers.type--950 .grid .value {
+  font-size: 5rem;
+  line-height: 75%;
+}
+.h-numbers.type--950 .grid .value .decimal {
+  font-size: 2rem;
+}
+@media (max-width: 1024px) {
+  .h-numbers.type--1440 .grid, .h-numbers.type--FullWidth .grid {
+    grid-template-columns: 1fr 1fr;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    max-width: 100%;
+  }
+  .h-numbers.type--1440 .grid .value, .h-numbers.type--FullWidth .grid .value {
+    font-size: 4.5rem;
+  }
+  .h-numbers.type--1440 .grid .value .decimal, .h-numbers.type--FullWidth .grid .value .decimal {
+    font-size: 2rem;
+  }
+}
+@media (max-width: 768px) {
+  .h-numbers .grid {
+    grid-template-columns: 1fr 1fr;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    max-width: 100%;
+  }
+  .h-numbers .grid .value {
+    font-size: 3.5rem;
+  }
+  .h-numbers .grid .value .decimal {
+    font-size: 1.5rem;
+  }
+}
+@media (max-width: 576px) {
+  .h-numbers .grid {
+    grid-template-columns: 1fr;
+  }
+  .h-numbers .grid .value {
+    font-size: 4rem;
+  }
+  .h-numbers .grid .value .decimal {
+    font-size: 1.75rem;
+  }
+}
+.h-numbers.left .grid {
+  justify-content: start;
+  justify-items: start;
+  margin: 0;
+}
+.h-numbers.type--1440.left .grid, .h-numbers.type--FullWidth.left .grid {
+  padding-left: 6vw;
+}
+
+.v-numbers .color-container {
+  padding-top: 2rem;
+  padding-bottom: 2.5rem;
+}
+.v-numbers .item {
+  font-size: 4rem;
+  letter-spacing: 0px;
+  font-weight: 800;
+  line-height: 100%;
+  padding-top: 0.75rem;
+  padding-left: 0.6rem;
+}
+.v-numbers .item .desc {
+  padding-left: 1rem;
+  letter-spacing: 0px;
+  font-weight: 200;
+}
+@media (max-width: 768px) {
+  .v-numbers .item {
+    font-size: 3rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 0.6rem;
+  }
+  .v-numbers .item .desc {
+    padding-left: 0;
+    font-size: 1.25rem;
+    flex-basis: 100%;
+    padding-left: 0.4rem;
+  }
+}
+@media (max-width: 360px) {
+  .v-numbers .item {
+    font-size: 2.5rem;
+  }
+}
+.v-numbers.type--1440 .color-container ul, .v-numbers.type--FullWidth .color-container ul {
+  padding-left: 6vw;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+.v-numbers.type--1440 .color-container ul .item, .v-numbers.type--FullWidth .color-container ul .item {
+  font-size: 4.8rem;
+}
+
+/*# sourceMappingURL=Frontend.css.map */
