@@ -282,3 +282,6 @@ Index-UK was updated 16 Dec 2022; Sites-UK footer says 2 Mar 2022. Several evalu
 
 
 The 50 external-code rows in published Index-UK are now captured separately in `data/relationships/uk-index-cross-catalog-occurrences-2022.jsonl` (9 TRIZ and 41 Around-TRIZ). These are cross-catalog occurrences, not new UK site entities; repeated rows and original TN2A/TN2F/TN3 codes are preserved. Identity resolution and linkage to captured source records remain a separate step. See [the cross-catalog occurrence report](research-reports/uk-index-cross-catalog-occurrences-2026-11-29.md).
+
+
+The 50 external UK Index occurrences have been resolved against the historical records currently captured in the repository. Twelve occurrences map to 11 unique records (eight TN2A codes, one TN2F code appearing twice, one TN3D code and one TN3B code); 38 remain unresolved because the relevant TN3 cases are only partially captured or not yet captured. Exact-code matches only; no canonical identity merges. See [UK cross-catalog resolution report](research-reports/uk-index-cross-catalog-resolution-2026-11-29.md).
