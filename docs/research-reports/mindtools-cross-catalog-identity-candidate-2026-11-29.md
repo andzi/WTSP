@@ -1,0 +1,24 @@
+# MindTools cross-catalog identity candidate
+
+**Analysis timestamp:** 2026-11-29T03:12:55+02:00  
+**Status:** strong same-site candidate; no canonical merge.
+
+## Candidate code cluster
+
+- TN3A-04
+- TN3A2-22
+- TN3B-34
+- TN3D-43
+
+## Evidence
+
+- All four source rows use the name MindTools and the mindtools.com domain (http and https variants).
+- TN3A2-22 explicitly says “See TN3D-43”.
+- TN3D-43 explicitly includes TN3A-04 and TN3B-34; both of those rows point back to TN3D-43.
+- These explicit cross-references and the matching domain make this a strong same-site candidate.
+
+## Resolution boundary
+
+TN3A2-22 is captured in the TN3A2 targeted dataset. TN3A-04, TN3B-34 and TN3D-43 remain unresolved because the relevant source-case records are not yet imported into the repository. The candidate cluster is therefore recorded as an editorial identity hypothesis, not a canonical merge. No canonical site ID is assigned.
+
+Machine-readable candidate record: `data/relationships/mindtools-alias-candidate-2022.jsonl`.
