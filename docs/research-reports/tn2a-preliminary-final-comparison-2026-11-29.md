@@ -61,7 +61,7 @@ The meanings of L and all composite marks are not inferred here. The exact strin
 - Hostname matching is an identity-reconciliation aid, not proof that two historical records are identical in every respect.
 - URL changes, names and evaluations remain source-specific observations.
 - The final source pair is a later editorial state, not a destructive correction of the preliminary survey.
-- The 19-row discrepancy in the preliminary page (81 top-ranked claimed vs 62 visible: 1 □ and 18 △ not exposed) is separate from the final index's one-row □ discrepancy. The original page links to a DOCX containing the original 106 search outputs; its exact URL is verified but the binary is not yet acquired.
+- The 19-row preliminary discrepancy (81 top-ranked claimed vs 62 visible: 1 □ and 18 △ not exposed) may be related to the final Index's one-row □ discrepancy. The arithmetic is consistent with the same missing □ candidate persisting through the later catalog: 28 visible preliminary □ rows minus five visible reclassifications (IET, 12Manage, Free Flow Partners, QFDI and KS Toolkit) equal 23 visible final □ rows; declared counts 29 minus five equal the final section header's 24. This does not identify the missing site. The original page links to a DOCX containing the original 106 search outputs; its exact URL is verified but the binary is not yet acquired.
 - No current website availability or quality is inferred.
 
 ## 5. Next steps
