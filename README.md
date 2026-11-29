@@ -51,6 +51,7 @@ This repository is an independent working project informed by the original WTSP.
 - [MindTools cross-catalog identity candidate](docs/research-reports/mindtools-cross-catalog-identity-candidate-2026-11-29.md)
 - [Source-capture coverage matrix](docs/research-reports/source-capture-coverage-matrix-2026-11-29.md)
 - [MY/TW Sites subset reconciliation](docs/research-reports/my-tw-sites-subset-reconciliation-2026-11-29.md)
+- [DE Sites-DE source discovery](docs/research-reports/de-sites-source-discovery-2026-11-29.md)
 - [JSON Schemas](schemas/)
 - [Pilot historical and current data](data/README.md)
 - [Source register](sources/source-register.md)
