@@ -229,11 +229,11 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 ## TN3A2 targeted cross-reference record
 
 - `historical-records/tn3a2/cross-referenced-index-records.jsonl` contains two targeted captures: TN3A2-14 (Skills You Need) and TN3A2-22 (Mind Tools), both relevant to UK Index external-code references.
-- The source TN3A2 Index lists 194 sites; only TN3A2-14 is imported at this stage. This is not a full TN3A2 dataset.
+- The source TN3A2 Index lists 194 sites; only TN3A2-14 and TN3A2-22 are imported at this stage. This is not a full TN3A2 dataset.
 - [TN3A2 targeted captures report](../docs/research-reports/tn3a2-14-targeted-capture-2026-11-29.md).
 
 
-- `relationships/mindtools-alias-candidate-2022.jsonl` — source-explicit cross-reference cluster for MindTools codes TN3A-04, TN3A2-22, TN3B-34 and TN3D-43. It is a strong same-site candidate, not a canonical merge; three target case records remain uncaptured.
+- `relationships/mindtools-alias-candidate-2022.jsonl` — source-explicit cross-reference cluster for MindTools codes TN3A-04, TN3A2-22, TN3B-34 and TN3D-43. It is a strong same-site candidate, not a canonical merge; TN3A2-22, TN3B-34 and TN3D-43 have targeted records, while TN3A-04 remains uncaptured as an exact code record. A preliminary no-code TN3A MindTools row is captured separately.
 - [MindTools cross-catalog identity candidate report](../docs/research-reports/mindtools-cross-catalog-identity-candidate-2026-11-29.md).
 
 
@@ -247,3 +247,11 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 
 
 **TN3E targeted subset update (2026-11-29):** The TN3E Index subset now contains 13 records: one earlier targeted record plus 12 added from the UK Index audit (TN3E-06, -11, -15, -18, -27, -28, -33, -43, -53, -56, -45, -54). TN3E-45 and TN3E-54 are in the source's deleted-from-World-Catalogs section. This remains a partial TN3E import; the www.osaka-gu.ac.jp host was used after the registered ogjc host timed out.
+
+
+## TN3A preliminary targeted record
+
+- `historical-records/tn3a/preliminary-cross-reference-records.jsonl` contains the preliminary TN3A MindTools row (evaluation ○, same mindtools.com URL) without inventing a TN3A-04 code.
+- `relationships/tn3a-preliminary-mindtools-to-tn3a-04-candidate.jsonl` links it to the later UK Index TN3A-04 occurrence as a candidate based on exact name and URL; the exact-code resolution remains unresolved.
+- The linked detailed DOCX is registered but was not downloaded or inspected; the preliminary HTML count discrepancy (117 stated vs 68+40=108 visible/omitted) remains unresolved.
+- [MindTools candidate report](../docs/research-reports/mindtools-cross-catalog-identity-candidate-2026-11-29.md).
