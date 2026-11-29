@@ -83,3 +83,6 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 | S50 | (A1) World TRIZ Sites Top Index (◎) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A1-TRIZTop-Index.html | Toru Nakagawa; latest update 22 Aug 2021; 23 ◎ entries; no TW- code found |
 | S51 | (A2) World TRIZ Sites Basic Index (◎○) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A2-TRIZBasic-Index.html | Toru Nakagawa; latest update 1 Dec 2020; 23 ◎ and 39 ○ entries; no TW- code found |
 | S52 | (A2P) World TRIZ Sites Basic Catalog for Print (◎○) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A2P-TRIZBasic-Catalog.html | Toru Nakagawa; latest update 22 Aug 2021; 23 ◎ and 39 ○ entries; no TW- code found |
+
+
+| S53 | Taiwan Stage 3a manuscript announcement — Toru Nakagawa (LinkedIn) | https://www.linkedin.com/pulse/taiwan-part-world-wtsp-catalogs-triz-sites-manuscript-toru-nakagawa-bo8sc | Published 4 Feb 2024; reports 11 World Catalog sites and 19 △ sites; count differs from the later visible Stage 3a Index and unfinished-manuscript index |
