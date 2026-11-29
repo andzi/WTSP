@@ -86,3 +86,7 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 
 
 | S53 | Taiwan Stage 3a manuscript announcement — Toru Nakagawa (LinkedIn) | https://www.linkedin.com/pulse/taiwan-part-world-wtsp-catalogs-triz-sites-manuscript-toru-nakagawa-bo8sc | Published 4 Feb 2024; reports 11 World Catalog sites and 19 △ sites; count differs from the later visible Stage 3a Index and unfinished-manuscript index |
+
+
+| S54 | Malaysia TRIZ Sites — Index-MY.html (18 entries; owner update 25 Apr, catalog update 27 Apr 2023) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY.html | Eng Hoo Tan, T.S. Yeoh and Toru Nakagawa; revised index latest update 27 Apr 2023 |
+| S55 | Malaysia TRIZ Sites — Sites-MY.html (five visible site records) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Sites-MY.html | Eng Hoo Tan, T.S. Yeoh and Toru Nakagawa; latest update 6 Jun 2020; page note says six ◎○□ sites but only five records render |
