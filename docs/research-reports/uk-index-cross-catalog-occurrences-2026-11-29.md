@@ -30,3 +30,7 @@ Some rows explicitly link to local UK codes (TN2A-04 ↔ UK-01; TN2A-09 ↔ UK-0
 1. Resolve each external code to its historical source record where available in the repository; record unresolved codes without inventing target records.
 2. Verify whether the same code in multiple source components represents the same site, a source categorization duplication, or a historical editorial convention.
 3. Review cross-reference links and aliases only after inspecting both source records and current websites.
+
+## 5. Resolution against captured records
+
+A separate exact-code resolution pass matched 12 of the 50 occurrences to 11 unique captured historical records. The remaining 38 occurrences (38 unique codes) are unresolved: 36 are absent from targeted TN3B/C/D/E subsets, and two (TN3A-04, TN3A2-14) belong to cases not yet represented in the repository's historical-records tree. TN2F-29 appears twice in the UK index but maps to the same TN2F historical record. See [the resolution report](uk-index-cross-catalog-resolution-2026-11-29.md) and `data/relationships/uk-index-cross-catalog-resolution-2022.jsonl`.
