@@ -60,3 +60,28 @@ The DOCX is likely the best next source to resolve:
 4. Keep source counts and candidate identities separate until documentary evidence reconciles them.
 
 This is a preliminary-source capture audit, not a current evaluation of any listed website.
+
+
+## 6. Cross-check against later WTSP summary pages
+
+A separate WTSP source provides an independent summary of the preliminary TN3E survey:
+
+- The World WTSP project index repeats the counts as ◎ 5, ○ 18, □ 37, △ 15, and － 17, and states that 95 of the 186 search results were visited and used. This confirms that the intended △ total was 15 when the △－ candidate is included in the broader country-worthy group, but it does not identify the missing visible row.
+- The archived October 2019 World Around-TRIZ Basic Index independently repeats TN3E counts ◎ 5, ○ 18, □ 37, △ 15, － 17.
+- The preliminary page's detailed breakdown is internally consistent at the category-total level: 13 △ + 1 △－ are visible (14), while the heading says 14 △ plus 1 △－ (15). Thus one △ row is absent from the visible HTML table.
+- The category totals 5 + 18 + 37 + 15 + 17 equal 92. This remains three below the stated 95 visited/used and four below the “top 96” statement. No source located so far explains the remaining three/four records.
+- The later 2022 TN3E Index page says 95 ◎/○/□ sites are shown, but its rendered final Index has 63 code-labelled rows (6 ◎, 21 ○, 30 □, plus 6 deleted rows). These are different source stages and cannot be equated without a documentary crosswalk.
+
+**Additional source references**
+- World WTSP project index: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html
+- Archived October 2019 World Around-TRIZ Basic Index: https://www.ogjc.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-A8A-World%20Catalog-World-191020/A8A-World-AroundTRIZ-Basic-Index-191020.html
+- Current TN3E Index: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html
+
+The direct DOCX link is still unresolved. A direct download attempt against both the primary www host and the historical ogjc host failed in this session. This is a retrieval limitation, not evidence that the file is absent. No filename or URL has been guessed.
+
+## 7. Revised next steps
+
+1. Continue searching authoritative WTSP pages and archive/mirror copies for the exact DOCX attachment URL or a downloadable source bundle.
+2. If the DOCX cannot be recovered, record the missing △ identity and the three/four count gap as unresolved; do not manufacture records.
+3. Independently compare the preliminary candidate identities with the final 63 coded Index/Sites records using exact site identity and URL evidence.
+4. Continue the TN3D source-pair capture in parallel only after preserving this TN3E count discrepancy as an open issue.
