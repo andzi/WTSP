@@ -1,0 +1,142 @@
+{
+  "generated_on": "2026-11-29",
+  "queue_parts": [
+    "data/research-queues/homepage-capture-occurrences-part1.json",
+    "data/research-queues/homepage-capture-occurrences-part2.json"
+  ],
+  "occurrence_count": 992,
+  "distinct_trimmed_raw_url_count": 753,
+  "duplicate_occurrences": 239,
+  "by_catalog_family": {
+    "A": 421,
+    "C": 555,
+    "other": 16
+  },
+  "raw_url_validation": {
+    "not_http_or_https_or_contains_whitespace": 62,
+    "contains_whitespace": 11,
+    "examples": [
+      {
+        "code": "KR-10",
+        "name": "Jeju National University",
+        "url": "https;//www.jejunu.ac.kr/eng/",
+        "source_dataset": "data/historical-records/kr/index-kr.jsonl"
+      },
+      {
+        "code": "KR-12",
+        "name": "Korea University of Technology and Education",
+        "url": "https:://www.koreatech.ac.kr/eng/",
+        "source_dataset": "data/historical-records/kr/index-kr.jsonl"
+      },
+      {
+        "code": "KR-21",
+        "name": "Uni Innovation Lab",
+        "url": "http;//www.uniinno.com",
+        "source_dataset": "data/historical-records/kr/index-kr.jsonl"
+      },
+      {
+        "code": "",
+        "name": "MATRIZ (The International TRIZ Association)",
+        "url": "https:// matriz.org/",
+        "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl"
+      },
+      {
+        "code": "",
+        "name": "The Altshuller Institute for TRIZ Studies",
+        "url": "https:// www.aitriz.org/",
+        "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl"
+      },
+      {
+        "code": "",
+        "name": "Japan TRIZ Society",
+        "url": "http:// www.triz-japan.org/",
+        "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl"
+      },
+      {
+        "code": "",
+        "name": "Oxford Creativity",
+        "url": "www.triz.co.uk/",
+        "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl"
+      },
+      {
+        "code": "",
+        "name": "Wikipedia",
+        "url": "en.wikipedia.org/wiki/",
+        "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl"
+      },
+      {
+        "code": "",
+        "name": "Free Flow Partners",
+        "url": "https:// freeflowpartners.co.nz/",
+        "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl"
+      },
+      {
+        "code": "",
+        "name": "LUT University (Lappeenranta-Lahti University of Technology)",
+        "url": "whttps://ww.lut.fi/",
+        "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl"
+      },
+      {
+        "code": "",
+        "name": "TRIZmeta.com",
+        "url": "https:// trizmeta.com/",
+        "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl"
+      },
+      {
+        "code": "TN2A-01",
+        "name": "MATRIZ (The International TRIZ Association)",
+        "url": "https:// matriz.org/",
+        "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl"
+      },
+      {
+        "code": "TN2A-02",
+        "name": "AI (The Altshuller Institute for TRIZ Studies)",
+        "url": "https:// www.aitriz.org/",
+        "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl"
+      },
+      {
+        "code": "TN2A-07",
+        "name": "JTS (Japan TRIZ Society)",
+        "url": "http:// www.triz-japan.org/",
+        "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl"
+      },
+      {
+        "code": "TN2A-09",
+        "name": "Oxford Creativity",
+        "url": "www.triz.co.uk/",
+        "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl"
+      },
+      {
+        "code": "TN2A-12",
+        "name": "Wikipedia",
+        "url": "en.wikipedia.org/wiki/",
+        "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl"
+      },
+      {
+        "code": "",
+        "name": "Everett Community College",
+        "url": "https://www.everettcc.edu /",
+        "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl"
+      },
+      {
+        "code": "",
+        "name": "Everett Community College",
+        "url": "https://www.everettcc.edu /",
+        "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl"
+      },
+      {
+        "code": "TN3A2-73",
+        "name": "Inside the Box (by Drew Boyd and Jacob Goldenberg)",
+        "url": "www.insidetheboxinnovation.com/",
+        "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl"
+      },
+      {
+        "code": "TN3B-23",
+        "name": "LnkedIn",
+        "url": "www.linkedin.com/",
+        "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl"
+      }
+    ]
+  },
+  "interpretation": "Occurrence-level candidate queue only. URLs are preserved as raw source values; no current site status, reachability, canonicalization, or homepage capture is implied."
+}
