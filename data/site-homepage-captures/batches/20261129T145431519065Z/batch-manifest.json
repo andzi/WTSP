@@ -1,0 +1,395 @@
+{
+  "batch_id": "20261129T145431519065Z",
+  "created_utc": "2026-11-29T14:54:37.201755+00:00",
+  "cursor_start": 580,
+  "cursor_end": 590,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.qmarkets.net/",
+      "final_url": "https://www.qmarkets.net/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12444,
+      "sha256": "3cb37c780a30f103692372e1aa6fc04e6d895b69b304b1158458b7b5b7fe4bf7",
+      "attempts": 1,
+      "batch_id": "20261129T145431519065Z",
+      "target_index": 580,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-69",
+          "source_code": "TN3C-69",
+          "site_name_raw": "Qmarkets",
+          "site_url_raw": "https://www.qmarkets.net/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 12444,
+      "response_sha256": "3cb37c780a30f103692372e1aa6fc04e6d895b69b304b1158458b7b5b7fe4bf7",
+      "secret_redactions": [],
+      "archive_byte_count": 12444,
+      "archive_sha256": "3cb37c780a30f103692372e1aa6fc04e6d895b69b304b1158458b7b5b7fe4bf7",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145431519065Z/responses/www.qmarkets.net/089ef5e5a438e4a3.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.qpr.com/",
+      "final_url": "https://www.qpr.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Wed, 25 Nov 2026 13:21:03 GMT",
+      "etag": null,
+      "byte_count": 261554,
+      "sha256": "49fe63c4e80ffaf87d4294822b4ed5f7aa63198d14535ada4ea098a288b2bf5d",
+      "attempts": 1,
+      "batch_id": "20261129T145431519065Z",
+      "target_index": 581,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-70",
+          "source_code": "TN3D-70",
+          "site_name_raw": "QPR Software Plc",
+          "site_url_raw": "https://www.qpr.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 261554,
+      "response_sha256": "49fe63c4e80ffaf87d4294822b4ed5f7aa63198d14535ada4ea098a288b2bf5d",
+      "secret_redactions": [],
+      "archive_byte_count": 261554,
+      "archive_sha256": "49fe63c4e80ffaf87d4294822b4ed5f7aa63198d14535ada4ea098a288b2bf5d",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145431519065Z/responses/www.qpr.com/148ef51726765ceb.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.quality-assurance-solutions.com/",
+      "final_url": "https://www.quality-assurance-solutions.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 33718,
+      "sha256": "69adbf6a91dbb70fd9654b82c2ce3d4934421b41e19279f49dc3f6e8e7e55aca",
+      "attempts": 1,
+      "batch_id": "20261129T145431519065Z",
+      "target_index": 582,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-36",
+          "source_code": "TN3D-36",
+          "site_name_raw": "Quality Assurance Solutions",
+          "site_url_raw": "https://www.quality-assurance-solutions.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 33718,
+      "response_sha256": "69adbf6a91dbb70fd9654b82c2ce3d4934421b41e19279f49dc3f6e8e7e55aca",
+      "secret_redactions": [],
+      "archive_byte_count": 33718,
+      "archive_sha256": "69adbf6a91dbb70fd9654b82c2ce3d4934421b41e19279f49dc3f6e8e7e55aca",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145431519065Z/responses/www.quality-assurance-solutions.com/8950b3bafeabc2ef.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.qualitymag.com/",
+      "final_url": "https://www.qualitymag.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 128594,
+      "sha256": "f03470f4fe89dc7b1e6940bbb56a3a14a7c51b6a310fedc8f1f1b1f15ec005ba",
+      "attempts": 1,
+      "batch_id": "20261129T145431519065Z",
+      "target_index": 583,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-52",
+          "source_code": "TN3D-52",
+          "site_name_raw": "Quality Magazine",
+          "site_url_raw": "https://www.qualitymag.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 128594,
+      "response_sha256": "f03470f4fe89dc7b1e6940bbb56a3a14a7c51b6a310fedc8f1f1b1f15ec005ba",
+      "secret_redactions": [],
+      "archive_byte_count": 128594,
+      "archive_sha256": "f03470f4fe89dc7b1e6940bbb56a3a14a7c51b6a310fedc8f1f1b1f15ec005ba",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145431519065Z/responses/www.qualitymag.com/7df7ec3dd09d3069.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.quest-global.com/",
+      "final_url": "https://www.questglobal.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Wed, 25 Nov 2026 14:58:09 GMT",
+      "etag": null,
+      "byte_count": 137155,
+      "sha256": "5fc1d9e3a4eea26be90e2719b2a0789ece738391ed2f667a3f7af666fe269d25",
+      "attempts": 1,
+      "batch_id": "20261129T145431519065Z",
+      "target_index": 584,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-101",
+          "source_code": "TN3D-101",
+          "site_name_raw": "QuEST",
+          "site_url_raw": "https://www.quest-global.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 137155,
+      "response_sha256": "5fc1d9e3a4eea26be90e2719b2a0789ece738391ed2f667a3f7af666fe269d25",
+      "secret_redactions": [],
+      "archive_byte_count": 137155,
+      "archive_sha256": "5fc1d9e3a4eea26be90e2719b2a0789ece738391ed2f667a3f7af666fe269d25",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145431519065Z/responses/www.questglobal.com/9199152aaaf0feb1.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.quora.com/",
+      "final_url": "https://www.quora.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5563,
+      "error_body_sha256": "d9489ae65c5ff207453b24badad8cc969c37ef8d5af9cff9f5802a7a2fa3d98f",
+      "attempts": 1,
+      "batch_id": "20261129T145431519065Z",
+      "target_index": 585,
+      "source_occurrence_count": 4,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-33",
+          "source_code": "TN2F-33",
+          "site_name_raw": "Quora",
+          "site_url_raw": "https://www.quora.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:33",
+          "source_code": "",
+          "site_name_raw": "Quora",
+          "site_url_raw": "https://www.quora.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:33",
+          "source_code": "",
+          "site_name_raw": "Quora",
+          "site_url_raw": "https://www.quora.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-38",
+          "source_code": "TN3A2-38",
+          "site_name_raw": "Quora",
+          "site_url_raw": "https://www.quora.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.ratioim.com/",
+      "final_url": "https://www.ratioeco.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": "W/\"3f759c31176e4ee9e831cf491d9f6b5c\"",
+      "byte_count": 878948,
+      "sha256": "9735bc50e950aa6f2876779e1a97be40b17c91e1a48837dc511328ed358251ae",
+      "attempts": 1,
+      "batch_id": "20261129T145431519065Z",
+      "target_index": 586,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-66",
+          "source_code": "TN3C-66",
+          "site_name_raw": "RATIO",
+          "site_url_raw": "https://www.ratioim.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 878948,
+      "response_sha256": "9735bc50e950aa6f2876779e1a97be40b17c91e1a48837dc511328ed358251ae",
+      "secret_redactions": [],
+      "archive_byte_count": 878948,
+      "archive_sha256": "9735bc50e950aa6f2876779e1a97be40b17c91e1a48837dc511328ed358251ae",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145431519065Z/responses/www.ratioeco.com/cead0982098bfe74.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.renishaw.com/",
+      "final_url": "https://www.renishaw.com/en-GB",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 331726,
+      "sha256": "f3d6e5e21f9ee6f37d3605a917cf88700acfa1e43bcc3c91da4c97afb2616566",
+      "attempts": 1,
+      "batch_id": "20261129T145431519065Z",
+      "target_index": 587,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-119",
+          "source_code": "TN3D-119",
+          "site_name_raw": "Renishaw",
+          "site_url_raw": "https://www.renishaw.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 331726,
+      "response_sha256": "f3d6e5e21f9ee6f37d3605a917cf88700acfa1e43bcc3c91da4c97afb2616566",
+      "secret_redactions": [],
+      "archive_byte_count": 331726,
+      "archive_sha256": "f3d6e5e21f9ee6f37d3605a917cf88700acfa1e43bcc3c91da4c97afb2616566",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145431519065Z/responses/www.renishaw.com/969818efcbef6b9c.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.researchgate.net/",
+      "final_url": "https://www.researchgate.net/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 21292,
+      "error_body_sha256": "f3eec32c6e87204caf07192438f3c2a957fc585868f9242639e7365f50227fcb",
+      "attempts": 1,
+      "batch_id": "20261129T145431519065Z",
+      "target_index": 588,
+      "source_occurrence_count": 5,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:016",
+          "source_code": "",
+          "site_name_raw": "Research Gate",
+          "site_url_raw": "https://www.researchgate.net/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-16",
+          "source_code": "TN2A-16",
+          "site_name_raw": "Research Gate",
+          "site_url_raw": "https://www.researchgate.net/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-87",
+          "source_code": "TN3A2-87",
+          "site_name_raw": "Research Gate",
+          "site_url_raw": "https://www.researchgate.net/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-23",
+          "source_code": "TN3C-23",
+          "site_name_raw": "Research Gate",
+          "site_url_raw": "https://www.researchgate.net/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-03",
+          "source_code": "TN3E-03",
+          "site_name_raw": "Research Gate",
+          "site_url_raw": "https://www.researchgate.net/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.reutlingen.ihk.de/",
+      "final_url": "https://www.reutlingen.ihk.de/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 259024,
+      "sha256": "e1b42021f10e0e2425c64fc09601fc4d04d187d7990aac7df0c603790736d32c",
+      "attempts": 1,
+      "batch_id": "20261129T145431519065Z",
+      "target_index": 589,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-17",
+          "source_code": "DE-17",
+          "site_name_raw": "IHK (Chamber of Commerce and Industry) Reutlingen",
+          "site_url_raw": "https://www.reutlingen.ihk.de/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ],
+      "response_byte_count": 259024,
+      "response_sha256": "e1b42021f10e0e2425c64fc09601fc4d04d187d7990aac7df0c603790736d32c",
+      "secret_redactions": [],
+      "archive_byte_count": 259024,
+      "archive_sha256": "e1b42021f10e0e2425c64fc09601fc4d04d187d7990aac7df0c603790736d32c",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145431519065Z/responses/www.reutlingen.ihk.de/7904dd9b7f8b31bf.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
