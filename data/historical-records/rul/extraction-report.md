@@ -12,7 +12,7 @@
 - [Index-RUL.html](../../data/source-captures/full-mirror-batches/20261129T120917831392Z/resources/www.osaka-gu.ac.jp/1da87404d85d-Index-RUL.html) — 66,186 bytes, SHA-256 `e064ec45c19a0f4bd58f69803c1ae3d60c3e55a519cfee60bc94b63dee5bdfee`.
 - [Sites-RUL.html](../../data/source-captures/full-mirror-batches/20261129T120917831392Z/resources/www.osaka-gu.ac.jp/623b4409113a-Sites-RUL.html) — 71,299 bytes, SHA-256 `eda52ef689ca2aa885897c86a30e636c50f387cf86738a0fb1ed3c3ed5032522`.
 
-The five principal source artifacts plus the two alternative source versions are registered as S89–S93 (Index/Sites plus three source versions) in `sources/source-register.md` and `data/source-artifacts.jsonl`. The separate [RUL-01 close Site Introduction](../../data/source-captures/unarchived-html/20261129T035758Z/RUL/src-rul-siteintro-rul01-html/SiteIntro-RUL-01-AltshullerFoundation.html) remains a distinct artifact.
+Five artifacts are registered as S89–S93 in `sources/source-register.md` and `data/source-artifacts.jsonl`: Index, Sites, original July 2019 source, August 2020 revision, and later outputs-location copy. The separate [RUL-01 close Site Introduction](../../data/source-captures/unarchived-html/20261129T035758Z/RUL/src-rul-siteintro-rul01-html/SiteIntro-RUL-01-AltshullerFoundation.html) remains a distinct artifact.
 
 ## Transcription result
 
