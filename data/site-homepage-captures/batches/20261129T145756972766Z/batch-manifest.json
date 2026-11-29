@@ -1,0 +1,398 @@
+{
+  "batch_id": "20261129T145756972766Z",
+  "created_utc": "2026-11-29T14:58:10.947401+00:00",
+  "cursor_start": 690,
+  "cursor_end": 700,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.xtriz.com/",
+      "final_url": "https://www.xtriz.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 198,
+      "sha256": "40f961e77d46bf53e3eff6ebb6e161e1dc7aa4863a3339c112ad58fb9e9aa6cc",
+      "attempts": 1,
+      "batch_id": "20261129T145756972766Z",
+      "target_index": 690,
+      "source_occurrence_count": 5,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:006",
+          "source_code": "",
+          "site_name_raw": "ICG Training & Consulting",
+          "site_url_raw": "https://www.xtriz.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-06",
+          "source_code": "TN2A-06",
+          "site_name_raw": "ICG T&C (ICG Training & Consulting)",
+          "site_url_raw": "https://www.xtriz.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-05",
+          "source_code": "TN2F-05",
+          "site_name_raw": "ICG Training & Consulting",
+          "site_url_raw": "https://www.xtriz.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:05",
+          "source_code": "",
+          "site_name_raw": "ICG Training & Consulting",
+          "site_url_raw": "https://www.xtriz.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:05",
+          "source_code": "",
+          "site_name_raw": "ICG Training & Consulting",
+          "site_url_raw": "https://www.xtriz.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 198,
+      "response_sha256": "40f961e77d46bf53e3eff6ebb6e161e1dc7aa4863a3339c112ad58fb9e9aa6cc",
+      "secret_redactions": [],
+      "archive_byte_count": 198,
+      "archive_sha256": "40f961e77d46bf53e3eff6ebb6e161e1dc7aa4863a3339c112ad58fb9e9aa6cc",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145756972766Z/responses/www.xtriz.com/dab3a48a81f7e78d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.youtube.com/",
+      "final_url": "https://www.youtube.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 933282,
+      "sha256": "50bf391c63ee4176d8af966915538147ac9283a80221f08eef6e7e22fe21f56a",
+      "attempts": 1,
+      "batch_id": "20261129T145756972766Z",
+      "target_index": 691,
+      "source_occurrence_count": 9,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:013",
+          "source_code": "",
+          "site_name_raw": "YouTube",
+          "site_url_raw": "https://www.youtube.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-13",
+          "source_code": "TN2A-13",
+          "site_name_raw": "YouTube",
+          "site_url_raw": "https://www.youtube.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-09",
+          "source_code": "TN2F-09",
+          "site_name_raw": "YouTube",
+          "site_url_raw": "https://www.youtube.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:09",
+          "source_code": "",
+          "site_name_raw": "YouTube",
+          "site_url_raw": "https://www.youtube.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:09",
+          "source_code": "",
+          "site_name_raw": "YouTube",
+          "site_url_raw": "https://www.youtube.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-02",
+          "source_code": "TN3C-02",
+          "site_name_raw": "YouTube",
+          "site_url_raw": "https://www.youtube.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-10",
+          "source_code": "TN3D-10",
+          "site_name_raw": "YouTube",
+          "site_url_raw": "https://www.youtube.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-05",
+          "source_code": "TN3E-05",
+          "site_name_raw": "YouTube",
+          "site_url_raw": "https://www.youtube.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3a/index-tn3a.jsonl",
+          "historical_record_id": "src-tn3a-index-html-2019:row:TN3A-02",
+          "source_code": "TN3A-02",
+          "site_name_raw": "Youtube",
+          "site_url_raw": "https://www.youtube.com/",
+          "capture_url_candidate": "https://www.youtube.com/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html"
+        }
+      ],
+      "response_byte_count": 933282,
+      "response_sha256": "50bf391c63ee4176d8af966915538147ac9283a80221f08eef6e7e22fe21f56a",
+      "secret_redactions": [],
+      "archive_byte_count": 933282,
+      "archive_sha256": "50bf391c63ee4176d8af966915538147ac9283a80221f08eef6e7e22fe21f56a",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145756972766Z/responses/www.youtube.com/dbae2d0204aa489e.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.youtube.com/watch?v=G8w0rJhztJ4",
+      "final_url": "https://www.youtube.com/watch?v=G8w0rJhztJ4",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 1282923,
+      "sha256": "64cf3977ad925afdeee81158868ecaa4b534adf88c6922547d857bd08220222f",
+      "attempts": 1,
+      "batch_id": "20261129T145756972766Z",
+      "target_index": 692,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-95",
+          "source_code": "TN3A2-95",
+          "site_name_raw": "Youtube",
+          "site_url_raw": "https://www.youtube.com/watch?v=G8w0rJhztJ4",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 1282923,
+      "response_sha256": "64cf3977ad925afdeee81158868ecaa4b534adf88c6922547d857bd08220222f",
+      "secret_redactions": [],
+      "archive_byte_count": 1282923,
+      "archive_sha256": "64cf3977ad925afdeee81158868ecaa4b534adf88c6922547d857bd08220222f",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145756972766Z/responses/www.youtube.com/76d09362d51da66d.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://yawlfoundation.org/",
+      "final_url": "https://yawlfoundation.org/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 4921,
+      "error_body_sha256": "3e05f7c16fa5ac2b6f24e9dc3a1a0403ad03844566a14bc7d646c69645b00357",
+      "attempts": 1,
+      "batch_id": "20261129T145756972766Z",
+      "target_index": 693,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-58",
+          "source_code": "TN3D-58",
+          "site_name_raw": "YAWL (Yet Another Workflow Language) BPM (Business Process Management)",
+          "site_url_raw": "https://yawlfoundation.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://zh.wikipedia.org/",
+      "final_url": "https://zh.wikipedia.org/wiki/Wikipedia:%E9%A6%96%E9%A1%B5",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 14:49:11 GMT",
+      "etag": null,
+      "byte_count": 253536,
+      "sha256": "dac6cdb6c3468c12c2741c81a1cfae23cc82bf539b36104ffd29d892e67d7301",
+      "attempts": 1,
+      "batch_id": "20261129T145756972766Z",
+      "target_index": 694,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-24",
+          "source_code": "TW-24",
+          "site_name_raw": "Wikipedia",
+          "site_url_raw": "https://zh.wikipedia.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-tw-Taiwan-230716.html"
+        }
+      ],
+      "response_byte_count": 253536,
+      "response_sha256": "dac6cdb6c3468c12c2741c81a1cfae23cc82bf539b36104ffd29d892e67d7301",
+      "secret_redactions": [],
+      "archive_byte_count": 253536,
+      "archive_sha256": "dac6cdb6c3468c12c2741c81a1cfae23cc82bf539b36104ffd29d892e67d7301",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145756972766Z/responses/zh.wikipedia.org/ef01f1883131f800.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://abc-triz.com/",
+      "final_url": "http://abc-triz.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Tue, 18 Nov 2025 11:13:51 GMT",
+      "etag": "\"691c54ef-409\"",
+      "byte_count": 1033,
+      "sha256": "1406935d98ff1955870a59bd141a5ff729aea566256055cd8de3d80e192891ef",
+      "attempts": 1,
+      "batch_id": "20261129T145756972766Z",
+      "target_index": 695,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-08",
+          "source_code": "RUL-08",
+          "site_name_raw": "ABC-TRIZ at Global Russian Academy of Modern TRIZ",
+          "site_url_raw": "http://abc-triz.com",
+          "capture_url_candidate": "http://abc-triz.com",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 1033,
+      "response_sha256": "1406935d98ff1955870a59bd141a5ff729aea566256055cd8de3d80e192891ef",
+      "secret_redactions": [],
+      "archive_byte_count": 1033,
+      "archive_sha256": "1406935d98ff1955870a59bd141a5ff729aea566256055cd8de3d80e192891ef",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145756972766Z/responses/abc-triz.com/3b268731e54b24de.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://cxff.gzste.org/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T145756972766Z",
+      "target_index": 696,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+          "historical_record_id": "src-cn-index-html-2019:row:CN-03",
+          "source_code": "CN-03",
+          "site_name_raw": "Innovation Method Website of Guizhou Province",
+          "site_url_raw": "http://cxff.gzste.org/",
+          "capture_url_candidate": "http://cxff.gzste.org/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://cxff.hebsti.cn/front/index.aspx",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T145756972766Z",
+      "target_index": 697,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+          "historical_record_id": "src-cn-index-html-2019:row:CN-04",
+          "source_code": "CN-04",
+          "site_name_raw": "Innovation Method Website of Hebei Province",
+          "site_url_raw": "http://cxff.hebsti.cn/front/index.aspx",
+          "capture_url_candidate": "http://cxff.hebsti.cn/front/index.aspx",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://cxff.hnkjt.gov.cn/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T145756972766Z",
+      "target_index": 698,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+          "historical_record_id": "src-cn-index-html-2019:row:CN-05",
+          "source_code": "CN-05",
+          "site_name_raw": "Innovation Method Website of Henan Province",
+          "site_url_raw": "http://cxff.hnkjt.gov.cn/",
+          "capture_url_candidate": "http://cxff.hnkjt.gov.cn/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://cxffw.qhinfo.net/",
+      "final_url": "http://cxffw.qhinfo.net/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 146,
+      "error_body_sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+      "attempts": 1,
+      "batch_id": "20261129T145756972766Z",
+      "target_index": 699,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+          "historical_record_id": "src-cn-index-html-2019:row:CN-11",
+          "source_code": "CN-11",
+          "site_name_raw": "Innovation Method Website of Qinghai Province",
+          "site_url_raw": "http://cxffw.qhinfo.net/",
+          "capture_url_candidate": "http://cxffw.qhinfo.net/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html"
+        }
+      ]
+    }
+  ]
+}
