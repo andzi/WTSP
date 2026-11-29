@@ -1,0 +1,238 @@
+{
+  "batch_id": "20261129T142058173526Z",
+  "created_utc": "2026-11-29T14:21:45.253324+00:00",
+  "cursor_start": 40,
+  "cursor_end": 50,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "http://onlinelibrary.wiley.com/",
+      "final_url": "https://onlinelibrary.wiley.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5595,
+      "error_body_sha256": "26eb2c64e938548a6dc6a277728d6ad07d918250b0f2ca660ef083cb22fa9691",
+      "attempts": 1,
+      "batch_id": "20261129T142058173526Z",
+      "target_index": 40,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-28",
+          "source_code": "TN3B-28",
+          "site_name_raw": "Wiley Online Library",
+          "site_url_raw": "http://onlinelibrary.wiley.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://ozpk.tripod.com/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T142058173526Z",
+      "target_index": 41,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-28",
+          "source_code": "TN3A2-28",
+          "site_name_raw": "TRIPOD: Build a Free Website of Your Own",
+          "site_url_raw": "http://ozpk.tripod.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://peer.asee.org/",
+      "final_url": "http://peer.asee.org/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5499,
+      "error_body_sha256": "23df4812351f9542d0fea5ec1927a656bd8754fa9fd96d88d08cddcd0571b2fd",
+      "attempts": 1,
+      "batch_id": "20261129T142058173526Z",
+      "target_index": 42,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-61",
+          "source_code": "TN3B-61",
+          "site_name_raw": "ASEE (American Society for Engineering Education) : PEER (Papers on Engineering Education Repository)",
+          "site_url_raw": "http://peer.asee.org/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://quality-one.com/",
+      "final_url": "https://quality-one.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 199729,
+      "sha256": "635fd1f8cc5ae13100f8f79316e4535dc499a45625554bb7140ba392244b5cf6",
+      "attempts": 1,
+      "batch_id": "20261129T142058173526Z",
+      "target_index": 43,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-87",
+          "source_code": "TN3B-87",
+          "site_name_raw": "Q-1 (Quality-One International)",
+          "site_url_raw": "http://quality-one.com/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142058173526Z/responses/quality-one.com/6d1a7ea41b99e5c8.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://raisingchildren.net.au/",
+      "final_url": "https://raisingchildren.net.au/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5572,
+      "error_body_sha256": "4452024bb50cc4e9c54e84b3a132c9c65d528c6d9f0e2fe488d62a5ebe0e7d2e",
+      "attempts": 1,
+      "batch_id": "20261129T142058173526Z",
+      "target_index": 44,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-74",
+          "source_code": "TN3B-74",
+          "site_name_raw": "RaisingChildre.net.au (The Australian Parenting Website)",
+          "site_url_raw": "http://raisingchildren.net.au/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://rapidbi.com/",
+      "final_url": "http://rapidbi.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12134,
+      "sha256": "34bdd77a537fc65ad16be570b60890397cbaeab5f28ec872d5025d9270597436",
+      "attempts": 1,
+      "batch_id": "20261129T142058173526Z",
+      "target_index": 45,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-45",
+          "source_code": "TN3B-45",
+          "site_name_raw": "RapidBI",
+          "site_url_raw": "http://rapidbi.com"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142058173526Z/responses/rapidbi.com/24e32c6e4f9c242b.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://rportal.lib.ntnu.edu.tw/",
+      "status": "network_error",
+      "error": "timed out",
+      "attempts": 2,
+      "batch_id": "20261129T142058173526Z",
+      "target_index": 46,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-09",
+          "source_code": "TW-09",
+          "site_name_raw": "NTNU (National Taiwan Normal University) : DSpace (Research Portal)",
+          "site_url_raw": "http://rportal.lib.ntnu.edu.tw/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://sourcesofinsight.com/",
+      "final_url": "http://sourcesofinsight.com/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 52,
+      "error_body_sha256": "889403e5cfbb7981f7a26aced0d7492524e5397d6996f7fccd67562d2a4a71a3",
+      "attempts": 1,
+      "batch_id": "20261129T142058173526Z",
+      "target_index": 47,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-97",
+          "source_code": "TN3B-97",
+          "site_name_raw": "Sources of Insight (Proven Practices for personal effectiveness) (J.D. Meier)",
+          "site_url_raw": "http://sourcesofinsight.com"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://study.com/",
+      "final_url": "https://study.com/",
+      "http_status": 403,
+      "content_type": "text/html;charset=utf-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: HTTP Forbidden",
+      "error_body_byte_count": 769,
+      "error_body_sha256": "1e03a1f8d86268bf782d115eb2a0809931bee0f2026eb34f51e6b37401965532",
+      "attempts": 1,
+      "batch_id": "20261129T142058173526Z",
+      "target_index": 48,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-88",
+          "source_code": "TN3B-88",
+          "site_name_raw": "Study.com",
+          "site_url_raw": "http://study.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://synecticsworld.com/",
+      "final_url": "http://synecticsworld.com/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 52,
+      "error_body_sha256": "889403e5cfbb7981f7a26aced0d7492524e5397d6996f7fccd67562d2a4a71a3",
+      "attempts": 1,
+      "batch_id": "20261129T142058173526Z",
+      "target_index": 49,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-12",
+          "source_code": "TN3B-12",
+          "site_name_raw": "Synecticsworld",
+          "site_url_raw": "http://synecticsworld.com"
+        }
+      ]
+    }
+  ]
+}
