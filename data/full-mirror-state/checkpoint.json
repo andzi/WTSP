@@ -3,31 +3,6 @@
   "created_utc": "2026-11-29T12:06:46.018176+00:00",
   "scope": "WTSP eWTSP HTML pages recursively plus explicitly linked recognized assets; excludes third-party catalog-listed sites.",
   "queue": [
-    "http://203.250.217.22/article/JAKO202009252092270.pdf",
-    "http://acacia.org.mx/busqueda/pdf/01-081_Edgardo_C__rdova_L__pez.pdf",
-    "http://acacia.org.mx/busqueda/pdf/10_17_matriz_de_contradicciones.pdf",
-    "http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
-    "http://amexcomp.mx/files/Castro-Rodriguez-LibroIHC-ISBN.pdf",
-    "http://biotriz.be/data/documents/BioTRIZ_Biomimetic-Design.pdf",
-    "http://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
-    "http://cpdm.iisc.ac.in/medha/wp-content/uploads/2016/09/BGurumoorthy.jpg",
-    "http://cpdm.iisc.ac.in/medha/wp-content/uploads/2016/09/ManishArora.jpg",
-    "http://cpdm.iisc.ac.in/medha/wp-content/uploads/2016/09/ac123.jpg",
-    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/Bharadwaj-120x150.jpg",
-    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/DibakarSen.jpg",
-    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/DiwakarJE-150x150.jpg",
-    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/abhik-233x300.jpg",
-    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/db.jpg",
-    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/dr-anurag-srivastava.jpeg",
-    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/envelope4-green.png",
-    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/hardik-283x300.jpg",
-    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/map25-redish.png",
-    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/mohan.jpg",
-    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/photo-1.jpg",
-    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/prabhakar_1896fc.gif",
-    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/pradiptabiswas.jpg",
-    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/prof-chiranjib-bhattacharyya.jpg",
-    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/rajesh.jpeg",
     "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/satvk1.jpg",
     "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/telephone65-blue.png",
     "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/thanga-150x150.jpg",
@@ -2219,11 +2194,36 @@
     "https://www2.mtec.or.th/th/e-magazine/admin/upload/284_57.pdf"
   ],
   "visited": [
+    "http://203.250.217.22/article/JAKO202009252092270.pdf",
+    "http://acacia.org.mx/busqueda/pdf/01-081_Edgardo_C__rdova_L__pez.pdf",
+    "http://acacia.org.mx/busqueda/pdf/10_17_matriz_de_contradicciones.pdf",
     "http://acikerisim.uludag.edu.tr/bitstream/11452/1522/1/497209.pdf",
+    "http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
     "http://aissmscoe.com/wp-content/uploads/2017/04/SHW-new-Faculty-Profiles-for-college-Website-1.pdf",
+    "http://amexcomp.mx/files/Castro-Rodriguez-LibroIHC-ISBN.pdf",
+    "http://biotriz.be/data/documents/BioTRIZ_Biomimetic-Design.pdf",
+    "http://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
     "http://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.baztech-2d77869d-c08b-4bd8-a744-cf36afd6080a/c/Karendal_theory_org_zarz_1-2018.pdf",
     "http://chap.sch.ir/sites/default/files/lbooks/96-97/148/167-186-C210654.pdf",
     "http://contents.kocw.or.kr/document/wcu/2012/JunNam/LeeBongKee_04/02_6_TRIZ.pdf",
+    "http://cpdm.iisc.ac.in/medha/wp-content/uploads/2016/09/BGurumoorthy.jpg",
+    "http://cpdm.iisc.ac.in/medha/wp-content/uploads/2016/09/ManishArora.jpg",
+    "http://cpdm.iisc.ac.in/medha/wp-content/uploads/2016/09/ac123.jpg",
+    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/Bharadwaj-120x150.jpg",
+    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/DibakarSen.jpg",
+    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/DiwakarJE-150x150.jpg",
+    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/abhik-233x300.jpg",
+    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/db.jpg",
+    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/dr-anurag-srivastava.jpeg",
+    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/envelope4-green.png",
+    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/hardik-283x300.jpg",
+    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/map25-redish.png",
+    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/mohan.jpg",
+    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/photo-1.jpg",
+    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/prabhakar_1896fc.gif",
+    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/pradiptabiswas.jpg",
+    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/prof-chiranjib-bhattacharyya.jpg",
+    "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/rajesh.jpeg",
     "http://digital.csic.es/bitstream/10261/10212/1/AC111_1_Lozano%20Suaza.pdf?origin=publication_detail",
     "http://dl.ifip.org/db/conf/ifip5-4/cai2008/RegazzoniN08.pdf",
     "http://dl.lib.uom.lk/bitstream/handle/123/16638/TH4391-2.pdf?sequence=2&isAllowed=y",
@@ -3977,17 +3977,17 @@
   "counts": {
     "pages": 341,
     "assets": 1367,
-    "failures": 275
+    "failures": 300
   },
-  "updated_utc": "2026-11-29T15:43:12.719018+00:00",
-  "last_batch_id": "20261129T154301855794Z",
+  "updated_utc": "2026-11-29T16:42:43.545114+00:00",
+  "last_batch_id": "20261129T154315001942Z",
   "last_batch": {
-    "batch_id": "20261129T154301855794Z",
-    "processed": 8,
-    "pages": 1,
-    "assets": 2,
-    "failures": 5,
-    "remaining": 229
+    "batch_id": "20261129T154315001942Z",
+    "processed": 25,
+    "pages": 0,
+    "assets": 0,
+    "failures": 25,
+    "remaining": 204
   },
   "unresolved_failures": [
     {
@@ -4604,7 +4604,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "batch_id": "20261129T125635344242Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://biotriz.be/data/documents/BioTRIZ_Biomimetic-Design.pdf",
@@ -4612,7 +4612,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "batch_id": "20261129T125635344242Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
@@ -4692,7 +4692,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T130649226559Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://somim.org.mx/memorias/memorias2009/pdfs/A1/A1_19.pdf",
@@ -4960,7 +4960,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T132802772108Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://dgpi.escatep.ipn.mx/images/pdf/Asignaturasf%20PDF/Innovacion%20empresarial/MFEB25%20Gesti%C2%A2n%20en%20PyMES%20para%20la%20innovaci%C2%A2n.pdf",
@@ -5047,7 +5047,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T133517925659Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "https://www.aeipro.com/files/selected_proceedings/2010/sp10_0233_0241.3018.pdf",
@@ -5274,7 +5274,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T134438632041Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "https://dr.ntu.edu.sg/bitstream/10356/136715/2/user_requirementdriven_approach_incorporating_triz_and_qfd_for_designing_a_smart_vessel_alarm_system_to_reduce_alarm_fatigue.pdf",
@@ -5308,7 +5308,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T134438632041Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "https://www.nast.ph/images/pdf%20files/Publications/NAST%20Transactions/NAST%202007%20Transactions%20Volume%2029%20Issue%20No.%202/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf",
@@ -5619,7 +5619,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T142542778113Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://cpdm.iisc.ac.in/medha/wp-content/uploads/2016/09/BGurumoorthy.jpg",
@@ -5627,7 +5627,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T142542778113Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/dr-anurag-srivastava.jpeg",
@@ -5635,7 +5635,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T142542778113Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://cpdm.iisc.ac.in/medha/wp-content/uploads/2016/09/ManishArora.jpg",
@@ -5643,7 +5643,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T142542778113Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/pradiptabiswas.jpg",
@@ -5651,7 +5651,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T142542778113Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/Bharadwaj-120x150.jpg",
@@ -5659,7 +5659,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T142542778113Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/DiwakarJE-150x150.jpg",
@@ -5667,7 +5667,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T142542778113Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/DibakarSen.jpg",
@@ -5675,7 +5675,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T142542778113Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2020/11/abhra2-282x300.png",
@@ -5699,7 +5699,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T142542778113Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/rajesh.jpeg",
@@ -5707,7 +5707,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T142542778113Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/prof-chiranjib-bhattacharyya.jpg",
@@ -5715,7 +5715,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T142542778113Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/hardik-283x300.jpg",
@@ -5723,7 +5723,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T142542778113Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/prabhakar_1896fc.gif",
@@ -5731,7 +5731,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T142542778113Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/db.jpg",
@@ -5739,7 +5739,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T142542778113Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/abhik-233x300.jpg",
@@ -5747,7 +5747,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T142542778113Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/mohan.jpg",
@@ -5755,7 +5755,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T142542778113Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/ullas-150x150.jpg",
@@ -5779,7 +5779,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T142542778113Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/envelope4-green.png",
@@ -5787,7 +5787,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T142542778113Z"
+      "batch_id": "20261129T154315001942Z"
     },
     {
       "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/telephone65-blue.png",

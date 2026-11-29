@@ -1,0 +1,223 @@
+{
+  "batch_id": "20261129T154315001942Z",
+  "generated_utc": "2026-11-29T16:42:43.547477+00:00",
+  "scope": "WTSP eWTSP HTML pages recursively plus explicitly linked recognized assets; excludes third-party catalog-listed sites.",
+  "batch_size_limit": 25,
+  "processed": 25,
+  "pages": [],
+  "assets": [],
+  "failures": [
+    {
+      "requested_url": "http://203.250.217.22/article/JAKO202009252092270.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://acacia.org.mx/busqueda/pdf/01-081_Edgardo_C__rdova_L__pez.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://acacia.org.mx/busqueda/pdf/10_17_matriz_de_contradicciones.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://amexcomp.mx/files/Castro-Rodriguez-LibroIHC-ISBN.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://biotriz.be/data/documents/BioTRIZ_Biomimetic-Design.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://cpdm.iisc.ac.in/medha/wp-content/uploads/2016/09/BGurumoorthy.jpg",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://cpdm.iisc.ac.in/medha/wp-content/uploads/2016/09/ManishArora.jpg",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://cpdm.iisc.ac.in/medha/wp-content/uploads/2016/09/ac123.jpg",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/Bharadwaj-120x150.jpg",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/DibakarSen.jpg",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/DiwakarJE-150x150.jpg",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/abhik-233x300.jpg",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/db.jpg",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/dr-anurag-srivastava.jpeg",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/envelope4-green.png",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/hardik-283x300.jpg",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/map25-redish.png",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/mohan.jpg",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/photo-1.jpg",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/prabhakar_1896fc.gif",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/pradiptabiswas.jpg",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/prof-chiranjib-bhattacharyya.jpg",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    },
+    {
+      "requested_url": "http://cpdm.iisc.ac.in/smartmanufacturing/wp-content/uploads/2017/11/rajesh.jpeg",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T154315001942Z"
+    }
+  ],
+  "remaining_queue_count": 204,
+  "cumulative_counts": {
+    "pages": 341,
+    "assets": 1367,
+    "failures": 300
+  },
+  "unresolved_failures": 229,
+  "complete": false
+}
