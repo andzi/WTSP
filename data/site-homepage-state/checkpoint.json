@@ -765,7 +765,7 @@
     "https://www.trizland.ru/",
     "https://www.wallstreetmojo.com/"
   ],
-  "cursor": 200,
+  "cursor": 210,
   "occurrences_by_url": {
     "https://etria.eu/portal/": [
       {
@@ -18723,9 +18723,9 @@
     "source_url_occurrences": 1062,
     "valid_unique_targets": 761,
     "rejected_occurrences": 64,
-    "captured_html_candidates": 140,
+    "captured_html_candidates": 148,
     "non_html_responses": 0,
-    "failures": 60,
+    "failures": 62,
     "redacted_response_bodies": 1,
     "redacted_token_occurrences": 1
   },
@@ -24363,9 +24363,336 @@
       "archive_path": "data/site-homepage-captures/batches/20261129T143739622551Z/responses/ideation.jp/0140025288c61198.html",
       "homepage_root_path": true,
       "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://idevelopcourses.com/",
+      "final_url": "https://www.idevelopcourses.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 185124,
+      "sha256": "5c18b40bdd3e329891ff186a1a7ee6d4a3a486f7d16b61851d09a2e0fa18f8bc",
+      "attempts": 1,
+      "batch_id": "20261129T143747956388Z",
+      "target_index": 200,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-74",
+          "source_code": "TN3A2-74",
+          "site_name_raw": "iDevelop Teacher Training",
+          "site_url_raw": "https://idevelopcourses.com/"
+        }
+      ],
+      "response_byte_count": 185124,
+      "response_sha256": "5c18b40bdd3e329891ff186a1a7ee6d4a3a486f7d16b61851d09a2e0fa18f8bc",
+      "secret_redactions": [],
+      "archive_byte_count": 185124,
+      "archive_sha256": "5c18b40bdd3e329891ff186a1a7ee6d4a3a486f7d16b61851d09a2e0fa18f8bc",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143747956388Z/responses/www.idevelopcourses.com/6ce0c7a0e6a516f4.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://ieeexplore.ieee.org/",
+      "final_url": "https://ieeexplore.ieee.org/Xplore/home.jsp",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 37704,
+      "sha256": "f985c1eb4cf57f4b75b953cd7b057b87cc35b46c6774b39c91b9cbbd0e9ed3ce",
+      "attempts": 1,
+      "batch_id": "20261129T143747956388Z",
+      "target_index": 201,
+      "source_occurrence_count": 6,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:046",
+          "source_code": "",
+          "site_name_raw": "IEEE Xplore Digital library",
+          "site_url_raw": "https://ieeexplore.ieee.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-45",
+          "source_code": "TN2A-45",
+          "site_name_raw": "IEEE Xplore Digital library",
+          "site_url_raw": "https://ieeexplore.ieee.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-41",
+          "source_code": "TN2F-41",
+          "site_name_raw": "IEEE Xplore Digital Library",
+          "site_url_raw": "https://ieeexplore.ieee.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:41",
+          "source_code": "",
+          "site_name_raw": "IEEE Xplore Digital Library",
+          "site_url_raw": "https://ieeexplore.ieee.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:41",
+          "source_code": "",
+          "site_name_raw": "IEEE Xplore Digital Library",
+          "site_url_raw": "https://ieeexplore.ieee.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-17",
+          "source_code": "TN3E-17",
+          "site_name_raw": "IEEE (Institute of Electrical and Electronics Engineers) : IEEE Xplore Digital Library",
+          "site_url_raw": "https://ieeexplore.ieee.org/"
+        }
+      ],
+      "response_byte_count": 37704,
+      "response_sha256": "f985c1eb4cf57f4b75b953cd7b057b87cc35b46c6774b39c91b9cbbd0e9ed3ce",
+      "secret_redactions": [],
+      "archive_byte_count": 37704,
+      "archive_sha256": "f985c1eb4cf57f4b75b953cd7b057b87cc35b46c6774b39c91b9cbbd0e9ed3ce",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143747956388Z/responses/ieeexplore.ieee.org/a413ba57edc5e927.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://iem.csu.edu.tw/",
+      "final_url": "https://iem.csu.edu.tw/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Thu, 26 Nov 2026 08:55:02 GMT",
+      "etag": null,
+      "byte_count": 43405,
+      "sha256": "c7153fec590c413d398dbd31e654e7d49e4b5e8121bb8f476219e6b712730ba0",
+      "attempts": 1,
+      "batch_id": "20261129T143747956388Z",
+      "target_index": 202,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-21",
+          "source_code": "TW-21",
+          "site_name_raw": "CSU (Cheng Shiu University) : IEM (Department of Industrial Engineering & Management)",
+          "site_url_raw": "https://iem.csu.edu.tw/"
+        }
+      ],
+      "response_byte_count": 43405,
+      "response_sha256": "c7153fec590c413d398dbd31e654e7d49e4b5e8121bb8f476219e6b712730ba0",
+      "secret_redactions": [],
+      "archive_byte_count": 43405,
+      "archive_sha256": "c7153fec590c413d398dbd31e654e7d49e4b5e8121bb8f476219e6b712730ba0",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143747956388Z/responses/iem.csu.edu.tw/ee948def33f0a2a9.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://iknow.stpi.narl.org.tw/",
+      "final_url": "https://iknow.stpi.niar.org.tw/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Wed, 18 Nov 2026 04:00:32 GMT",
+      "etag": "\"1dd77115b3f387f\"",
+      "byte_count": 2175,
+      "sha256": "63463a626e5507963dca0aa640a18f06bea64960fbb54948661eb3328f860f85",
+      "attempts": 1,
+      "batch_id": "20261129T143747956388Z",
+      "target_index": 203,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-23",
+          "source_code": "TW-23",
+          "site_name_raw": "NARLSTPI (Science and Technology Policy) : IKNOW",
+          "site_url_raw": "https://iknow.stpi.narl.org.tw/"
+        }
+      ],
+      "response_byte_count": 2175,
+      "response_sha256": "63463a626e5507963dca0aa640a18f06bea64960fbb54948661eb3328f860f85",
+      "secret_redactions": [],
+      "archive_byte_count": 2175,
+      "archive_sha256": "63463a626e5507963dca0aa640a18f06bea64960fbb54948661eb3328f860f85",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143747956388Z/responses/iknow.stpi.niar.org.tw/5ea2f09aaa30a45d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://innovation360.com/",
+      "final_url": "https://innovation360.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 569793,
+      "sha256": "1e5051a3f05dddaed44f5580a9d53edbbe840ac290e09dfdc97c58fb6a815f8e",
+      "attempts": 1,
+      "batch_id": "20261129T143747956388Z",
+      "target_index": 204,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-84",
+          "source_code": "TN3C-84",
+          "site_name_raw": "Innovation360 Group",
+          "site_url_raw": "https://innovation360.com/"
+        }
+      ],
+      "response_byte_count": 569793,
+      "response_sha256": "1e5051a3f05dddaed44f5580a9d53edbbe840ac290e09dfdc97c58fb6a815f8e",
+      "secret_redactions": [],
+      "archive_byte_count": 569793,
+      "archive_sha256": "1e5051a3f05dddaed44f5580a9d53edbbe840ac290e09dfdc97c58fb6a815f8e",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143747956388Z/responses/innovation360.com/30a8e3d52c6a9124.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://innovationmanagement.se/",
+      "final_url": "https://innovationmanagement.se/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sat, 28 Nov 2026 20:06:31 GMT",
+      "etag": null,
+      "byte_count": 239101,
+      "sha256": "6254ab82bef62c90675c7b489a957898f3b0afd95e669d448a4bd1d2c951fc5c",
+      "attempts": 1,
+      "batch_id": "20261129T143747956388Z",
+      "target_index": 205,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-05",
+          "source_code": "TN3C-05",
+          "site_name_raw": "IM.se (Innovation Management)",
+          "site_url_raw": "https://innovationmanagement.se/"
+        }
+      ],
+      "response_byte_count": 239101,
+      "response_sha256": "6254ab82bef62c90675c7b489a957898f3b0afd95e669d448a4bd1d2c951fc5c",
+      "secret_redactions": [],
+      "archive_byte_count": 239101,
+      "archive_sha256": "6254ab82bef62c90675c7b489a957898f3b0afd95e669d448a4bd1d2c951fc5c",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143747956388Z/responses/innovationmanagement.se/a8903adf1430a3a8.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://ip.com/",
+      "final_url": "https://ip.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12033,
+      "sha256": "f0182869ab29533d7caf83430e785221d4eba688e45b042c079911024b0148bf",
+      "attempts": 1,
+      "batch_id": "20261129T143747956388Z",
+      "target_index": 206,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-23",
+          "source_code": "TN3E-23",
+          "site_name_raw": "ip.com",
+          "site_url_raw": "https://ip.com/"
+        }
+      ],
+      "response_byte_count": 12033,
+      "response_sha256": "f0182869ab29533d7caf83430e785221d4eba688e45b042c079911024b0148bf",
+      "secret_redactions": [],
+      "archive_byte_count": 12033,
+      "archive_sha256": "f0182869ab29533d7caf83430e785221d4eba688e45b042c079911024b0148bf",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143747956388Z/responses/ip.com/85594493539d6cdb.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://ipstrategy.com/",
+      "final_url": "https://ipstrategy.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sat, 28 Nov 2026 00:26:52 GMT",
+      "etag": null,
+      "byte_count": 127975,
+      "sha256": "6599b1103d4ab162f9ff0c45f823b9d779d9a0f82dd9219234049b38079ced93",
+      "attempts": 1,
+      "batch_id": "20261129T143747956388Z",
+      "target_index": 207,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-22",
+          "source_code": "TN3E-22",
+          "site_name_raw": "IPStrategy.com",
+          "site_url_raw": "https://ipstrategy.com/"
+        }
+      ],
+      "response_byte_count": 127975,
+      "response_sha256": "6599b1103d4ab162f9ff0c45f823b9d779d9a0f82dd9219234049b38079ced93",
+      "secret_redactions": [],
+      "archive_byte_count": 127975,
+      "archive_sha256": "6599b1103d4ab162f9ff0c45f823b9d779d9a0f82dd9219234049b38079ced93",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143747956388Z/responses/ipstrategy.com/b2d161942dd031c8.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://ir.lib.nchu.edu.tw/",
+      "status": "network_error",
+      "error": "<urlopen error timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T143747956388Z",
+      "target_index": 208,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-10",
+          "source_code": "TW-10",
+          "site_name_raw": "NCHU (National Chung Hsing University) : IR (Institutional Repository)",
+          "site_url_raw": "https://ir.lib.nchu.edu.tw/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://ir.nctu.edu.tw/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -5] No address associated with hostname>",
+      "attempts": 2,
+      "batch_id": "20261129T143747956388Z",
+      "target_index": 209,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-08",
+          "source_code": "TW-08",
+          "site_name_raw": "NCTU (National Chiao Tung University) : IR (Institutional Repository)",
+          "site_url_raw": "https://ir.nctu.edu.tw/"
+        }
+      ]
     }
   ],
-  "updated_utc": "2026-11-29T14:37:45.485482+00:00",
-  "last_batch_id": "20261129T143739622551Z",
+  "updated_utc": "2026-11-29T14:38:47.076503+00:00",
+  "last_batch_id": "20261129T143747956388Z",
   "complete": false
 }
