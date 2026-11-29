@@ -1,0 +1,309 @@
+{
+  "batch_id": "20261129T143353204430Z",
+  "created_utc": "2026-11-29T14:34:31.089104+00:00",
+  "cursor_start": 120,
+  "cursor_end": 130,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "http://www.triz.or.kr/",
+      "final_url": "http://www.triz.or.kr/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 1578,
+      "sha256": "06c3742d1b4b1c17eb12609621af438bdef44f2cf12c35e164dd3d7922559083",
+      "attempts": 1,
+      "batch_id": "20261129T143353204430Z",
+      "target_index": 120,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-01",
+          "source_code": "KR-01",
+          "site_name_raw": "Korean TRIZ Association (KTA)",
+          "site_url_raw": "http://www.triz.or.kr"
+        }
+      ],
+      "response_byte_count": 1578,
+      "response_sha256": "06c3742d1b4b1c17eb12609621af438bdef44f2cf12c35e164dd3d7922559083",
+      "secret_redactions": [],
+      "archive_byte_count": 1578,
+      "archive_sha256": "06c3742d1b4b1c17eb12609621af438bdef44f2cf12c35e164dd3d7922559083",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143353204430Z/responses/www.triz.or.kr/32e6f04183cb836c.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.triz40.com/",
+      "final_url": "https://www.triz40.com/TRIZ_GB.php",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 56311,
+      "sha256": "7b7cbc4c2ae5c4c017ee22b627accad84d6d0e5580e61aa4c621cb211499711e",
+      "attempts": 1,
+      "batch_id": "20261129T143353204430Z",
+      "target_index": 121,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:054",
+          "source_code": "",
+          "site_name_raw": "TRIZ40.com",
+          "site_url_raw": "http://www.triz40.com/"
+        }
+      ],
+      "response_byte_count": 56311,
+      "response_sha256": "7b7cbc4c2ae5c4c017ee22b627accad84d6d0e5580e61aa4c621cb211499711e",
+      "secret_redactions": [],
+      "archive_byte_count": 56311,
+      "archive_sha256": "7b7cbc4c2ae5c4c017ee22b627accad84d6d0e5580e61aa4c621cb211499711e",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143353204430Z/responses/www.triz40.com/496e40daa77e4226.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.trizstudy.com/",
+      "final_url": "http://www.trizstudy.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 47605,
+      "sha256": "2c74a5ebce0e1a8879ce2bc9ccc2f7827bd140a18ddd47ae143b594ca09ef885",
+      "attempts": 1,
+      "batch_id": "20261129T143353204430Z",
+      "target_index": 122,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-14",
+          "source_code": "JP-14",
+          "site_name_raw": "TRIZ Study (Shinsuke Kurosawa)",
+          "site_url_raw": "http://www.trizstudy.com/"
+        }
+      ],
+      "response_byte_count": 47605,
+      "response_sha256": "2c74a5ebce0e1a8879ce2bc9ccc2f7827bd140a18ddd47ae143b594ca09ef885",
+      "secret_redactions": [],
+      "archive_byte_count": 47605,
+      "archive_sha256": "2c74a5ebce0e1a8879ce2bc9ccc2f7827bd140a18ddd47ae143b594ca09ef885",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143353204430Z/responses/www.trizstudy.com/901ed788967d2f02.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.ump.edu.my/",
+      "final_url": "https://www.umpsa.edu.my/en",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 14:15:29 GMT",
+      "etag": "\"1795961729\"",
+      "byte_count": 85488,
+      "sha256": "4ef1827c1ae22ec687843573d2343da49c57433421367a5a5c3efa270bf07672",
+      "attempts": 1,
+      "batch_id": "20261129T143353204430Z",
+      "target_index": 123,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-15",
+          "source_code": "MY-15",
+          "site_name_raw": "UMP (Universiti Malaysia Pahang)",
+          "site_url_raw": "http://www.ump.edu.my/"
+        }
+      ],
+      "response_byte_count": 85488,
+      "response_sha256": "4ef1827c1ae22ec687843573d2343da49c57433421367a5a5c3efa270bf07672",
+      "secret_redactions": [],
+      "archive_byte_count": 85488,
+      "archive_sha256": "4ef1827c1ae22ec687843573d2343da49c57433421367a5a5c3efa270bf07672",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143353204430Z/responses/www.umpsa.edu.my/0da3a6bcb774326a.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://www.upsi.edu.my/",
+      "final_url": "https://www.upsi.edu.my/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 180884,
+      "sha256": "213350a18e42582c70350a766471cf443f8e431e8b9f35f8d9aa69c3a090ec9d",
+      "attempts": 1,
+      "batch_id": "20261129T143353204430Z",
+      "target_index": 124,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-18",
+          "source_code": "MY-18",
+          "site_name_raw": "UPSI (Universiti Pendidikan Sultan Idris)",
+          "site_url_raw": "http://www.upsi.edu.my/"
+        }
+      ],
+      "response_byte_count": 180884,
+      "response_sha256": "213350a18e42582c70350a766471cf443f8e431e8b9f35f8d9aa69c3a090ec9d",
+      "secret_redactions": [],
+      "archive_byte_count": 180884,
+      "archive_sha256": "213350a18e42582c70350a766471cf443f8e431e8b9f35f8d9aa69c3a090ec9d",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143353204430Z/responses/www.upsi.edu.my/29bed0a333015c65.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.utar.edu.my/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T143353204430Z",
+      "target_index": 125,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-10",
+          "source_code": "MY-10",
+          "site_name_raw": "UTAR (Universiti Tunku Abdul Rahman)",
+          "site_url_raw": "http://www.utar.edu.my/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.vdi-wissensforum.de/",
+      "final_url": "https://www.vdi-wissensforum.de/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 188525,
+      "sha256": "7526e9decfa0fef0d23cf09e1ce521cb39cbf80fcd327d34a7a4cb8fabc28078",
+      "attempts": 1,
+      "batch_id": "20261129T143353204430Z",
+      "target_index": 126,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-29",
+          "source_code": "DE-29",
+          "site_name_raw": "VDI Group (Association of German Engineers) : VDI Wissensforum",
+          "site_url_raw": "http://www.vdi-wissensforum.de/"
+        }
+      ],
+      "response_byte_count": 188525,
+      "response_sha256": "7526e9decfa0fef0d23cf09e1ce521cb39cbf80fcd327d34a7a4cb8fabc28078",
+      "secret_redactions": [],
+      "archive_byte_count": 188525,
+      "archive_sha256": "7526e9decfa0fef0d23cf09e1ce521cb39cbf80fcd327d34a7a4cb8fabc28078",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143353204430Z/responses/www.vdi-wissensforum.de/8ffa50082658ad55.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.wabisabilearning.com/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T143353204430Z",
+      "target_index": 127,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-95",
+          "source_code": "TN3B-95",
+          "site_name_raw": "Wabisabi Learning",
+          "site_url_raw": "http://www.wabisabilearning.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.whereinnovationbegins.net/",
+      "final_url": "http://www.whereinnovationbegins.net/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 7211,
+      "sha256": "b000c56b20b746214adff6da4ff1f49a3bc7fbb05125f87cc1bcfff9013faa3b",
+      "attempts": 1,
+      "batch_id": "20261129T143353204430Z",
+      "target_index": 128,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-04",
+          "source_code": "TN2F-04",
+          "site_name_raw": "Ideation International, Inc. (Where Innovation Begins)",
+          "site_url_raw": "http://www.whereinnovationbegins.net/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:04",
+          "source_code": "",
+          "site_name_raw": "Ideation International, Inc. (Where Innovation Begins)",
+          "site_url_raw": "http://www.whereinnovationbegins.net/"
+        }
+      ],
+      "response_byte_count": 7211,
+      "response_sha256": "b000c56b20b746214adff6da4ff1f49a3bc7fbb05125f87cc1bcfff9013faa3b",
+      "secret_redactions": [],
+      "archive_byte_count": 7211,
+      "archive_sha256": "b000c56b20b746214adff6da4ff1f49a3bc7fbb05125f87cc1bcfff9013faa3b",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143353204430Z/responses/www.whereinnovationbegins.net/627b8436456ac34f.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.winwenger.com/",
+      "final_url": "http://www.winwenger.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12013,
+      "sha256": "408aa9367380e83620de936913f18d8887722228bb1cc97e452f37bd8395594b",
+      "attempts": 1,
+      "batch_id": "20261129T143353204430Z",
+      "target_index": 129,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-62",
+          "source_code": "TN3B-62",
+          "site_name_raw": "Project Renaissance (Win Wenger)",
+          "site_url_raw": "http://www.winwenger.com/"
+        }
+      ],
+      "response_byte_count": 12013,
+      "response_sha256": "408aa9367380e83620de936913f18d8887722228bb1cc97e452f37bd8395594b",
+      "secret_redactions": [],
+      "archive_byte_count": 12013,
+      "archive_sha256": "408aa9367380e83620de936913f18d8887722228bb1cc97e452f37bd8395594b",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143353204430Z/responses/www.winwenger.com/822ad0171d109859.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
