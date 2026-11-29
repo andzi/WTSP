@@ -1,0 +1,345 @@
+{
+  "batch_id": "20261129T144754144932Z",
+  "created_utc": "2026-11-29T14:48:05.124389+00:00",
+  "cursor_start": 410,
+  "cursor_end": 420,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.facebook.com/",
+      "final_url": "https://www.facebook.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 366072,
+      "sha256": "95c118a0fd899df6cf4d05efa8c2fd59afb47180737d480f0872a862f9244214",
+      "attempts": 1,
+      "batch_id": "20261129T144754144932Z",
+      "target_index": 410,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-32",
+          "source_code": "TN2F-32",
+          "site_name_raw": "Facebook",
+          "site_url_raw": "https://www.facebook.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:32",
+          "source_code": "",
+          "site_name_raw": "Facebook",
+          "site_url_raw": "https://www.facebook.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:32",
+          "source_code": "",
+          "site_name_raw": "Facebook",
+          "site_url_raw": "https://www.facebook.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 366072,
+      "response_sha256": "95c118a0fd899df6cf4d05efa8c2fd59afb47180737d480f0872a862f9244214",
+      "secret_redactions": [],
+      "archive_byte_count": 366072,
+      "archive_sha256": "95c118a0fd899df6cf4d05efa8c2fd59afb47180737d480f0872a862f9244214",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144754144932Z/responses/www.facebook.com/0b2df0f635584f42.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.facebook.com/KDUINTSC/",
+      "final_url": "https://www.facebook.com/KDUINTSC/",
+      "http_status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 1033374,
+      "sha256": "4ab7b1fe205fb209406943a6e70a5b1fe47f1c64d668b81f6f538c113536714d",
+      "attempts": 1,
+      "batch_id": "20261129T144754144932Z",
+      "target_index": 411,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-03",
+          "source_code": "MY-03",
+          "site_name_raw": "UOW Malaysis KDU Penang : International Student Conference",
+          "site_url_raw": "https://www.facebook.com/KDUINTSC/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY.html"
+        }
+      ],
+      "response_byte_count": 1033374,
+      "response_sha256": "4ab7b1fe205fb209406943a6e70a5b1fe47f1c64d668b81f6f538c113536714d",
+      "secret_redactions": [],
+      "archive_byte_count": 1033374,
+      "archive_sha256": "4ab7b1fe205fb209406943a6e70a5b1fe47f1c64d668b81f6f538c113536714d",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144754144932Z/responses/www.facebook.com/577b765b5b10043a.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.facebook.com/groups/TRIZ.MALAYSIA/",
+      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fgroups%2FTRIZ.MALAYSIA%2F",
+      "http_status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 382716,
+      "sha256": "6cd8c1adf7effccfe6fc96464f2909b2e664b3ed6f4f6d5c66af2e748fe5f6dd",
+      "attempts": 1,
+      "batch_id": "20261129T144754144932Z",
+      "target_index": 412,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-02",
+          "source_code": "MY-02",
+          "site_name_raw": "TRIZ Malaysia Group in Face book (Zulhasni Abdul Rahim)",
+          "site_url_raw": "https://www.facebook.com/groups/TRIZ.MALAYSIA/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY.html"
+        }
+      ],
+      "response_byte_count": 382716,
+      "response_sha256": "6cd8c1adf7effccfe6fc96464f2909b2e664b3ed6f4f6d5c66af2e748fe5f6dd",
+      "secret_redactions": [],
+      "archive_byte_count": 382716,
+      "archive_sha256": "6cd8c1adf7effccfe6fc96464f2909b2e664b3ed6f4f6d5c66af2e748fe5f6dd",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144754144932Z/responses/www.facebook.com/942915c3d16cf35f.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.facton.com/",
+      "final_url": "https://www.facton.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Thu, 19 Nov 2026 12:43:46 GMT",
+      "etag": null,
+      "byte_count": 102980,
+      "sha256": "3921e5f2aa7cd5be0629c6c821054bac0956345b0737e9ad5b3597530e7c943c",
+      "attempts": 1,
+      "batch_id": "20261129T144754144932Z",
+      "target_index": 413,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-84",
+          "source_code": "TN3D-84",
+          "site_name_raw": "Constellation Software Inc. : FACTON - Innovative Cost Management",
+          "site_url_raw": "https://www.facton.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 102980,
+      "response_sha256": "3921e5f2aa7cd5be0629c6c821054bac0956345b0737e9ad5b3597530e7c943c",
+      "secret_redactions": [],
+      "archive_byte_count": 102980,
+      "archive_sha256": "3921e5f2aa7cd5be0629c6c821054bac0956345b0737e9ad5b3597530e7c943c",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144754144932Z/responses/www.facton.com/940e5c31caebf24b.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.fao.org/",
+      "final_url": "https://www.fao.org/home/en/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Fri, 27 Nov 2026 13:25:20 GMT",
+      "etag": null,
+      "byte_count": 1194723,
+      "sha256": "7b0d9ed9185aa4b72e744ec387c752ec2c2d2aca5278898cba7a9b07d1faf6f8",
+      "attempts": 1,
+      "batch_id": "20261129T144754144932Z",
+      "target_index": 414,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-98",
+          "source_code": "TN3D-98",
+          "site_name_raw": "FAO (Food and Agriculture Organization of the United Nations)",
+          "site_url_raw": "https://www.fao.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 1194723,
+      "response_sha256": "7b0d9ed9185aa4b72e744ec387c752ec2c2d2aca5278898cba7a9b07d1faf6f8",
+      "secret_redactions": [],
+      "archive_byte_count": 1194723,
+      "archive_sha256": "7b0d9ed9185aa4b72e744ec387c752ec2c2d2aca5278898cba7a9b07d1faf6f8",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144754144932Z/responses/www.fao.org/7133837707cde449.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.fastcompany.com/",
+      "final_url": "https://www.fastcompany.com/",
+      "http_status": 403,
+      "content_type": "text/html;charset=utf-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 775,
+      "error_body_sha256": "8e91b2d5632fb79dad59e7860a045dd510cd861e81ca96cc84df560b4fba2403",
+      "attempts": 1,
+      "batch_id": "20261129T144754144932Z",
+      "target_index": 415,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-61",
+          "source_code": "TN3A2-61",
+          "site_name_raw": "Fast Company",
+          "site_url_raw": "https://www.fastcompany.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.fcps.edu/",
+      "final_url": "https://www.fcps.edu/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 14:36:59 GMT",
+      "etag": null,
+      "byte_count": 93696,
+      "sha256": "a81c0c6026e0656132e793358274bcbb4f3c32d8e704d9fc94bbef92388a6b4d",
+      "attempts": 1,
+      "batch_id": "20261129T144754144932Z",
+      "target_index": 416,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-71",
+          "source_code": "TN3A2-71",
+          "site_name_raw": "Fairfax County Public Schools",
+          "site_url_raw": "https://www.fcps.edu/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 93696,
+      "response_sha256": "a81c0c6026e0656132e793358274bcbb4f3c32d8e704d9fc94bbef92388a6b4d",
+      "secret_redactions": [],
+      "archive_byte_count": 93696,
+      "archive_sha256": "a81c0c6026e0656132e793358274bcbb4f3c32d8e704d9fc94bbef92388a6b4d",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144754144932Z/responses/www.fcps.edu/423689a70bf8ed11.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.fda.gov/",
+      "final_url": "https://www.fda.gov/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 14:02:14 GMT",
+      "etag": "\"1795960934\"",
+      "byte_count": 41709,
+      "sha256": "5fee146a6132c107abb69d5bd4a9642e632770ce92b869c32f5aa356bb8ca7a8",
+      "attempts": 1,
+      "batch_id": "20261129T144754144932Z",
+      "target_index": 417,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-65",
+          "source_code": "TN3C-65",
+          "site_name_raw": "FDA (U.S. Food & Drug Administration)",
+          "site_url_raw": "https://www.fda.gov/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-93",
+          "source_code": "TN3D-93",
+          "site_name_raw": "FDA (U.S. Food & Drug Administration)",
+          "site_url_raw": "https://www.fda.gov/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 41709,
+      "response_sha256": "5fee146a6132c107abb69d5bd4a9642e632770ce92b869c32f5aa356bb8ca7a8",
+      "secret_redactions": [],
+      "archive_byte_count": 41709,
+      "archive_sha256": "5fee146a6132c107abb69d5bd4a9642e632770ce92b869c32f5aa356bb8ca7a8",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144754144932Z/responses/www.fda.gov/0757487caf1a4dd3.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.fenwick.com/",
+      "final_url": "https://www.fenwick.com/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 367,
+      "error_body_sha256": "b298054bbde57ec21b99cee8ffd7f61b8259e3b3b57265a74d9da713cbe752e1",
+      "attempts": 1,
+      "batch_id": "20261129T144754144932Z",
+      "target_index": 418,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-30",
+          "source_code": "TN3E-30",
+          "site_name_raw": "Fenwick (Fenwick & West LLP)",
+          "site_url_raw": "https://www.fenwick.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.feu.edu.tw/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.feu.edu.tw'. (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T144754144932Z",
+      "target_index": 419,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-15",
+          "source_code": "TW-15",
+          "site_name_raw": "FEU (Far East University)",
+          "site_url_raw": "https://www.feu.edu.tw/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-tw-Taiwan-230716.html"
+        }
+      ]
+    }
+  ]
+}
