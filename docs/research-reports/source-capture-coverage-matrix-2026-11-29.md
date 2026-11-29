@@ -8,7 +8,7 @@
 
 | Case | Index / preliminary rows | Sites / description rows | Other captured rows | Source artifacts | Current capture status |
 |---|---:|---:|---:|---:|---|
-| DE | Index 52 (36 DE + 16 DEx) | Sites-DE page verified for all 52 codes; structured JSONL not yet captured | Neglected 14 | 4 | Index + neglected list captured; Sites-DE page exists (updated 30 Jan 2024) but its 52 description records remain to be transcribed |
+| DE | Index 52 (36 DE + 16 DEx) | Sites anchors 52 (DE-01–36; DEx-01–16) | Neglected 14 | 4 | Index + neglected list + 52-row Sites anchor/availability map captured; description prose not transcribed; DE-03 owner form/introduction separately registered |
 | JP | Index 26 | Sites 26 | — | 4 | Paired capture; equal row counts, source-level completeness audit still needed |
 | KR | Index 26 | Sites 26 | — | 4 | Paired capture; equal row counts, source-level completeness audit still needed |
 | MY | Index 18 (1 ◎, 4 □, 13 △) | Sites 5 (MY-01, -02, -05, -06, -07) | — | 3 | Five forms match all 1 ◎ + 4 □ records; 13 △ entries have no forms. Sites editor note says six, but five render (one-count discrepancy) |
@@ -44,7 +44,7 @@
 
 ## 4. Recommended next capture order
 
-1. **DE Sites structured import:** capture 52 description records from the verified Sites-DE page; keep summaries separate from historical raw fields.
+1. **DE Sites description fidelity:** if needed, add separately attributed concise summaries for selected records; do not treat the 52-row anchor map as a full prose transcription.
 2. **Full TN3B/C/D/E Index imports:** replace targeted-only coverage with complete, source-verified case imports while preserving current targeted files and their provenance.
 3. **TN3A2 full Index import:** the source lists 194 sites; only two targeted records are currently captured.
 4. **TN3A original coded Index recovery:** inspect the registered DOCX if it becomes accessible; the preliminary no-code MindTools candidate is captured, but TN3A-04 remains unresolved.
