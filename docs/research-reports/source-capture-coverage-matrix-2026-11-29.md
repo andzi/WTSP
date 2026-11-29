@@ -19,7 +19,7 @@
 | TN3B | — | — | Targeted Index subset 10; description subset 4 | 2 | Targeted only; full Index/Sites pair not imported |
 | TN3C | — | — | Targeted Index subset 18; description subset 2 | 2 | Targeted only; full Index/Sites pair not imported |
 | TN3D | — | — | Targeted Index subset 7; description subset 5 | 2 | Targeted only; full Index/Sites pair not imported |
-| TN3E | — | — | Targeted Index subset 13; description subset 1; Sites code inventory 63 | 3 | 63 sequential Sites-page codes inventoried (TN3E-01–63; 13/13 targeted codes present); full metadata transcription and Index/Sites field reconciliation pending (see both TN3E source reports) |
+| TN3E | — | 63 Sites metadata records (narrative summaries only) | Targeted Index subset 13 | 4 | 63/63 sequential Sites codes structured; 57 non-verbatim description summaries, 6 no substantive description; 13/13 Index subset codes present; 10 exact field matches and 3 source-version differences. Verbatim narratives and full Index import pending.
 | TW | Index 33 (11 World + 22 △) | Sites 11 | — | 2 | Eleven forms match the 11 World Catalog entries; 22 △ entries have no forms. Other source versions claim 12+22 and 11+19; TW-48 form body prints TW-15 |
 | UK | Local Index 29 | Sites 29 | External-code occurrences 50; 49 resolved | 3 | Local pair code-aligned; 49/50 external occurrences resolve to 48 unique historical records |
 
@@ -76,3 +76,8 @@ The primary Sites-TN3E page is now reachable and registered as S64 / `src-tn3e-s
 
 
 The TN3E companion Sites-page code inventory is stored in `data/research-notes/tn3e-sites-code-inventory.jsonl`: 63 rows, 63 unique sequential codes, and all 13 existing targeted Index codes represented. This inventory does not constitute a full field-level import.
+
+
+## TN3E Sites metadata capture and targeted Index comparison
+
+The full code-labelled Sites sequence TN3E-01–TN3E-63 is now represented in `data/historical-records/tn3e/sites-tn3e.jsonl`. Metadata fields were captured for all 63. Narrative fidelity remains partial: 57 non-verbatim working summaries, 6 without substantive descriptions, and no raw description quotations. The 13-record targeted Index subset is 13/13 code-matched; 10 records match on compared fields and three have differences: TN3E-33 and TN3E-53 trailing slash in URL, TN3E-54 role-label capitalization. The 95/96/92 source count discrepancy remains unresolved. See [TN3E Sites metadata capture and Index comparison](tn3e-sites-metadata-capture-and-index-comparison-2026-11-29.md).
