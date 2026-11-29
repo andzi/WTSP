@@ -152,3 +152,11 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - The source codes run KR-01–KR-13 and KR-15–KR-27. KR-14 is absent from both source components; no missing code was invented.
 - Composite historical evaluation strings and malformed URL strings are preserved. Site descriptions are represented by concise, clearly labeled non-verbatim summaries; raw_description remains null.
 - The history table contains a v0.7 count inconsistency (28 sites versus component additions totaling 38); see the [South Korea Stage 3a quality report](../docs/research-reports/kr-stage3a-import-quality-2026-11-29.md).
+
+
+## Korea Stage 2b v0.7 provenance (2023)
+
+- `research-notes/kr-stage2b-provenance-2023.jsonl` — five source observations from the unfinished-manuscript index, 2023 forum correspondence, public v0.7 infographic, ETRIA TFC 2023 slides and Stage 3a history.
+- The underlying Word/Excel v0.7 attachments are not exposed by the forum page. Lee explicitly requested that v0.7 not be publicly uploaded before site-owner/key-person permission was obtained; email addresses were removed from the shared attachment.
+- Four incompatible count statements remain unresolved: 25 in the unfinished index; 27 in TFC 2023 slides; 28 in the Stage 3a history; and 8+6+24=38 in the same history table's additions breakdown. Do not select or normalize one as correct.
+- [Korea v0.7 provenance and count reconciliation report](../docs/research-reports/kr-stage2b-provenance-2023-2026-11-29.md).
