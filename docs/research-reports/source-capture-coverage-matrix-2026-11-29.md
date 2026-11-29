@@ -8,7 +8,7 @@
 
 | Case | Index / preliminary rows | Sites / description rows | Other captured rows | Source artifacts | Current capture status |
 |---|---:|---:|---:|---:|---|
-| DE | Index 52 (36 DE + 16 DEx) | Sites anchors 52 (DE-01–36; DEx-01–16) | Neglected 14 | 4 | Index + neglected list + 52-row Sites anchor/availability map captured; description prose not transcribed; DE-03 owner form/introduction separately registered |
+| DE | Index 52 (36 DE + 16 DEx) | Sites anchors 52 (36 DE + 16 DEx) | Neglected 14 | 4 | All 52 Sites descriptions transcribed with raw HTML blocks; 51 contain narrative text and DEx-16 has no substantive narrative; DE-03 owner form/PDF remains separate |
 | JP | Index 26 | Sites 26 | — | 4 | Paired capture; equal row counts, source-level completeness audit still needed |
 | KR | Index 26 | Sites 26 | — | 4 | Paired capture; equal row counts, source-level completeness audit still needed |
 | MY | Index 18 (1 ◎, 4 □, 13 △) | Sites 5 (MY-01, -02, -05, -06, -07) | — | 3 | Five forms match all 1 ◎ + 4 □ records; 13 △ entries have no forms. Sites editor note says six, but five render (one-count discrepancy) |
@@ -171,3 +171,8 @@ Complete visible source-pair extraction now exists for TN3A2 (95 Index / 96 Site
 ## TN3A preliminary DOCX content extraction — 29 November 2026
 
 The original TN3A preliminary DOCX is preserved byte-for-byte (106,297 bytes; SHA-256 recorded in the source-artifact register) and structurally extracted. It contains 577 paragraphs, no tables and one embedded image. The source-visible candidate extractor produced 68 preliminary candidate records, each with its source heading and following paragraph sequence plus raw OOXML. The document says 117 sites were listed, 68 evaluated candidates (1 ◎, 4 ○, 15 □, 3 △, 45 －) and 40 quick-evaluated irrelevant/neglected sites were not shown; 68+40=108, leaving a 9-site gap. No final TN3A catalog codes were assigned. The separate HTML preliminary page's MindTools candidate and the proposed TN3A-04 relationship remain distinct and unverified.
+
+
+## DE Sites-DE complete description transcription — 29 November 2026
+
+All 52 existing DE Sites historical records have now been enriched from the archived Sites-DE HTML. The source contains 36 DE anchors and 16 DEx anchors; all 52 codes match the existing record set with no duplicates, omissions or extras. 51 records contain narrative text; DEx-16 has no substantive narrative, but its complete source block is preserved. Each record now includes raw_description, source line HTML, description paragraph HTML and complete source block HTML. Existing historical IDs, source order, Index cross-reference IDs and source-section classifications were retained. See `data/historical-records/de/sites-de-extraction-report.md`.
