@@ -7,6 +7,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 |---|---:|---:|---:|---:|---|
 | Austria (AT) | 1 | 0 | 0 | 0 | YES |
 | China P.R. (CN) | 2 | 0 | 0 | 0 | YES |
+| Czech Republic (CZ) | 1 | 0 | 0 | 0 | YES |
 | Germany (DE) | 3 | 0 | 0 | 0 | YES |
 | Japan (JP) | 5 | 0 | 0 | 0 | YES |
 | South Korea (KR) | 1 | 0 | 0 | 0 | YES |
@@ -18,7 +19,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 
 ## Current batch
 
-- Country: Austria (AT)
+- Country: Czech Republic (CZ)
 - Batch size: 5
 - Captured HTML pages: 1
 - Remaining in this country queue: 0
@@ -30,7 +31,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 ## Source record
 
 - Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/
-- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Austria-230723.html
+- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-CzechRepublic-230726.html
 
 ## Failed URLs
 
