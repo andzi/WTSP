@@ -90,3 +90,6 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 
 | S54 | Malaysia TRIZ Sites — Index-MY.html (18 entries; owner update 25 Apr, catalog update 27 Apr 2023) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY.html | Eng Hoo Tan, T.S. Yeoh and Toru Nakagawa; revised index latest update 27 Apr 2023 |
 | S55 | Malaysia TRIZ Sites — Sites-MY.html (five visible site records) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Sites-MY.html | Eng Hoo Tan, T.S. Yeoh and Toru Nakagawa; latest update 6 Jun 2020; page note says six ◎○□ sites but only five records render |
+
+
+| S56 | Germany TRIZ and Around-TRIZ Sites — country manuscript (Index and descriptions) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html | Toru Nakagawa; posted 16 Dec 2022, updated 29 Dec 2022; 52 Index rows captured; descriptions and neglected-sites table pending |
