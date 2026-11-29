@@ -156,7 +156,7 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 ## South Korea TRIZ Sites — Stage 3a manuscript (2024)
 
 - `historical-records/kr/index-kr.jsonl` — 26 Index v1.2 records from Min-Gyu Lee's South Korea TRIZ manuscript, dated 14 May 2024 and posted 15 May 2024.
-- `historical-records/kr/sites-kr.jsonl` — 26 corresponding site-description records from the same combined HTML page; the description component is dated 16 Apr 2024.
+- `historical-records/kr/sites-kr.jsonl` — 26 corresponding site-description records from the same combined HTML page; the description component is dated 16 Apr 2024. All 26 original narratives are now transcribed with raw source line/paragraph/block HTML; KR-14 is absent from the source.
 - The source codes run KR-01–KR-13 and KR-15–KR-27. KR-14 is absent from both source components; no missing code was invented.
 - Composite historical evaluation strings and malformed URL strings are preserved. Site descriptions are represented by concise, clearly labeled non-verbatim summaries; raw_description remains null.
 - The history table contains a v0.7 count inconsistency (28 sites versus component additions totaling 38); see the [South Korea Stage 3a quality report](../docs/research-reports/kr-stage3a-import-quality-2026-11-29.md).
@@ -473,3 +473,6 @@ The original TN3A preliminary working DOCX is preserved byte-for-byte at `source
 - One embedded image is preserved separately under `source-captures/tn3a-docx-media/`.
 
 This is a preliminary survey, not a final TN3A Index/Sites pair. The source states 117 sites listed, 68 evaluated, and 40 quick-evaluated omitted (68+40=108, leaving a 9-site gap). No final TN3A catalog codes were assigned; the MindTools-to-TN3A-04 candidate relationship remains unverified.
+
+
+See `historical-records/kr/sites-kr-extraction-report.md` for the source-code crosswalk and extraction counts. Existing non-verbatim editorial summaries are retained as separate fields; original source prose is stored in `raw_description`.
