@@ -1,0 +1,327 @@
+{
+  "batch_id": "20261129T144601119088Z",
+  "created_utc": "2026-11-29T14:46:10.809400+00:00",
+  "cursor_start": 370,
+  "cursor_end": 380,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.cmbodyofknowledge.com/",
+      "final_url": "https://www.cmbodyofknowledge.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Tue, 17 Nov 2026 16:11:12 GMT",
+      "etag": "\"1794931872\"",
+      "byte_count": 26544,
+      "sha256": "ecc02795b8b6b86f246ec3fa89757fb1e447128d524876dd88a1876a8762d012",
+      "attempts": 1,
+      "batch_id": "20261129T144601119088Z",
+      "target_index": 370,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-34",
+          "source_code": "TN3D-34",
+          "site_name_raw": "CCMC (Commission for Case Manager Certification) : CMBOK (Case Management Body of Knowledge)",
+          "site_url_raw": "https://www.cmbodyofknowledge.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 26544,
+      "response_sha256": "ecc02795b8b6b86f246ec3fa89757fb1e447128d524876dd88a1876a8762d012",
+      "secret_redactions": [],
+      "archive_byte_count": 26544,
+      "archive_sha256": "ecc02795b8b6b86f246ec3fa89757fb1e447128d524876dd88a1876a8762d012",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144601119088Z/responses/www.cmbodyofknowledge.com/df5b537703f69671.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.cogentus.co.uk/",
+      "final_url": "https://www.cogentus.co.uk/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"073890d0f7e062af8eec3c197bd09b51\"",
+      "byte_count": 175781,
+      "sha256": "41d09fc1f1a051cdaf248f189ef798a55e4af85e587ee9eb05fb30d75c9e5289",
+      "attempts": 1,
+      "batch_id": "20261129T144601119088Z",
+      "target_index": 371,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-10",
+          "source_code": "UK-10",
+          "site_name_raw": "Cogentus",
+          "site_url_raw": "https://www.cogentus.co.uk/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html"
+        }
+      ],
+      "response_byte_count": 175781,
+      "response_sha256": "41d09fc1f1a051cdaf248f189ef798a55e4af85e587ee9eb05fb30d75c9e5289",
+      "secret_redactions": [],
+      "archive_byte_count": 175781,
+      "archive_sha256": "41d09fc1f1a051cdaf248f189ef798a55e4af85e587ee9eb05fb30d75c9e5289",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144601119088Z/responses/www.cogentus.co.uk/edf4d8009d78f372.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.cost.eu/",
+      "final_url": "https://www.cost.eu/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 12:27:59 GMT",
+      "etag": null,
+      "byte_count": 521628,
+      "sha256": "fc4f1918558e8258c0289908655591cf0d57aeb72f4c66c875709173fa4395b5",
+      "attempts": 1,
+      "batch_id": "20261129T144601119088Z",
+      "target_index": 372,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-81",
+          "source_code": "TN3D-81",
+          "site_name_raw": "COST (The European Cooperation in Science and Technology)",
+          "site_url_raw": "https://www.cost.eu/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 521628,
+      "response_sha256": "fc4f1918558e8258c0289908655591cf0d57aeb72f4c66c875709173fa4395b5",
+      "secret_redactions": [],
+      "archive_byte_count": 521628,
+      "archive_sha256": "fc4f1918558e8258c0289908655591cf0d57aeb72f4c66c875709173fa4395b5",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144601119088Z/responses/www.cost.eu/227f1b3ea2472bee.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.costengineering.eu/",
+      "final_url": "https://www.costengineering.eu/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 14:41:00 GMT",
+      "etag": "\"a8b23eedaf89438e73a6b1b95a24331b\"",
+      "byte_count": 63405,
+      "sha256": "09ed14bf41c853d7236365773725a401a1faec846696e257473d9cc719fe3c04",
+      "attempts": 1,
+      "batch_id": "20261129T144601119088Z",
+      "target_index": 373,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-56",
+          "source_code": "TN3D-56",
+          "site_name_raw": "Cost Engineering",
+          "site_url_raw": "https://www.costengineering.eu/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 63405,
+      "response_sha256": "09ed14bf41c853d7236365773725a401a1faec846696e257473d9cc719fe3c04",
+      "secret_redactions": [],
+      "archive_byte_count": 63405,
+      "archive_sha256": "09ed14bf41c853d7236365773725a401a1faec846696e257473d9cc719fe3c04",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144601119088Z/responses/www.costengineering.eu/4fd6967016f36476.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.coursera.org/",
+      "final_url": "https://www.coursera.org/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": "W/\"c386c-NEMdSj/JQQXSPN4a6sJ0753K9os\"",
+      "byte_count": 800876,
+      "sha256": "f4a03521625d788b789756b5e06992b7312026ed34d8ef9a4e86f21abafe6984",
+      "attempts": 1,
+      "batch_id": "20261129T144601119088Z",
+      "target_index": 374,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-28",
+          "source_code": "TN3C-28",
+          "site_name_raw": "Coursera",
+          "site_url_raw": "https://www.coursera.org",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 800876,
+      "response_sha256": "f4a03521625d788b789756b5e06992b7312026ed34d8ef9a4e86f21abafe6984",
+      "secret_redactions": [],
+      "archive_byte_count": 800876,
+      "archive_sha256": "f4a03521625d788b789756b5e06992b7312026ed34d8ef9a4e86f21abafe6984",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144601119088Z/responses/www.coursera.org/10722b3ea7e90c76.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.creativeeducationfoundation.org/",
+      "final_url": "https://www.creativeeducationfoundation.org/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 52,
+      "error_body_sha256": "889403e5cfbb7981f7a26aced0d7492524e5397d6996f7fccd67562d2a4a71a3",
+      "attempts": 1,
+      "batch_id": "20261129T144601119088Z",
+      "target_index": 375,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-06",
+          "source_code": "TN3A2-06",
+          "site_name_raw": "CEF (Creative Education Foundation)",
+          "site_url_raw": "https://www.creativeeducationfoundation.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.creativethinkingproject.eu/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T144601119088Z",
+      "target_index": 376,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-02",
+          "source_code": "TN3A2-02",
+          "site_name_raw": "Creative Thinking in Literacy and Language Skills",
+          "site_url_raw": "https://www.creativethinkingproject.eu/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-09",
+          "source_code": "TN3A2-09",
+          "site_name_raw": "Creative Thinking in Literacy and Language Skills",
+          "site_url_raw": "https://www.creativethinkingproject.eu/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.creativitypost.com/",
+      "final_url": "https://www.creativitypost.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 28422,
+      "sha256": "856fae65b641a7959765935dd154d5ca61f5d19380b2c16c63e68d8f87ab6ed2",
+      "attempts": 1,
+      "batch_id": "20261129T144601119088Z",
+      "target_index": 377,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-21",
+          "source_code": "TN3A2-21",
+          "site_name_raw": "The Creativity Post",
+          "site_url_raw": "https://www.creativitypost.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 28422,
+      "response_sha256": "856fae65b641a7959765935dd154d5ca61f5d19380b2c16c63e68d8f87ab6ed2",
+      "secret_redactions": [],
+      "archive_byte_count": 28422,
+      "archive_sha256": "856fae65b641a7959765935dd154d5ca61f5d19380b2c16c63e68d8f87ab6ed2",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144601119088Z/responses/www.creativitypost.com/229ca524b9ebfa5a.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.csoonline.com/",
+      "final_url": "https://www.csoonline.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 291270,
+      "sha256": "3791168bc28f794dddc677b9f96cad55096d4e7650edfd9225f63da134ca0230",
+      "attempts": 1,
+      "batch_id": "20261129T144601119088Z",
+      "target_index": 378,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-49",
+          "source_code": "TN3E-49",
+          "site_name_raw": "CSO",
+          "site_url_raw": "https://www.csoonline.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 291270,
+      "response_sha256": "3791168bc28f794dddc677b9f96cad55096d4e7650edfd9225f63da134ca0230",
+      "secret_redactions": [],
+      "archive_byte_count": 291270,
+      "archive_sha256": "3791168bc28f794dddc677b9f96cad55096d4e7650edfd9225f63da134ca0230",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144601119088Z/responses/www.csoonline.com/44c5f1599c307a96.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.daniel-ip.com/",
+      "final_url": "https://www.daniel.com.br/en/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 507,
+      "error_body_sha256": "6f2193154bcb8fde8e81aa90c8717f19371f667dd76b445179a7d5e97cc988ec",
+      "attempts": 1,
+      "batch_id": "20261129T144601119088Z",
+      "target_index": 379,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/preliminary-country-worthy-candidates-2019.jsonl",
+          "historical_record_id": "src-tn3e-preliminary-html-2019:row:07",
+          "source_code": "",
+          "site_name_raw": "Daniel",
+          "site_url_raw": "https://www.daniel-ip.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre3E-Patent-190919.html"
+        }
+      ]
+    }
+  ]
+}
