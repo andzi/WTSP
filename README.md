@@ -20,6 +20,9 @@ This repository is an independent working project informed by the original WTSP.
 
 ## Documentation
 
+- [Project working protocol](docs/project-working-protocol.md)
+- [Decision D-018: evidence-gated execution and status reporting](decisions/README.md#d-018--evidence-gated-execution-and-status-reporting-2026-11-29t13000002:00)
+
 - [WTSP foundation and principles](docs/wtsp-foundation.md)
 - [Original catalog architecture](docs/catalog-architecture.md)
 - [Research, records and quality standard](docs/research-and-data-standard.md)
