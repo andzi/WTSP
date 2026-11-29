@@ -50,6 +50,7 @@ This repository is an independent working project informed by the original WTSP.
 - [TN3A2 targeted cross-reference capture](docs/research-reports/tn3a2-14-targeted-capture-2026-11-29.md)
 - [MindTools cross-catalog identity candidate](docs/research-reports/mindtools-cross-catalog-identity-candidate-2026-11-29.md)
 - [Source-capture coverage matrix](docs/research-reports/source-capture-coverage-matrix-2026-11-29.md)
+- [TN3B–TN3E Index source re-access and count reconciliation](docs/research-reports/tn3bcde-index-source-reaccess-2026-11-29.md)
 - [MY/TW Sites subset reconciliation](docs/research-reports/my-tw-sites-subset-reconciliation-2026-11-29.md)
 - [DE Sites-DE source discovery](docs/research-reports/de-sites-source-discovery-2026-11-29.md)
 - [JSON Schemas](schemas/)
