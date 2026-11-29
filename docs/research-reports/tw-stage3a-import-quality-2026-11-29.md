@@ -60,3 +60,15 @@ Index metadata is transcribed. Site Description prose is summarized in concise, 
 2. Compare the Stage 3a index with the final A World Catalog index to identify which Taiwan records were actually integrated.
 3. Preserve TW-48/TW-15 form-code mismatch and TW-02 evaluation-history differences through any crosswalk.
 4. Verify current operation and content of sites in a separate pass; do not treat 2023 'unable to connect' notes as current status.
+
+## 7. Check against the published World TRIZ Catalog components
+
+The Taiwan Stage 3a manuscript was checked against the accessible published World TRIZ components:
+
+- **A1 Top Index:** latest update 22 Aug 2021; 23 ◎ sites. No TW- code appears in the rendered page.
+- **A2 Basic Index:** latest update 1 Dec 2020; 23 ◎ and 39 ○ sites. No TW- code appears.
+- **A2P Basic Print Catalog:** latest update 22 Aug 2021; it contains the same ◎/○ scope. No TW- code appears.
+- **A3 Extended Index (□):** the A parent page explicitly marks A3 and A3P as under construction.
+- **World Catalogs Top Page:** its current-active-version note says latest update 17 Aug 2022, while its footer says last updated 2 Apr 2023.
+
+This supports the conclusion that **the Taiwan Stage 3a manuscript is not evidenced as integrated into the published A1/A2/A2P World Catalog components inspected**. It does not prove that no unpublished or later integration file exists. The □-level integration path is particularly unresolved because A3 is marked under construction. Machine-readable observations are in `data/research-notes/tw-stage3a-world-integration-check.jsonl`.
