@@ -34,12 +34,13 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 | Poland (4th-round survey) (S4-A-POLAND) | 1 | 0 | 0 | 0 | YES |
 | Portugal (4th-round survey) (S4-A-PORTUGAL) | 1 | 0 | 0 | 0 | YES |
 | Romania (4th-round survey) (S4-A-ROMANIA) | 1 | 0 | 0 | 0 | YES |
+| Spain (4th-round survey) (S4-A-SPAIN) | 1 | 0 | 0 | 0 | YES |
 | Taiwan (TW) | 1 | 0 | 0 | 0 | YES |
 | United Kingdom (UK) | 3 | 0 | 0 | 0 | YES |
 
 ## Current batch
 
-- Country: Romania (4th-round survey) (S4-A-ROMANIA)
+- Country: Spain (4th-round survey) (S4-A-SPAIN)
 - Batch size: 5
 - Captured HTML pages: 1
 - Remaining in this country queue: 0
@@ -51,7 +52,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 ## Source record
 
 - Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/
-- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Romania-210912.html
+- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html
 
 ## Failed URLs
 
