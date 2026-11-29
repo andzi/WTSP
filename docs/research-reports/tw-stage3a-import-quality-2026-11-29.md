@@ -33,7 +33,7 @@ The public sources do not agree on the final Stage 3a count:
 | Source statement | World Catalog group | Country △ group | Total |
 |---|---:|---:|---:|
 | July 2023 editor note on the Stage 2b page | 7 | 25 | 32 |
-| LinkedIn Stage 3a announcement (4 Feb 2024) | 11 | 19 | 30 |
+| [LinkedIn Stage 3a announcement (4 Feb 2024)](https://www.linkedin.com/pulse/taiwan-part-world-wtsp-catalogs-triz-sites-manuscript-toru-nakagawa-bo8sc) | 11 | 19 | 30 |
 | Visible Stage 3a Index table (this capture) | 11 | 22 | 33 |
 | Unfinished-manuscript index (2024) | 12 | 22 | 34 |
 
@@ -72,3 +72,6 @@ The Taiwan Stage 3a manuscript was checked against the accessible published Worl
 - **World Catalogs Top Page:** its current-active-version note says latest update 17 Aug 2022, while its footer says last updated 2 Apr 2023.
 
 This supports the conclusion that **the Taiwan Stage 3a manuscript is not evidenced as integrated into the published A1/A2/A2P World Catalog components inspected**. It does not prove that no unpublished or later integration file exists. The □-level integration path is particularly unresolved because A3 is marked under construction. Machine-readable observations are in `data/research-notes/tw-stage3a-world-integration-check.jsonl`.
+
+
+The four count claims are also stored as source-specific records in `data/research-notes/tw-stage3a-count-reconciliation.jsonl`. The LinkedIn article is registered as source S53; its statement is retained separately from the visible Index rows and the unfinished-manuscript index.
