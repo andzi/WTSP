@@ -1,0 +1,290 @@
+{
+  "batch_id": "20261129T150204013782Z",
+  "created_utc": "2026-11-29T15:03:02.824548+00:00",
+  "cursor_start": 730,
+  "cursor_end": 740,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "http://www.triz-ri.ru/",
+      "final_url": "https://www.triz-ri.com/",
+      "http_status": 302,
+      "content_type": "text/html; charset=utf-8",
+      "status": "http_error",
+      "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
+      "error_body_byte_count": 6,
+      "error_body_sha256": "10d74b6facd544a74be56428268107c55f5562458a19ce0715a49c689e8b4d55",
+      "attempts": 1,
+      "batch_id": "20261129T150204013782Z",
+      "target_index": 730,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-25",
+          "source_code": "RUL-25",
+          "site_name_raw": "Open business methods and technologies with TRIZ",
+          "site_url_raw": "http://www.triz-ri.ru",
+          "capture_url_candidate": "http://www.triz-ri.ru",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.triz-solver.com/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T150204013782Z",
+      "target_index": 731,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-17",
+          "source_code": "RUL-17",
+          "site_name_raw": "TRIZ-SOLVER.COM",
+          "site_url_raw": "http://www.triz-solver.com",
+          "capture_url_candidate": "http://www.triz-solver.com",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.triz.gov.cn/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T150204013782Z",
+      "target_index": 732,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+          "historical_record_id": "src-cn-index-html-2019:row:CN-06",
+          "source_code": "CN-06",
+          "site_name_raw": "Innovation Method Website of Heilongjiang Province",
+          "site_url_raw": "http://www.triz.gov.cn/",
+          "capture_url_candidate": "http://www.triz.gov.cn/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.triz.natm.ru/",
+      "final_url": "http://www.triz.natm.ru/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Thu, 10 Sep 2009 13:26:56 GMT",
+      "etag": "\"7d0898-1bfc-473392744e800\"",
+      "byte_count": 7164,
+      "sha256": "d6289a07b9a68f5525020029199607c74757d81ddff6db128a88729433f2e2ce",
+      "attempts": 1,
+      "batch_id": "20261129T150204013782Z",
+      "target_index": 733,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-32",
+          "source_code": "RUL-32",
+          "site_name_raw": "TRIZ Internet-school",
+          "site_url_raw": "http://www.triz.natm.ru",
+          "capture_url_candidate": "http://www.triz.natm.ru",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 7164,
+      "response_sha256": "d6289a07b9a68f5525020029199607c74757d81ddff6db128a88729433f2e2ce",
+      "secret_redactions": [],
+      "archive_byte_count": 7164,
+      "archive_sha256": "d6289a07b9a68f5525020029199607c74757d81ddff6db128a88729433f2e2ce",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150204013782Z/responses/www.triz.natm.ru/0d1449f12776f7b5.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.trizdiol.ru/",
+      "final_url": "http://www.trizdiol.ru/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Thu, 20 Aug 2026 11:50:46 GMT",
+      "etag": "\"5470bfc2e54833a875a3b03ff6db627a\"",
+      "byte_count": 38171,
+      "sha256": "5a5ba5637b30ec90822e95f85c737e2ed5ff58b642f5ce6713a74fe407f745ad",
+      "attempts": 1,
+      "batch_id": "20261129T150204013782Z",
+      "target_index": 734,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-29",
+          "source_code": "RUL-29",
+          "site_name_raw": "DIOL- company and TRIZ- consulting",
+          "site_url_raw": "http://www.trizdiol.ru",
+          "capture_url_candidate": "http://www.trizdiol.ru",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 38171,
+      "response_sha256": "5a5ba5637b30ec90822e95f85c737e2ed5ff58b642f5ce6713a74fe407f745ad",
+      "secret_redactions": [],
+      "archive_byte_count": 38171,
+      "archive_sha256": "5a5ba5637b30ec90822e95f85c737e2ed5ff58b642f5ce6713a74fe407f745ad",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150204013782Z/responses/www.trizdiol.ru/8241348b00fcaebd.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.trizminsk.org/",
+      "final_url": "http://www.trizminsk.org/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 1993,
+      "sha256": "078e122ba60fdf1f07715f12cbc6badda61896f80ee9ee18c37e495e65aa122c",
+      "attempts": 1,
+      "batch_id": "20261129T150204013782Z",
+      "target_index": 735,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-10",
+          "source_code": "RUL-10",
+          "site_name_raw": "Web-site by Nikolai Khomenko",
+          "site_url_raw": "http://www.trizminsk.org",
+          "capture_url_candidate": "http://www.trizminsk.org",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 1993,
+      "response_sha256": "078e122ba60fdf1f07715f12cbc6badda61896f80ee9ee18c37e495e65aa122c",
+      "secret_redactions": [],
+      "archive_byte_count": 1993,
+      "archive_sha256": "078e122ba60fdf1f07715f12cbc6badda61896f80ee9ee18c37e495e65aa122c",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150204013782Z/responses/www.trizminsk.org/b9a04517a44d1617.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.zjkjpx.org/cxff/",
+      "final_url": "http://www.zjkjpx.org/cxff/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 146,
+      "error_body_sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+      "attempts": 1,
+      "batch_id": "20261129T150204013782Z",
+      "target_index": 736,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+          "historical_record_id": "src-cn-index-html-2019:row:CN-14",
+          "source_code": "CN-14",
+          "site_name_raw": "Innovation Method Website of Zhejiang",
+          "site_url_raw": "http://www.zjkjpx.org/cxff/",
+          "capture_url_candidate": "http://www.zjkjpx.org/cxff/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://4brain.ru/triz/",
+      "status": "network_error",
+      "error": "<urlopen error _ssl.c:1129: The handshake operation timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T150204013782Z",
+      "target_index": 737,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-34",
+          "source_code": "RUL-34",
+          "site_name_raw": "Soft-skills and TRIZ",
+          "site_url_raw": "https://4brain.ru/triz/",
+          "capture_url_candidate": "https://4brain.ru/triz/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://creatime.me/",
+      "final_url": "https://creatime.me/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 38049,
+      "sha256": "16ef873a7058ba48763a7c5b67ca04a087de0a856f533a60c99980a8d79a8d32",
+      "attempts": 1,
+      "batch_id": "20261129T150204013782Z",
+      "target_index": 738,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-06",
+          "source_code": "RUL-06",
+          "site_name_raw": "Creatime",
+          "site_url_raw": "https://creatime.me/",
+          "capture_url_candidate": "https://creatime.me/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 38049,
+      "response_sha256": "16ef873a7058ba48763a7c5b67ca04a087de0a856f533a60c99980a8d79a8d32",
+      "secret_redactions": [],
+      "archive_byte_count": 38049,
+      "archive_sha256": "16ef873a7058ba48763a7c5b67ca04a087de0a856f533a60c99980a8d79a8d32",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150204013782Z/responses/creatime.me/28011c7265c4ee1a.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://ideal-solutions.ru/",
+      "final_url": "https://ideal-solutions.ru/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 30076,
+      "sha256": "33a12dc9cdc18be68dbcd35e18d006f3fd277b45009fad4df5deaf257d310bc5",
+      "attempts": 1,
+      "batch_id": "20261129T150204013782Z",
+      "target_index": 739,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-27",
+          "source_code": "RUL-27",
+          "site_name_raw": "Ideal Solutions Company",
+          "site_url_raw": "https://ideal-solutions.ru",
+          "capture_url_candidate": "https://ideal-solutions.ru",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 30076,
+      "response_sha256": "33a12dc9cdc18be68dbcd35e18d006f3fd277b45009fad4df5deaf257d310bc5",
+      "secret_redactions": [],
+      "archive_byte_count": 30076,
+      "archive_sha256": "33a12dc9cdc18be68dbcd35e18d006f3fd277b45009fad4df5deaf257d310bc5",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150204013782Z/responses/ideal-solutions.ru/bd60bd1cdb1ac969.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
