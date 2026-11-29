@@ -1,0 +1,322 @@
+{
+  "batch_id": "20261129T145359792015Z",
+  "created_utc": "2026-11-29T14:54:14.881699+00:00",
+  "cursor_start": 560,
+  "cursor_end": 570,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.plex.com/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T145359792015Z",
+      "target_index": 560,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-126",
+          "source_code": "TN3D-126",
+          "site_name_raw": "Rockwell Automation Company : Plex",
+          "site_url_raw": "https://www.plex.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.plutora.com/",
+      "final_url": "https://www.planview.com/acquisitions/about-plutora/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 14:51:03 GMT",
+      "etag": null,
+      "byte_count": 183768,
+      "sha256": "98b09ea84068f409423ed6dc7f81ed433782c582f084be67e9500bef934ba156",
+      "attempts": 1,
+      "batch_id": "20261129T145359792015Z",
+      "target_index": 561,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-96",
+          "source_code": "TN3D-96",
+          "site_name_raw": "PLUTORA",
+          "site_url_raw": "https://www.plutora.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 183768,
+      "response_sha256": "98b09ea84068f409423ed6dc7f81ed433782c582f084be67e9500bef934ba156",
+      "secret_redactions": [],
+      "archive_byte_count": 183768,
+      "archive_sha256": "98b09ea84068f409423ed6dc7f81ed433782c582f084be67e9500bef934ba156",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145359792015Z/responses/www.planview.com/a7b5fa5aa0e21998.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.pmi.org/",
+      "final_url": "https://www.pmi.org/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5540,
+      "error_body_sha256": "ca65bda8339203c5840b2b44f364fd08a236303c5e90d0f129c3730af7bf3b7e",
+      "attempts": 1,
+      "batch_id": "20261129T145359792015Z",
+      "target_index": 562,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-03",
+          "source_code": "TN3D-03",
+          "site_name_raw": "PMI (Project Management Institute)",
+          "site_url_raw": "https://www.pmi.org",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.polytechnique.edu/",
+      "final_url": "https://www.polytechnique.edu/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 14:54:03 GMT",
+      "etag": "\"1795964043\"",
+      "byte_count": 244707,
+      "sha256": "9825ae6527a9608591b9b58866daf8cec64e2367e0e7b68006b95fb1839c4cc2",
+      "attempts": 1,
+      "batch_id": "20261129T145359792015Z",
+      "target_index": 563,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-88",
+          "source_code": "TN3C-88",
+          "site_name_raw": "École Polytechnique - Paris",
+          "site_url_raw": "https://www.polytechnique.edu/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 244707,
+      "response_sha256": "9825ae6527a9608591b9b58866daf8cec64e2367e0e7b68006b95fb1839c4cc2",
+      "secret_redactions": [],
+      "archive_byte_count": 244707,
+      "archive_sha256": "9825ae6527a9608591b9b58866daf8cec64e2367e0e7b68006b95fb1839c4cc2",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145359792015Z/responses/www.polytechnique.edu/3ee78253713e6693.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.popsci.com/",
+      "final_url": "https://www.popsci.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 148170,
+      "sha256": "79b69b70e85cbb64b08ca8bd105b2ca5363a50bbbe86aea1b560597e2969c72b",
+      "attempts": 1,
+      "batch_id": "20261129T145359792015Z",
+      "target_index": 564,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-96",
+          "source_code": "TN3C-96",
+          "site_name_raw": "Popular Science",
+          "site_url_raw": "https://www.popsci.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 148170,
+      "response_sha256": "79b69b70e85cbb64b08ca8bd105b2ca5363a50bbbe86aea1b560597e2969c72b",
+      "secret_redactions": [],
+      "archive_byte_count": 148170,
+      "archive_sha256": "79b69b70e85cbb64b08ca8bd105b2ca5363a50bbbe86aea1b560597e2969c72b",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145359792015Z/responses/www.popsci.com/bb53348583237583.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.praxiom.com/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "attempts": 2,
+      "batch_id": "20261129T145359792015Z",
+      "target_index": 565,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-22",
+          "source_code": "TN3D-22",
+          "site_name_raw": "ISO Translated into Plain English",
+          "site_url_raw": "https://www.praxiom.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.primaperformance.com/",
+      "final_url": "https://www.primaperformance.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12121,
+      "sha256": "6f83f47aec3fa694d0fbe9e07ee50028d09ecf5046603e7e71aefcc4df7cd999",
+      "attempts": 1,
+      "batch_id": "20261129T145359792015Z",
+      "target_index": 566,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:060",
+          "source_code": "",
+          "site_name_raw": "PRIMA Performance",
+          "site_url_raw": "https://www.primaperformance.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        }
+      ],
+      "response_byte_count": 12121,
+      "response_sha256": "6f83f47aec3fa694d0fbe9e07ee50028d09ecf5046603e7e71aefcc4df7cd999",
+      "secret_redactions": [],
+      "archive_byte_count": 12121,
+      "archive_sha256": "6f83f47aec3fa694d0fbe9e07ee50028d09ecf5046603e7e71aefcc4df7cd999",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145359792015Z/responses/www.primaperformance.com/a88458f8dcb9b355.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.primo-europe.eu/",
+      "final_url": "https://primo-europe.eu/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 24860,
+      "sha256": "a284277147eccb8536c7df9d68275f8d22e1057324cd31346031758f138562da",
+      "attempts": 1,
+      "batch_id": "20261129T145359792015Z",
+      "target_index": 567,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-30",
+          "source_code": "TN3D-30",
+          "site_name_raw": "PRIMO (Public Risk Management Organisation)",
+          "site_url_raw": "https://www.primo-europe.eu/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 24860,
+      "response_sha256": "a284277147eccb8536c7df9d68275f8d22e1057324cd31346031758f138562da",
+      "secret_redactions": [],
+      "archive_byte_count": 24860,
+      "archive_sha256": "a284277147eccb8536c7df9d68275f8d22e1057324cd31346031758f138562da",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145359792015Z/responses/primo-europe.eu/45910fb1f5ac3599.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.processexcellencenetwork.com/",
+      "final_url": "https://www.processexcellencenetwork.com/",
+      "http_status": 405,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 405: Not Allowed",
+      "error_body_byte_count": 2515,
+      "error_body_sha256": "06c7ed90f4cafb054102fec161fd4ae5f371a67be35b756ff49a98d32c3ce69f",
+      "attempts": 1,
+      "batch_id": "20261129T145359792015Z",
+      "target_index": 568,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:57",
+          "source_code": "",
+          "site_name_raw": "PEX (Process Excellence Network)",
+          "site_url_raw": "https://www.processexcellencenetwork.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:57",
+          "source_code": "",
+          "site_name_raw": "PEX (Process Excellence Network)",
+          "site_url_raw": "https://www.processexcellencenetwork.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.prodyovidhi.com/",
+      "final_url": "https://prodyovidhi.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 210257,
+      "sha256": "e7d809b56446bbba9c3669736a04ba58713a228b169b150dc4dc5dfd4379f732",
+      "attempts": 1,
+      "batch_id": "20261129T145359792015Z",
+      "target_index": 569,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:51",
+          "source_code": "",
+          "site_name_raw": "ProdyoVidhi Consulting",
+          "site_url_raw": "https://www.prodyovidhi.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:51",
+          "source_code": "",
+          "site_name_raw": "ProdyoVidhi Consulting",
+          "site_url_raw": "https://www.prodyovidhi.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 210257,
+      "response_sha256": "e7d809b56446bbba9c3669736a04ba58713a228b169b150dc4dc5dfd4379f732",
+      "secret_redactions": [],
+      "archive_byte_count": 210257,
+      "archive_sha256": "e7d809b56446bbba9c3669736a04ba58713a228b169b150dc4dc5dfd4379f732",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145359792015Z/responses/prodyovidhi.com/33d895eae8b799e2.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    }
+  ]
+}
