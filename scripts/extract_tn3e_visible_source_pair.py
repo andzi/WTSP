@@ -124,9 +124,9 @@ manifest={"team_case_code":"TN3E","capture_timestamp_utc":NOW,
  "index_visible_rows":len(idx),"sites_visible_anchors":len(sts),
  "index_duplicate_codes":idxdup,"sites_duplicate_codes":stsdup,
  "codes_only_in_index":sorted(ic-sc),"codes_only_in_sites":sorted(sc-ic),
- "matching_codes":len(ic&sc),"index_declared_search_result_total":194,
- "index_declared_evaluation_counts":{"◎":3,"○":36,"□":78,"△":70,"irrelevant_or_neglected":19},
- "index_declared_evaluation_sum":206,
+ "matching_codes":len(ic&sc),"index_declared_search_result_total":186,
+ "index_declared_evaluation_counts":{"◎":5,"○":18,"□":37,"△":15,"irrelevant_or_neglected":17},
+ "index_declared_evaluation_sum":92,
  "note":"The declared 186 Yahoo search results, top-96 selection, and evaluation subtotal 92 are distinct source claims. This extraction captures visible Index rows and Sites anchors only; it does not invent unshown records."}
 (OUT/"extraction-manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 report=["# TN3E complete visible source-pair extraction","",f"Extraction timestamp (UTC): {NOW}","",
