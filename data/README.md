@@ -348,3 +348,31 @@ The following original response bodies are archived separately from extracted hi
 - Captured bytes are immutable. Later retrievals belong in a new timestamped folder; never overwrite a prior capture.
 
 The capture is documented in [the 29 November activity log](../logs/2026-11-29.md). The archival workflow definitions are in `.github/workflows/archive-remaining-tn3-source-pages.yml` and `.github/workflows/archive-remaining-tn3-documents.yml`.
+
+
+## First machine extraction of the TN3 Index/Sites source pairs (29 November 2026)
+
+The byte-preserved HTML captures have now been extracted into separate, loss-aware JSONL datasets. These are source extractions, not normalized current catalogue records:
+
+- `data/extracted-source-records/<case>/index-records.jsonl`
+- `data/extracted-source-records/<case>/sites-records.jsonl`
+- `data/extracted-source-records/extraction-summary.json`
+
+Coverage from the captured pages:
+
+| Case | Index rows | Sites records |
+|---|---:|---:|
+| TN3D | 139 | 140 |
+| TN3A2 | 95 | 95 |
+| TN3B | 102 | 102 |
+| TN3C | 118 | 118 |
+| TN3E | 63 | 63 |
+| **Total** | **517** | **518** |
+
+Every extracted record has a unique original site code within its source pair. The sole remaining Index/Sites code-set difference is TN3D-132: it is present in the Sites source and absent from the Index source, consistent with the Sites page's explicit note that it was deleted as a duplicate of TN3D-82. No code has been synthesized to force a match.
+
+The Index extraction retains row order, source section anchor, cell text, cell HTML, anchor destinations and the complete row fragment. The Sites extraction retains record order, original code anchor, metadata paragraph, description/note blockquote, following HTML fragments and links. Source captures remain unchanged and authoritative. Some rows have no substantive description blockquote; this is preserved as an empty source field, not filled by inference.
+
+The parser is `scripts/extract_historical_source_pages.py`; the repeatable workflow is `.github/workflows/extract-tn3-historical-records.yml`. Re-run extraction after a new capture only by updating the explicit source mapping in the script. Existing curated files under `data/historical-records/` have not been overwritten.
+
+See [the dated extraction log](../logs/2026-11-29.md) for the capture references and extraction verification.
