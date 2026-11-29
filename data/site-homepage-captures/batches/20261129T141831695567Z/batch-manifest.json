@@ -1,0 +1,253 @@
+{
+  "batch_id": "20261129T141831695567Z",
+  "created_utc": "2026-11-29T14:19:41.885640+00:00",
+  "cursor_start": 10,
+  "cursor_end": 20,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "http://dai1kousha.html.xdomain.jp/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno 113] No route to host>",
+      "attempts": 2,
+      "batch_id": "20261129T141831695567Z",
+      "target_index": 10,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-24",
+          "source_code": "JP-24",
+          "site_name_raw": "Dai-ichi Kousha (Akihiro Katahira)",
+          "site_url_raw": "http://dai1kousha.html.xdomain.jp/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://en.wikibooks.org/",
+      "final_url": "https://en.wikibooks.org/wiki/Main_Page",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 15 Nov 2026 11:53:44 GMT",
+      "etag": null,
+      "byte_count": 103834,
+      "sha256": "fd8ae6a9427cdc4515565a4cb76a917c0297eea27b79e09bd71d923ece33836a",
+      "attempts": 1,
+      "batch_id": "20261129T141831695567Z",
+      "target_index": 11,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-40",
+          "source_code": "TN3B-40",
+          "site_name_raw": "WikiBooks (Open books for an open world)",
+          "site_url_raw": "http://en.wikibooks.org/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141831695567Z/responses/en.wikibooks.org/43cf1986feac006f.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://en.wikipedia.org/",
+      "final_url": "https://en.wikipedia.org/wiki/Main_Page",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 12:42:42 GMT",
+      "etag": null,
+      "byte_count": 260764,
+      "sha256": "65c5f16261f295fb68e0955659df6a1b7b840017c810f35b05ad4743e5d61fe3",
+      "attempts": 1,
+      "batch_id": "20261129T141831695567Z",
+      "target_index": 12,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-02",
+          "source_code": "TN3B-02",
+          "site_name_raw": "Wikipedia",
+          "site_url_raw": "http://en.wikipedia.org/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141831695567Z/responses/en.wikipedia.org/28bf58c9bad182be.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://eric.ed.gov/",
+      "final_url": "https://eric.ed.gov/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 6197,
+      "sha256": "fe8971fa09bcaf538886c3b4f7976fe5343de9add4126ea5bbb7d28e3f95fc98",
+      "attempts": 2,
+      "batch_id": "20261129T141831695567Z",
+      "target_index": 13,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-52",
+          "source_code": "TN3B-52",
+          "site_name_raw": "ERIC (Institute of Education Sciences, U.S. Department of Education)",
+          "site_url_raw": "http://eric.ed.gov/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141831695567Z/responses/eric.ed.gov/28da956d78235f7e.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://etds.lib.ncku.edu.tw/html/index-en.html",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T141831695567Z",
+      "target_index": 14,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-11",
+          "source_code": "TW-11",
+          "site_name_raw": "NCKU (Cheng Kung University) : ETDS (Electronic Theses & Dissertations Service)",
+          "site_url_raw": "http://etds.lib.ncku.edu.tw/html/index-en.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://etds.lib.tku.edu.tw/",
+      "final_url": "https://etds.lib.tku.edu.tw/ETDS/?SchoolID=U0002",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 6586,
+      "sha256": "50e4b35b1ef498e1cde7099e0dc07441fc762535a165b26ec1424ca6e81c9267",
+      "attempts": 1,
+      "batch_id": "20261129T141831695567Z",
+      "target_index": 15,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-19",
+          "source_code": "TW-19",
+          "site_name_raw": "TKU (Tamkang University) : ETDS (Electronic Theses & Dissertations Service)",
+          "site_url_raw": "http://etds.lib.tku.edu.tw/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141831695567Z/responses/etds.lib.tku.edu.tw/03761bc30b0d2f54.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://gebrc.nccu.edu.tw/",
+      "status": "network_error",
+      "error": "<urlopen error timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T141831695567Z",
+      "target_index": 16,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-12",
+          "source_code": "TW-12",
+          "site_name_raw": "NCCU (National Chengchi University) : GEBRC (Global Electronic Business Research Center)",
+          "site_url_raw": "http://gebrc.nccu.edu.tw/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://hatrabbits.com/",
+      "final_url": "https://hatrabbits.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 13:12:21 GMT",
+      "etag": null,
+      "byte_count": 175820,
+      "sha256": "aca3bfb27a11f3f019ef6b6fabf091bdeb4c91dad8ee6b52f71d1febe2477ad7",
+      "attempts": 1,
+      "batch_id": "20261129T141831695567Z",
+      "target_index": 17,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-66",
+          "source_code": "TN3B-66",
+          "site_name_raw": "Hat Rabbits",
+          "site_url_raw": "http://hatrabbits.com/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141831695567Z/responses/hatrabbits.com/1a3845b2be69372b.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://hbr.org/",
+      "final_url": "https://hbr.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "\"mz7hskicoj7dtj\"",
+      "byte_count": 344832,
+      "sha256": "2d591c4a1125c4ac2bdda3659432b0ddba97afbf158651067042aef4a02f1b00",
+      "attempts": 1,
+      "batch_id": "20261129T141831695567Z",
+      "target_index": 18,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-22",
+          "source_code": "TN3B-22",
+          "site_name_raw": "Harvard Business Review",
+          "site_url_raw": "http://hbr.org/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141831695567Z/responses/hbr.org/c6302636d53bed39.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://i3pm.org/",
+      "final_url": "https://i3pm.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 157114,
+      "sha256": "52f545d5d527bc337c5c600a9b82cffe4103a9058652b0dd209aa5960ea44b87",
+      "attempts": 1,
+      "batch_id": "20261129T141831695567Z",
+      "target_index": 19,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DEx-14",
+          "source_code": "DEx-14",
+          "site_name_raw": "I3PM (The International Institute for IP Management)",
+          "site_url_raw": "http://i3pm.org/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141831695567Z/responses/i3pm.org/9a8f8da129008e2b.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}

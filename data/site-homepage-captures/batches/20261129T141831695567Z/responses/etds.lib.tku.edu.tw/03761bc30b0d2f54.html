@@ -1,0 +1,139 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-114123398-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'UA-114123398-1');
+    </script>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><title>
+	
+        電子學位論文服務
+    
+</title>
+    <link href="Content/reset.css" rel="stylesheet" type="text/css" />
+    <link href="Content/layout.css" rel="stylesheet" type="text/css" />
+    <script type="text/JavaScript" src="Scripts/jquery-3.7.0.min.js"></script>
+    <script type="text/JavaScript" src="Scripts/JSON2.js"></script>
+    <script type="text/JavaScript" src="Scripts/jquery.blockUI.js"></script>
+    <script type="text/JavaScript" src="https://cdn.plu.mx/widget-popup.js"></script>
+    <script type="text/JavaScript">
+        $(function () {
+            /*特效示意 */
+            $(".navinner>div").click(function () {
+                $(".navigation_menu ul li ").removeClass('tabmain_active');
+            });
+            $(".navigation_menu ul li ")
+              .mouseover(function () {
+                  $(this).addClass('tabmain_active').siblings('.tabmain_active').removeClass('tabmain_active');
+              })
+            .mouseout(function () {
+                $(this).removeClass('tabmain_active');
+            });
+
+            $("#use_lang_list").bind("change", function () {
+                $.ajax({
+                    type: 'POST',
+                    cache: false,
+                    async: false,
+                    url: '/ETDS/Home/ChangeLang',
+                    data: JSON.stringify({ lang: $(this).val() }),
+                    contentType: "application/json; charset=utf-8",
+                    success: function (data) {
+                        location.reload();
+                    }
+                });
+            });
+        });
+        function blockUI() { $.blockUI({ message: '<h3><img src="/ETDS/Content/Images/ajax-loader_blue.gif" /></h3>' }); }
+    </script>
+</head>
+<body>
+    <div class="bigcontainer">
+        <div class="contentall">
+            <div class="top">
+                <div class="n_selectmenu">
+                    <div class="select_style">
+                        <select id="use_lang_list" name="use_lang_list"><option selected="selected" value="zh-tw">繁體中文版</option>
+<option value="en-us">English Version</option>
+</select>
+                    </div>
+                </div>
+            </div>
+            <div class="sub_adiv">
+                <div class="banner">
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="/ETDS/upload/logo/logo_U0002.jpg?timestamp=20261129221850">
+                </div>
+                <div class="navigation">
+                    <div class="navigation_menu">
+                        <ul>
+                            <li>
+                                <a href="/ETDS/?SchoolID=U0002" id="menu_homepage">首頁</a>
+                            </li>
+                            
+                            <li><a href="/ETDS/ETDSAdmin/SubmitLogin/tku" id="menu_submit">論文提交</a>	</li>
+                            
+                            <li><a href="/ETDS/Home/Browse/tku" id="menu_browser">論文檢索</a></li>
+                            
+                            <li><a href="/ETDS/ETDSAdmin/Login/tku" id="menu_manage">管理者登入</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div>
+                    
+     <script type="text/javascript">
+        $(function () {
+            $('#menu_homepage').addClass('here');
+        });
+    </script>
+    <div class="newsmain_div">
+        <h2>最新消息</h2>
+        
+                    <div class="newslist">
+                        <span class="newslistdot">。&nbsp;</span>
+                        <a href="/ETDS/Home/NewsDetail?nid=2025120001">115學年度第1學期學位論文提交說明</a>
+                    </div>
+                
+                    <div class="newslist">
+                        <span class="newslistdot">。&nbsp;</span>
+                        <a href="/ETDS/Home/NewsDetail?nid=2025070001">論文審查作業時間：上傳電子論文→系所助理初審→圖書館複審整個流程約需3~5個工作天，繳交完畢係指將通過審查的電子論文印製紙本論文後，繳交紙本論文至圖書館及教務處。請自行留意期限(須於學位考試通過後一個月內繳交完畢並至教務處辦理離校手續)，預留審查作業時間。</a>
+                    </div>
+                
+        <div class="morelink"><a href="/ETDS/Home/ShowNews">更多…</a></div>
+    </div>	
+    <div class="newsmain_div">
+        <h2>相關資源</h2>
+        
+                            <div class="newslist">
+                                <span class="newslistdot">。&nbsp;</span>
+                                <a href="https://www.lib.tku.edu.tw/Front/Resources/Study/DissertationSubmission/Page.aspx?id=4XxsUoWQkLo=" target="_blank">學位論文提交與離校手續 Dissertation Submission and School Leaving Procedures</a>
+                            </div>
+                        
+                            <div class="newslist">
+                                <span class="newslistdot">。&nbsp;</span>
+                                <a href="https://sso.tku.edu.tw/csminfo/theses/pdftool/" target="_blank">PDF保全及浮水印設定網頁工具 Security & watermark tool</a>
+                            </div>
+                        
+        <div class="morelink"><a href="/ETDS/Home/ShowDocNews">更多…</a></div>
+    </div>
+
+                </div>
+                <div class="footbg">
+                    <div class="foot">
+                        <span>
+                            <p style="text-align:center"><span style="font-size:14px">如有問題，歡迎洽詢！<br />
+圖書館數位資訊組　(02)2621-5656 轉 2487 或 <a href="mailto:dss@mail.tku.edu.tw">來信</a></span></p>
+			
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
