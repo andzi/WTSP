@@ -86,3 +86,8 @@ The full code-labelled Sites sequence TN3E-01–TN3E-63 is now represented in `d
 ## TN3E Index complete rendered-table audit
 
 The primary Index currently renders 63 unique code-labelled rows in four groups: 6 ◎, 21 ○, 30 □ and 6 deleted. These cover TN3E-01–TN3E-63 exactly. The new code inventory is `data/research-notes/tn3e-index-code-inventory.jsonl`; field-level Index transcription is still pending. The 95/96/92 source counts and the unrendered 14 △ + 1 △－ remain unresolved. The earlier 60-row estimate is superseded. See [TN3E Index complete rendered-table audit](tn3e-index-complete-rendered-table-audit-2026-11-29.md).
+
+
+## TN3E full Index–Sites field comparison
+
+The full 63-row Index dataset is now stored in `data/historical-records/tn3e/index-tn3e.jsonl`. Compared with the 63 Sites records, all codes match; 48 records match on evaluation/name/URL/location/language/roles/search count, and 15 have differences. Differences include URL scheme/path/trailing slash, name spacing, language representation, a role-label typo, and search-count formatting/value. Both page versions remain separate. See [TN3E Index capture and full Sites comparison](tn3e-index-capture-and-full-sites-comparison-2026-11-29.md).
