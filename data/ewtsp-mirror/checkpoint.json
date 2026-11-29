@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://eprints.umm.ac.id/61839/1/pendahuluan.pdf",
-    "https://repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih%20Sudharma%20Tjandra_Perancangan%20prototipe%20versi%20beta-p.pdf?sequence=1&isAllowed=y",
-    "https://media.neliti.com/media/publications/188585-ID-penerapan-metode-5s-dan-perancangan-fasi.pdf",
-    "https://media.neliti.com/media/publications/93821-ID-usulan-perbaikan-kualitas-pelayanan-pada.pdf",
-    "http://repository.wima.ac.id/5261/7/BAB%206.pdf",
-    "http://dosen.univpancasila.ac.id/dosenfile/4295211009143381690509June2015.pdf",
-    "https://repository.uin-suska.ac.id/53567/9/fix.pdf",
-    "http://www.untag-smd.ac.id/files/Perpustakaan_Digital_2/PUBLIC%20POLICY%20Public%20administration%20and%20public%20policy%20102%20Strategic%20Management%20for%20Public%20and%20Non.pdf",
-    "https://e-library.toyota.co.id/e-lib/repository/Lean-Six-Sigma-Approaches-in-Manufacturing-Services-and-Production.pdf",
-    "http://repositorii.urindo.ac.id/repository2/files/original/921702a2970e18d361e9dd3cf0443d96e3664cc7.pdf",
     "http://lib.unnes.ac.id/35102/1/UPLOAD_HENDRAS.pdf",
     "https://industri.fatek.unpatti.ac.id/wp-content/uploads/2019/03/202-Product-Design-and-Development-Karl-T.-Ulrich-Steven-D.-Eppinger-Edisi-6-2015.pdf",
     "https://www.fie.undef.edu.ar/ceptm/wp-content/uploads/2021/08/manualTrizLicRequena.pdf",
@@ -1554,6 +1544,7 @@
     "http://digital.csic.es/bitstream/10261/10212/1/AC111_1_Lozano%20Suaza.pdf?origin=publication_detail",
     "http://dl.ifip.org/db/conf/ifip5-4/cai2008/RegazzoniN08.pdf",
     "http://dl.lib.uom.lk/bitstream/handle/123/16638/TH4391-2.pdf?sequence=2&isAllowed=y",
+    "http://dosen.univpancasila.ac.id/dosenfile/4295211009143381690509June2015.pdf",
     "http://dsp.tecnalia.com/bitstream/handle/11556/1006/jmse-08-00823.pdf?sequence=1&isAllowed=y",
     "http://earsiv.cankaya.edu.tr:8080/xmlui/bitstream/handle/20.500.12416/4741/%C3%87elebi%20Yaz%C4%B1c%C4%B1o%C4%9Flu%2C%20N.%20Mine.pdf?sequence=1&isAllowed=y",
     "http://elearning.kocw.net/document/wcu/2012/JunNam/LeeBongKee_04/02_5_TRIZ.pdf",
@@ -1596,10 +1587,12 @@
     "http://real.mtak.hu/93337/1/Deutsch_Hoffer_konyv.pdf",
     "http://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
     "http://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1",
+    "http://repositorii.urindo.ac.id/repository2/files/original/921702a2970e18d361e9dd3cf0443d96e3664cc7.pdf",
     "http://repositorio.udlap.mx/xmlui/bitstream/handle/123456789/13316/Manuscript.pdf?sequence=1&isAllowed=y",
     "http://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
     "http://repository.ubaya.ac.id/4315/13/Aplikasi%20Metode%20TRIZ%20dalam%20Upaya%20Perbaikan%20Kualitas%20Layanan_2013.pdf",
     "http://repository.unsada.ac.id/635/1/PENGEMBANGAN%20PRODUK%20GANTUNGAN%20KUNCI%20%20DENGAN%20METODE%20TRIZ%20UNTUK%20MENINGKATKAN%20PENJUALAN%20PRODUK.pdf",
+    "http://repository.wima.ac.id/5261/7/BAB%206.pdf",
     "http://scholar.unand.ac.id/49015/32/04.%20Daftar%20Pustaka.pdf",
     "http://search.shamaa.org/PDF/Articles/EGJfeau/JfeauVol32No4P2Y2016/jfeau_2016-v32-n4-p2_463-539.pdf",
     "http://sites.cjcu.edu.tw/wSiteFile/File/C0200/1611041456023%E5%AA%92%E9%AB%94%E7%B3%BB%E9%99%B3%E7%82%AB%E5%8A%A9%E5%8A%A9%E7%90%86%E6%95%99%E6%8E%88.pptx",
@@ -1651,6 +1644,7 @@
     "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
     "http://www.singep.org.br/4singep/resultado/684.pdf",
     "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
+    "http://www.untag-smd.ac.id/files/Perpustakaan_Digital_2/PUBLIC%20POLICY%20Public%20administration%20and%20public%20policy%20102%20Strategic%20Management%20for%20Public%20and%20Non.pdf",
     "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
     "http://www.uv.mx/personal/ermeneses/files/2019/02/Clase10-TRIZ_parte1.pdf",
     "http://www.uv.mx/personal/ermeneses/files/2019/02/TRIZ-contradicciones.pdf",
@@ -1680,7 +1674,9 @@
     "https://dspace.uii.ac.id/bitstream/handle/123456789/16579/06%20daftar%20pustaka.pdf?sequence=12&isAllowed=y",
     "https://dtk.tankonyvtar.hu/xmlui/bitstream/handle/123456789/7577/G3_02_fejlesztes_modszertani_ismeretek.pdf?sequence=1&isAllowed=y",
     "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y",
+    "https://e-library.toyota.co.id/e-lib/repository/Lean-Six-Sigma-Approaches-in-Manufacturing-Services-and-Production.pdf",
     "https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf",
+    "https://eprints.umm.ac.id/61839/1/pendahuluan.pdf",
     "https://eprints.uns.ac.id/9139/1/80812207200909511.pdf",
     "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
     "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
@@ -1701,6 +1697,8 @@
     "https://lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf",
     "https://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
     "https://matriz.org/wp-content/uploads/2020/10/MATRIZ-Online-Forum-2020-Report-VS.pdf",
+    "https://media.neliti.com/media/publications/188585-ID-penerapan-metode-5s-dan-perancangan-fasi.pdf",
+    "https://media.neliti.com/media/publications/93821-ID-usulan-perbaikan-kualitas-pelayanan-pada.pdf",
     "https://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1",
     "https://nptel.ac.in/content/storage2/courses/107108010/mod01/lec01.pdf",
     "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
@@ -1723,6 +1721,8 @@
     "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
     "https://repositorio.unesp.br/bitstream/handle/11449/139271/000865344.pdf?sequence=1&isAllowed=y",
     "https://repository.telkomuniversity.ac.id/pustaka/files/147837/dp/perancangan-desain-alat-bantu-jongkok-pada-toilet-duduk-menggunakan-metode-integrasi-design-around-dan-theory-of-inventive-problem-solving-triz-.pdf",
+    "https://repository.uin-suska.ac.id/53567/9/fix.pdf",
+    "https://repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih%20Sudharma%20Tjandra_Perancangan%20prototipe%20versi%20beta-p.pdf?sequence=1&isAllowed=y",
     "https://repub.eur.nl/pub/78752/Proefschrift-Reitsma-final-version.pdf",
     "https://research.tue.nl/files/93355511/633595.pdf",
     "https://research.utwente.nl/files/5363133/full_immersion.pdf",
@@ -12032,6 +12032,30 @@
       "last_modified": "Mon, 29 Jul 2019 15:56:33 GMT",
       "etag": "0c204982a8e65ba049e7893e370f6ce2",
       "kind": "asset"
+    },
+    "https://repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih%20Sudharma%20Tjandra_Perancangan%20prototipe%20versi%20beta-p.pdf?sequence=1&isAllowed=y": {
+      "url": "https://repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih%20Sudharma%20Tjandra_Perancangan%20prototipe%20versi%20beta-p.pdf?sequence=1&isAllowed=y",
+      "final_url": "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/download",
+      "path": "eWTSP/_linked-assets/repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih Sudharma Tjandra_Perancangan prototipe versi beta-p__q_7a79c1490e.pdf",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 342498,
+      "sha256": "afb700ddbbd8e6a2369ac81de5881d2dfd851c3d338f30d2affe969fd966c6b2",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
+    },
+    "https://repository.uin-suska.ac.id/53567/9/fix.pdf": {
+      "url": "https://repository.uin-suska.ac.id/53567/9/fix.pdf",
+      "final_url": "https://repository.uin-suska.ac.id/53567/9/fix.pdf",
+      "path": "eWTSP/_linked-assets/repository.uin-suska.ac.id/53567/9/fix.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 4649757,
+      "sha256": "24b13e7a0b785e0085b419c979094d36e63aa6d6a2fac2ae9fc8264b0118ec70",
+      "last_modified": "Sun, 08 Aug 2021 14:34:48 GMT",
+      "etag": "15c4ea4f359a448848b5abb9ba937d13",
+      "kind": "asset"
     }
   },
   "failures": [
@@ -12690,15 +12714,47 @@
     {
       "url": "http://digilib.its.ac.id/public/ITS-Undergraduate-12645-Paper.pdf",
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://eprints.umm.ac.id/61839/1/pendahuluan.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://media.neliti.com/media/publications/188585-ID-penerapan-metode-5s-dan-perancangan-fasi.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://media.neliti.com/media/publications/93821-ID-usulan-perbaikan-kualitas-pelayanan-pada.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "http://repository.wima.ac.id/5261/7/BAB%206.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "http://dosen.univpancasila.ac.id/dosenfile/4295211009143381690509June2015.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "http://www.untag-smd.ac.id/files/Perpustakaan_Digital_2/PUBLIC%20POLICY%20Public%20administration%20and%20public%20policy%20102%20Strategic%20Management%20for%20Public%20and%20Non.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://e-library.toyota.co.id/e-lib/repository/Lean-Six-Sigma-Approaches-in-Manufacturing-Services-and-Production.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "http://repositorii.urindo.ac.id/repository2/files/original/921702a2970e18d361e9dd3cf0443d96e3664cc7.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T16:16:57.632599+00:00",
+  "updated_utc": "2026-11-29T16:17:08.224715+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 293,
-    "captures": 796,
-    "failures": 164
+    "remaining": 283,
+    "captures": 798,
+    "failures": 172
   },
   "failure_retry_passes": 0
 }
