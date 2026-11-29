@@ -19,6 +19,7 @@ from urllib.request import Request, urlopen
 QUEUE_PARTS = [
     Path("data/research-queues/homepage-capture-occurrences-part1.json"),
     Path("data/research-queues/homepage-capture-occurrences-part2.json"),
+    Path("data/research-queues/homepage-capture-occurrences-part3.json"),
 ]
 STATE_DIR = Path("data/site-homepage-state")
 STATE_FILE = STATE_DIR / "checkpoint.json"
@@ -81,7 +82,7 @@ def build_state():
     grouped = {}
     rejected = []
     for row in occurrences:
-        raw = row.get("site_url_raw", "")
+        raw = row.get("capture_url_candidate") or row.get("site_url_raw", "")
         normalized, reason = normalize_candidate(raw)
         if not normalized:
             rejected.append({"reason": reason, "occurrence": row})
@@ -106,6 +107,55 @@ def build_state():
         },
         "results": [],
     }
+
+
+
+def occurrence_key(row):
+    return tuple(str(row.get(k) or "") for k in (
+        "source_dataset", "historical_record_id", "source_code",
+        "site_url_raw", "capture_url_candidate"
+    ))
+
+
+def merge_new_occurrences(state):
+    """Append newly imported source occurrences without moving the cursor."""
+    all_rows = load_occurrences()
+    grouped = {}
+    rejected = []
+    for row in all_rows:
+        candidate = row.get("capture_url_candidate") or row.get("site_url_raw", "")
+        normalized, reason = normalize_candidate(candidate)
+        if not normalized:
+            rejected.append({"reason": reason, "occurrence": row})
+        else:
+            grouped.setdefault(normalized, []).append(row)
+
+    known_targets = set(state.get("queue", []))
+    by_url = state.setdefault("occurrences_by_url", {})
+    for url in sorted(grouped):
+        existing = by_url.setdefault(url, [])
+        seen = {occurrence_key(x) for x in existing}
+        for row in grouped[url]:
+            key = occurrence_key(row)
+            if key not in seen:
+                existing.append(row)
+                seen.add(key)
+        if url not in known_targets:
+            state["queue"].append(url)
+            known_targets.add(url)
+
+    rejected_existing = state.setdefault("rejected_url_occurrences", [])
+    rejected_seen = {occurrence_key(x.get("occurrence", {})) for x in rejected_existing}
+    for item in rejected:
+        key = occurrence_key(item.get("occurrence", {}))
+        if key not in rejected_seen:
+            rejected_existing.append(item)
+            rejected_seen.add(key)
+
+    state["counts"]["source_url_occurrences"] = len(all_rows)
+    state["counts"]["valid_unique_targets"] = len(state["queue"])
+    state["counts"]["rejected_occurrences"] = len(rejected_existing)
+    state["complete"] = int(state.get("cursor", 0)) >= len(state["queue"])
 
 
 def fetch(url):
@@ -211,6 +261,7 @@ def main():
 
     state["counts"].setdefault("redacted_response_bodies", 0)
     state["counts"].setdefault("redacted_token_occurrences", 0)
+    merge_new_occurrences(state)
     queue = state["queue"]
     cursor = int(state.get("cursor", 0))
     batch_id = STAMP
