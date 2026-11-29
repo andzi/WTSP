@@ -86,12 +86,12 @@ This is a distinct, earlier source artifact. Do not merge its observations into 
 ## TN2F full visible source pair
 
 - `historical-records/tn2f/index-tn2f.jsonl` — all 44 visible Index rows, TN2F-01 through TN2F-44, in source order.
-- `historical-records/tn2f/sites-tn2f.jsonl` — all 44 matching Sites anchors, TN2F-01 through TN2F-44, in source order. Metadata is captured; narrative/form transcription remains partial.
+- `historical-records/tn2f/sites-tn2f.jsonl` — all 44 matching Sites anchors, TN2F-01 through TN2F-44, in source order. Metadata is captured for all 44; seven description-bearing entries (-04, -06, -07, -11, -12, -15, -29) now have transcribed_unverified raw_description text. The seven editorial summaries remain separate under D-017; TN2F-06/-07 forms and close introductions remain to be captured.
 - [TN2F full visible-pair import quality report](../docs/research-reports/tn2f-full-import-quality-2026-11-29.md).
 
 **Count clarification:** the source page's aggregate 68 includes 24 △ country-worthy candidates, but the paired World Catalog Index/Sites tables display only 44 ◎/○/□ records (7 ◎, 10 ○, 27 □). The Index top summary instead states 6 ◎ and 11 ○. Preserve both counts and do not invent 24 missing anchors.
 
-- Seven editorial, non-verbatim summaries of TN2F narratives/forms: `research-notes/tn2f-site-description-summaries.jsonl` (TN2F-04, -06, -07, -11, -12, -15 and -29). Writer/date and related form attribution are preserved; raw historical descriptions are not overwritten.
+- Seven separate editorial, non-verbatim summaries of TN2F narratives/forms (not substitutes for historical source text): `research-notes/tn2f-site-description-summaries.jsonl` (TN2F-04, -06, -07, -11, -12, -15 and -29). Writer/date and related form attribution are preserved; raw historical descriptions are not overwritten.
 
 ## TN2F cross-reference subset
 
