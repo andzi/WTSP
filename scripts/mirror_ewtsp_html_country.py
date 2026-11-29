@@ -17,6 +17,9 @@ COUNTRIES = {
     "RUL": {"country": "Russia Region", "folder": "eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru", "files": ["Index-RUL.html", "Sites-RUL.html"]},
     "UK": {"country": "United Kingdom", "folder": "eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk", "files": ["Index-UK.html", "Sites-UK.html"]},
     "DE": {"country": "Germany", "folder": "eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de", "files": ["Index-DE.html", "Sites-DE.html"]},
+    "KR": {"country": "South Korea", "folder": "eWTSP-Outputs/eWTSP-D-Asia", "files": ["eWTSP-Output-D-kr-Korea-240429.html"], "crawl_links": False},
+    "TW": {"country": "Taiwan", "folder": "eWTSP-Outputs/eWTSP-D-Asia", "files": ["eWTSP-Output-D-tw-Taiwan-230716.html"], "crawl_links": False},
+    "MENA": {"country": "MENA Arabic Region", "folder": "eWTSP-Outputs/eWTSP-C-MidEast", "files": ["eWTSP-Outputs-C-MENA-230829.html"], "crawl_links": False},
 }
 OUT = Path("eWTSP-html")
 STATE_DIR = Path("data/ewtsp-html-mirror")
@@ -135,7 +138,8 @@ def main():
                 "last_modified": meta["last_modified"]
             }
             parser = HTMLLinks()
-            parser.feed(body.decode("utf-8", errors="replace"))
+            if cfg.get("crawl_links", True):
+                parser.feed(body.decode("utf-8", errors="replace"))
             for href in parser.hrefs:
                 if not href or href.startswith(("#", "mailto:", "javascript:", "data:", "tel:")):
                     continue
@@ -185,7 +189,8 @@ def main():
         if updated != html:
             path.write_text(updated, encoding="utf-8")
         parser = HTMLLinks()
-        parser.feed(updated)
+        if cfg.get("crawl_links", True):
+            parser.feed(updated)
         for href in parser.hrefs:
             if not href or href.startswith(("#", "mailto:", "javascript:", "data:", "tel:")):
                 continue
