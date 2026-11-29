@@ -2,16 +2,49 @@
   "country_code": "RUL",
   "country": "Russia Region",
   "folder_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/",
-  "queue": [
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html"
-  ],
+  "queue": [],
   "queued": [
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/SiteIntro-RUL-01-AltshullerFoundation.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html"
   ],
-  "done": [],
-  "records": {},
+  "done": [
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/SiteIntro-RUL-01-AltshullerFoundation.html",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html"
+  ],
+  "records": {
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+      "path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 66186,
+      "sha256": "e064ec45c19a0f4bd58f69803c1ae3d60c3e55a519cfee60bc94b63dee5bdfee",
+      "last_modified": "Thu, 23 Mar 2023 05:06:18 GMT"
+    },
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html",
+      "path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html",
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 71299,
+      "sha256": "eda52ef689ca2aa885897c86a30e636c50f387cf86738a0fb1ed3c3ed5032522",
+      "last_modified": "Tue, 01 Dec 2020 15:21:11 GMT"
+    },
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/SiteIntro-RUL-01-AltshullerFoundation.html": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/SiteIntro-RUL-01-AltshullerFoundation.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/SiteIntro-RUL-01-AltshullerFoundation.html",
+      "path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/SiteIntro-RUL-01-AltshullerFoundation.html",
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 14845,
+      "sha256": "899533f185cc463cddbe9304f4aeace99c90d7196732c5e905eb4350fc8eb4aa",
+      "last_modified": "Fri, 20 Nov 2020 09:40:36 GMT"
+    }
+  },
   "failures": [],
   "skipped_links": [],
   "prior_attempts": [
@@ -29,5 +62,17 @@
       ],
       "reason": "Initial path mapping used incorrect folder suffix; corrected after following official WTSP SiteIntro link."
     }
-  ]
+  ],
+  "updated_utc": "2026-11-29T21:35:48.386662+00:00",
+  "last_batch": {
+    "processed": 3,
+    "remaining": 0,
+    "captured_html": 3,
+    "failures": 0
+  },
+  "verification": {
+    "unresolved_same_country_html_links": [],
+    "rewritten_local_html_links": 48,
+    "complete": true
+  }
 }
