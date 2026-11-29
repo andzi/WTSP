@@ -168,3 +168,8 @@ The complete visible Index/Sites pair is transcribed at `data/historical-records
 ## TN3B complete visible historical source-pair transcription — 29 November 2026
 
 The complete visible Index/Sites pair is transcribed at `data/historical-records/tn3b/`: 97 Index rows and 99 Sites anchors. All 97 Index codes match; TN3B-09 and TN3B-15 are Sites-only. The Index's stated Yahoo result total of 194 and evaluation subtotal of 189 differ by five; the discrepancy is preserved unresolved. Raw row/block HTML fragments are retained alongside extracted text. See `data/historical-records/tn3b/extraction-report.md`.
+
+
+## TN3C complete visible historical source-pair transcription — 29 November 2026
+
+The complete visible Index/Sites pair is transcribed at `data/historical-records/tn3c/`: 99 Index rows and 99 Sites anchors, with all 99 codes matching. The Index's stated Yahoo result total of 194 and evaluation subtotal of 206 differ by 12 (subtotal excess); the discrepancy is preserved unresolved. Raw row/block HTML fragments are retained alongside extracted text. See `data/historical-records/tn3c/extraction-report.md`.
