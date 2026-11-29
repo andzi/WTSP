@@ -1,0 +1,77 @@
+name: Archive remaining TN3 source pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/archive-remaining-tn3-source-pages.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wtsp-remaining-tn3-source-archive
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Download original HTML response bodies
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, time
+          from datetime import datetime, timezone
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          from urllib.parse import urlparse
+
+          sources = {
+              "TN3A2/Index-TN3A2.html": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html",
+              "TN3A2/Sites-TN3A2.html": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Sites-TN3A2.html",
+              "TN3B/Index-TN3B.html": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/Index-TN3B.html",
+              "TN3B/Sites-TN3B.html": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/Sites-TN3B.html",
+              "TN3C/Index-TN3C.html": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html",
+              "TN3C/Sites-TN3C.html": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html",
+              "TN3E/Index-TN3E.html": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html",
+              "TN3E/Sites-TN3E.html": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html",
+          }
+          now = datetime.now().astimezone()
+          folder = now.astimezone(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+          root = Path("data/source-captures/tn3-remaining") / folder
+          root.mkdir(parents=True, exist_ok=False)
+          manifest = {"capture_timestamp_local": now.isoformat(), "capture_timestamp_utc": folder,
+                      "contributor": "Toru Nakagawa", "capture_method": "byte-preserving HTTP response-body download",
+                      "files": []}
+          for rel, url in sources.items():
+              req = Request(url, headers={"User-Agent": "WTSP-source-archive/1.0"})
+              with urlopen(req, timeout=90) as response:
+                  body = response.read()
+                  info = {"path": str(root / rel), "requested_url": url, "final_url": response.geturl(),
+                          "http_status": response.status, "content_type": response.headers.get("Content-Type"),
+                          "last_modified": response.headers.get("Last-Modified"), "etag": response.headers.get("ETag"),
+                          "byte_count": len(body), "sha256": hashlib.sha256(body).hexdigest()}
+              target = root / rel
+              target.parent.mkdir(parents=True, exist_ok=True)
+              target.write_bytes(body)
+              manifest["files"].append(info)
+              print(f'{rel}: {len(body)} bytes sha256={info["sha256"]}')
+          (root / "capture-manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+          print(f"Archived {len(manifest['files'])} original source pages at {root}")
+          PY
+      - name: Commit archive
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/source-captures/tn3-remaining/
+          git commit -m "Archive remaining TN3 source pages"
+          git pull --rebase origin main
+          git push
