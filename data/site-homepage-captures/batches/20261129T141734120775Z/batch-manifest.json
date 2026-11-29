@@ -1,0 +1,265 @@
+{
+  "batch_id": "20261129T141734120775Z",
+  "created_utc": "2026-11-29T14:18:28.626013+00:00",
+  "cursor_start": 0,
+  "cursor_end": 10,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "http://asq.org/",
+      "final_url": "http://asq.org/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5451,
+      "error_body_sha256": "cd7917b21c34fa06b51eb7b10b96ae286099efab49237b76b0062838f1b764f1",
+      "attempts": 1,
+      "batch_id": "20261129T141734120775Z",
+      "target_index": 0,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-10",
+          "source_code": "TN3B-10",
+          "site_name_raw": "ASQ (American Society for Quality)",
+          "site_url_raw": "http://asq.org/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://bionicinspiration.org/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T141734120775Z",
+      "target_index": 1,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-08",
+          "source_code": "DE-08",
+          "site_name_raw": "Bionic Inspiration.org (by Michael Sattler)",
+          "site_url_raw": "http://bionicinspiration.org/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://blog.hubspot.com/",
+      "final_url": "https://blog.hubspot.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Thu, 26 Nov 2026 20:27:46 GMT",
+      "etag": null,
+      "byte_count": 368060,
+      "sha256": "52c13082d2e065575f6990ee8595a9cf349c9e28070fe3b109210636aa13cd70",
+      "attempts": 1,
+      "batch_id": "20261129T141734120775Z",
+      "target_index": 2,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-85",
+          "source_code": "TN3B-85",
+          "site_name_raw": "Hub Spot",
+          "site_url_raw": "http://blog.hubspot.com/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141734120775Z/responses/blog.hubspot.com/b0cb319f042f73e7.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://blog.iqmatrix.com/",
+      "final_url": "http://blog.iqmatrix.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12175,
+      "sha256": "53953c7bccdcd98a075ec7f91401aad4151619455f607d8697cf7ca9a9544538",
+      "attempts": 1,
+      "batch_id": "20261129T141734120775Z",
+      "target_index": 3,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-14",
+          "source_code": "TN3B-14",
+          "site_name_raw": "IQ Matrix: 300+ self-growing mind maps (Adam Sicinski)",
+          "site_url_raw": "http://blog.iqmatrix.com"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141734120775Z/responses/blog.iqmatrix.com/4b5d61ed0b9c5eb0.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://careerfoundry.com/",
+      "final_url": "http://careerfoundry.com/en/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 135006,
+      "sha256": "9a288b8642915ffd4313deaf770075d20e313e2945598789b306d98d66e886d8",
+      "attempts": 1,
+      "batch_id": "20261129T141734120775Z",
+      "target_index": 4,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-86",
+          "source_code": "TN3B-86",
+          "site_name_raw": "Career Foundry",
+          "site_url_raw": "http://careerfoundry.com/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141734120775Z/responses/careerfoundry.com/0e332481353acca9.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://citeseerx.ist.psu.edu/",
+      "final_url": "https://web.archive.org/web/20251230112235/https://citeseerx.ist.psu.edu//",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 570626,
+      "sha256": "6724ed999f6a745a9ae9471cfda3df588fbf230578afb2ddf1d11af2cd20ce60",
+      "attempts": 1,
+      "batch_id": "20261129T141734120775Z",
+      "target_index": 5,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-27",
+          "source_code": "TN3B-27",
+          "site_name_raw": "Cite Seer X",
+          "site_url_raw": "http://citeseerx.ist.psu.edu/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141734120775Z/responses/web.archive.org/a9d92af588c45eba.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://creativeproblemsolving.com/",
+      "final_url": "https://creativeproblemsolving.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Wed, 21 Aug 2024 18:44:45 GMT",
+      "etag": "\"2873-62035efa101d0\"",
+      "byte_count": 10355,
+      "sha256": "7285cac71ac95aa239bb8f85b9625ab8fbb25bcb04f0a2d31bc00946c839cdcd",
+      "attempts": 1,
+      "batch_id": "20261129T141734120775Z",
+      "target_index": 6,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-47",
+          "source_code": "TN3B-47",
+          "site_name_raw": "Creative Problem Solving (Resources for CPS Practitioners by OmniSkills, LLC)",
+          "site_url_raw": "http://creativeproblemsolving.com/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141734120775Z/responses/creativeproblemsolving.com/8b68c649fc9a5e26.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://csxstatic.ist.psu.edu/home",
+      "final_url": "https://web.archive.org/web/20260308041659/https://csxstatic.ist.psu.edu/home",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 141869,
+      "sha256": "f96ab74bf0ceadc51a122ea3652dc0ba2dc089e75325fa97598cb6a857c99c62",
+      "attempts": 1,
+      "batch_id": "20261129T141734120775Z",
+      "target_index": 7,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-27",
+          "source_code": "TN3D-27",
+          "site_name_raw": "CiteSeerX",
+          "site_url_raw": "http://csxstatic.ist.psu.edu/home"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141734120775Z/responses/web.archive.org/e7d019332a8e04dc.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://ctb.ku.edu/",
+      "final_url": "https://ctb.ku.edu/en",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 07:01:31 GMT",
+      "etag": "\"1795935691\"",
+      "byte_count": 65408,
+      "sha256": "9be3e5309e1888cddd65045f6f24c9fbe563c2c78e2f3561164fc4b81b2970a3",
+      "attempts": 1,
+      "batch_id": "20261129T141734120775Z",
+      "target_index": 8,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-19",
+          "source_code": "TN3B-19",
+          "site_name_raw": "Community Tool Box (Center for Community Health and Development, the University of Kansas)",
+          "site_url_raw": "http://ctb.ku.edu/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T141734120775Z/responses/ctb.ku.edu/3c33ce68a3592be8.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://cyberleninka.org/",
+      "status": "network_error",
+      "error": "<urlopen error timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T141734120775Z",
+      "target_index": 9,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DEx-01",
+          "source_code": "DEx-01",
+          "site_name_raw": "CyberLeninka (CyberLeninka Open Science Hub)",
+          "site_url_raw": "http://cyberleninka.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-81",
+          "source_code": "TN3B-81",
+          "site_name_raw": "CyberLeninka Open Science Hub",
+          "site_url_raw": "http://cyberleninka.org/"
+        }
+      ]
+    }
+  ]
+}
