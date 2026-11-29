@@ -205,3 +205,12 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 
 - `historical-records/de/neglected-sites-2022.jsonl` — 14 separate rows from the Germany manuscript's “Websites Neglected (△ or －)” table. The source assigns no site codes and omits descriptions; the placeholder “##” is retained and original_site_code remains null.
 - [Germany neglected-sites capture report](../docs/research-reports/de-neglected-sites-capture-2026-11-29.md).
+
+
+## United Kingdom TRIZ and Around-TRIZ Sites — Stage 4b (2022)
+
+- `historical-records/uk/index-uk-local-2022.jsonl` — 29 local UK-coded rows: 15 TRIZ (A) and 14 Around-TRIZ (C).
+- `historical-records/uk/sites-uk-2022.jsonl` — 29 corresponding site-description records, summarized non-verbatim.
+- Published Index-UK.html contains 79 rows: the 29 local UK codes plus 50 external TN2A/TN2F/TN3-coded cross-reference rows. The 50 external rows are not merged into the local dataset; separate relationship capture remains pending.
+- Index-UK is updated 16 Dec 2022, while Sites-UK footer remains 2 Mar 2022. Evaluation/role differences (UK-01, UK-04/05, UK-20, UK-22) are preserved by component.
+- [UK Stage 4b source-pair report](../docs/research-reports/uk-stage4b-source-pair-capture-2026-11-29.md).
