@@ -53,7 +53,7 @@
 |---|---:|
 | Country / region records | 15 |
 | Captured HTML files | 28 |
-| Captured HTML bytes | 1,666,? |
+| Captured HTML bytes | 1,924,496 |
 | External website-link references (sum across files; not deduplicated) | 982 |
 | Distinct external host references (sum of per-file distinct counts; not deduplicated across files) | 805 |
 | Document-file link references (not deduplicated) | 60 |
