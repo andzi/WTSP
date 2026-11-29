@@ -44,6 +44,8 @@ jobs:
           set -u
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git lfs install --local
+          git lfs track "*.mp4" "*.mov" "*.mp3" "*.wav" "*.avi" "*.m4v"
           batch=0
           while true; do
             batch=$((batch + 1))
