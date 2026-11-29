@@ -235,3 +235,6 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 
 - `relationships/mindtools-alias-candidate-2022.jsonl` — source-explicit cross-reference cluster for MindTools codes TN3A-04, TN3A2-22, TN3B-34 and TN3D-43. It is a strong same-site candidate, not a canonical merge; three target case records remain uncaptured.
 - [MindTools cross-catalog identity candidate report](../docs/research-reports/mindtools-cross-catalog-identity-candidate-2026-11-29.md).
+
+
+**TN3B targeted subset update (2026-11-29):** The TN3B Index subset now contains 10 records: four earlier TN2A cross-reference records plus six records added from the UK Index audit (TN3B-34, -30, -59, -45, -78, -77). TN3B-45, -59, -77 and -78 appear in the source's deleted-from-World-Catalogs section; TN3B-77 has a UK-vs-USA location discrepancy between the UK and TN3B indexes. This remains a partial TN3B import. See [UK cross-catalog resolution report](../docs/research-reports/uk-index-cross-catalog-resolution-2026-11-29.md).
