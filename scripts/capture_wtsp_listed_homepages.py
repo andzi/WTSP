@@ -274,7 +274,17 @@ def main():
         if state.get("schema_version") == 1:
             write_json(STATE_DIR / "checkpoint-v1-invalid-url-regex.json", state)
             state = build_state()
-        elif state.get("schema_version") != 2:
+        elif state.get("schema_version") == 2:
+            legacy_index = state.pop("occurrences_by_url", {})
+            target_index = {
+                url: [project_occurrence(row) for row in rows]
+                for url, rows in legacy_index.items()
+            }
+            write_compact_json(TARGET_INDEX_FILE, target_index)
+            for event in state.get("results", []):
+                event.pop("source_occurrence_refs", None)
+            state["schema_version"] = 3
+        elif state.get("schema_version") != 3:
             raise RuntimeError("Checkpoint schema mismatch; refusing to overwrite.")
     else:
         state = build_state()
@@ -295,16 +305,9 @@ def main():
         body, info = fetch(url)
         info["batch_id"] = batch_id
         info["target_index"] = index
-        info["source_occurrence_count"] = len(state["occurrences_by_url"].get(url, []))
-        info["source_occurrence_refs"] = [
-            {
-                "source_dataset": x.get("source_dataset"),
-                "historical_record_id": x.get("historical_record_id"),
-                "source_code": x.get("source_code"),
-                "site_name_raw": x.get("site_name_raw"),
-                "site_url_raw": x.get("site_url_raw"),
-            } for x in state["occurrences_by_url"].get(url, [])
-        ]
+        target_index = json.loads(TARGET_INDEX_FILE.read_text(encoding="utf-8"))
+        info["source_occurrence_count"] = len(target_index.get(url, []))
+        info["source_occurrence_refs"] = target_index.get(url, [])
 
         if body is None:
             events.append(info)
@@ -357,9 +360,9 @@ def main():
     state["cursor"] = stop
     state["updated_utc"] = datetime.now(timezone.utc).isoformat()
     state["last_batch_id"] = batch_id
-    state["results"].extend(events)
+    state["results"].extend({k: v for k, v in event.items() if k != "source_occurrence_refs"} for event in events)
     state["complete"] = stop >= len(queue)
-    write_json(STATE_FILE, state)
+    write_compact_json(STATE_FILE, state)
 
     print("CHECKPOINT", json.dumps({
         "cursor": state["cursor"], "total_targets": len(queue),
