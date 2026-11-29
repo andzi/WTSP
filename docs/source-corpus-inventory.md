@@ -257,3 +257,8 @@ The Taiwan Stage 3a count claims are recorded separately in `data/research-notes
 The Malaysia source manuscript is listed at Stage 4b in the unfinished-manuscript index. The revised Index-MY.html contains 18 records (MY-01–MY-18), last updated 27 Apr 2023. The Sites-MY.html page contains five visible descriptions (MY-01, MY-02, MY-05, MY-06 and MY-07) and its footer says last updated 6 Jun 2020. Its editor note claims six ◎○□ records, while the actual page contains five and the Index has one ◎ plus four □. This count mismatch is preserved.
 
 The 2023 Source Documents register says both Index-MY and Sites-MY were revised by 7 May 2023, but the Sites page's own version metadata still says 2020. The separate MyTRIZ full Site Introduction is updated 27 Apr 2023 and includes the 2022 Annual Report; it must not be conflated with Sites-MY.html. See [Malaysia Stage 4b capture report](research-reports/my-stage4b-import-quality-2026-11-29.md).
+
+
+## Malaysia Stage 4b — World Catalog integration check
+
+A2 and A2P both include MY-01 (◎). Searches of their rendered pages did not find MY-02, MY-05, MY-06 or MY-07 (the four □ sites). The A parent page marks A3/A3P under construction. Thus the Malaysia source set has evidence of partial Stage 5 integration for MY-01, while the four □ entries are not evidenced as integrated into a published A3 component. The 13 △ entries remain country-catalog material. Machine-readable comparison: `data/research-notes/my-stage4b-world-integration-check.jsonl`; see [Malaysia Stage 4b report](research-reports/my-stage4b-import-quality-2026-11-29.md).
