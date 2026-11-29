@@ -38,6 +38,7 @@ This repository is an independent working project informed by the original WTSP.
 - [TN2F full visible-pair import quality report](docs/research-reports/tn2f-full-import-quality-2026-11-29.md)
 - [Optional owner close-introduction capture report](docs/research-reports/owner-site-introduction-capture-2026-11-29.md)
 - [Unfinished WTSP source-manuscript register capture report](docs/research-reports/unfinished-manuscripts-register-2026-11-29.md)
+- [South Korea Stage 3a source capture report](docs/research-reports/kr-stage3a-import-quality-2026-11-29.md)
 - [JSON Schemas](schemas/)
 - [Pilot historical and current data](data/README.md)
 - [Source register](sources/source-register.md)
