@@ -11,15 +11,15 @@ on:
       country:
         description: First country/region in the sequence
         required: true
-        default: "JP"
+        default: "HU"
         type: choice
-        options: [JP, CN, MY, RUL, UK, DE, KR, TW, MENA, AT, CZ, FI, GR]
+        options: [HU, IE, JP, CN, MY, RUL, UK, DE, KR, TW, MENA, AT, CZ, FI, GR]
       country_count:
         description: Number of consecutive countries to process
         required: true
         default: "5"
         type: choice
-        options: ["5", "13"]
+        options: ["5", "15"]
       batch_size:
         description: HTML pages per durable checkpoint (1–10)
         required: false
@@ -57,7 +57,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python -c "from pathlib import Path; p=Path('scripts/mirror_ewtsp_html_country.py'); compile(p.read_text(encoding='utf-8'), str(p), 'exec')"
 
-          COUNTRIES=(JP CN MY RUL UK DE KR TW MENA AT CZ FI GR)
+          COUNTRIES=(HU IE JP CN MY RUL UK DE KR TW MENA AT CZ FI GR)
           START="${EWTSP_START_COUNTRY^^}"
           LIMIT="$EWTSP_COUNTRY_COUNT"
           BATCH="$EWTSP_HTML_BATCH_SIZE"
