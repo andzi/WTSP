@@ -1,6 +1,6 @@
 {
   "generated_on": "2026-11-29",
-  "snapshot_utc": "2026-11-29T14:48:05.124828+00:00",
+  "snapshot_utc": "2026-11-29T14:52:03.407176+00:00",
   "queue_parts": [
     "data/research-queues/homepage-capture-occurrences-part1.json",
     "data/research-queues/homepage-capture-occurrences-part2.json",
@@ -13,12 +13,12 @@
   "duplicate_valid_occurrences": 245,
   "rejected_url_occurrences": 64,
   "capture_checkpoint": {
-    "processed_targets": 420,
+    "processed_targets": 520,
     "total_targets": 773,
     "remaining_targets": null,
-    "captured_html_candidates": 300,
-    "failures": 120,
-    "non_html_responses": 0,
+    "captured_html_candidates": 379,
+    "failures": 140,
+    "non_html_responses": 1,
     "redacted_response_bodies": 2,
     "redacted_token_occurrences": 2
   },
