@@ -90,6 +90,8 @@ For each historical occurrence, the homepage capture register must record:
 
 A site occurrence is counted as homepage-captured only after the actual response is checked and the archived bytes are verified. Linked resources must remain in a separate auxiliary artifact register. This operation must be incremental, resumable and traceable to the historical record.
 
+Current interim capture snapshot: 1,062 URL occurrences from the imported Index datasets have produced 761 distinct validated targets; 64 raw occurrences require manual review. The active workflow has processed 130 targets (87 HTML candidates, 43 failures; one response copy has a documented Mapbox-token redaction). These are not yet verified live-homepage counts. See the [listed-site homepage capture report and detailed register](wtsp-listed-site-homepage-capture-2026-11-29.md).
+
 ## 7. Immediate work queue
 
 1. Complete source-document register reconciliation for all still-unresolved named sources; CN, RUL, X1BZ and X2TL are now imported.
