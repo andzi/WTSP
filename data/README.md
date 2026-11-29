@@ -46,6 +46,16 @@ The source pages imply 50 records across their section counts, but only 49 rows 
 
 This is a targeted subset, not a complete TN3B import.
 
+## TN3C/TN3D/TN3E cross-reference subsets
+
+- `historical-records/tn3c/` — two TN3C index and site-description records cross-referenced from TN2A.
+- `historical-records/tn3d/` — five TN3D index and site-description records cross-referenced from TN2A.
+- `historical-records/tn3e/` — one TN3E index and site-description record cross-referenced from TN2A.
+- `relationships/tn2a-tn3cde-cross-references.jsonl` — eight explicit source relationships.
+- [TN2A–TN3C/TN3D/TN3E cross-reference report](../docs/research-reports/tn2a-tn3cde-cross-reference-capture-2026-11-29.md).
+
+This is a targeted subset, not complete imports of these survey cases. Some description fields are partial because full-page retrieval timed out.
+
 ## Pilot: Japan (JP-01)
 
 The pilot uses the historical Japan team index and site-description pages:
