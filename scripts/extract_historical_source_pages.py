@@ -144,3 +144,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Extraction workflow trigger revision: 2026-11-29.
