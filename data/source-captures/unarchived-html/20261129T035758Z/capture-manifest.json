@@ -541,4 +541,4 @@
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.ogjc.osaka-gu.ac.jp'. (_ssl.c:1147)>"
     }
   ]
-}\n
+}
