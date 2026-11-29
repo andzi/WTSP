@@ -16,7 +16,7 @@
 | TN2A-42 | TN3D-45 | TN3D | ToolsHero | Narrative transcribed from Sites-TN3D |
 | TN2A-24 | TN3E-20 | TN3E | NCBI | Partial excerpt only |
 
-Eight Index records, eight Sites records and eight explicit cross-reference relationship records are stored separately. This is a targeted subset, not a complete import of TN3C, TN3D or TN3E.
+Eight Index records and eight Sites records are stored separately. The relationship file contains eight forward references from TN2A plus one additional reverse-source assertion from TN3C-23 to TN2A-17, which preserves a source mismatch. This is a targeted subset, not a complete import of TN3C, TN3D or TN3E.
 
 ## 2. Source dates
 
