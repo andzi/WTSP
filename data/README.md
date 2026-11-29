@@ -219,3 +219,8 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - `relationships/uk-index-cross-catalog-occurrences-2022.jsonl` — 50 external-code row occurrences from Index-UK (9 TRIZ, 41 Around-TRIZ). These retain original TN2A/TN2F/TN3 codes and are not new UK site records or canonical identity merges.
 - `schemas/cross-catalog-occurrence.schema.json` validates this source-occurrence structure.
 - [UK Index cross-catalog occurrence report](../docs/research-reports/uk-index-cross-catalog-occurrences-2026-11-29.md).
+
+
+- `relationships/uk-index-cross-catalog-resolution-2022.jsonl` — exact-code resolution of the 50 UK external-code occurrences against captured historical Index records. 12 occurrences map to 11 unique records; 38 remain unresolved (36 absent from targeted TN3 subsets, two in cases not yet captured).
+- `schemas/cross-catalog-resolution.schema.json` validates the resolution dataset.
+- [UK cross-catalog resolution report](../docs/research-reports/uk-index-cross-catalog-resolution-2026-11-29.md).
