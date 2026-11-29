@@ -460,3 +460,16 @@ All 99 Index codes match Sites anchors. The Index's Yahoo search-result total (1
 - `historical-records/tn3e/source-visible/extraction-manifest.json` and `extraction-report.md` — exact code comparison and count statements.
 
 62 codes match; TN3E-20 is visible only in Sites. The pre-existing 63-row Index dataset also contains TN3E-20, but that code is not visible in the captured Index HTML. The earlier structured dataset is preserved separately and not overwritten. The Index declares 186 search results, says the top 96 are used, and displays evaluation subtotals of 92 (four-count gap against top-96). Raw row/block HTML is preserved in the source-visible extraction.
+
+
+## TN3A preliminary DOCX structural and candidate extraction
+
+The original TN3A preliminary working DOCX is preserved byte-for-byte at `source-captures/unarchived-binary/20261129T040029Z/TN3A/` (106,297 bytes; SHA-256 `ac8aca6a7d8a2b2a6034bf4ae6d44e62cbd10695010f344b26754222b00211f1`). Structural extraction is under `extracted-source-records/tn3a/`:
+
+- `preliminary-docx-blocks.jsonl` — 577 paragraph blocks in source order, with raw OOXML.
+- `preliminary-site-candidates.jsonl` — 68 preliminary candidate records with their following paragraph blocks and raw OOXML.
+- `preliminary-docx-table-rows.jsonl` — empty because the source DOCX has no tables.
+- `preliminary-docx-manifest.json` and `candidate-extraction-manifest.json` — byte checksum and source count statements.
+- One embedded image is preserved separately under `source-captures/tn3a-docx-media/`.
+
+This is a preliminary survey, not a final TN3A Index/Sites pair. The source states 117 sites listed, 68 evaluated, and 40 quick-evaluated omitted (68+40=108, leaving a 9-site gap). No final TN3A catalog codes were assigned; the MindTools-to-TN3A-04 candidate relationship remains unverified.
