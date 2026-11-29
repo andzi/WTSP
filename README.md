@@ -34,6 +34,7 @@ This repository is an independent working project informed by the original WTSP.
 - [Corrected WTSP catalog-record and source-capture coverage report](reports/wtsp-catalog-record-coverage-2026-11-29.md)
 - [WTSP listed-site homepage capture progress and detailed register](reports/wtsp-listed-site-homepage-capture-2026-11-29.md)
 - [WTSP homepage URL manual-review queue](data/research-queues/homepage-url-manual-review.jsonl)
+- [WTSP homepage target-to-source occurrence index](data/site-homepage-state/target-index.json)
 - [WTSP homepage capture occurrences — part 3 (CN/RUL/X1BZ/X2TL)](data/research-queues/homepage-capture-occurrences-part3.json)
 - [X1BZ/X2TL SIG source-pair import quality report](docs/research-reports/sig-x1bz-x2tl-import-quality-2026-11-29.md)
 - [CN country-team Index/Sites extraction report](data/historical-records/cn/extraction-report.md)
