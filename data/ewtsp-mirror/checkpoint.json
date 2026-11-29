@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y",
-    "https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
-    "https://www.tdx.cat/bitstream/handle/10803/10384/chulvi.pdf?sequence=1&isAllowed=y",
-    "https://addi.ehu.es/bitstream/10810/32540/1/ADDI_Article%20Ch%26%20A.pdf",
-    "https://addi.ehu.eus/bitstream/handle/10810/34610/TESIS_VELEZ_GARDOQUI_ALEXANDER.pdf?sequence=1&isAllowed=y",
-    "http://dsp.tecnalia.com/bitstream/handle/11556/1006/jmse-08-00823.pdf?sequence=1&isAllowed=y",
-    "https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf",
-    "https://4.interreg-sudoe.eu/contenido-dinamico/libreria-ficheros/6677BB7E-997C-4300-68A1-CF2542F1A3A7.pdf",
-    "http://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
-    "http://digital.csic.es/bitstream/10261/10212/1/AC111_1_Lozano%20Suaza.pdf?origin=publication_detail",
     "https://riunet.upv.es/bitstream/handle/10251/7202/tesisUPV3154.pdf",
     "https://riunet.upv.es/bitstream/handle/10251/96142/IJC2017_Book_of_Proceedings.pdf?sequence=4",
     "https://digitum.um.es/xmlui/bitstream/10201/46942/1/TESIS-Carlos%20Garc%C3%ADa%20Moreno.pdf",
@@ -1617,7 +1607,9 @@
     "http://contents.kocw.or.kr/document/wcu/2012/JunNam/LeeBongKee_04/02_6_TRIZ.pdf",
     "http://dgpi.escatep.ipn.mx/images/pdf/Asignaturasf%20PDF/Innovacion%20empresarial/MFEB25%20Gesti%C2%A2n%20en%20PyMES%20para%20la%20innovaci%C2%A2n.pdf",
     "http://di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf",
+    "http://digital.csic.es/bitstream/10261/10212/1/AC111_1_Lozano%20Suaza.pdf?origin=publication_detail",
     "http://dl.ifip.org/db/conf/ifip5-4/cai2008/RegazzoniN08.pdf",
+    "http://dsp.tecnalia.com/bitstream/handle/11556/1006/jmse-08-00823.pdf?sequence=1&isAllowed=y",
     "http://earsiv.cankaya.edu.tr:8080/xmlui/bitstream/handle/20.500.12416/4741/%C3%87elebi%20Yaz%C4%B1c%C4%B1o%C4%9Flu%2C%20N.%20Mine.pdf?sequence=1&isAllowed=y",
     "http://elearning.kocw.net/document/wcu/2012/JunNam/LeeBongKee_04/02_5_TRIZ.pdf",
     "http://eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene%20Dathe_final%20print.pdf",
@@ -1644,6 +1636,7 @@
     "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
     "http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
     "http://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
+    "http://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
     "http://openaccess.ogu.edu.tr:8080/xmlui/bitstream/handle/11684/481/10065344.pdf?sequence=1&isAllowed=y",
     "http://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
     "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf",
@@ -1702,7 +1695,10 @@
     "http://www.uv.mx/personal/ermeneses/files/2019/02/Clase10-TRIZ_parte1.pdf",
     "http://www.uv.mx/personal/ermeneses/files/2019/02/TRIZ-contradicciones.pdf",
     "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
+    "https://4.interreg-sudoe.eu/contenido-dinamico/libreria-ficheros/6677BB7E-997C-4300-68A1-CF2542F1A3A7.pdf",
     "https://50years.acs.org.au/content/dam/acs/50-years/journals/jrpit/JRPIT46.4.287.pdf",
+    "https://addi.ehu.es/bitstream/10810/32540/1/ADDI_Article%20Ch%26%20A.pdf",
+    "https://addi.ehu.eus/bitstream/handle/10810/34610/TESIS_VELEZ_GARDOQUI_ALEXANDER.pdf?sequence=1&isAllowed=y",
     "https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
     "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
     "https://cimat.repositorioinstitucional.mx/jspui/bitstream/1008/94/2/TE%20195.pdf",
@@ -1716,6 +1712,8 @@
     "https://download.atlantis-press.com/article/10767.pdf",
     "https://downloads.hindawi.com/journals/specialissues/523905.pdf",
     "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y",
+    "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y",
+    "https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf",
     "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
     "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
     "https://europark.arp.pl/aktualnosci/innowacje-za-pomoca-triz-wprowadzenie/program_triz_5.06_v2-3.pdf",
@@ -1758,6 +1756,7 @@
     "https://triz-akademie.de/wp-content/uploads/2018/07/TRIZ-Future-2015_Gronauer-Naehler-TRIZ-as-an-amplifier-for-corporate-creativity-and-corporate-innovation-ability.pdf",
     "https://tspace.library.utoronto.ca/bitstream/1807/25586/16/Fung_Keith_KK_201011_MASc_thesis.pdf",
     "https://turkiyepatenthareketi.org/wp-content/dosyalar/patentle-kazan-ktabi.pdf",
+    "https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
     "https://w3.braude.ac.il/wp-content/uploads/2020/02/5-Global-Entrepreneurship_Inventive-Thinking.pdf",
     "https://w4ra.org/wp-content/uploads/2020/03/WebSci20-ACM-DigDivDigHum-20_Proceedings-final-07July2020.pdf",
     "https://web.i-sim.org/conference/icsi2016/2016_ICSI_Proceedings.pdf",
@@ -2473,6 +2472,7 @@
     "https://www.seecore.org/d/20071106p.pdf",
     "https://www.seeport.at/wp-content/uploads/2019/08/Sergei-Ikovenko_Design-for-Patentability_P%C3%B6rtschach_2019-09.pdf",
     "https://www.stou.ac.th/Schools/sst/main/KM/KM%20Post/56/EcoECD.pdf",
+    "https://www.tdx.cat/bitstream/handle/10803/10384/chulvi.pdf?sequence=1&isAllowed=y",
     "https://www.thersa.org/globalassets/triz-rsa.pptx.pdf",
     "https://www.uaeh.edu.mx/investigacion/icbi/LI_SisIntDist/Virgilio_Lopez/Revista_Unam.pdf",
     "https://www.uv.mx/apps/afbgcursos/Antologia%20PC%202017/Documentos/Morales,%20M.%20(2016)%20TRIZ%20%20Resumen.pdf",
@@ -11600,6 +11600,66 @@
       "last_modified": null,
       "etag": "W/\"53386-CoBiYrsGDdT8cQPpxmxAMowW5h8\"",
       "kind": "asset"
+    },
+    "https://www.tdx.cat/bitstream/handle/10803/10384/chulvi.pdf?sequence=1&isAllowed=y": {
+      "url": "https://www.tdx.cat/bitstream/handle/10803/10384/chulvi.pdf?sequence=1&isAllowed=y",
+      "final_url": "https://www.tdx.cat/bitstream/handle/10803/10384/chulvi.pdf?sequence=1&isAllowed=y",
+      "path": "eWTSP/_linked-assets/www.tdx.cat/bitstream/handle/10803/10384/chulvi__q_7a79c1490e.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=ISO-8859-1",
+      "bytes": 8430308,
+      "sha256": "007ba291f394ec6403f8c3785ce724e06c55fdc2e5c35a1d6676d47fe00f3d8a",
+      "last_modified": "Sat, 10 Jun 2023 10:11:01 GMT",
+      "etag": null,
+      "kind": "asset"
+    },
+    "http://dsp.tecnalia.com/bitstream/handle/11556/1006/jmse-08-00823.pdf?sequence=1&isAllowed=y": {
+      "url": "http://dsp.tecnalia.com/bitstream/handle/11556/1006/jmse-08-00823.pdf?sequence=1&isAllowed=y",
+      "final_url": "https://dsp.tecnalia.com/server/api/core/bitstreams/aa755ba9-c437-402c-8d2a-2e090b2bf701/content",
+      "path": "eWTSP/_linked-assets/dsp.tecnalia.com/bitstream/handle/11556/1006/jmse-08-00823__q_7a79c1490e.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "bytes": 989302,
+      "sha256": "9bfb6171388db77319e09589af1192ec8eba43ea93717fe4caa83eb4ba34aef1",
+      "last_modified": "Thu, 22 Oct 2020 10:39:49 GMT",
+      "etag": "\"f370520da88095d2de5aaff80678f112\"",
+      "kind": "asset"
+    },
+    "https://4.interreg-sudoe.eu/contenido-dinamico/libreria-ficheros/6677BB7E-997C-4300-68A1-CF2542F1A3A7.pdf": {
+      "url": "https://4.interreg-sudoe.eu/contenido-dinamico/libreria-ficheros/6677BB7E-997C-4300-68A1-CF2542F1A3A7.pdf",
+      "final_url": "https://4.interreg-sudoe.eu/contenido-dinamico/libreria-ficheros/6677BB7E-997C-4300-68A1-CF2542F1A3A7.pdf",
+      "path": "eWTSP/_linked-assets/4.interreg-sudoe.eu/contenido-dinamico/libreria-ficheros/6677BB7E-997C-4300-68A1-CF2542F1A3A7.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1035062,
+      "sha256": "2e80f59c57ceb4ba61f1cf3b469a8f6d487cbc8c954d7a0161eda06505c350c6",
+      "last_modified": "Wed, 17 Sep 2014 09:27:25 GMT",
+      "etag": null,
+      "kind": "asset"
+    },
+    "http://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf": {
+      "url": "http://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
+      "final_url": "https://oa.upm.es/.within.website/?redir=https%3A%2F%2Foa.upm.es%2F14973%2F1%2FJUAN_DAVID_CANO_MORENO.pdf",
+      "path": "eWTSP/_linked-assets/oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 7054,
+      "sha256": "9bf450a6a7783e51a447b431aedc212c9432a354b70fa30ea7ae712b8931646b",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
+    },
+    "http://digital.csic.es/bitstream/10261/10212/1/AC111_1_Lozano%20Suaza.pdf?origin=publication_detail": {
+      "url": "http://digital.csic.es/bitstream/10261/10212/1/AC111_1_Lozano%20Suaza.pdf?origin=publication_detail",
+      "final_url": "https://digital.csic.es/bitstream/10261/10212/1/AC111_1_Lozano%20Suaza.pdf?origin=publication_detail",
+      "path": "eWTSP/_linked-assets/digital.csic.es/bitstream/10261/10212/1/AC111_1_Lozano Suaza__q_704bc40c39.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 47755432,
+      "sha256": "e849c8fc8122213e3b264cfe79f50722dd15941ded6fcc56fc0cc5ef5bcecee9",
+      "last_modified": "Tue, 16 Feb 2016 04:30:47 GMT",
+      "etag": null,
+      "kind": "asset"
     }
   },
   "failures": [
@@ -12122,15 +12182,35 @@
     {
       "url": "http://di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf",
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
+    },
+    {
+      "url": "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://addi.ehu.es/bitstream/10810/32540/1/ADDI_Article%20Ch%26%20A.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://addi.ehu.eus/bitstream/handle/10810/34610/TESIS_VELEZ_GARDOQUI_ALEXANDER.pdf?sequence=1&isAllowed=y",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T16:11:21.375743+00:00",
+  "updated_utc": "2026-11-29T16:12:24.016040+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 363,
-    "captures": 760,
-    "failures": 130
+    "remaining": 353,
+    "captures": 765,
+    "failures": 135
   },
   "failure_retry_passes": 0
 }
