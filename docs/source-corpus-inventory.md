@@ -134,7 +134,7 @@ A second rendering of the preliminary 2F page is stored in the TN2F catalog fold
 
 ## TN2F full visible source pair
 
-All 44 visible Index rows and 44 matching Sites anchors (TN2F-01 through TN2F-44) have been transcribed into separate historical datasets. The 68-site aggregate includes 24 △ country-worthy candidates that are not displayed in the paired ◎/○/□ World Catalog tables. The visible table sections contain 7 ◎, 10 ○ and 27 □ (44 total), while the top summary says 6 ◎ and 11 ○; both source statements are preserved. Narrative/form transcription and a complete raw-HTML field diff remain partial. See [TN2F full visible-pair import quality report](research-reports/tn2f-full-import-quality-2026-11-29.md).
+All 44 visible Index rows and 44 matching Sites anchors (TN2F-01 through TN2F-44) have been transcribed into separate historical datasets. Seven editorial, non-verbatim narrative/form summaries are stored separately for TN2F-04, -06, -07, -11, -12, -15 and -29. The 68-site aggregate includes 24 △ country-worthy candidates that are not displayed in the paired ◎/○/□ World Catalog tables. The visible table sections contain 7 ◎, 10 ○ and 27 □ (44 total), while the top summary says 6 ◎ and 11 ○; both source statements are preserved. Narrative/form transcription and a complete raw-HTML field diff remain partial. See [TN2F full visible-pair import quality report](research-reports/tn2f-full-import-quality-2026-11-29.md).
 
 The earlier six-record TN2F cross-reference subset remains preserved as a separate research product. TN2F-10 is labeled SlideShare but carries the IET domain; TN2F-11 is labeled GoodReads but carries the Routledge domain. These are source anomalies, not corrected URLs.
 
