@@ -29,3 +29,16 @@ The DOCX states that 117 sites were listed, 68 were evaluated (1 ◎, 4 ○, 15 
 The DOCX extraction does not reveal an original TN3A-04 code for the MindTools candidate. The later UK Index cross-reference remains supporting evidence for a candidate relationship only. No canonical identity merge or synthetic code was created. This preliminary TN3A working document is distinct from the finalized TN3A2 Index/Sites pair.
 
 See also `data/extracted-source-records/tn3a/preliminary-docx-report.md` and `candidate-extraction-report.md`.
+
+
+## Later correction — final TN3A Index/Sites pair recovered (29 Nov 2026)
+
+The earlier statement that the original coded TN3A Index record had not been recovered is superseded. The archived final `Index-TN3A.html` and `Sites-TN3A.html` pages were located and imported:
+- Index: 20 rows, TN3A-01 through TN3A-20.
+- Sites: 20 anchors, exact 20/20 code match.
+- Final Index row TN3A-04 is MindTools, evaluation ○, hyperlink target `https://www.mindtools.com`, with source note “See TN3D-43”.
+
+The preliminary no-code MindTools observation is now linked to the final TN3A-04 record by a separate confirmed relationship:
+`data/relationships/tn3a-preliminary-mindtools-to-tn3a-04-confirmed.jsonl`.
+
+The preliminary record itself remains unchanged as a no-code historical observation. The former candidate relationship file is retained as a record of the earlier evidence state; it is not overwritten. The 117 / 68 / 40 / 9 count discrepancy in the preliminary search remains unresolved.
