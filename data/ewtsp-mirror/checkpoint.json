@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
-    "http://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.baztech-2d77869d-c08b-4bd8-a744-cf36afd6080a/c/Karendal_theory_org_zarz_1-2018.pdf",
-    "http://jamme.acmsse.h2.pl/papers_vol31_2/31243.pdf",
-    "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
-    "https://pnt.opole.pl/images/Ogloszenia/konkurs/TRIZ/triz-art-1.pdf",
-    "http://www.inzynieriakreatywnosci.put.poznan.pl/prace/TMC_Matrix_13.pdf",
-    "https://europark.arp.pl/aktualnosci/innowacje-za-pomoca-triz-wprowadzenie/program_triz_5.06_v2-3.pdf",
-    "http://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
-    "https://www.arma.org.au/wp-content/uploads/2017/03/innovative-design-guidebook-for-game-changers.pdf",
-    "https://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
     "https://50years.acs.org.au/content/dam/acs/50-years/journals/jrpit/JRPIT46.4.287.pdf",
     "https://fhi.nl/app/uploads/sites/64/2018/11/Using-TRIZ-for-Systematic-Reliability-Engineering-Erik-Veninga-V2i.pdf",
     "https://download.atlantis-press.com/article/10767.pdf",
@@ -1775,35 +1765,45 @@
     "https://www2.mtec.or.th/th/e-magazine/admin/upload/284_57.pdf"
   ],
   "done": [
+    "http://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.baztech-2d77869d-c08b-4bd8-a744-cf36afd6080a/c/Karendal_theory_org_zarz_1-2018.pdf",
     "http://eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene%20Dathe_final%20print.pdf",
     "http://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf",
     "http://irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
+    "http://jamme.acmsse.h2.pl/papers_vol31_2/31243.pdf",
     "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
     "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
     "http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
+    "http://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
     "http://sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf",
+    "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
     "http://www.improve2011.it/Full_Paper/88.pdf",
+    "http://www.inzynieriakreatywnosci.put.poznan.pl/prace/TMC_Matrix_13.pdf",
     "http://www.irbnet.de/daten/iconda/CIB15607.pdf",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/%EF%BF%BD",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-BasicInformation/MembershipApplicationForm.doc",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan.html",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html",
+    "http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
     "https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
     "https://cnll.fr/media/2019_CNLL-Syntec-Systematic-Open-Source-Study.pdf",
     "https://core.ac.uk/download/pdf/55624909.pdf",
     "https://core.ac.uk/download/pdf/82496832.pdf",
     "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y",
     "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
+    "https://europark.arp.pl/aktualnosci/innowacje-za-pomoca-triz-wprowadzenie/program_triz_5.06_v2-3.pdf",
     "https://flore.unifi.it/retrieve/handle/2158/436257/15520/4.pdf",
     "https://gianlluisribechini.com/docs/A3SIR.pdf",
     "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
+    "https://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
     "https://matriz.org/wp-content/uploads/2020/10/MATRIZ-Online-Forum-2020-Report-VS.pdf",
     "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
     "https://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
+    "https://pnt.opole.pl/images/Ogloszenia/konkurs/TRIZ/triz-art-1.pdf",
     "https://tfc20.eu/wp-content/uploads/TFC2020_PAPERS/pro_papers_TFC2020.zip",
     "https://triz-akademie.de/wp-content/uploads/2018/07/TRIZ-Future-2015_Gronauer-Naehler-TRIZ-as-an-amplifier-for-corporate-creativity-and-corporate-innovation-ability.pdf",
     "https://www.agileforinnovation.com/wp-content/uploads/2015/03/Systematic-Innovation-@-Agile-for-Innovation_2015.pdf",
+    "https://www.arma.org.au/wp-content/uploads/2017/03/innovative-design-guidebook-for-game-changers.pdf",
     "https://www.atlantis-press.com/article/25854154.pdf",
     "https://www.esc-engineering.com/documentazione/Applicazione%20metodo%20TRIZ%20alla%20progettazione%20-%20esempio.pdf",
     "https://www.ogu.ac.jp/assets/css/add_style.css",
@@ -10652,6 +10652,30 @@
       "last_modified": null,
       "etag": null,
       "kind": "asset"
+    },
+    "http://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.baztech-2d77869d-c08b-4bd8-a744-cf36afd6080a/c/Karendal_theory_org_zarz_1-2018.pdf": {
+      "url": "http://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.baztech-2d77869d-c08b-4bd8-a744-cf36afd6080a/c/Karendal_theory_org_zarz_1-2018.pdf",
+      "final_url": "https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.baztech-2d77869d-c08b-4bd8-a744-cf36afd6080a/c/Karendal_theory_org_zarz_1-2018.pdf",
+      "path": "eWTSP/_linked-assets/cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.baztech-2d77869d-c08b-4bd8-a744-cf36afd6080a/c/Karendal_theory_org_zarz_1-2018.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=",
+      "bytes": 1100621,
+      "sha256": "d2eff656e83acb4f61943cbaafe4d60e8f800cff0318bca5d5f306a9fed0722e",
+      "last_modified": "Tue, 28 May 2019 08:13:33 GMT",
+      "etag": null,
+      "kind": "asset"
+    },
+    "http://jamme.acmsse.h2.pl/papers_vol31_2/31243.pdf": {
+      "url": "http://jamme.acmsse.h2.pl/papers_vol31_2/31243.pdf",
+      "final_url": "http://jamme.acmsse.h2.pl/papers_vol31_2/31243.pdf",
+      "path": "eWTSP/_linked-assets/jamme.acmsse.h2.pl/papers_vol31_2/31243.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1185878,
+      "sha256": "1dc376439921ab58f059b51dab13602abd25ff3f334f406380a984400ee3df01",
+      "last_modified": "Thu, 19 Sep 2013 13:45:45 GMT",
+      "etag": "\"121856-523b0009-5e25d8b707f1841e;;;\"",
+      "kind": "asset"
     }
   },
   "failures": [
@@ -10810,15 +10834,47 @@
     {
       "url": "http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
       "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "url": "http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
+      "error": "HTTPError: HTTP Error 404: "
+    },
+    {
+      "url": "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "https://pnt.opole.pl/images/Ogloszenia/konkurs/TRIZ/triz-art-1.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://www.inzynieriakreatywnosci.put.poznan.pl/prace/TMC_Matrix_13.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://europark.arp.pl/aktualnosci/innowacje-za-pomoca-triz-wprowadzenie/program_triz_5.06_v2-3.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://www.arma.org.au/wp-content/uploads/2017/03/innovative-design-guidebook-for-game-changers.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
+      "error": "TimeoutError: The read operation timed out"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T15:52:28.627078+00:00",
+  "updated_utc": "2026-11-29T15:54:11.996170+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 533,
-    "captures": 681,
-    "failures": 39
+    "remaining": 523,
+    "captures": 683,
+    "failures": 47
   },
   "failure_retry_passes": 0
 }
