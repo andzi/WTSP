@@ -3,31 +3,6 @@
   "created_utc": "2026-11-29T12:06:46.018176+00:00",
   "scope": "WTSP eWTSP HTML pages recursively plus explicitly linked recognized assets; excludes third-party catalog-listed sites.",
   "queue": [
-    "http://tigger.itc.mx/biblioteca/views/doc/Adquisicion2012.pdf",
-    "http://www.bosd.ir/book-summary/TRIZ.pdf",
-    "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
-    "http://www.cce.iisc.ernet.in/ihb-ad-2020.pdf",
-    "http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
-    "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
-    "http://www.fcb.uanl.mx/nw/images/cv_english/Ricardo_Alberto_Gomez_Flores.pdf",
-    "http://www.hit.ac.il/web/upload/triz.doc",
-    "http://www.hksq.org/01-Nov-2013-HKSQ-Talk-on-TRIZ.pdf",
-    "http://www.hu.ac.th/conference/conference2019/proceedings2019/FullText/01%20-%20%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%20-%20%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B8%B2%E0%B8%A2/G9-He/1-025He-NO%20(%E0%B8%AA%E0%B8%A1%E0%B8%84%E0%B9%80%E0%B8%93%20%20%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%87)%20726-735.pdf",
-    "http://www.ijaiem.org/Volume4Issue3/IJAIEM-2015-03-24-66.pdf",
-    "http://www.improve2011.it/Full_Paper/88.pdf",
-    "http://www.inzynieriakreatywnosci.put.poznan.pl/prace/TMC_Matrix_13.pdf",
-    "http://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015",
-    "http://www.irdg.ie/wp-content/uploads/2014/11/Final-IRDG-Workshop-Materials-Darrell-Mann.pdf",
-    "http://www.itmatamoros.edu.mx/wp-content/uploads/PDF/Posgrado/MEMORIA_COLOQUIO_2011.pdf",
-    "http://www.nits.ac.in/departments/mech/syllabus/Course_MTech_CAD_CAM_and_Automation.pdf",
-    "http://www.odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
-    "http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
-    "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
-    "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
-    "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
-    "http://www.untag-smd.ac.id/files/Perpustakaan_Digital_2/PUBLIC%20POLICY%20Public%20administration%20and%20public%20policy%20102%20Strategic%20Management%20for%20Public%20and%20Non.pdf",
-    "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
-    "https://50years.acs.org.au/content/dam/acs/50-years/journals/jrpit/JRPIT46.4.287.pdf",
     "https://addi.ehu.es/bitstream/10810/32540/1/ADDI_Article%20Ch%26%20A.pdf",
     "https://addi.ehu.eus/bitstream/handle/10810/34610/TESIS_VELEZ_GARDOQUI_ALEXANDER.pdf?sequence=1&isAllowed=y",
     "https://bibliotecadigital.ipb.pt/bitstream/10198/12827/1/PO11.pdf",
@@ -2250,37 +2225,62 @@
     "http://sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf",
     "http://sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf",
     "http://temp.uefiscdi.ro/EDIGIREGION/(Focus)%20Eunika%20Mercier-Laurent-The%20Innovation%20Biosphere_%20Planet%20and%20Brains%20in%20the%20Digital%20Era-Wiley-ISTE%20(2015).pdf",
+    "http://tigger.itc.mx/biblioteca/views/doc/Adquisicion2012.pdf",
     "http://trafik.gov.tr/kurumlar/trafik.gov.tr/06-Yayinlar/Sempozyum/KTGS/2015_Bildiriler1.pdf",
     "http://www.abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf",
     "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
     "http://www.alicavusoglu.av.tr/wp-content/uploads/2015/04/patentlekazan.pdf",
     "http://www.ask-force.org/web/Delft-Hygroscop/Vincent-Systematic-Technology-2002.pdf",
+    "http://www.bosd.ir/book-summary/TRIZ.pdf",
+    "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
+    "http://www.cce.iisc.ernet.in/ihb-ad-2020.pdf",
+    "http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+    "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
     "http://www.emprenur.edu.uy/sites/default/files/publicaciones/small_plan_de_negocios_para_emprendedores_cc_by-sa_3.0.pdf",
     "http://www.eng.uwaterloo.ca/~jzelek/teaching/syde361/TRIZ40.pdf",
+    "http://www.fcb.uanl.mx/nw/images/cv_english/Ricardo_Alberto_Gomez_Flores.pdf",
     "http://www.feu.edu.tw/adms/aao/aao95/jfeu/26/2604/260411.pdf",
+    "http://www.hit.ac.il/web/upload/triz.doc",
     "http://www.hkqaa.org/cmsimg/Training/TRIZ_v2.pdf",
+    "http://www.hksq.org/01-Nov-2013-HKSQ-Talk-on-TRIZ.pdf",
+    "http://www.hu.ac.th/conference/conference2019/proceedings2019/FullText/01%20-%20%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%20-%20%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B8%B2%E0%B8%A2/G9-He/1-025He-NO%20(%E0%B8%AA%E0%B8%A1%E0%B8%84%E0%B9%80%E0%B8%93%20%20%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%87)%20726-735.pdf",
     "http://www.ifip.org/WG54/OTSMNetworkOfProblemsForRepresentingAndAnalyzingProblem.pdf",
+    "http://www.ijaiem.org/Volume4Issue3/IJAIEM-2015-03-24-66.pdf",
     "http://www.ijirset.com/upload/july/65_CONCEPTS,.pdf",
     "http://www.ijitee.org/wp-content/uploads/papers/v9i7/G5701059720.pdf",
+    "http://www.improve2011.it/Full_Paper/88.pdf",
+    "http://www.inzynieriakreatywnosci.put.poznan.pl/prace/TMC_Matrix_13.pdf",
+    "http://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015",
     "http://www.irbnet.de/daten/iconda/CIB15607.pdf",
+    "http://www.irdg.ie/wp-content/uploads/2014/11/Final-IRDG-Workshop-Materials-Darrell-Mann.pdf",
     "http://www.isassymposium.org/isas2019_winter/ENS_proceedings_isaswinter2019.pdf",
+    "http://www.itmatamoros.edu.mx/wp-content/uploads/PDF/Posgrado/MEMORIA_COLOQUIO_2011.pdf",
     "http://www.laccei.org/LACCEI2005-Cartagena/Presentations/Tutorial_LeonRovira.pdf",
+    "http://www.nits.ac.in/departments/mech/syllabus/Course_MTech_CAD_CAM_and_Automation.pdf",
+    "http://www.odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/%EF%BF%BD",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-BasicInformation/MembershipApplicationForm.doc",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan.html",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html",
+    "http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
+    "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
     "http://www.scielo.org.mx/pdf/iit/v11n2/v11n2a10.pdf",
     "http://www.set-science.com/manage/uploads/ISASWINTER-2019(ENS)_0084/SETSCI_ISASWINTER-2019(ENS)_0084_0018.pdf",
+    "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
     "http://www.singep.org.br/4singep/resultado/684.pdf",
+    "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
+    "http://www.untag-smd.ac.id/files/Perpustakaan_Digital_2/PUBLIC%20POLICY%20Public%20administration%20and%20public%20policy%20102%20Strategic%20Management%20for%20Public%20and%20Non.pdf",
     "http://www.utepsa.edu/v2/docs/CONVENIOS%20INTERNACIONALES.pdf",
     "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
     "http://www.uv.mx/personal/ermeneses/files/2019/02/Clase10-TRIZ_parte1.pdf",
     "http://www.uv.mx/personal/ermeneses/files/2019/02/TRIZ-contradicciones.pdf",
+    "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
     "http://www.xtriz.com/publications/TRIZ_in_the_world_RUS.pdf",
     "http://www7b.biglobe.ne.jp/~most/kaihatu20130421.pdf",
     "http://www7b.biglobe.ne.jp/~most/kannbugyouseki20150208.pdf",
     "https://4.interreg-sudoe.eu/contenido-dinamico/libreria-ficheros/6677BB7E-997C-4300-68A1-CF2542F1A3A7.pdf",
+    "https://50years.acs.org.au/content/dam/acs/50-years/journals/jrpit/JRPIT46.4.287.pdf",
     "https://advancesincleanerproduction.net/Portal/BANNER_BOOK_13TH.png",
     "https://advancesincleanerproduction.net/Portal/banner_call_14th.png",
     "https://advancesincleanerproduction.net/Portal/logo_novo_750.png",
@@ -3976,18 +3976,18 @@
   ],
   "counts": {
     "pages": 341,
-    "assets": 1367,
-    "failures": 350
+    "assets": 1368,
+    "failures": 374
   },
-  "updated_utc": "2026-11-29T17:26:59.132452+00:00",
-  "last_batch_id": "20261129T171242595698Z",
+  "updated_utc": "2026-11-29T17:40:37.404312+00:00",
+  "last_batch_id": "20261129T172701292726Z",
   "last_batch": {
-    "batch_id": "20261129T171242595698Z",
+    "batch_id": "20261129T172701292726Z",
     "processed": 25,
     "pages": 0,
-    "assets": 0,
-    "failures": 25,
-    "remaining": 154
+    "assets": 1,
+    "failures": 24,
+    "remaining": 129
   },
   "unresolved_failures": [
     {
@@ -4261,7 +4261,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T123250044074Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
@@ -4346,7 +4346,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T124522751214Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "https://www.esc-engineering.com/documentazione/Applicazione%20metodo%20TRIZ%20alla%20progettazione%20-%20esempio.pdf",
@@ -4390,7 +4390,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: ",
-      "batch_id": "20261129T124522751214Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
@@ -4398,7 +4398,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T124522751214Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "https://pnt.opole.pl/images/Ogloszenia/konkurs/TRIZ/triz-art-1.pdf",
@@ -4416,7 +4416,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T124522751214Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "https://europark.arp.pl/aktualnosci/innowacje-za-pomoca-triz-wprowadzenie/program_triz_5.06_v2-3.pdf",
@@ -4459,7 +4459,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T125223089554Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "https://fhi.nl/app/uploads/sites/64/2018/11/Using-TRIZ-for-Systematic-Reliability-Engineering-Erik-Veninga-V2i.pdf",
@@ -4580,7 +4580,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "batch_id": "20261129T125635344242Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "https://www2.mtec.or.th/th/e-magazine/admin/upload/284_57.pdf",
@@ -4596,7 +4596,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T125635344242Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "http://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
@@ -4639,7 +4639,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T130649226559Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "http://journals.miau.ac.ir/article_2771_1be931d1d43a83f98cd921b71d1246a7.pdf",
@@ -4674,7 +4674,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T130649226559Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "http://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
@@ -4702,14 +4702,6 @@
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
       "batch_id": "20261129T171242595698Z"
-    },
-    {
-      "requested_url": "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
-      "status": "failed_capture",
-      "attempts": 3,
-      "error_type": "URLError",
-      "error": "<urlopen error timed out>",
-      "batch_id": "20261129T130649226559Z"
     },
     {
       "requested_url": "https://www.redalyc.org/pdf/810/81049426012.pdf",
@@ -4803,7 +4795,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
-      "batch_id": "20261129T131410569076Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "http://www.odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
@@ -4811,7 +4803,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error [Errno 111] Connection refused>",
-      "batch_id": "20261129T131410569076Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "https://findresearcher.sdu.dk:8443/ws/files/118932532/1_s2.0_S2212827116001955_main.pdf",
@@ -4829,7 +4821,7 @@
       "error_type": "HTTPError",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "batch_id": "20261129T131410569076Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "http://innovation.technion.ac.il/upload/_dtdfr51r6v.pdf",
@@ -4847,7 +4839,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T132802772108Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "https://www.iati.co.il/files/files/ITTN-Brochure-program-2020%20(002).pdf",
@@ -4873,7 +4865,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T132802772108Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
@@ -4943,7 +4935,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T132802772108Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "http://www.cce.iisc.ernet.in/ihb-ad-2020.pdf",
@@ -4951,7 +4943,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "batch_id": "20261129T132802772108Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "http://acacia.org.mx/busqueda/pdf/10_17_matriz_de_contradicciones.pdf",
@@ -4995,7 +4987,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T133517925659Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "http://tigger.itc.mx/biblioteca/views/doc/Adquisicion2012.pdf",
@@ -5004,7 +4996,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T133517925659Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "http://www.itmatamoros.edu.mx/wp-content/uploads/PDF/Posgrado/MEMORIA_COLOQUIO_2011.pdf",
@@ -5012,7 +5004,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "batch_id": "20261129T133517925659Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "http://repositorio.udlap.mx/xmlui/bitstream/handle/123456789/13316/Manuscript.pdf?sequence=1&isAllowed=y",
@@ -5197,7 +5189,7 @@
       "error_type": "HTTPError",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "batch_id": "20261129T134018966009Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "http://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
@@ -5333,7 +5325,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T135222056909Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
@@ -5351,7 +5343,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T135222056909Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "https://dspace.uii.ac.id/bitstream/handle/123456789/16579/06%20daftar%20pustaka.pdf?sequence=12&isAllowed=y",
@@ -5445,7 +5437,7 @@
       "error_type": "HTTPError",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "batch_id": "20261129T135222056909Z"
+      "batch_id": "20261129T172701292726Z"
     },
     {
       "requested_url": "https://e-library.toyota.co.id/e-lib/repository/Lean-Six-Sigma-Approaches-in-Manufacturing-Services-and-Production.pdf",

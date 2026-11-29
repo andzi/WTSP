@@ -1,0 +1,243 @@
+{
+  "batch_id": "20261129T172701292726Z",
+  "generated_utc": "2026-11-29T17:40:37.406413+00:00",
+  "scope": "WTSP eWTSP HTML pages recursively plus explicitly linked recognized assets; excludes third-party catalog-listed sites.",
+  "batch_size_limit": 25,
+  "processed": 25,
+  "pages": [],
+  "assets": [
+    {
+      "requested_url": "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
+      "final_url": "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 27 Oct 2016 19:31:49 GMT",
+      "etag": "\"b407a8-84b65-53fddcaf61340\"",
+      "byte_count": 543589,
+      "sha256": "6bf8f07b623534f022e245b45970f4f66fd589843b7ddf1e66e3d52c8a7ba2e5",
+      "attempts": 1,
+      "archive_path": "data/source-captures/full-mirror-batches/20261129T172701292726Z/resources/www.scielo.org.co/8dd8243295eb-v11n2a05.pdf",
+      "source_url": "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
+      "batch_id": "20261129T172701292726Z",
+      "status": "archived",
+      "valid_source_capture": true
+    }
+  ],
+  "failures": [
+    {
+      "requested_url": "http://tigger.itc.mx/biblioteca/views/doc/Adquisicion2012.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.bosd.ir/book-summary/TRIZ.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.cce.iisc.ernet.in/ihb-ad-2020.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.fcb.uanl.mx/nw/images/cv_english/Ricardo_Alberto_Gomez_Flores.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.hit.ac.il/web/upload/triz.doc",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.hksq.org/01-Nov-2013-HKSQ-Talk-on-TRIZ.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.hu.ac.th/conference/conference2019/proceedings2019/FullText/01%20-%20%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%20-%20%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B8%B2%E0%B8%A2/G9-He/1-025He-NO%20(%E0%B8%AA%E0%B8%A1%E0%B8%84%E0%B9%80%E0%B8%93%20%20%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%87)%20726-735.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.ijaiem.org/Volume4Issue3/IJAIEM-2015-03-24-66.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.improve2011.it/Full_Paper/88.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.inzynieriakreatywnosci.put.poznan.pl/prace/TMC_Matrix_13.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.irdg.ie/wp-content/uploads/2014/11/Final-IRDG-Workshop-Materials-Darrell-Mann.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.itmatamoros.edu.mx/wp-content/uploads/PDF/Posgrado/MEMORIA_COLOQUIO_2011.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.nits.ac.in/departments/mech/syllabus/Course_MTech_CAD_CAM_and_Automation.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: ",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.untag-smd.ac.id/files/Perpustakaan_Digital_2/PUBLIC%20POLICY%20Public%20administration%20and%20public%20policy%20102%20Strategic%20Management%20for%20Public%20and%20Non.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "batch_id": "20261129T172701292726Z"
+    },
+    {
+      "requested_url": "https://50years.acs.org.au/content/dam/acs/50-years/journals/jrpit/JRPIT46.4.287.pdf",
+      "status": "failed_capture",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "batch_id": "20261129T172701292726Z"
+    }
+  ],
+  "remaining_queue_count": 129,
+  "cumulative_counts": {
+    "pages": 341,
+    "assets": 1368,
+    "failures": 374
+  },
+  "unresolved_failures": 228,
+  "complete": false
+}
