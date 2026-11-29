@@ -1,0 +1,68 @@
+name: Build dedicated eWTSP mirror
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: URLs per durable checkpoint
+        required: false
+        default: "30"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/mirror_ewtsp.py"
+      - ".github/workflows/build-ewtsp-mirror.yml"
+
+permissions:
+  contents: write
+concurrency:
+  group: ewtsp-path-faithful-mirror
+  cancel-in-progress: false
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Build in bounded batches and commit every checkpoint
+        env:
+          EWTSP_BATCH_SIZE: \${{ inputs.batch_size || '30' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          while true; do
+            set +e
+            python scripts/mirror_ewtsp.py
+            code=$?
+            set -e
+            git add eWTSP/ data/ewtsp-mirror/ docs/research-reports/ewtsp-mirror-verification-2026-11-29.md
+            if ! git diff --cached --quiet; then git commit -m "Build path-faithful eWTSP mirror checkpoint"; fi
+            pushed=0
+            for attempt in 1 2 3; do
+              git pull --rebase origin main
+              if git push origin HEAD:main; then pushed=1; break; fi
+              sleep $((attempt * 10))
+            done
+            if [ "$pushed" -ne 1 ]; then echo "Checkpoint push failed; stopping."; exit 1; fi
+            if [ "$code" -eq 10 ]; then continue; fi
+            if [ "$code" -ne 0 ]; then echo "Verification incomplete; inspect report."; exit "$code"; fi
+            break
+          done
+      - name: Upload verification evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ewtsp-mirror-verification-\${{ github.run_id }}
+          path: |
+            data/ewtsp-mirror/
+            docs/research-reports/ewtsp-mirror-verification-2026-11-29.md
+          if-no-files-found: warn
+          retention-days: 30
