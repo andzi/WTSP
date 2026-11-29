@@ -81,11 +81,11 @@ These observations do not justify assuming that the old section headings equal t
 
 ## 5. Existing repository coverage
 
-The repository previously contained only seven targeted TN3D Index records and seven corresponding targeted Sites records, selected because they were explicitly cross-referenced by other WTSP records. They are stored in:
+The repository's targeted TN3D cross-reference subset contains seven Index records and five Sites-description records, selected because they were explicitly cross-referenced by other WTSP records. The two files are separate and do not have equal row counts. They are stored in:
 - `data/historical-records/tn3d/cross-referenced-index-records.jsonl`
 - `data/historical-records/tn3d/cross-referenced-site-descriptions.jsonl`
 
-Those seven records are a cross-reference subset, not a complete TN3D import. Preserve them and compare them by exact code when full datasets are created. Their existing artifact IDs (`src-tn3d-index-html-2022` and `src-tn3d-sites-html-2022`) continue to identify the originally registered ogjc-host sources. The newly re-accessed primary-host sources have distinct IDs: `src-tn3d-index-primary-html-2022` and `src-tn3d-sites-primary-html-2022`; use these IDs for new full captures so the source provenance remains unambiguous.
+Those 12 records (7 Index + 5 Sites) are a cross-reference subset, not a complete TN3D import. Preserve them and compare them by exact code when full datasets are created. Their existing artifact IDs (`src-tn3d-index-html-2022` and `src-tn3d-sites-html-2022`) continue to identify the originally registered ogjc-host sources. The newly re-accessed primary-host sources have distinct IDs: `src-tn3d-index-primary-html-2022` and `src-tn3d-sites-primary-html-2022`; use these IDs for new full captures so the source provenance remains unambiguous.
 
 ## 6. Next capture sequence
 
