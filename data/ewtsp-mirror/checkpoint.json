@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://www.seeport.at/wp-content/uploads/2019/08/Sergei-Ikovenko_Design-for-Patentability_P%C3%B6rtschach_2019-09.pdf",
-    "https://publik.tuwien.ac.at/files/PubDat_219534.pdf",
-    "https://www.incite.at/upload/pdf/cvs/Dell_Michael_CV.pdf",
-    "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-ch-Switzerland-180926.doc",
-    "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
-    "https://cm-consulting.ch/pdf/InsightARIZ100106.pdf",
-    "https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
-    "http://www.ask-force.org/web/Delft-Hygroscop/Vincent-Systematic-Technology-2002.pdf",
-    "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
     "http://www.odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
     "https://www.sdu.dk/-/media/files/om_sdu/institutter/mci/uddannelse/forskningsbaseret+efteruddannelse+2014/trizlevel1certification.pdf",
     "https://findresearcher.sdu.dk:8443/ws/files/118932532/1_s2.0_S2212827116001955_main.pdf",
@@ -1707,6 +1697,7 @@
     "http://www.abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf",
     "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
     "http://www.alicavusoglu.av.tr/wp-content/uploads/2015/04/patentlekazan.pdf",
+    "http://www.ask-force.org/web/Delft-Hygroscop/Vincent-Systematic-Technology-2002.pdf",
     "http://www.bosd.ir/book-summary/TRIZ.pdf",
     "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
     "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
@@ -1732,8 +1723,11 @@
     "http://www.singep.org.br/4singep/resultado/684.pdf",
     "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
     "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+    "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
     "https://50years.acs.org.au/content/dam/acs/50-years/journals/jrpit/JRPIT46.4.287.pdf",
     "https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
+    "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+    "https://cm-consulting.ch/pdf/InsightARIZ100106.pdf",
     "https://cnll.fr/media/2019_CNLL-Syntec-Systematic-Open-Source-Study.pdf",
     "https://core.ac.uk/download/pdf/157629615.pdf",
     "https://core.ac.uk/download/pdf/55624909.pdf",
@@ -1747,6 +1741,7 @@
     "https://fhi.nl/app/uploads/sites/64/2018/11/Using-TRIZ-for-Systematic-Reliability-Engineering-Erik-Veninga-V2i.pdf",
     "https://flore.unifi.it/retrieve/handle/2158/436257/15520/4.pdf",
     "https://gianlluisribechini.com/docs/A3SIR.pdf",
+    "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
     "https://iem.csu.edu.tw/wSite/public/Attachment/f1532930073669.pdf",
     "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
     "https://innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf",
@@ -1762,6 +1757,7 @@
     "https://prism.ucalgary.ca/bitstream/handle/1880/107674/Maris%20Stoletove%20-%20Inventive%20Problem%20Solving%20OERs%20-%20from%20Students%20to%20Students.pdf?sequence=1&isAllowed=y",
     "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC122016/jrc122016_c4lll_annex_ii.pdf",
     "https://publications.tno.nl/publication/34616147/nZhUls/heemels-2007-boderc.pdf",
+    "https://publik.tuwien.ac.at/files/PubDat_219534.pdf",
     "https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
     "https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
     "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
@@ -1787,9 +1783,11 @@
     "https://www.en.kku.ac.th/web/wp-content/uploads/204%20%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%B4%E0%B8%94%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AA%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%B0triz.pdf",
     "https://www.esc-engineering.com/documentazione/Applicazione%20metodo%20TRIZ%20alla%20progettazione%20-%20esempio.pdf",
     "https://www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf",
+    "https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
     "https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf",
     "https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
     "https://www.imi.nu/userfiles/imi.nu/files/Towards%20a%20science%20of%20ideas%20august%202018.pdf",
+    "https://www.incite.at/upload/pdf/cvs/Dell_Michael_CV.pdf",
     "https://www.inf.ufpr.br/andrey/publicacoes/trizartigo.pdf",
     "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
     "https://www.koreascience.or.kr/article/JAKO201428764978393.pdf",
@@ -2230,6 +2228,7 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/eWTSP-Pre2-us-USA-English-190327A.docx",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-at-Austria-180926.doc",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-be-Belgium-180927.doc",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-ch-Switzerland-180926.doc",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-cz-Czechoslovakia-180926.doc",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-de-Germany-180917.doc",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-dk-Denmark-180927.doc",
@@ -2474,6 +2473,7 @@
     "https://www.redalyc.org/pdf/816/81629469012.pdf",
     "https://www.roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
     "https://www.seecore.org/d/20071106p.pdf",
+    "https://www.seeport.at/wp-content/uploads/2019/08/Sergei-Ikovenko_Design-for-Patentability_P%C3%B6rtschach_2019-09.pdf",
     "https://www.stou.ac.th/Schools/sst/main/KM/KM%20Post/56/EcoECD.pdf",
     "https://www.thersa.org/globalassets/triz-rsa.pptx.pdf",
     "https://www.uv.mx/apps/afbgcursos/Antologia%20PC%202017/Documentos/Morales,%20M.%20(2016)%20TRIZ%20%20Resumen.pdf",
@@ -11276,6 +11276,66 @@
       "last_modified": "Mon, 22 Oct 2007 09:59:57 GMT",
       "etag": "\"9bb61-43d11f260a140\"",
       "kind": "asset"
+    },
+    "https://www.seeport.at/wp-content/uploads/2019/08/Sergei-Ikovenko_Design-for-Patentability_P%C3%B6rtschach_2019-09.pdf": {
+      "url": "https://www.seeport.at/wp-content/uploads/2019/08/Sergei-Ikovenko_Design-for-Patentability_P%C3%B6rtschach_2019-09.pdf",
+      "final_url": "https://www.seeport.at/wp-content/uploads/2019/08/Sergei-Ikovenko_Design-for-Patentability_P%C3%B6rtschach_2019-09.pdf",
+      "path": "eWTSP/_linked-assets/www.seeport.at/wp-content/uploads/2019/08/Sergei-Ikovenko_Design-for-Patentability_Pörtschach_2019-09.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 333663,
+      "sha256": "0da779ec7b719deb81f27045effd89bb73fe354e62a93c4d654580919904daca",
+      "last_modified": "Tue, 27 Aug 2019 06:42:38 GMT",
+      "etag": null,
+      "kind": "asset"
+    },
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-ch-Switzerland-180926.doc": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-ch-Switzerland-180926.doc",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-ch-Switzerland-180926.doc",
+      "path": "eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-ch-Switzerland-180926.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "bytes": 357376,
+      "sha256": "321a6dd8648bf6d0a246ffd265f62b4c90535a83143924c2c8edbc2ad59b347a",
+      "last_modified": "Fri, 28 Sep 2018 09:11:13 GMT",
+      "etag": "\"57400-576ead647ae40\"",
+      "kind": "asset"
+    },
+    "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf": {
+      "url": "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+      "final_url": "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+      "path": "eWTSP/_linked-assets/cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 2325,
+      "sha256": "6dda267b08b57a508618a194a3339ce3da3d2daefc5112415578abe5dd48dae1",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
+    },
+    "https://cm-consulting.ch/pdf/InsightARIZ100106.pdf": {
+      "url": "https://cm-consulting.ch/pdf/InsightARIZ100106.pdf",
+      "final_url": "https://cm-consulting.ch/pdf/InsightARIZ100106.pdf",
+      "path": "eWTSP/_linked-assets/cm-consulting.ch/pdf/InsightARIZ100106.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 58219,
+      "sha256": "d41b706e2afd0700c98575a24b52eedc9040a03c39683d180d70c2df7b116707",
+      "last_modified": "Mon, 10 Dec 2012 08:30:43 GMT",
+      "etag": "\"50c59db3-e36b\"",
+      "kind": "asset"
+    },
+    "http://www.ask-force.org/web/Delft-Hygroscop/Vincent-Systematic-Technology-2002.pdf": {
+      "url": "http://www.ask-force.org/web/Delft-Hygroscop/Vincent-Systematic-Technology-2002.pdf",
+      "final_url": "http://www.ask-force.org/web/Delft-Hygroscop/Vincent-Systematic-Technology-2002.pdf",
+      "path": "eWTSP/_linked-assets/www.ask-force.org/web/Delft-Hygroscop/Vincent-Systematic-Technology-2002.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 552104,
+      "sha256": "9df4cecd8e17d93fedd254bdf63e4e38f04f7b9d9cc7b7cfd608d3b85f746f08",
+      "last_modified": "Mon, 30 Aug 2010 11:49:01 GMT",
+      "etag": "\"86ca8-48f090cea4540\"",
+      "kind": "asset"
     }
   },
   "failures": [
@@ -11666,15 +11726,35 @@
     {
       "url": "https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://publik.tuwien.ac.at/files/PubDat_219534.pdf",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "https://www.incite.at/upload/pdf/cvs/Dell_Michael_CV.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T16:08:11.368437+00:00",
+  "updated_utc": "2026-11-29T16:09:16.240587+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 423,
-    "captures": 733,
-    "failures": 97
+    "remaining": 413,
+    "captures": 738,
+    "failures": 102
   },
   "failure_retry_passes": 0
 }
