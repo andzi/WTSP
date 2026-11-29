@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "http://eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene%20Dathe_final%20print.pdf",
-    "http://www.improve2011.it/Full_Paper/88.pdf",
-    "https://www.esc-engineering.com/documentazione/Applicazione%20metodo%20TRIZ%20alla%20progettazione%20-%20esempio.pdf",
-    "https://flore.unifi.it/retrieve/handle/2158/436257/15520/4.pdf",
-    "https://www.polimi.it/fileadmin/_migrated/content_uploads/CV_KUCHARAVY_Dzmitry_07.pdf",
-    "https://www.agileforinnovation.com/wp-content/uploads/2015/03/Systematic-Innovation-@-Agile-for-Innovation_2015.pdf",
-    "http://www.irbnet.de/daten/iconda/CIB15607.pdf",
-    "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
-    "https://gianlluisribechini.com/docs/A3SIR.pdf",
-    "https://triz-akademie.de/wp-content/uploads/2018/07/TRIZ-Future-2015_Gronauer-Naehler-TRIZ-as-an-amplifier-for-corporate-creativity-and-corporate-innovation-ability.pdf",
     "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
     "http://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf",
     "https://www.atlantis-press.com/article/25854154.pdf",
@@ -1795,7 +1785,11 @@
     "https://www2.mtec.or.th/th/e-magazine/admin/upload/284_57.pdf"
   ],
   "done": [
+    "http://eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene%20Dathe_final%20print.pdf",
     "http://irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
+    "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
+    "http://www.improve2011.it/Full_Paper/88.pdf",
+    "http://www.irbnet.de/daten/iconda/CIB15607.pdf",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/%EF%BF%BD",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-BasicInformation/MembershipApplicationForm.doc",
@@ -1806,8 +1800,13 @@
     "https://core.ac.uk/download/pdf/82496832.pdf",
     "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y",
     "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
+    "https://flore.unifi.it/retrieve/handle/2158/436257/15520/4.pdf",
+    "https://gianlluisribechini.com/docs/A3SIR.pdf",
     "https://matriz.org/wp-content/uploads/2020/10/MATRIZ-Online-Forum-2020-Report-VS.pdf",
     "https://tfc20.eu/wp-content/uploads/TFC2020_PAPERS/pro_papers_TFC2020.zip",
+    "https://triz-akademie.de/wp-content/uploads/2018/07/TRIZ-Future-2015_Gronauer-Naehler-TRIZ-as-an-amplifier-for-corporate-creativity-and-corporate-innovation-ability.pdf",
+    "https://www.agileforinnovation.com/wp-content/uploads/2015/03/Systematic-Innovation-@-Agile-for-Innovation_2015.pdf",
+    "https://www.esc-engineering.com/documentazione/Applicazione%20metodo%20TRIZ%20alla%20progettazione%20-%20esempio.pdf",
     "https://www.ogu.ac.jp/assets/css/add_style.css",
     "https://www.ogu.ac.jp/assets/css/style.css",
     "https://www.ogu.ac.jp/assets/img/common/apple-touch-icon.png",
@@ -2478,6 +2477,7 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jpapers/2018Papers/Naka-WTSP-TFC2018/Naka-WTSP-TFC2018-Summary-4P-181109.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jpapers/2018Papers/Naka-WTSP-TRIZSympo2018/Naka-WTSP-TRIZSymp2018-Slides-180913.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jpapers/2019Papers/Naka-WTSP2-TRIZSymp2019/Naka-WTSP2-TRIZSymp2019-190905.pdf",
+    "https://www.polimi.it/fileadmin/_migrated/content_uploads/CV_KUCHARAVY_Dzmitry_07.pdf",
     "https://www.thersa.org/globalassets/triz-rsa.pptx.pdf"
   ],
   "records": {
@@ -10496,6 +10496,78 @@
       "last_modified": "Thu, 01 Oct 2009 13:47:53 GMT",
       "etag": "\"f73524daff332b9748f014abe326f5bc\"",
       "kind": "asset"
+    },
+    "http://eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene%20Dathe_final%20print.pdf": {
+      "url": "http://eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene%20Dathe_final%20print.pdf",
+      "final_url": "https://eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene%20Dathe_final%20print.pdf",
+      "path": "eWTSP/_linked-assets/eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene Dathe_final print.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 5378804,
+      "sha256": "964eb0021773d9db89eceb087c6693ea5fbafb68466e434073658f77761c9d8d",
+      "last_modified": "Tue, 03 Oct 2017 14:11:34 GMT",
+      "etag": "d280a1cbeca6c397ef31e73d66fc9129",
+      "kind": "asset"
+    },
+    "https://flore.unifi.it/retrieve/handle/2158/436257/15520/4.pdf": {
+      "url": "https://flore.unifi.it/retrieve/handle/2158/436257/15520/4.pdf",
+      "final_url": "https://flore.unifi.it/retrieve/handle/2158/436257/15520/4.pdf",
+      "path": "eWTSP/_linked-assets/flore.unifi.it/retrieve/handle/2158/436257/15520/4.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "bytes": 473603,
+      "sha256": "0a761a3886ffc7239e48c4176bc2e352c7540f66e7b65bb09d43c6963fc57b2d",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
+    },
+    "http://www.irbnet.de/daten/iconda/CIB15607.pdf": {
+      "url": "http://www.irbnet.de/daten/iconda/CIB15607.pdf",
+      "final_url": "https://www.irbnet.de/daten/iconda/CIB15607.pdf",
+      "path": "eWTSP/_linked-assets/www.irbnet.de/daten/iconda/CIB15607.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 638105,
+      "sha256": "b9c461c8259ba761ad3f644259a82c05cb841eb034405664735cd46f7b87ebb1",
+      "last_modified": "Fri, 16 Apr 2010 11:04:09 GMT",
+      "etag": "W/\"638105-1271415849000\"",
+      "kind": "asset"
+    },
+    "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf": {
+      "url": "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
+      "final_url": "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
+      "path": "eWTSP/_linked-assets/mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 558974,
+      "sha256": "8afe4944b6ae7918ff92edb640bc9939cd34c73116f838d289330162c7bedaf4",
+      "last_modified": "Sun, 22 May 2016 08:45:36 GMT",
+      "etag": "\"8877e-5336a5908abd9\"",
+      "kind": "asset"
+    },
+    "https://gianlluisribechini.com/docs/A3SIR.pdf": {
+      "url": "https://gianlluisribechini.com/docs/A3SIR.pdf",
+      "final_url": "https://gianlluisribechini.com/docs/A3SIR.pdf",
+      "path": "eWTSP/_linked-assets/gianlluisribechini.com/docs/A3SIR.pdf",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 12095,
+      "sha256": "52fa1a35017d6a3719a23bf70a05990983d314f5b5f652ea08011c5799841baa",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
+    },
+    "https://triz-akademie.de/wp-content/uploads/2018/07/TRIZ-Future-2015_Gronauer-Naehler-TRIZ-as-an-amplifier-for-corporate-creativity-and-corporate-innovation-ability.pdf": {
+      "url": "https://triz-akademie.de/wp-content/uploads/2018/07/TRIZ-Future-2015_Gronauer-Naehler-TRIZ-as-an-amplifier-for-corporate-creativity-and-corporate-innovation-ability.pdf",
+      "final_url": "https://triz-akademie.de/wp-content/uploads/2018/07/TRIZ-Future-2015_Gronauer-Naehler-TRIZ-as-an-amplifier-for-corporate-creativity-and-corporate-innovation-ability.pdf",
+      "path": "eWTSP/_linked-assets/triz-akademie.de/wp-content/uploads/2018/07/TRIZ-Future-2015_Gronauer-Naehler-TRIZ-as-an-amplifier-for-corporate-creativity-and-corporate-innovation-ability.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 400665,
+      "sha256": "32418b7f22d9cb82d094b97feb9dad3a1f00f98d8e030b951c04d6c8ce10ce1b",
+      "last_modified": "Thu, 02 Mar 2023 12:11:48 GMT",
+      "etag": "\"61d19-5f5e9bbafe0b0\"",
+      "kind": "asset"
     }
   },
   "failures": [
@@ -10626,15 +10698,31 @@
     {
       "url": "https://www.thersa.org/globalassets/triz-rsa.pptx.pdf",
       "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://www.improve2011.it/Full_Paper/88.pdf",
+      "error": "RemoteDisconnected: Remote end closed connection without response"
+    },
+    {
+      "url": "https://www.esc-engineering.com/documentazione/Applicazione%20metodo%20TRIZ%20alla%20progettazione%20-%20esempio.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.polimi.it/fileadmin/_migrated/content_uploads/CV_KUCHARAVY_Dzmitry_07.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.agileforinnovation.com/wp-content/uploads/2015/03/Systematic-Innovation-@-Agile-for-Innovation_2015.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T15:51:10.343215+00:00",
+  "updated_utc": "2026-11-29T15:51:22.822726+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 553,
-    "captures": 668,
-    "failures": 32
+    "remaining": 543,
+    "captures": 674,
+    "failures": 36
   },
   "failure_retry_passes": 0
 }
