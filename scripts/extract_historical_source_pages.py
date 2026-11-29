@@ -157,3 +157,5 @@ if __name__ == "__main__":
 # Re-extraction revision: capture metadata paragraphs following record anchors.
 
 # Preserve original Index section-anchor references rather than page-navigation text.
+
+# Re-extraction trigger for source-section anchors.
