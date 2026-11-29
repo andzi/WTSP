@@ -1,0 +1,399 @@
+{
+  "batch_id": "20261129T145257916565Z",
+  "created_utc": "2026-11-29T14:53:07.885255+00:00",
+  "cursor_start": 530,
+  "cursor_end": 540,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.moresteam.com/",
+      "final_url": "https://www.moresteam.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Mon, 23 Nov 2026 21:14:48 GMT",
+      "etag": "\"44138720\"",
+      "byte_count": 822349,
+      "sha256": "4eee4f1d4a024d21ca96deedd38895e7fba9648d0ae039855224befaf6d4b7be",
+      "attempts": 1,
+      "batch_id": "20261129T145257916565Z",
+      "target_index": 530,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-100",
+          "source_code": "TN3D-100",
+          "site_name_raw": "More Steam",
+          "site_url_raw": "https://www.moresteam.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 822349,
+      "response_sha256": "4eee4f1d4a024d21ca96deedd38895e7fba9648d0ae039855224befaf6d4b7be",
+      "secret_redactions": [],
+      "archive_byte_count": 822349,
+      "archive_sha256": "4eee4f1d4a024d21ca96deedd38895e7fba9648d0ae039855224befaf6d4b7be",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145257916565Z/responses/www.moresteam.com/ce193dfa2fa43c39.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.msg-global.com/",
+      "final_url": "https://www.msg-global.com/en/",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 259604,
+      "sha256": "955d4b026ad218a6249fc02d0e8fd19fa9151126f790b27f57cc9c588b2b4572",
+      "attempts": 1,
+      "batch_id": "20261129T145257916565Z",
+      "target_index": 531,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-94",
+          "source_code": "TN3C-94",
+          "site_name_raw": "MSG Global",
+          "site_url_raw": "https://www.msg-global.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 259604,
+      "response_sha256": "955d4b026ad218a6249fc02d0e8fd19fa9151126f790b27f57cc9c588b2b4572",
+      "secret_redactions": [],
+      "archive_byte_count": 259604,
+      "archive_sha256": "955d4b026ad218a6249fc02d0e8fd19fa9151126f790b27f57cc9c588b2b4572",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145257916565Z/responses/www.msg-global.com/ff8ae6cdcb3ca134.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.my-mooc.com/",
+      "final_url": "https://www.my-mooc.com/",
+      "http_status": 202,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 1983,
+      "sha256": "4cfdc238ac125831ed847980709cc4893f89e6e0742eb582fc8a117078b1f5ad",
+      "attempts": 1,
+      "batch_id": "20261129T145257916565Z",
+      "target_index": 532,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-17",
+          "source_code": "UK-17",
+          "site_name_raw": "My Mooc",
+          "site_url_raw": "https://www.my-mooc.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html"
+        }
+      ],
+      "response_byte_count": 1983,
+      "response_sha256": "4cfdc238ac125831ed847980709cc4893f89e6e0742eb582fc8a117078b1f5ad",
+      "secret_redactions": [],
+      "archive_byte_count": 1983,
+      "archive_sha256": "4cfdc238ac125831ed847980709cc4893f89e6e0742eb582fc8a117078b1f5ad",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145257916565Z/responses/www.my-mooc.com/9bdf6a66ef54f8a4.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.mycoted.com/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T145257916565Z",
+      "target_index": 533,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:059",
+          "source_code": "",
+          "site_name_raw": "Mycoted",
+          "site_url_raw": "https://www.mycoted.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.naer.edu.tw/",
+      "final_url": "https://www.naer.edu.tw/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 44431,
+      "sha256": "c6f9ac598d2f153d56288932392408b974a56840d52a02abb80823934c1a48a4",
+      "attempts": 1,
+      "batch_id": "20261129T145257916565Z",
+      "target_index": 534,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-14",
+          "source_code": "TW-14",
+          "site_name_raw": "NAER (National Academy for Educational Research)",
+          "site_url_raw": "https://www.naer.edu.tw/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-tw-Taiwan-230716.html"
+        }
+      ],
+      "response_byte_count": 44431,
+      "response_sha256": "c6f9ac598d2f153d56288932392408b974a56840d52a02abb80823934c1a48a4",
+      "secret_redactions": [],
+      "archive_byte_count": 44431,
+      "archive_sha256": "c6f9ac598d2f153d56288932392408b974a56840d52a02abb80823934c1a48a4",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145257916565Z/responses/www.naer.edu.tw/a5abb7174064f800.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.nap.edu/",
+      "final_url": "https://www.nationalacademies.org/publications/all",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 1463518,
+      "sha256": "ed5e82b3aaa6756ec46cce5def8b37fbbdce8a106b1ebeef872747f4f05b2abc",
+      "attempts": 1,
+      "batch_id": "20261129T145257916565Z",
+      "target_index": 535,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-75",
+          "source_code": "TN3C-75",
+          "site_name_raw": "NAP (The National Academies Press)",
+          "site_url_raw": "https://www.nap.edu/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 1463518,
+      "response_sha256": "ed5e82b3aaa6756ec46cce5def8b37fbbdce8a106b1ebeef872747f4f05b2abc",
+      "secret_redactions": [],
+      "archive_byte_count": 1463518,
+      "archive_sha256": "ed5e82b3aaa6756ec46cce5def8b37fbbdce8a106b1ebeef872747f4f05b2abc",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145257916565Z/responses/www.nationalacademies.org/0774c572650d5b40.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.nasa.gov/",
+      "final_url": "https://www.nasa.gov/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 348753,
+      "sha256": "e7798dc8ea708bbc6d1216019c05a88cdaf4473059b779c3482755ca74ec6cbb",
+      "attempts": 1,
+      "batch_id": "20261129T145257916565Z",
+      "target_index": 536,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-94",
+          "source_code": "TN3D-94",
+          "site_name_raw": "NASA (National Aeronautics and Space Administration)",
+          "site_url_raw": "https://www.nasa.gov/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 348753,
+      "response_sha256": "e7798dc8ea708bbc6d1216019c05a88cdaf4473059b779c3482755ca74ec6cbb",
+      "secret_redactions": [],
+      "archive_byte_count": 348753,
+      "archive_sha256": "e7798dc8ea708bbc6d1216019c05a88cdaf4473059b779c3482755ca74ec6cbb",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145257916565Z/responses/www.nasa.gov/1c0e60a28411b0fe.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.ncbi.nlm.nih.gov/",
+      "final_url": "https://www.ncbi.nlm.nih.gov/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 39227,
+      "sha256": "9d2e99092870bad92ae4203baa0e7a5ef41ae02e5be9986100e626319a84f145",
+      "attempts": 1,
+      "batch_id": "20261129T145257916565Z",
+      "target_index": 537,
+      "source_occurrence_count": 8,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:024",
+          "source_code": "",
+          "site_name_raw": "National Center for Biotechnology Information (NCBI)",
+          "site_url_raw": "https://www.ncbi.nlm.nih.gov/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-24",
+          "source_code": "TN2A-24",
+          "site_name_raw": "NCBI (National Center for Biotechnology Information)",
+          "site_url_raw": "https://www.ncbi.nlm.nih.gov/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-18",
+          "source_code": "TN2F-18",
+          "site_name_raw": "NCBI (National Center for Biotechnology Information)",
+          "site_url_raw": "https://www.ncbi.nlm.nih.gov/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:18",
+          "source_code": "",
+          "site_name_raw": "NCBI (National Center for Biotechnology Information)",
+          "site_url_raw": "https://www.ncbi.nlm.nih.gov/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:18",
+          "source_code": "",
+          "site_name_raw": "NCBI (National Center for Biotechnology Information)",
+          "site_url_raw": "https://www.ncbi.nlm.nih.gov/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-84",
+          "source_code": "TN3A2-84",
+          "site_name_raw": "NCBI (National Center for Biology Information)",
+          "site_url_raw": "https://www.ncbi.nlm.nih.gov/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-20",
+          "source_code": "TN3E-20",
+          "site_name_raw": "NCBI (National Center for Biotechnology Information)",
+          "site_url_raw": "https://www.ncbi.nlm.nih.gov/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3a/index-tn3a.jsonl",
+          "historical_record_id": "src-tn3a-index-html-2019:row:TN3A-15",
+          "source_code": "TN3A-15",
+          "site_name_raw": "NCBI (National Center for Biology Information)",
+          "site_url_raw": "https://www.ncbi.nlm.nih.gov/",
+          "capture_url_candidate": "https://www.ncbi.nlm.nih.gov/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html"
+        }
+      ],
+      "response_byte_count": 39227,
+      "response_sha256": "9d2e99092870bad92ae4203baa0e7a5ef41ae02e5be9986100e626319a84f145",
+      "secret_redactions": [],
+      "archive_byte_count": 39227,
+      "archive_sha256": "9d2e99092870bad92ae4203baa0e7a5ef41ae02e5be9986100e626319a84f145",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145257916565Z/responses/www.ncbi.nlm.nih.gov/fb36959b779c3a95.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.neurodegenerationresearch.eu/",
+      "final_url": "https://neurodegenerationresearch.eu/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 100141,
+      "sha256": "0d2492c7bafcf475230d551afd9ecbf6aabf13bad403db1609b27264545fc6ed",
+      "attempts": 1,
+      "batch_id": "20261129T145257916565Z",
+      "target_index": 538,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-64",
+          "source_code": "TN3C-64",
+          "site_name_raw": "JPND Research （EU Joint Program - Neurodegenerative Disease Research)",
+          "site_url_raw": "https://www.neurodegenerationresearch.eu/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 100141,
+      "response_sha256": "0d2492c7bafcf475230d551afd9ecbf6aabf13bad403db1609b27264545fc6ed",
+      "secret_redactions": [],
+      "archive_byte_count": 100141,
+      "archive_sha256": "0d2492c7bafcf475230d551afd9ecbf6aabf13bad403db1609b27264545fc6ed",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145257916565Z/responses/neurodegenerationresearch.eu/a73df83e0bc95796.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.nngroup.com/",
+      "final_url": "https://www.nngroup.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 123342,
+      "sha256": "d25bfc8a054bd117b2407e2ddb03df455421c3a33e72405be679011d809b3d66",
+      "attempts": 1,
+      "batch_id": "20261129T145257916565Z",
+      "target_index": 539,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-55",
+          "source_code": "TN3A2-55",
+          "site_name_raw": "Nielsen Norman Group",
+          "site_url_raw": "https://www.nngroup.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 123342,
+      "response_sha256": "d25bfc8a054bd117b2407e2ddb03df455421c3a33e72405be679011d809b3d66",
+      "secret_redactions": [],
+      "archive_byte_count": 123342,
+      "archive_sha256": "d25bfc8a054bd117b2407e2ddb03df455421c3a33e72405be679011d809b3d66",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145257916565Z/responses/www.nngroup.com/eab1480bacdcbe71.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
