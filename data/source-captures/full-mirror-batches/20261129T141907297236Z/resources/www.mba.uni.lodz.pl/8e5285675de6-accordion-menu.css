@@ -1,0 +1,151 @@
+.sidebar-menu-header-desktop {
+  display: block;
+  border-bottom: 1px solid #c0c0c0;
+  padding-bottom: 1em;
+  margin-bottom: 1rem;
+  margin-right: 3rem;
+}
+.sidebar-menu-header-desktop .label {
+  font-size: 1.3rem;
+}
+.sidebar-menu-header-desktop a {
+  text-decoration: none;
+}
+@media (max-width: 768px) {
+  .sidebar-menu-header-desktop {
+    display: none;
+  }
+}
+
+.widget-accordion-menu .level-item.active > .level-header {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1px;
+}
+.widget-accordion-menu .level-item.active a:hover {
+  text-decoration: none !important;
+}
+.widget-accordion-menu .level-menu {
+  transition: max-height 0.3s ease-out;
+  overflow: hidden;
+}
+.widget-accordion-menu .level-menu > .level-item {
+  box-sizing: border-box;
+  padding: 2px 0;
+}
+.widget-accordion-menu .level-menu > .level-item > .level-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 32px;
+}
+.widget-accordion-menu .level-menu > .level-item > .level-header > .label {
+  max-width: 280px;
+}
+.widget-accordion-menu .level-menu > .level-item > .level-header > .label > .title-case {
+  padding: 0.4rem 0.4rem 0.4rem 0;
+}
+.widget-accordion-menu .level-menu > .level-item > .level-header a,
+.widget-accordion-menu .level-menu > .level-item > .level-header .no-link {
+  text-decoration: none;
+  font-size: 1.063rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.widget-accordion-menu .level-menu > .level-item > .level-header a:hover,
+.widget-accordion-menu .level-menu > .level-item > .level-header .no-link:hover {
+  text-underline-offset: 0.3rem;
+  text-decoration: underline;
+}
+.widget-accordion-menu .level-menu > .level-item.has-children {
+  max-width: 300px;
+}
+.widget-accordion-menu .level-menu > .level-item.has-children > .level-header > .button {
+  background-image: url("../../../UI/plus-small.svg");
+  border: 0;
+  padding: 0;
+  min-width: 24px;
+  min-height: 24px;
+  width: 24px;
+  height: 24px;
+  max-width: 24px;
+  max-height: 24px;
+  text-indent: -9999px;
+  background-color: transparent;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 19.2px;
+  cursor: pointer;
+}
+.widget-accordion-menu .level-menu > .level-item.has-children > .level-header > .button > * {
+  display: none;
+}
+.widget-accordion-menu .level-menu > .level-item.has-children > .level-header > .button::after {
+  display: none;
+}
+.widget-accordion-menu .level-menu > .level-item.has-children > .level-header > .button:hover {
+  background-image: url("../../../UI/chevron-down-small.svg");
+}
+.widget-accordion-menu .level-menu > .level-item.open > .level-header > .button {
+  background-image: url("../../../UI/minus-small.svg");
+  border: 0;
+  padding: 0;
+  min-width: 24px;
+  min-height: 24px;
+  width: 24px;
+  height: 24px;
+  max-width: 24px;
+  max-height: 24px;
+  text-indent: -9999px;
+  background-color: transparent;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 19.2px;
+  cursor: pointer;
+}
+.widget-accordion-menu .level-menu > .level-item.open > .level-header > .button > * {
+  display: none;
+}
+.widget-accordion-menu .level-menu > .level-item.open > .level-header > .button::after {
+  display: none;
+}
+.widget-accordion-menu .level-menu > .level-item.open > .level-header > .button:hover {
+  background-image: url("../../../UI/chevron-up-small.svg");
+}
+.widget-accordion-menu .level-menu.submenu {
+  padding-left: 1.6rem;
+}
+.widget-accordion-menu .level-menu.submenu > .level-item:first-child {
+  padding-top: 0.4rem;
+}
+.widget-accordion-menu .level-menu.submenu > .level-item:last-child {
+  padding-bottom: 0.4rem;
+}
+.widget-accordion-menu .level-menu.submenu > .level-item a,
+.widget-accordion-menu .level-menu.submenu > .level-item .no-link {
+  font-size: 0.938rem;
+  font-weight: 350;
+}
+.widget-accordion-menu .level-menu.submenu > .level-item > .level-header {
+  min-height: 28px;
+}
+.widget-accordion-menu .level-menu.subsubmenu {
+  padding-left: 2rem;
+  list-style-type: disc;
+}
+.widget-accordion-menu .level-menu.subsubmenu > .level-item:first-child {
+  padding-top: 0.2rem;
+}
+.widget-accordion-menu .level-menu.subsubmenu > .level-item:last-child {
+  padding-bottom: 0.2rem;
+}
+.widget-accordion-menu .level-menu.subsubmenu > .level-item a,
+.widget-accordion-menu .level-menu.subsubmenu > .level-item .no-link {
+  font-size: 0.875rem;
+  font-weight: 350;
+}
+.widget-accordion-menu .level-menu.subsubmenu > .level-item > .level-header {
+  min-height: 24px;
+}
+
+/*# sourceMappingURL=accordion-menu.css.map */
