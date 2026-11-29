@@ -28,7 +28,16 @@ Eight Index records, eight Sites records and eight explicit cross-reference rela
 
 Original posting dates are preserved in the source artifact manifest: TN3C Index 29 July 2019 / Sites 4 August 2019; TN3D Index and Sites 22 September 2019; TN3E Index and Sites 19 September 2019.
 
-## 3. Capture limitations
+## 3. Cross-reference discrepancy
+
+A mismatch exists between the two sides of the Research Gate reference:
+- TN2A-16 (Research Gate) says 'See TN3C-23'.
+- TN3C-23 (Research Gate) says 'Including TN2A-17'.
+- TN2A-17 is Science Direct, not Research Gate; TN2A-17 separately points to TN3D-16 (ScienceDirect).
+
+Both directional source assertions are preserved as separate relationship records. This may be a source typo or a historical cross-reference convention, but no correction is assumed.
+
+## 4. Capture limitations
 
 The full TN3C/TN3D/TN3E pages timed out when opened directly during this session. The source URLs were independently surfaced by targeted searches and the record excerpts were transcribed from accessible search-result page content. Consequently:
 - Three site descriptions are transcribed from accessible page text (TN3C-03, TN3D-10, TN3D-45).
@@ -37,11 +46,11 @@ The full TN3C/TN3D/TN3E pages timed out when opened directly during this session
 - All eight source records retain exact source codes, grades, URLs, roles, cross-references and search-count strings as visible in the source extracts.
 - No current site status is asserted.
 
-## 4. Relationship semantics
+## 5. Relationship semantics
 
 The eight links are stored as cross_reference_in_historical_source relationships. They preserve the original surveyor's connections between TRIZ and Around-TRIZ cases. They do not prove duplicate identity and do not authorize merging or deletion of historical observations.
 
-## 5. Next steps
+## 6. Next steps
 
 1. Reopen the TN3C/TN3D/TN3E pages when available and complete full-page transcription for the partial records.
 2. Compare the source values in the Index and Sites artifacts and record any differences.
