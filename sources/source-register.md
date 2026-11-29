@@ -173,3 +173,8 @@ The complete visible Index/Sites pair is transcribed at `data/historical-records
 ## TN3C complete visible historical source-pair transcription — 29 November 2026
 
 The complete visible Index/Sites pair is transcribed at `data/historical-records/tn3c/`: 99 Index rows and 99 Sites anchors, with all 99 codes matching. The Index's stated Yahoo result total of 194 and evaluation subtotal of 206 differ by 12 (subtotal excess); the discrepancy is preserved unresolved. Raw row/block HTML fragments are retained alongside extracted text. See `data/historical-records/tn3c/extraction-report.md`.
+
+
+## TN3D complete visible historical source-pair transcription — 29 November 2026
+
+The complete primary-host Index/Sites pair is transcribed at `data/historical-records/tn3d/`: 139 Index rows and 140 Sites anchors. 139 codes match; TN3D-132 is Sites-only. The Index's stated Yahoo result total of 223 and evaluation subtotal of 217 differ by six. The 140 visible Sites anchors correspond to the stated 140-site World Catalog subset; the Index has one fewer visible row. Raw row/block HTML fragments are retained alongside extracted text. See `data/historical-records/tn3d/extraction-report.md`.
