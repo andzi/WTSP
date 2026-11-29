@@ -60,7 +60,7 @@ for block_order,child in enumerate(body.iterchildren(),1):
 
 write_jsonl(OUT/"preliminary-docx-blocks.jsonl",blocks)
 write_jsonl(OUT/"preliminary-docx-table-rows.jsonl",table_rows)
-(SOURCE.parent/"archive-verification.json").write_text(json.dumps({
+(OUT/"archive-verification.json").write_text(json.dumps({
     "source_artifact_id":SOURCE_ID,"source_url":SOURCE_URL,"source_path":str(SOURCE),
     "byte_count":SOURCE.stat().st_size,"sha256":sha256(SOURCE.read_bytes()),
     "capture_timestamp_utc":NOW,"note":"Read-only extraction; original DOCX bytes are not modified."
@@ -91,7 +91,7 @@ manifest={
                "column_counts":x["column_counts"]} for x in table_summaries],
     "embedded_media_count":len(media),
     "outputs":["preliminary-docx-blocks.jsonl","preliminary-docx-table-rows.jsonl",
-               "preliminary-docx-manifest.json","preliminary-docx-report.md"],
+               "preliminary-docx-manifest.json","preliminary-docx-report.md","archive-verification.json"],
     "note":"This is a structural extraction of a preliminary working DOCX, not a finalized TN3A Index/Sites catalog. All original paragraphs, tables, row OOXML and the original DOCX binary are retained separately."
 }
 (OUT/"preliminary-docx-manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
