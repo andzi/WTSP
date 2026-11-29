@@ -23,7 +23,7 @@ The index transcription preserves source codes, source order, historical grades,
 - `historical-records/tn2a-preliminary/index-2a-english-world.jsonl` — 62 visible rows from the 2019 preliminary English-language, worldwide TRIZ search. This is not the final TN2A source pair.
 - [TN2A preliminary import quality report](../docs/research-reports/tn2a-preliminary-import-quality-2026-11-29.md).
 
-The preliminary page declares 81 top-ranked sites but only 62 rows are visible in the accessible HTML extraction. The 19-row difference is unresolved. The linked DOCX is registered but was not retrievable; no binary or checksum is archived.
+The preliminary page declares 81 top-ranked sites but only 62 rows are visible in the accessible HTML extraction. The 19-row difference (1 □, 18 △) remains unresolved. The missing □ may be the same underlying record implied by the final Index's 24 □ header versus 23 visible rows; this is a plausible arithmetic reconciliation, not an identified site. The linked DOCX is registered but was not retrievable; no binary or checksum is archived.
 
 - The original B3-News preliminary page is separately registered as source artifact `src-tn2a-pre2a-b3-html-2019` and source-register entry S35. It is distinct from the catalog-folder copy used for the current 62-row transcription; a complete row-by-row comparison between the two HTML copies remains pending.
 - The linked DOCX `SearchTRIZ-Yahoo-World-inEnglish-190315A.docx` has a verified URL but remains unacquired; no binary or checksum is archived.
@@ -34,7 +34,7 @@ The preliminary page declares 81 top-ranked sites but only 62 rows are visible i
 - `historical-records/tn2a/sites-tn2a.jsonl` — 49 matching site-description anchors; six have narrative text captured, others retain metadata/notes with null descriptions where none was present.
 - [TN2A final import quality report](../docs/research-reports/tn2a-final-import-quality-2026-11-29.md).
 
-The source pages imply 50 records across their section counts, but only 49 rows are visible; one □ record remains unresolved. This final pair is distinct from the preliminary 2A survey dataset.
+The source pages imply 50 records across their section counts, but only 49 rows are visible; one □ record remains unresolved. Its count gap may correspond to the single □ row missing from the preliminary HTML, after five reclassifications; identity remains unverified. This final pair is distinct from the preliminary 2A survey dataset.
 
 ## TN2A preliminary-to-final comparison
 
