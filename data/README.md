@@ -481,3 +481,8 @@ See `historical-records/kr/sites-kr-extraction-report.md` for the source-code cr
 ## Japan Sites-JP raw HTML enrichment
 
 All 26 Sites-JP anchors match the existing 26 historical records. The existing manual `raw_description` text is retained unchanged; source HTML description text is stored separately as `raw_description_from_html`, with source line HTML, description paragraph HTML and complete source block HTML in `raw_record`. 21/26 manual descriptions match after whitespace normalization; five differences (JP-01, JP-09, JP-10, JP-29, JP-58) are documented in `sites-jp-html-enrichment-report.md` and remain unresolved rather than overwritten.
+
+
+## Taiwan Stage 3a site-form extraction
+
+All 11 source-present forms in the combined Taiwan Stage 3a page are transcribed into the existing `historical-records/tw/sites-tw.jsonl` records with `raw_description_from_html`, source line HTML, description paragraph HTML and complete source block HTML. The 22 △ Index entries have no source forms and remain Index-only. The TW-48 form anchor is TW-48 while its body prints TW-15; both values are retained. See `historical-records/tw/sites-tw-extraction-report.md`.
