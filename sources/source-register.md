@@ -147,3 +147,8 @@ Five further registered binary source URLs were captured byte-for-byte at `data/
 ## Taiwan LinkedIn announcement raw capture — 29 November 2026
 
 The public Taiwan Stage 3a announcement page (source artifact `src-tw-stage3a-linkedin-announcement-2024`) was captured as an original `text/html` HTTP response at `data/source-captures/unarchived-html/20261129T040157Z/TW/`. HTTP 200; 197,628 bytes; SHA-256 `c4058203cea2931b6a64b5a3b5d15c7ac0189ba493fd53027f3657a46da7c244`. The two TN3D ogjc mirror URLs remain failed aliases; their corresponding primary-host source pages are archived separately.
+
+
+## Linked original source assets — raw archive batch 2026-11-29
+
+The archived HTML source pages link to 180 unique document/media URLs. A byte-preserving crawl captured 158 additional response bodies (9 URLs were already archived; 13 requests failed TLS hostname verification on the old `www.ogjc.osaka-gu.ac.jp` host). All 158 new paths are present in the Git tree and their byte sizes match the manifest; total new bytes: 62,949,431. The captures include DOC/DOCX, PDF, GIF, JPG and PNG assets, including original site-introduction figures and slide images. Full requested/final URLs, hashes and source-page references are in `data/source-captures/linked-assets/20261129T040828Z/capture-manifest.json`. See [linked source assets archive report](../docs/research-reports/linked-source-assets-archive-2026-11-29.md). The linked-asset manifest is kept separate from the 61 source-page artifacts to preserve the distinction between a page and its attachments.
