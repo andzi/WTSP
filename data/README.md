@@ -254,7 +254,9 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 **TN3D targeted subset update (2026-11-29):** The TN3D Index subset now contains seven records: five earlier targeted captures plus TN3D-04 (Project Smart) and TN3D-43 (MindTools) added from the UK Index audit. TN3D-43's source note includes TN3A2-22 and TN3B-34. This remains a partial TN3D import.
 
 
-**TN3E targeted subset update (2026-11-29):** The TN3E Index subset now contains 13 records: one earlier targeted record plus 12 added from the UK Index audit (TN3E-06, -11, -15, -18, -27, -28, -33, -43, -53, -56, -45, -54). TN3E-45 and TN3E-54 are in the source's deleted-from-World-Catalogs section. This remains a partial TN3E import; the www.osaka-gu.ac.jp host was used after the registered ogjc host timed out.
+**TN3E targeted subset update (2026-11-29):** The TN3E Index subset contains 13 records: one earlier targeted record plus 12 added from the UK Index audit (TN3E-06, -11, -15, -18, -27, -28, -33, -43, -53, -56, -45, -54). TN3E-45 and TN3E-54 are in the source's deleted-from-World-Catalogs section. This remains a partial TN3E import; the www.osaka-gu.ac.jp host was used after the registered ogjc host timed out.
+
+- [TN3E Index rendered-row visibility audit](../docs/research-reports/tn3e-index-rendered-row-visibility-audit-2026-11-29.md): the primary page reopened, but the browser-readable rendering exposes only 60 rows, omits the separate △ list, and conflicts with section/header counts. No full Index dataset has been created; the 13-record targeted subset remains unchanged pending recovery of the linked DOCX or a complete authoritative rendering.
 
 
 ## TN3A preliminary targeted record
