@@ -53,9 +53,10 @@ def extract_index(html,url):
 def parse_line(line):
     cm=CODE_IN_TEXT.search(line); code=cm.group(0) if cm else None
     tail=line[cm.end():].strip() if cm else line
-    ev=""
-    for sym in ("◎","○","□","△","－","−","ー","◯","◉"):
-        if tail.startswith(sym): ev=sym; tail=tail[len(sym):].strip(); break
+    parts=tail.split(None,1)
+    ev=parts[0] if parts else ""
+    tail=parts[1] if len(parts)>1 else ""
+    leading=next((sym for sym in ("◎","○","□","△","－","−","ー","◯","◉") if ev.startswith(sym)),None)
     um=URL_RE.search(tail)
     name=clean(tail[:um.start()]) if um else clean(tail)
     siteurl=um.group(0).rstrip(".,;)") if um else ""
@@ -63,7 +64,7 @@ def parse_line(line):
     lang=re.search(r"Language:\s*(.*?)\s*(?:Site search|Roles of site:)",line,re.I)
     count=re.search(r"Site search\s*(.*?)\s*pages",line,re.I)
     roles=re.search(r"Roles of site:\s*(.*?)(?:Also See|$)",line,re.I)
-    return {"original_site_code":code,"evaluation_leading_symbol":ev or None,"site_name":name,
+    return {"original_site_code":code,"evaluation_leading_symbol":leading,"evaluation_raw_token":ev or None,"site_name":name,
       "site_url_raw":siteurl,"site_domain_urls":[siteurl] if siteurl else [],
       "site_location":clean(loc.group(1)) if loc else None,
       "site_languages":[clean(lang.group(1))] if lang else [],
