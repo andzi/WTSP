@@ -1,0 +1,323 @@
+{
+  "batch_id": "20261129T150327753686Z",
+  "created_utc": "2026-11-29T15:03:49.302438+00:00",
+  "cursor_start": 750,
+  "cursor_end": 760,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.altshuller.ru/world/eng/index.asp",
+      "final_url": "https://www.altshuller.ru/world/eng/index.asp",
+      "http_status": 200,
+      "content_type": "text/html; charset=windows-1251",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 73624,
+      "sha256": "a487c0bb4b413dc30d2cc37d2012dc33fab9ef2902bf8d08cbdbdbfe9b42bf8a",
+      "attempts": 1,
+      "batch_id": "20261129T150327753686Z",
+      "target_index": 750,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-01",
+          "source_code": "RUL-01",
+          "site_name_raw": "The official foundation of G.S. Altshuller",
+          "site_url_raw": "https://www.altshuller.ru/world/eng/index.asp",
+          "capture_url_candidate": "https://www.altshuller.ru/world/eng/index.asp",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 73624,
+      "response_sha256": "a487c0bb4b413dc30d2cc37d2012dc33fab9ef2902bf8d08cbdbdbfe9b42bf8a",
+      "secret_redactions": [],
+      "archive_byte_count": 73624,
+      "archive_sha256": "a487c0bb4b413dc30d2cc37d2012dc33fab9ef2902bf8d08cbdbdbfe9b42bf8a",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150327753686Z/responses/www.altshuller.ru/f79509f8b58ea55e.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.asiusa.com/",
+      "final_url": "https://asiusa.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Fri, 27 Nov 2026 00:54:05 GMT",
+      "etag": null,
+      "byte_count": 95182,
+      "sha256": "afc610823cd16997034857ad80a90be714daa9e8b26ac02d5cc0e35385f4096e",
+      "attempts": 1,
+      "batch_id": "20261129T150327753686Z",
+      "target_index": 751,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/x2tl/index-x2tl.jsonl",
+          "historical_record_id": "src-x2tl-index-html-2020:index-row:X2TL-11",
+          "source_code": "X2TL-11",
+          "site_name_raw": "ASI Consulting Group",
+          "site_url_raw": "https://www.asiusa.com/",
+          "capture_url_candidate": "https://www.asiusa.com/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/Index-X2TL.html"
+        }
+      ],
+      "response_byte_count": 95182,
+      "response_sha256": "afc610823cd16997034857ad80a90be714daa9e8b26ac02d5cc0e35385f4096e",
+      "secret_redactions": [],
+      "archive_byte_count": 95182,
+      "archive_sha256": "afc610823cd16997034857ad80a90be714daa9e8b26ac02d5cc0e35385f4096e",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150327753686Z/responses/asiusa.com/169c8ca0ab040d26.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.eaci.net/",
+      "final_url": "https://www.eaci.net/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 131038,
+      "sha256": "1be1c59981ba6e4164ef8816752434b5764d31d5370311e92c4b3b76f68fd0df",
+      "attempts": 1,
+      "batch_id": "20261129T150327753686Z",
+      "target_index": 752,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/x2tl/index-x2tl.jsonl",
+          "historical_record_id": "src-x2tl-index-html-2020:index-row:X2TL-06",
+          "source_code": "X2TL-06",
+          "site_name_raw": "EACI (The European Association for Creativity & Innovation)",
+          "site_url_raw": "https://www.eaci.net/",
+          "capture_url_candidate": "https://www.eaci.net/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/Index-X2TL.html"
+        }
+      ],
+      "response_byte_count": 131038,
+      "response_sha256": "1be1c59981ba6e4164ef8816752434b5764d31d5370311e92c4b3b76f68fd0df",
+      "secret_redactions": [],
+      "archive_byte_count": 131038,
+      "archive_sha256": "1be1c59981ba6e4164ef8816752434b5764d31d5370311e92c4b3b76f68fd0df",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150327753686Z/responses/www.eaci.net/061298771680476d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.educba.com/",
+      "final_url": "https://www.educba.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sat, 28 Nov 2026 15:51:30 GMT",
+      "etag": null,
+      "byte_count": 417040,
+      "sha256": "32678ec98a54065f71105d5d7cc2d375fedd1a8e21880d1931e70adfd177f979",
+      "attempts": 1,
+      "batch_id": "20261129T150327753686Z",
+      "target_index": 753,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/x1bz/index-x1bz.jsonl",
+          "historical_record_id": "src-x1bz-index-html-2020:index-row:X1BZ-01",
+          "source_code": "X1BZ-01",
+          "site_name_raw": "eduCBA",
+          "site_url_raw": "https://www.educba.com/",
+          "capture_url_candidate": "https://www.educba.com/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X1BZ-BusinessOriented/Index-X1BZ.html"
+        }
+      ],
+      "response_byte_count": 417040,
+      "response_sha256": "32678ec98a54065f71105d5d7cc2d375fedd1a8e21880d1931e70adfd177f979",
+      "secret_redactions": [],
+      "archive_byte_count": 417040,
+      "archive_sha256": "32678ec98a54065f71105d5d7cc2d375fedd1a8e21880d1931e70adfd177f979",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150327753686Z/responses/www.educba.com/ce076c585e41d431.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.facebook.com/pages/category/Community/Московский-ТРИЗ-Клуб-1529629404000803/",
+      "status": "unexpected_error",
+      "error_type": "UnicodeEncodeError",
+      "error": "'ascii' codec can't encode characters in position 30-39: ordinal not in range(128)",
+      "attempts": 2,
+      "batch_id": "20261129T150327753686Z",
+      "target_index": 754,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-40",
+          "source_code": "RUL-40",
+          "site_name_raw": "Moscow TRIZ Club (in Facebook)",
+          "site_url_raw": "https://www.facebook.com/pages/category/Community/Московский-ТРИЗ-Клуб-1529629404000803/",
+          "capture_url_candidate": "https://www.facebook.com/pages/category/Community/Московский-ТРИЗ-Клуб-1529629404000803/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.flowacademy.com.ua/",
+      "final_url": "https://flowacademy.com.ua/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 112815,
+      "sha256": "18aba0697b9eb8fe308a8f748197e416a055ef937424be8f65d7c1d289c95449",
+      "attempts": 1,
+      "batch_id": "20261129T150327753686Z",
+      "target_index": 755,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-24",
+          "source_code": "RUL-24",
+          "site_name_raw": "Youth Flow Academy - International Children's University",
+          "site_url_raw": "https://www.flowacademy.com.ua",
+          "capture_url_candidate": "https://www.flowacademy.com.ua",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 112815,
+      "response_sha256": "18aba0697b9eb8fe308a8f748197e416a055ef937424be8f65d7c1d289c95449",
+      "secret_redactions": [],
+      "archive_byte_count": 112815,
+      "archive_sha256": "18aba0697b9eb8fe308a8f748197e416a055ef937424be8f65d7c1d289c95449",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150327753686Z/responses/flowacademy.com.ua/ffde625a4ca91694.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.icu-triz.com/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T150327753686Z",
+      "target_index": 756,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-24",
+          "source_code": "RUL-24",
+          "site_name_raw": "Youth Flow Academy - International Children's University",
+          "site_url_raw": "https://www.icu-triz.com",
+          "capture_url_candidate": "https://www.icu-triz.com",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.metodolog.ru/",
+      "final_url": "https://www.metodolog.ru/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 13:30:43 GMT",
+      "etag": "\"1795959043-0\"",
+      "byte_count": 58630,
+      "sha256": "d8c3b58baadc8a1d27f11a1ed83a185637881922b5d7fd02ed071089cf43fa0c",
+      "attempts": 1,
+      "batch_id": "20261129T150327753686Z",
+      "target_index": 757,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-03",
+          "source_code": "RUL-03",
+          "site_name_raw": "Methodologist",
+          "site_url_raw": "https://www.metodolog.ru",
+          "capture_url_candidate": "https://www.metodolog.ru",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 58630,
+      "response_sha256": "d8c3b58baadc8a1d27f11a1ed83a185637881922b5d7fd02ed071089cf43fa0c",
+      "secret_redactions": [],
+      "archive_byte_count": 58630,
+      "archive_sha256": "d8c3b58baadc8a1d27f11a1ed83a185637881922b5d7fd02ed071089cf43fa0c",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150327753686Z/responses/www.metodolog.ru/d92169fa1967b120.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.p41.be/",
+      "final_url": "https://www.p41.be/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Thu, 26 Nov 2026 15:54:27 GMT",
+      "etag": "\"036ad4d1e562c43a95c614f95febf1d8\"",
+      "byte_count": 166760,
+      "sha256": "d768266d3d4d4f6c979ca06e19484acc174cb476dba7209ba6adc18f2d3af1a7",
+      "attempts": 1,
+      "batch_id": "20261129T150327753686Z",
+      "target_index": 758,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/x2tl/index-x2tl.jsonl",
+          "historical_record_id": "src-x2tl-index-html-2020:index-row:X2TL-12",
+          "source_code": "X2TL-12",
+          "site_name_raw": "Partners in Process Innovation",
+          "site_url_raw": "https://www.p41.be/",
+          "capture_url_candidate": "https://www.p41.be/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/Index-X2TL.html"
+        }
+      ],
+      "response_byte_count": 166760,
+      "response_sha256": "d768266d3d4d4f6c979ca06e19484acc174cb476dba7209ba6adc18f2d3af1a7",
+      "secret_redactions": [],
+      "archive_byte_count": 166760,
+      "archive_sha256": "d768266d3d4d4f6c979ca06e19484acc174cb476dba7209ba6adc18f2d3af1a7",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150327753686Z/responses/www.p41.be/db9f015c48910520.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.trizland.ru/",
+      "final_url": "https://www.trizland.ru/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 58299,
+      "sha256": "bf6a4631c572911f9c06dadc1f0b3484cb57b9fab5e8e496ca69c9330a25533c",
+      "attempts": 1,
+      "batch_id": "20261129T150327753686Z",
+      "target_index": 759,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-11",
+          "source_code": "RUL-11",
+          "site_name_raw": "Center for Creative Technologies \"Ideal Solutions\" of group of authors",
+          "site_url_raw": "https://www.trizland.ru",
+          "capture_url_candidate": "https://www.trizland.ru",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 58299,
+      "response_sha256": "bf6a4631c572911f9c06dadc1f0b3484cb57b9fab5e8e496ca69c9330a25533c",
+      "secret_redactions": [],
+      "archive_byte_count": 58299,
+      "archive_sha256": "bf6a4631c572911f9c06dadc1f0b3484cb57b9fab5e8e496ca69c9330a25533c",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T150327753686Z/responses/www.trizland.ru/a5d1f734913680d2.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
