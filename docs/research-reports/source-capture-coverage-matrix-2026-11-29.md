@@ -19,7 +19,7 @@
 | TN3B | 97 visible Index rows | 99 Sites anchors | Complete visible Index/Sites extraction | 4 | Original Index + Sites HTML and linked DOCX preserved; 97/99 codes match; Sites-only TN3B-09 and TN3B-15; declared 194 search results vs 189 evaluation subtotal |
 | TN3C | 99 visible Index rows | 99 Sites anchors | Complete visible Index/Sites extraction | 4 | Original Index + Sites HTML and linked DOCX preserved; 99/99 codes match; declared 194 search results vs 206 evaluation subtotal (12 excess) |
 | TN3D | 139 visible Index rows | 140 Sites anchors | Complete visible Index/Sites extraction | 4 | Primary-host Index + Sites HTML and linked DOCX preserved; 139/140 codes match; TN3D-132 is Sites-only; 223 search results vs 217 evaluation subtotal |
-| TN3E | Index 63 | Sites 63 | Targeted cross-reference subset 13; full code pair 63 | 5 | Original Index + Sites HTML pair and linked DOCX byte-preserved; 63 Index and 63 Sites historical records structured separately; 48/63 field-level matches and 15 source differences; narrative fidelity remains partial |
+| TN3E | 62 visible Index rows (63 pre-existing records; TN3E-20 not visible) | 63 Sites anchors | Source-visible raw HTML extraction + existing 63/63 structured pair | 5 | Primary-host Index/Sites and linked DOCX preserved; 62/63 visible codes match; TN3E-20 is Sites-only in current HTML; existing 63-record Index/Sites datasets retained with 48/63 field matches and 15 differences; 186 search results, top 96 used, 92 evaluation subtotal |
 | TW | Index 33 (11 World + 22 △) | Sites 11 | — | 2 | Eleven forms match the 11 World Catalog entries; 22 △ entries have no forms. Other source versions claim 12+22 and 11+19; TW-48 form body prints TW-15 |
 | UK | Local Index 29 | Sites 29 | External-code occurrences 50; 49 resolved | 3 | Local pair code-aligned; 49/50 external occurrences resolve to 48 unique historical records |
 
@@ -150,3 +150,12 @@ The full visible TN3C source pair is transcribed into `data/historical-records/t
 ## TN3D complete visible source-pair extraction — 29 November 2026
 
 The full visible TN3D source pair is transcribed into `data/historical-records/tn3d/index-tn3d.jsonl` (139 rows) and `sites-tn3d.jsonl` (140 anchors). 139 codes match; TN3D-132 is present only in Sites. The Index declares 223 Yahoo search results while its displayed evaluation subtotals add to 217 (a 6-count gap). The source's stated World Catalog subset of 140 corresponds to the 140 visible Sites anchors, while the Index exposes 139 rows; the missing Index row is now identified by code TN3D-132. Raw row/block HTML is preserved. See `data/historical-records/tn3d/extraction-report.md`.
+
+
+## TN3E source-visible HTML extraction — 29 November 2026
+
+The preserved primary-host Index HTML exposes 62 coded rows; the Sites HTML exposes 63 anchors. 62 codes match and TN3E-20 appears only in Sites. The repository's pre-existing 63-row Index dataset also contains TN3E-20, but that code is not visible in the current captured Index HTML; the earlier record is retained separately and is not deleted or silently inserted into the source-visible extraction. New raw-fragment-preserving outputs are under `data/historical-records/tn3e/source-visible/`. The Index declares 186 search results and says the top 96 are used; displayed evaluation subtotals add to 92, leaving a four-count gap against the top-96 statement. Existing 63/63 structured datasets and their 48/63 exact field matches / 15 differences remain intact.
+
+## TN3C/TN3E source-host provenance correction — 29 November 2026
+
+The 8-file TN3 source-pair capture manifest shows TN3C Index/Sites and TN3E Index/Sites were downloaded from the primary `www.osaka-gu.ac.jp` host, although the initial source-artifact rows still referenced the old `www.ogjc.osaka-gu.ac.jp` URLs. The registry now separates those failed ogjc aliases from primary-host source artifacts. TN3E Sites primary artifact has both capture copies recorded. TN3C extraction records now reference the primary artifact IDs. No raw bytes are attributed to the failed ogjc requests.
