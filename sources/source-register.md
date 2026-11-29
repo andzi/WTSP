@@ -163,3 +163,8 @@ Final reconciliation: `data/linked-assets.jsonl` contains 180 unique discovered 
 ## TN3A2 complete visible historical source-pair transcription — 29 November 2026
 
 The complete visible Index/Sites pair is transcribed at `data/historical-records/tn3a2/`: 95 Index rows and 96 Sites anchors. 95 codes match; TN3A2-07 is Sites-only. The Index row visibly labeled TN3A2-20a links to the TN3A2-20 anchor; the visible code is preserved as 20a rather than silently coerced to 20. The Index's stated Yahoo result total of 194 and evaluation subtotal of 170 remain unresolved and separately recorded. Raw row/block HTML fragments are preserved alongside extracted text. See `data/historical-records/tn3a2/extraction-report.md`.
+
+
+## TN3B complete visible historical source-pair transcription — 29 November 2026
+
+The complete visible Index/Sites pair is transcribed at `data/historical-records/tn3b/`: 97 Index rows and 99 Sites anchors. All 97 Index codes match; TN3B-09 and TN3B-15 are Sites-only. The Index's stated Yahoo result total of 194 and evaluation subtotal of 189 differ by five; the discrepancy is preserved unresolved. Raw row/block HTML fragments are retained alongside extracted text. See `data/historical-records/tn3b/extraction-report.md`.
