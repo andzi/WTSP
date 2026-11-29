@@ -1,0 +1,394 @@
+{
+  "batch_id": "20261129T145206315186Z",
+  "created_utc": "2026-11-29T14:52:55.048869+00:00",
+  "cursor_start": 520,
+  "cursor_end": 530,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.mastercontrol.com/",
+      "final_url": "https://www.mastercontrol.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Wed, 25 Nov 2026 18:14:32 GMT",
+      "etag": null,
+      "byte_count": 97475,
+      "sha256": "9db268c090067bf3f7c72014448db3e37cf32a40ea810e0ed40c17e91fce4b19",
+      "attempts": 1,
+      "batch_id": "20261129T145206315186Z",
+      "target_index": 520,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-124",
+          "source_code": "TN3D-124",
+          "site_name_raw": "Master Control",
+          "site_url_raw": "https://www.mastercontrol.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 97475,
+      "response_sha256": "9db268c090067bf3f7c72014448db3e37cf32a40ea810e0ed40c17e91fce4b19",
+      "secret_redactions": [],
+      "archive_byte_count": 97475,
+      "archive_sha256": "9db268c090067bf3f7c72014448db3e37cf32a40ea810e0ed40c17e91fce4b19",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145206315186Z/responses/www.mastercontrol.com/d2ea118092ecb40f.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.matriz.or.kr/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T145206315186Z",
+      "target_index": 521,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-03",
+          "source_code": "KR-03",
+          "site_name_raw": "MATRIZ Promotion Center in South Korea",
+          "site_url_raw": "https://www.matriz.or.kr/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.mazur.net/",
+      "final_url": "https://www.mazur.net/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 124019,
+      "sha256": "a3ac35f00e13148449fcf6847e10970ac65e007fedb83c62353dcbef7ab940c1",
+      "attempts": 1,
+      "batch_id": "20261129T145206315186Z",
+      "target_index": 522,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-26",
+          "source_code": "TN2F-26",
+          "site_name_raw": "Glenn Mazur",
+          "site_url_raw": "https://www.mazur.net/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:26",
+          "source_code": "",
+          "site_name_raw": "Glenn Mazur",
+          "site_url_raw": "https://www.mazur.net/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:26",
+          "source_code": "",
+          "site_name_raw": "Glenn Mazur",
+          "site_url_raw": "https://www.mazur.net/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 124019,
+      "response_sha256": "a3ac35f00e13148449fcf6847e10970ac65e007fedb83c62353dcbef7ab940c1",
+      "secret_redactions": [],
+      "archive_byte_count": 124019,
+      "archive_sha256": "a3ac35f00e13148449fcf6847e10970ac65e007fedb83c62353dcbef7ab940c1",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145206315186Z/responses/www.mazur.net/f0fc838e77b4fc9c.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.mckinsey.com/",
+      "status": "network_error",
+      "error": "The read operation timed out",
+      "attempts": 2,
+      "batch_id": "20261129T145206315186Z",
+      "target_index": 523,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-16",
+          "source_code": "TN3C-16",
+          "site_name_raw": "McKinsey & Company",
+          "site_url_raw": "https://www.mckinsey.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3a/index-tn3a.jsonl",
+          "historical_record_id": "src-tn3a-index-html-2019:row:TN3A-13",
+          "source_code": "TN3A-13",
+          "site_name_raw": "McKinsey & Company",
+          "site_url_raw": "https://www.mckinsey.com/",
+          "capture_url_candidate": "https://www.mckinsey.com/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.meetup.com/",
+      "final_url": "https://www.meetup.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"1Bn7SDOf_Zb8SHt2RbX3zcNe6eLhTnvv\"",
+      "byte_count": 529314,
+      "sha256": "730b6486074b792cfcf03ced388884db5cba11f9ca350d3e83631b5da4abdc2a",
+      "attempts": 1,
+      "batch_id": "20261129T145206315186Z",
+      "target_index": 524,
+      "source_occurrence_count": 5,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:043",
+          "source_code": "",
+          "site_name_raw": "Meetup",
+          "site_url_raw": "https://www.meetup.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-43",
+          "source_code": "TN2A-43",
+          "site_name_raw": "Meetup",
+          "site_url_raw": "https://www.meetup.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-30",
+          "source_code": "TN2F-30",
+          "site_name_raw": "Meetup",
+          "site_url_raw": "https://www.meetup.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:30",
+          "source_code": "",
+          "site_name_raw": "Meetup",
+          "site_url_raw": "https://www.meetup.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:30",
+          "source_code": "",
+          "site_name_raw": "Meetup",
+          "site_url_raw": "https://www.meetup.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 529314,
+      "response_sha256": "730b6486074b792cfcf03ced388884db5cba11f9ca350d3e83631b5da4abdc2a",
+      "secret_redactions": [],
+      "archive_byte_count": 529314,
+      "archive_sha256": "730b6486074b792cfcf03ced388884db5cba11f9ca350d3e83631b5da4abdc2a",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145206315186Z/responses/www.meetup.com/cadb2c1c0f07abbc.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.method123.com/",
+      "final_url": "https://projectmanagers.net/project-management-templates/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Fri, 30 Oct 2026 07:01:19 GMT",
+      "etag": null,
+      "byte_count": 342062,
+      "sha256": "1b26c02235c1b298bba8bfa75cd4507c1cd8f5afbf35829d0f22982682e74e06",
+      "attempts": 1,
+      "batch_id": "20261129T145206315186Z",
+      "target_index": 525,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-47",
+          "source_code": "TN3D-47",
+          "site_name_raw": "Method 123",
+          "site_url_raw": "https://www.method123.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 342062,
+      "response_sha256": "1b26c02235c1b298bba8bfa75cd4507c1cd8f5afbf35829d0f22982682e74e06",
+      "secret_redactions": [],
+      "archive_byte_count": 342062,
+      "archive_sha256": "1b26c02235c1b298bba8bfa75cd4507c1cd8f5afbf35829d0f22982682e74e06",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145206315186Z/responses/projectmanagers.net/b7184b9f1082e037.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.mindtools.com/",
+      "final_url": "https://www.mindtools.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Tue, 06 Oct 2026 09:00:49 GMT",
+      "etag": null,
+      "byte_count": 120343,
+      "sha256": "b4a708ec2fb9b88c728a7dd6a8b771ea48b66ab100292d55f90e48ff1bb53866",
+      "attempts": 1,
+      "batch_id": "20261129T145206315186Z",
+      "target_index": 526,
+      "source_occurrence_count": 4,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a/preliminary-cross-reference-records.jsonl",
+          "historical_record_id": "src-tn3a-preliminary-html-2019:row:MindTools",
+          "source_code": "",
+          "site_name_raw": "MindTools",
+          "site_url_raw": "https://www.mindtools.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre3A-CreatThinkMehtod-190514.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-22",
+          "source_code": "TN3A2-22",
+          "site_name_raw": "Mind Tools",
+          "site_url_raw": "https://www.mindtools.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-43",
+          "source_code": "TN3D-43",
+          "site_name_raw": "MindTools",
+          "site_url_raw": "https://www.mindtools.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3a/index-tn3a.jsonl",
+          "historical_record_id": "src-tn3a-index-html-2019:row:TN3A-04",
+          "source_code": "TN3A-04",
+          "site_name_raw": "MindTools",
+          "site_url_raw": "https://www.mindtools.com /",
+          "capture_url_candidate": "https://www.mindtools.com",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html"
+        }
+      ],
+      "response_byte_count": 120343,
+      "response_sha256": "b4a708ec2fb9b88c728a7dd6a8b771ea48b66ab100292d55f90e48ff1bb53866",
+      "secret_redactions": [],
+      "archive_byte_count": 120343,
+      "archive_sha256": "b4a708ec2fb9b88c728a7dd6a8b771ea48b66ab100292d55f90e48ff1bb53866",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145206315186Z/responses/www.mindtools.com/a972990c2013ffa0.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.minitab.com/",
+      "final_url": "https://www.minitab.com/en-us/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 05:56:51 GMT",
+      "etag": "\"3e7c7-66163f5ad1b8c\"",
+      "byte_count": 255943,
+      "sha256": "3741caafeb719f328377e3d0382652b3e686bdc538415677a759f838590c7ff3",
+      "attempts": 1,
+      "batch_id": "20261129T145206315186Z",
+      "target_index": 527,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-25",
+          "source_code": "TN3D-25",
+          "site_name_raw": "Minitab",
+          "site_url_raw": "https://www.minitab.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 255943,
+      "response_sha256": "3741caafeb719f328377e3d0382652b3e686bdc538415677a759f838590c7ff3",
+      "secret_redactions": [],
+      "archive_byte_count": 255943,
+      "archive_sha256": "3741caafeb719f328377e3d0382652b3e686bdc538415677a759f838590c7ff3",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145206315186Z/responses/www.minitab.com/b8fe6b54b8729367.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.monash.edu.my/",
+      "final_url": "https://www.monash.edu.my/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5567,
+      "error_body_sha256": "6c067067b018c5b80947cc433556723a0362037b87bb6fb3ed9d08de4bb25238",
+      "attempts": 1,
+      "batch_id": "20261129T145206315186Z",
+      "target_index": 528,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-12",
+          "source_code": "MY-12",
+          "site_name_raw": "Monash University Malaysia",
+          "site_url_raw": "https://www.monash.edu.my/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.monodukuri.com/",
+      "final_url": "https://www.monodukuri.com/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 118,
+      "error_body_sha256": "58bf2215b395dcac74c009aa98701854e43cbe54a1cd3a95fee6a647ca9910d4",
+      "attempts": 1,
+      "batch_id": "20261129T145206315186Z",
+      "target_index": 529,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-18",
+          "source_code": "JP-18",
+          "site_name_raw": "Monodukuri.com (Osamu Kumasaka)",
+          "site_url_raw": "https://www.monodukuri.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Index-JP.html"
+        }
+      ]
+    }
+  ]
+}
