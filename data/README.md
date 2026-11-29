@@ -255,3 +255,8 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - `relationships/tn3a-preliminary-mindtools-to-tn3a-04-candidate.jsonl` links it to the later UK Index TN3A-04 occurrence as a candidate based on exact name and URL; the exact-code resolution remains unresolved.
 - The linked detailed DOCX is registered but was not downloaded or inspected; the preliminary HTML count discrepancy (117 stated vs 68+40=108 visible/omitted) remains unresolved.
 - [MindTools candidate report](../docs/research-reports/mindtools-cross-catalog-identity-candidate-2026-11-29.md).
+
+
+- `relationships/tn3a-preliminary-mindtools-to-tn3a-04-candidate.jsonl` — candidate linkage from a no-code preliminary TN3A MindTools row to the later TN3A-04 UK Index occurrence; exact-code resolution remains unresolved.
+- `schemas/preliminary-code-candidate.schema.json` validates this candidate relationship type.
+- `historical-records/tn3a/preliminary-cross-reference-records.jsonl` preserves the preliminary row without inventing a code.
