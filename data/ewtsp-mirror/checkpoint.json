@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://www.roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
-    "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
-    "https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
-    "https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
-    "https://publik.tuwien.ac.at/files/PubDat_219534.pdf",
-    "https://www.incite.at/upload/pdf/cvs/Dell_Michael_CV.pdf",
-    "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
-    "https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
-    "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
-    "http://www.odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
     "https://findresearcher.sdu.dk:8443/ws/files/118932532/1_s2.0_S2212827116001955_main.pdf",
     "http://www.ijaiem.org/Volume4Issue3/IJAIEM-2015-03-24-66.pdf",
     "http://innovation.technion.ac.il/upload/_dtdfr51r6v.pdf",
@@ -1423,6 +1413,7 @@
     "http://www.irdg.ie/wp-content/uploads/2014/11/Final-IRDG-Workshop-Materials-Darrell-Mann.pdf",
     "http://www.isassymposium.org/isas2019_winter/ENS_proceedings_isaswinter2019.pdf",
     "http://www.laccei.org/LACCEI2005-Cartagena/Presentations/Tutorial_LeonRovira.pdf",
+    "http://www.odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/%EF%BF%BD",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-BasicInformation/MembershipApplicationForm.doc",
@@ -1434,10 +1425,12 @@
     "http://www.set-science.com/manage/uploads/ISASWINTER-2019(ENS)_0084/SETSCI_ISASWINTER-2019(ENS)_0084_0018.pdf",
     "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
     "http://www.singep.org.br/4singep/resultado/684.pdf",
+    "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
     "http://www.utepsa.edu/v2/docs/CONVENIOS%20INTERNACIONALES.pdf",
     "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
     "http://www.uv.mx/personal/ermeneses/files/2019/02/Clase10-TRIZ_parte1.pdf",
     "http://www.uv.mx/personal/ermeneses/files/2019/02/TRIZ-contradicciones.pdf",
+    "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
     "http://www.xtriz.com/publications/TRIZ_in_the_world_RUS.pdf",
     "http://www7b.biglobe.ne.jp/~most/kaihatu20130421.pdf",
     "http://www7b.biglobe.ne.jp/~most/kannbugyouseki20150208.pdf",
@@ -1466,6 +1459,7 @@
     "https://flore.unifi.it/retrieve/handle/2158/436257/15520/4.pdf",
     "https://gateway.edu.in/gsb/pdf/MOI.pdf",
     "https://gianlluisribechini.com/docs/A3SIR.pdf",
+    "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
     "https://hvtc.edu.vn/Portals/0/files/635840409280854565innovative-service-design-workbook.pdf",
     "https://iem.csu.edu.tw/wSite/public/Attachment/f1532930073669.pdf",
     "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
@@ -1486,6 +1480,9 @@
     "https://publicacoes.riqual.org/ficheiros/TROIA_VII/TROIA_VII.pdf",
     "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC122016/jrc122016_c4lll_annex_ii.pdf",
     "https://publications.tno.nl/publication/34616147/nZhUls/heemels-2007-boderc.pdf",
+    "https://publik.tuwien.ac.at/files/PubDat_219534.pdf",
+    "https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
+    "https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
     "https://remotevoicetechnologies.com/publications/Publications_2011_to_2018/25_AER_2018_Criteria_for_HE_Jakovljevic.pdf",
     "https://repositorio.iscte-iul.pt/bitstream/10071/19758/1/PhD_Hugo_Mesquita_Fernandes.pdf",
     "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
@@ -1525,12 +1522,14 @@
     "https://www.fst-usmba.ac.ma/framework/uploads/2019/04/Avis-de-soutenance-NABDI.pdf",
     "https://www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf",
     "https://www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+    "https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
     "https://www.hkpc.org/images/stories/reports/AR0304.pdf",
     "https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf",
     "https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
     "https://www.ijee.ie/articles/Vol22-1/IJEE1618.pdf",
     "https://www.ijee.ie/articles/Vol22-3/17_ijee1773.pdf",
     "https://www.imi.nu/userfiles/imi.nu/files/Towards%20a%20science%20of%20ideas%20august%202018.pdf",
+    "https://www.incite.at/upload/pdf/cvs/Dell_Michael_CV.pdf",
     "https://www.inf.ufpr.br/andrey/publicacoes/trizartigo.pdf",
     "https://www.ipowner.org/wp-content/uploads/2019/12/TRIZ-Level-1-Practitioner-Workshop-18-19-February-2020.pdf",
     "https://www.jocpr.com/articles/cutting-tools-evaluation-model-based-on-triz-and-ahpfce.pdf",
@@ -2482,6 +2481,7 @@
     "https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
     "https://www.redalyc.org/pdf/810/81049426012.pdf",
     "https://www.redalyc.org/pdf/816/81629469012.pdf",
+    "https://www.roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
     "https://www.sdu.dk/-/media/files/om_sdu/institutter/mci/uddannelse/forskningsbaseret+efteruddannelse+2014/trizlevel1certification.pdf",
     "https://www.seecore.org/d/20071106p.pdf",
     "https://www.seeport.at/wp-content/uploads/2019/08/Sergei-Ikovenko_Design-for-Patentability_P%C3%B6rtschach_2019-09.pdf",
@@ -15724,15 +15724,55 @@
     {
       "url": "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://publik.tuwien.ac.at/files/PubDat_219534.pdf",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "https://www.incite.at/upload/pdf/cvs/Dell_Michael_CV.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "url": "http://www.odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
+      "error": "URLError: <urlopen error [Errno 111] Connection refused>"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T17:01:51.313420+00:00",
+  "updated_utc": "2026-11-29T17:02:48.726505+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 95,
+    "remaining": 85,
     "captures": 1079,
-    "failures": 70
+    "failures": 80
   },
   "failure_retry_passes": 2
 }
