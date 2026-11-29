@@ -8,26 +8,28 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 | China P.R. (CN) | 2 | 0 | 0 | 0 | YES |
 | Japan (JP) | 5 | 0 | 0 | 0 | YES |
 | Malaysia (MY) | 3 | 0 | 0 | 0 | YES |
+| Russia Region (RUL) | 0 | 0 | 2 | 0 | NO |
 
 ## Current batch
 
-- Country: Malaysia (MY)
+- Country: Russia Region (RUL)
 - Batch size: 5
-- Captured HTML pages: 3
+- Captured HTML pages: 0
 - Remaining in this country queue: 0
-- Failures: 0
+- Failures: 2
 - Unresolved same-country HTML links: 0
 - Skipped dead source links (404): 0
-- Complete: YES
+- Complete: NO
 
 ## Source record
 
-- Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/
-- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY.html, https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Sites-MY.html
+- Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog-B-rul/
+- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog-B-rul/Index-RUL.html, https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog-B-rul/Sites-RUL.html
 
 ## Failed URLs
 
-- None
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog-B-rul/Index-RUL.html — ValueError: redirected outside the country folder: https://www.ogu.ac.jp/404.html
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog-B-rul/Sites-RUL.html — ValueError: redirected outside the country folder: https://www.ogu.ac.jp/404.html
 
 ## Skipped dead source links (404)
 
