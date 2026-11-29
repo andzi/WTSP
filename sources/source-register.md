@@ -142,3 +142,8 @@ A second byte-preserving capture batch archived 37 additional registered HTML so
 ## Remaining DOCX/PDF original source archive — 29 November 2026
 
 Five further registered binary source URLs were captured byte-for-byte at `data/source-captures/unarchived-binary/20261129T040029Z/`: TN2A preliminary DOCX, TN3A preliminary DOCX, the DE-03 PDF and two Korea WTSP PDFs. All five returned HTTP 200. Exact byte counts and SHA-256 digests are recorded in `data/source-artifacts.jsonl` and the capture manifest. See [remaining DOCX/PDF source archive report](../docs/research-reports/remaining-docx-pdf-source-archive-2026-11-29.md).
+
+
+## Taiwan LinkedIn announcement raw capture — 29 November 2026
+
+The public Taiwan Stage 3a announcement page (source artifact `src-tw-stage3a-linkedin-announcement-2024`) was captured as an original `text/html` HTTP response at `data/source-captures/unarchived-html/20261129T040157Z/TW/`. HTTP 200; 197,628 bytes; SHA-256 `c4058203cea2931b6a64b5a3b5d15c7ac0189ba493fd53027f3657a46da7c244`. The two TN3D ogjc mirror URLs remain failed aliases; their corresponding primary-host source pages are archived separately.
