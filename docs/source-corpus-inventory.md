@@ -339,3 +339,20 @@ A separate Sites-DE page is verified and registered (S63). Its editor note state
 ## Germany Sites-DE page (2022–2024)
 
 The verified Sites-DE page explicitly covers DE-01–DE-36 and DEx-01–DEx-16 (52 anchors). A companion source-anchor dataset, `data/historical-records/de/sites-de-2024.jsonl`, now records all 52 codes, source locators, Index-record links and description-availability status. It is not a full prose transcription: 46 anchors show narrative text, three show only an editor note, and three have no substantive description text visible. DE-03's owner-contributed Standard Form and close introduction remain separately registered artifacts. See [Germany Sites-DE source-anchor capture report](research-reports/de-sites-anchor-capture-2026-11-29.md).
+
+
+## X1BZ and X2TL SIG source pairs — captured and transcribed (29 Nov 2026)
+
+The original 2023 Source Documents register explicitly lists two SIG contributions:
+- **X1BZ** — Business Oriented, contributed by Carol Augustin, compiled by Toru Nakagawa.
+- **X2TL** — Tools, contributed by Bill Fowlkes, compiled by Toru Nakagawa.
+
+Their original source pages and paired Index/Sites pages are now byte-preserved and registered as S79–S84 in `sources/source-register.md`, with SHA-256, byte count, HTTP metadata and exact archive path in `data/source-artifacts.jsonl`.
+
+Structured historical observations are stored separately:
+- X1BZ: 2 source rows, 2 Index rows and 2 Sites anchors.
+- X2TL: 14 contributed source rows, 7 selected Index rows and 7 Sites anchors. The other seven source observations include five cross-references to existing WTSP codes and two entries evaluated `∆－`; they remain preserved in the source dataset rather than being silently discarded.
+
+The X1BZ business-oriented SIG is mapped to C as an Around-TRIZ extension because the official Source Documents register groups SIG contributions as mostly Around-TRIZ; this is a project mapping, not a claim that the source page printed an explicit A/C label. X2TL rows retain their source category (`TRIZ` or `Around TRIZ`) and are mapped to A or C respectively. The X2TL Index page states that its seven selected entries were not yet included in the World WTSP Catalogs as of 23 May 2020.
+
+The X1BZ and X2TL source observations are not merged with existing TN2A, TN3B, TN3A2, TN3D or RUL records. Their source codes, grades, descriptions and cross-reference relationships remain separate. The X2TL Sites page editor explicitly says its file is only structurally prepared and that roles and introductions still need enhancement; the transcription preserves that limitation.
