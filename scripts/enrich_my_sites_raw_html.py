@@ -26,7 +26,20 @@ for match_index,match in enumerate(matches):
         duplicates.append(code); continue
     seen.add(code)
     end=matches[match_index+1].start() if match_index+1<len(matches) else len(source_html)
-    fragment=source_html[match.start():end]
+    full_fragment=source_html[match.start():end]
+    # Stop at the balanced end of the site main blockquote. This excludes global
+    # navigation/footer tables after MY-07 while retaining the MY-01 form table.
+    quote_start=re.search(r"<blockquote\b", full_fragment, re.I)
+    fragment=full_fragment[:quote_start.start()] if quote_start else full_fragment
+    if quote_start:
+        depth=0
+        for tag in re.finditer(r"</?blockquote\b[^>]*>", full_fragment[quote_start.start():], re.I):
+            if re.match(r"<blockquote", tag.group(0), re.I): depth += 1
+            else:
+                depth -= 1
+                if depth == 0:
+                    fragment=full_fragment[:quote_start.start()+tag.end()]
+                    break
     block=BeautifulSoup(fragment,"html.parser")
     paragraphs=block.find_all("p")
     line_el=next((p for p in paragraphs if code in p.get_text(" ",strip=True)),None)
