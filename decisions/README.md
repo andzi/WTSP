@@ -165,3 +165,19 @@ Consequences:
 - Store cross-references as typed relationship records with source evidence.
 - Preserve both historical records and their separate evaluations.
 - Make any canonical-site identity reconciliation separately, with evidence and a dated decision.
+
+### D-015 — Distinguish TN2F aggregate survey count from paired World Catalog table rows (2026-11-29T02:20:16+02:00)
+
+**Status:** Accepted.
+
+**Decision:** For TN2F, treat the source page's aggregate count of 68 (6 ◎, 11 ○, 27 □, 24 △) as distinct from the 44 records actually displayed in the paired Index-TN2F/Sites-TN2F World Catalog tables (7 ◎, 10 ○, 27 □). The 24 △ country-worthy candidates are not missing anchors from these paired tables. Preserve the separate 6◎/11○ versus 7◎/10○ discrepancy between the top summary and visible ◎/○ sections.
+
+**Context:** The Index page states that 68 sites were rearranged after 22 irrelevant/neglected sites were omitted from 91 search results. The actual paired table sections contain 7 + 10 + 27 = 44 rows, and the Sites page says it corresponds to the Index page. Neither paired table displays a △ section.
+
+**Rationale:** Conflating the aggregate candidate count with the World Catalog's displayed rows would lead to fabricated or misattributed records and false claims of 24 missing Sites anchors.
+
+**Consequences:**
+- Import the 44 actual Index rows and 44 matching Sites anchors.
+- Keep the 24 △ candidates as an unresolved separate source-acquisition question; do not infer their identities.
+- Preserve both grade-count statements as historical source evidence.
+- Link the interpretation to the TN2F full visible-pair quality report.
