@@ -1,0 +1,327 @@
+{
+  "batch_id": "20261129T144219189614Z",
+  "created_utc": "2026-11-29T14:42:47.577694+00:00",
+  "cursor_start": 270,
+  "cursor_end": 280,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://smallbiztrends.com/",
+      "final_url": "https://smallbiztrends.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 14:22:39 GMT",
+      "etag": null,
+      "byte_count": 142502,
+      "sha256": "ae663f1c339c6aea04219347ddedac04cb8097c4b8b1b7a0a5fa89416a66c8f6",
+      "attempts": 1,
+      "batch_id": "20261129T144219189614Z",
+      "target_index": 270,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-47",
+          "source_code": "TN3A2-47",
+          "site_name_raw": "Small Business Trends",
+          "site_url_raw": "https://smallbiztrends.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 142502,
+      "response_sha256": "ae663f1c339c6aea04219347ddedac04cb8097c4b8b1b7a0a5fa89416a66c8f6",
+      "secret_redactions": [],
+      "archive_byte_count": 142502,
+      "archive_sha256": "ae663f1c339c6aea04219347ddedac04cb8097c4b8b1b7a0a5fa89416a66c8f6",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144219189614Z/responses/smallbiztrends.com/d6c12ca099155421.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://sme.moeasmea.gov.tw/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "attempts": 2,
+      "batch_id": "20261129T144219189614Z",
+      "target_index": 271,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-27",
+          "source_code": "TW-27",
+          "site_name_raw": "sme.moeasmea.gov.tw",
+          "site_url_raw": "https://sme.moeasmea.gov.tw/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-tw-Taiwan-230716.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://softwaretestingfundamentals.com/",
+      "final_url": "https://www.kabelnyysupreme.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 673800,
+      "sha256": "95276a966e2e0f02dac15a0b871779b1a717cbd08c49f45daaba27e1770025d8",
+      "attempts": 1,
+      "batch_id": "20261129T144219189614Z",
+      "target_index": 272,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-63",
+          "source_code": "TN3D-63",
+          "site_name_raw": "STF (Software Testing Fundamentals)",
+          "site_url_raw": "https://softwaretestingfundamentals.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 673800,
+      "response_sha256": "95276a966e2e0f02dac15a0b871779b1a717cbd08c49f45daaba27e1770025d8",
+      "secret_redactions": [],
+      "archive_byte_count": 673800,
+      "archive_sha256": "95276a966e2e0f02dac15a0b871779b1a717cbd08c49f45daaba27e1770025d8",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144219189614Z/responses/www.kabelnyysupreme.com/149f4f226bc27971.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://standards-stores.com/",
+      "final_url": "https://standards-stores.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 14:42:42 GMT",
+      "etag": null,
+      "byte_count": 239628,
+      "sha256": "7664b78edacfdc59d57ab298cfdd69ba517e175ff840bb57e9c427d08e13bbbe",
+      "attempts": 1,
+      "batch_id": "20261129T144219189614Z",
+      "target_index": 273,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-95",
+          "source_code": "TN3D-95",
+          "site_name_raw": "Standards Stores : ISO 9000 Store",
+          "site_url_raw": "https://standards-stores.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 239628,
+      "response_sha256": "7664b78edacfdc59d57ab298cfdd69ba517e175ff840bb57e9c427d08e13bbbe",
+      "secret_redactions": [],
+      "archive_byte_count": 239628,
+      "archive_sha256": "7664b78edacfdc59d57ab298cfdd69ba517e175ff840bb57e9c427d08e13bbbe",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144219189614Z/responses/standards-stores.com/818dcb2e8557988e.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://steveblank.com/",
+      "final_url": "https://steveblank.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 12:02:57 GMT",
+      "etag": null,
+      "byte_count": 341014,
+      "sha256": "096ae0828dfbfe710bb1c57d986dec55cc134d100c01cb7bf3ccb792029dad17",
+      "attempts": 1,
+      "batch_id": "20261129T144219189614Z",
+      "target_index": 274,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-17",
+          "source_code": "TN3C-17",
+          "site_name_raw": "Steve Blank",
+          "site_url_raw": "https://steveblank.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 341014,
+      "response_sha256": "096ae0828dfbfe710bb1c57d986dec55cc134d100c01cb7bf3ccb792029dad17",
+      "secret_redactions": [],
+      "archive_byte_count": 341014,
+      "archive_sha256": "096ae0828dfbfe710bb1c57d986dec55cc134d100c01cb7bf3ccb792029dad17",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144219189614Z/responses/steveblank.com/3ffcbe5a1641dc2b.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://strategic-innovation.co.uk/",
+      "final_url": "https://strategic-innovation.co.uk/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 204989,
+      "sha256": "8fbb50f7f9c0a82cd63aa572cb6f06a4ab797ee667007447db8919ece1d660c9",
+      "attempts": 1,
+      "batch_id": "20261129T144219189614Z",
+      "target_index": 275,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-14",
+          "source_code": "UK-14",
+          "site_name_raw": "Strategic Innovation Ltd",
+          "site_url_raw": "https://strategic-innovation.co.uk/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html"
+        }
+      ],
+      "response_byte_count": 204989,
+      "response_sha256": "8fbb50f7f9c0a82cd63aa572cb6f06a4ab797ee667007447db8919ece1d660c9",
+      "secret_redactions": [],
+      "archive_byte_count": 204989,
+      "archive_sha256": "8fbb50f7f9c0a82cd63aa572cb6f06a4ab797ee667007447db8919ece1d660c9",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144219189614Z/responses/strategic-innovation.co.uk/0b1e828fad497adc.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://strategyn.com/",
+      "final_url": "https://strategyn.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 362039,
+      "sha256": "b4a0d074670905e31867205285be2d8e106758ef312e790320f29a9de7a4fe35",
+      "attempts": 1,
+      "batch_id": "20261129T144219189614Z",
+      "target_index": 276,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-04",
+          "source_code": "TN3C-04",
+          "site_name_raw": "Strategyn",
+          "site_url_raw": "https://strategyn.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 362039,
+      "response_sha256": "b4a0d074670905e31867205285be2d8e106758ef312e790320f29a9de7a4fe35",
+      "secret_redactions": [],
+      "archive_byte_count": 362039,
+      "archive_sha256": "b4a0d074670905e31867205285be2d8e106758ef312e790320f29a9de7a4fe35",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144219189614Z/responses/strategyn.com/98ec50a5cda4a4bd.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://study.com/",
+      "final_url": "https://study.com/",
+      "http_status": 403,
+      "content_type": "text/html;charset=utf-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: HTTP Forbidden",
+      "error_body_byte_count": 769,
+      "error_body_sha256": "0b42c0cdf09ecc2706b110c8030ab75a6f6ac1bd253d9371faff378bd77a6371",
+      "attempts": 1,
+      "batch_id": "20261129T144219189614Z",
+      "target_index": 277,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-38",
+          "source_code": "TN3C-38",
+          "site_name_raw": "Study.com",
+          "site_url_raw": "https://study.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://synergytek.com.tw/",
+      "final_url": "https://synergytek.com.tw/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Tue, 20 Jul 2021 08:33:33 GMT",
+      "etag": null,
+      "byte_count": 9189,
+      "sha256": "e159571298e4d0e0e8f7bc208412194722c417d0b31af9b250d0ccb87aed76cc",
+      "attempts": 1,
+      "batch_id": "20261129T144219189614Z",
+      "target_index": 278,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-31",
+          "source_code": "TW-31",
+          "site_name_raw": "Synergytek",
+          "site_url_raw": "https://synergytek.com.tw/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-tw-Taiwan-230716.html"
+        }
+      ],
+      "response_byte_count": 9189,
+      "response_sha256": "e159571298e4d0e0e8f7bc208412194722c417d0b31af9b250d0ccb87aed76cc",
+      "secret_redactions": [],
+      "archive_byte_count": 9189,
+      "archive_sha256": "e159571298e4d0e0e8f7bc208412194722c417d0b31af9b250d0ccb87aed76cc",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144219189614Z/responses/synergytek.com.tw/5ca64d3b98607eca.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://tanzu.vmware.com/",
+      "final_url": "https://www.vmware.com/products/app-platform/tanzu",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Tue, 24 Nov 2026 15:45:07 GMT",
+      "etag": null,
+      "byte_count": 5917,
+      "sha256": "0391070c3f6407b6bac1e91bfe5e23b72d1db401c60b919eb9153d7709f25b1a",
+      "attempts": 1,
+      "batch_id": "20261129T144219189614Z",
+      "target_index": 279,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-127",
+          "source_code": "TN3D-127",
+          "site_name_raw": "VMware Tanzu",
+          "site_url_raw": "https://tanzu.vmware.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 5917,
+      "response_sha256": "0391070c3f6407b6bac1e91bfe5e23b72d1db401c60b919eb9153d7709f25b1a",
+      "secret_redactions": [],
+      "archive_byte_count": 5917,
+      "archive_sha256": "0391070c3f6407b6bac1e91bfe5e23b72d1db401c60b919eb9153d7709f25b1a",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144219189614Z/responses/www.vmware.com/f97b1d63e8395cb1.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    }
+  ]
+}
