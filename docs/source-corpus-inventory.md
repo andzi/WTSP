@@ -118,7 +118,7 @@ The source artifact manifest should capture:
 
 ## TN2A original preliminary B3-News page
 
-The original B3-News page is separately registered as S35 and `src-tn2a-pre2a-b3-html-2019`. It confirms 62 visible HTML rows against the declared 81 top-ranked sites. Its explicit DOCX link target is verified as `SearchTRIZ-Yahoo-World-inEnglish-190315A.docx`, but the binary is not retrievable through the available download path. The catalog-folder copy remains a separate source artifact; full row-by-row comparison is pending.
+The original B3-News page is separately registered as S35 and `src-tn2a-pre2a-b3-html-2019`. It confirms 62 visible HTML rows against the declared 81 top-ranked sites. Its explicit DOCX link target, `SearchTRIZ-Yahoo-World-inEnglish-190315A.docx`, has now been acquired byte-for-byte (41,107 bytes; SHA-256 recorded in `data/source-captures/unarchived-binary/20261129T040029Z/capture-manifest.json`). The catalog-folder copy remains a separate source artifact; full row-by-row comparison is still pending.
 
 ## TN2A final source pair
 
@@ -265,7 +265,7 @@ A2 and A2P both include MY-01 (◎). Searches of their rendered pages did not fi
 
 ## Germany TRIZ/Around-TRIZ country manuscript — Stage 4b (Dec 2022)
 
-The Germany manuscript page (posted 16 Dec 2022, updated 29 Dec 2022) combines 19 TRIZ sites in Germany (DE-01–19), 17 Around-TRIZ sites (DE-20–36), 16 sites found outside Germany (DEx-01–16), extensive site descriptions and a separate neglected-sites table. The 52-row Index is captured in `data/historical-records/de/index-de-2022.jsonl`; the descriptions and neglected-sites table remain pending.
+The Germany manuscript page (posted 16 Dec 2022, updated 29 Dec 2022) combines 19 TRIZ sites in Germany (DE-01–19), 17 Around-TRIZ sites (DE-20–36), 16 sites found outside Germany (DEx-01–16), extensive site descriptions and a separate neglected-sites table. The 52-row Index is captured in `data/historical-records/de/index-de-2022.jsonl`; all 52 description blocks have now been transcribed with raw source HTML in `data/historical-records/de/sites-de-2024.jsonl`. The 14-row neglected-sites table is separately captured in `data/historical-records/de/neglected-sites-2022.jsonl`.
 
 Nakagawa states that duplicate checking for sites imported from other WTSP survey cases had not been completed on 15 Dec 2022. DE-03, DE-12 and DE-29 are described as manually inserted because they were missing from the survey. DEx records are out-of-Germany observations and must not be merged as German sites. See [Germany Stage 4b index capture report](research-reports/de-stage4b-index-capture-2026-11-29.md).
 
@@ -318,7 +318,7 @@ The targeted TN3E Index subset now contains 13 records: one earlier capture plus
 
 ## TN3A preliminary MindTools source
 
-A targeted row from the 14 May 2019 preliminary TN3A HTML survey is captured without assigning a code not shown in that source. It lists MindTools at the same exact URL as the later UK Index TN3A-04 row. This supports a candidate linkage, not exact-code resolution. The detailed DOCX link is registered but the file was not downloaded; a source count discrepancy (117 stated vs 68 visible + 40 omitted) remains unresolved. See [MindTools candidate analysis](research-reports/mindtools-cross-catalog-identity-candidate-2026-11-29.md).
+A targeted row from the 14 May 2019 preliminary TN3A HTML survey is captured without assigning a code not shown in that source. It lists MindTools at the same exact URL as the later UK Index TN3A-04 row. This supports a candidate linkage, not exact-code resolution. The detailed DOCX is now preserved byte-for-byte (106,297 bytes; SHA-256 recorded in `data/source-captures/unarchived-binary/20261129T040029Z/capture-manifest.json`) and structurally extracted into 577 paragraphs and 68 preliminary candidate records; its source count discrepancy (117 stated vs 68 visible + 40 omitted, a nine-site gap) remains unresolved. See [MindTools candidate analysis](research-reports/mindtools-cross-catalog-identity-candidate-2026-11-29.md) and the TN3A extraction notes in the dated coverage matrix.
 
 
 ## Dated source-capture coverage matrix
