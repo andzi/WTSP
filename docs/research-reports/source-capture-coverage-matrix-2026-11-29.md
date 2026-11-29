@@ -91,3 +91,8 @@ The primary Index currently renders 63 unique code-labelled rows in four groups:
 ## TN3E full Index–Sites field comparison
 
 The full 63-row Index dataset is now stored in `data/historical-records/tn3e/index-tn3e.jsonl`. Compared with the 63 Sites records, all codes match; 48 records match on evaluation/name/URL/location/language/roles/search count, and 15 have differences. Differences include URL scheme/path/trailing slash, name spacing, language representation, a role-label typo, and search-count formatting/value. Both page versions remain separate. See [TN3E Index capture and full Sites comparison](tn3e-index-capture-and-full-sites-comparison-2026-11-29.md).
+
+
+## TN3E preliminary candidate source
+
+Registered the 19 Sep 2019 preliminary survey HTML as S65 / `src-tn3e-preliminary-html-2019`. Captured 13 visible △ candidates and one △－ candidate in `data/historical-records/tn3e/preliminary-country-worthy-candidates-2019.jsonl`. The page states 14 △, so one is not rendered; 17 － are stated but not individually listed. The 95/96/92 counts remain unresolved. The attached DOCX direct URL has not yet been recovered. See [TN3E preliminary candidate-list audit](tn3e-preliminary-candidate-list-audit-2026-11-29.md).
