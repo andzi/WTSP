@@ -158,3 +158,8 @@ Primary-host recovery completed: 12 of the 13 old-ogjc-host failures were retrie
 
 
 Final reconciliation: `data/linked-assets.jsonl` contains 180 unique discovered linked URLs — 158 original-host captures, 12 valid primary-host recoveries, 9 pre-existing source-artifact archives, and one unresolved TN3E image soft-404. Thus 179/180 linked URLs have original bytes preserved. The unresolved image is not represented by the HTTP 200 soft-404 body as if it were a valid image.
+
+
+## TN3A2 complete visible historical source-pair transcription — 29 November 2026
+
+The complete visible Index/Sites pair is transcribed at `data/historical-records/tn3a2/`: 95 Index rows and 96 Sites anchors. 95 codes match; TN3A2-07 is Sites-only. The Index row visibly labeled TN3A2-20a links to the TN3A2-20 anchor; the visible code is preserved as 20a rather than silently coerced to 20. The Index's stated Yahoo result total of 194 and evaluation subtotal of 170 remain unresolved and separately recorded. Raw row/block HTML fragments are preserved alongside extracted text. See `data/historical-records/tn3a2/extraction-report.md`.
