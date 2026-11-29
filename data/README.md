@@ -25,6 +25,14 @@ The index transcription preserves source codes, source order, historical grades,
 
 The preliminary page declares 81 top-ranked sites but only 62 rows are visible in the accessible HTML extraction. The 19-row difference is unresolved. The linked DOCX is registered but was not retrievable; no binary or checksum is archived.
 
+## TN2A final source pair
+
+- `historical-records/tn2a/index-tn2a.jsonl` — 49 visible final index rows, including raw composite historical evaluation notation.
+- `historical-records/tn2a/sites-tn2a.jsonl` — 49 matching site-description anchors; six have narrative text captured, others retain metadata/notes with null descriptions where none was present.
+- [TN2A final import quality report](../docs/research-reports/tn2a-final-import-quality-2026-11-29.md).
+
+The source pages imply 50 records across their section counts, but only 49 rows are visible; one □ record remains unresolved. This final pair is distinct from the preliminary 2A survey dataset.
+
 ## Pilot: Japan (JP-01)
 
 The pilot uses the historical Japan team index and site-description pages:
