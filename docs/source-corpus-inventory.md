@@ -279,3 +279,6 @@ The Germany manuscript's separate neglected-sites table contains 14 visible rows
 The published Index-UK page has 79 table rows: 29 UK-coded entries (15 TRIZ, 14 Around-TRIZ) plus 50 rows carrying external TN2A/TN2F/TN3 codes. The 29 local UK records and their 29 Sites-UK descriptions are captured separately. The external-code rows are cross-catalog references and remain pending a separate relationship capture; they are not merged into UK identities.
 
 Index-UK was updated 16 Dec 2022; Sites-UK footer says 2 Mar 2022. Several evaluation/role differences between the components are preserved. See [UK Stage 4b capture report](research-reports/uk-stage4b-source-pair-capture-2026-11-29.md).
+
+
+The 50 external-code rows in published Index-UK are now captured separately in `data/relationships/uk-index-cross-catalog-occurrences-2022.jsonl` (9 TRIZ and 41 Around-TRIZ). These are cross-catalog occurrences, not new UK site entities; repeated rows and original TN2A/TN2F/TN3 codes are preserved. Identity resolution and linkage to captured source records remain a separate step. See [the cross-catalog occurrence report](research-reports/uk-index-cross-catalog-occurrences-2026-11-29.md).
