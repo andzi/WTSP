@@ -193,3 +193,11 @@ The TN3C and TN3E source-page response bodies in the 29 Nov TN3 capture batch we
 | S77 | TN3C Sites — primary-host raw source artifact | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html | Byte-preserved primary-host response; 99 visible Sites anchors; distinct from failed ogjc alias |
 | S78 | TN3E Index — primary-host raw source artifact | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html | Byte-preserved primary-host response; 62 visible Index rows; earlier 63-record transcription retained separately |
 
+
+
+| S79 | X1BZ Business-oriented SIG source data | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X1BZ-BusinessOriented/eWTSP-News2020-X1BZ-BusinessOriented-200312.html | Carol Augustin contribution, compiled by Toru Nakagawa; posted 3 Apr 2020; 2 site observations |
+| S80 | X1BZ SIG Index | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X1BZ-BusinessOriented/Index-X1BZ.html | 2 Index rows; evaluations described as tentative; page updated 22 Mar 2023 |
+| S81 | X1BZ SIG Sites descriptions | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X1BZ-BusinessOriented/Sites-X1BZ.html | 2 site anchors; includes eduCBA narrative and WallStreetMojo owner form; page updated 30 Jun 2020 |
+| S82 | X2TL Tools SIG contributed source data | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/eWTSP-News2020-X2TL-Fowlkes-200523.html | Bill Fowlkes contribution; 14 source observations including cross-catalog references; posted 25 May 2020 |
+| S83 | X2TL Tools SIG Index | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/Index-X2TL.html | 7 new SIG entries; page explicitly says not yet included in World WTSP Catalogs as of 23 May 2020; page updated 22 Mar 2023 |
+| S84 | X2TL Tools SIG Sites descriptions | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/Sites-X2TL.html | 7 site anchors; editor says file is structural and roles/introductions need enhancement; page updated 30 Jun 2020 |
