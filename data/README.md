@@ -49,6 +49,12 @@ The source pages imply 50 records across their section counts, but only 49 rows 
 
 This is a targeted subset, not a complete TN3B import.
 
+## TN3C/TN3D/TN3E cross-referenced site-description summaries
+
+- `research-notes/tn3cde-site-description-summaries.jsonl` — eight editorial summaries for the TN2A-cross-referenced records TN3C-03, TN3C-23, TN3D-08, TN3D-10, TN3D-11, TN3D-16, TN3D-45 and TN3E-20.
+- The summaries were prepared after the original osaka-gu.ac.jp Sites pages became accessible; the previously used ogjc.osaka-gu.ac.jp mirror timed out.
+- Each summary is explicitly marked as editorial and non-verbatim. Source writer and date, source page URL, page version date and source-specific notes are preserved. Existing historical raw_description values were not overwritten.
+
 ## TN3C/TN3D/TN3E cross-reference subsets
 
 - `historical-records/tn3c/` — two TN3C index and site-description records cross-referenced from TN2A.
