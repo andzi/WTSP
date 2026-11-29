@@ -192,3 +192,12 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 
 
 - `research-notes/my-stage4b-world-integration-check.jsonl` records the Malaysia source-set comparison against A2, A2P and the A parent page. MY-01 (◎) is present in A2/A2P; MY-02, MY-05, MY-06 and MY-07 (□) are not found, and A3 remains under construction. This is partial Stage 5 integration evidence, not proof about unpublished files.
+
+
+## Germany TRIZ and Around-TRIZ Sites — Stage 4b manuscript (2022)
+
+- `historical-records/de/index-de-2022.jsonl` — 52 source Index rows: 19 Germany TRIZ sites (DE-01–19), 17 Germany Around-TRIZ sites (DE-20–36) and 16 out-of-Germany records (DEx-01–16).
+- Out-of-Germany DEx records are kept separate from Germany site entities; their home-country catalog relationships require separate cross-referencing.
+- The combined source page also contains site descriptions and a neglected-sites table; those components are not transcribed in this index-only pass.
+- The editor explicitly says duplicate checking of imported survey cases was not completed on 15 Dec 2022. Manual additions (DE-03, DE-12, DE-29) are noted in the report.
+- [Germany Stage 4b index capture report](../docs/research-reports/de-stage4b-index-capture-2026-11-29.md).
