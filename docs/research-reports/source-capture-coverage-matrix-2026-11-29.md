@@ -9,7 +9,7 @@
 | Case | Index / preliminary rows | Sites / description rows | Other captured rows | Source artifacts | Current capture status |
 |---|---:|---:|---:|---:|---|
 | DE | Index 52 (36 DE + 16 DEx) | Sites anchors 52 (36 DE + 16 DEx) | Neglected 14 | 4 | All 52 Sites descriptions transcribed with raw HTML blocks; 51 contain narrative text and DEx-16 has no substantive narrative; DE-03 owner form/PDF remains separate |
-| JP | Index 26 | Sites 26 | — | 4 | Paired capture; equal row counts, source-level completeness audit still needed |
+| JP | Index 26 | Sites 26 | Raw HTML enrichment of all 26 narratives | 4 | All 26 source anchors match existing records; raw HTML blocks preserved; 21/26 manual narratives match after whitespace normalization; five differences (JP-01, JP-09, JP-10, JP-29, JP-58) retained for review |
 | KR | Index 26 | Sites 26 (KR-01–13, KR-15–27) | Complete 26-record Sites narrative extraction | 4 | All 26 descriptions transcribed with raw HTML blocks; KR-14 absent from source and not invented; existing non-verbatim summaries retained separately |
 | MY | Index 18 (1 ◎, 4 □, 13 △) | Sites 5 (MY-01, -02, -05, -06, -07) | — | 3 | Five forms match all 1 ◎ + 4 □ records; 13 △ entries have no forms. Sites editor note says six, but five render (one-count discrepancy) |
 | TN2A | Final Index 49 | Sites 49 | Preliminary HTML 62 | 5 | Final pair code-aligned; preliminary HTML exposes 62 vs 81 declared; linked DOCX remains unavailable |
@@ -181,3 +181,8 @@ All 52 existing DE Sites historical records have now been enriched from the arch
 ## Korea Stage 3a complete description transcription — 29 November 2026
 
 All 26 existing Korea Sites records have been enriched from the archived combined Stage 3a HTML. The source contains KR-01–13 and KR-15–27; KR-14 is absent. All 26 anchors match existing records with no duplicates, omissions or extras. All 26 have narrative text. The original source description blocks, line HTML and paragraph HTML are now preserved alongside the earlier non-verbatim summaries. See `data/historical-records/kr/sites-kr-extraction-report.md`.
+
+
+## Japan Sites-JP raw HTML enrichment — 29 November 2026
+
+All 26 JP Sites anchors matched the existing 26 historical records, with no missing/extra codes or duplicate anchors. Original source line HTML, description paragraphs, complete source blocks and source description text are now preserved alongside the earlier manual `raw_description` transcription. 21/26 manual descriptions match the source text after whitespace normalization. Five differences remain visible and are not overwritten: JP-01 (source 3,854 chars vs manual 1,506), JP-09 (1,660 vs 1,664), JP-10 (4,914 vs 2,340), JP-29 (176 vs 175), JP-58 (286 vs 285). See `data/historical-records/jp/sites-jp-html-enrichment-report.md`.
