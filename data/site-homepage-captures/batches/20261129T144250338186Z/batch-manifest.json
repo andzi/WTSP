@@ -1,0 +1,313 @@
+{
+  "batch_id": "20261129T144250338186Z",
+  "created_utc": "2026-11-29T14:43:01.953951+00:00",
+  "cursor_start": 280,
+  "cursor_end": 290,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://techcrunch.com/",
+      "final_url": "https://techcrunch.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 424517,
+      "sha256": "61a813b0cbe8ccd4b6d0784d4a67bfec9a5f0ac2fbc15deef8c68ad04bfbfab6",
+      "attempts": 1,
+      "batch_id": "20261129T144250338186Z",
+      "target_index": 280,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-50",
+          "source_code": "TN3E-50",
+          "site_name_raw": "TC (TechCrunch)",
+          "site_url_raw": "https://techcrunch.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 424517,
+      "response_sha256": "61a813b0cbe8ccd4b6d0784d4a67bfec9a5f0ac2fbc15deef8c68ad04bfbfab6",
+      "secret_redactions": [],
+      "archive_byte_count": 424517,
+      "archive_sha256": "61a813b0cbe8ccd4b6d0784d4a67bfec9a5f0ac2fbc15deef8c68ad04bfbfab6",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144250338186Z/responses/techcrunch.com/b2f30b8ca0dd850e.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://tfc2018.fr/",
+      "final_url": "https://tfc2018.fr/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 985,
+      "sha256": "35e1e1bea1114bce762a85d14b951f83d7e5b71ccfb69c03dec03dce1ae63884",
+      "attempts": 1,
+      "batch_id": "20261129T144250338186Z",
+      "target_index": 281,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:023",
+          "source_code": "",
+          "site_name_raw": "TRIZ Future Conference 2018 (ETRIA TFC2018)",
+          "site_url_raw": "https://tfc2018.fr/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-23",
+          "source_code": "TN2A-23",
+          "site_name_raw": "TFC (TRIZ Future Conference) (International conference held by ETRIA) (TFC2018 at Strasbourg)",
+          "site_url_raw": "https://tfc2018.fr/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        }
+      ],
+      "response_byte_count": 985,
+      "response_sha256": "35e1e1bea1114bce762a85d14b951f83d7e5b71ccfb69c03dec03dce1ae63884",
+      "secret_redactions": [],
+      "archive_byte_count": 985,
+      "archive_sha256": "35e1e1bea1114bce762a85d14b951f83d7e5b71ccfb69c03dec03dce1ae63884",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144250338186Z/responses/tfc2018.fr/3285d4e9bc7f0305.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://theconversation.com/",
+      "final_url": "https://theconversation.com/us",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "\"g7e7c9yvork4zk\"",
+      "byte_count": 939928,
+      "sha256": "284e96d9f0ba812a565809275e5316276a9a94c77b13a859f831ccc41489f39d",
+      "attempts": 1,
+      "batch_id": "20261129T144250338186Z",
+      "target_index": 282,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-80",
+          "source_code": "TN3A2-80",
+          "site_name_raw": "The Conversation",
+          "site_url_raw": "https://theconversation.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 939928,
+      "response_sha256": "284e96d9f0ba812a565809275e5316276a9a94c77b13a859f831ccc41489f39d",
+      "secret_redactions": [],
+      "archive_byte_count": 939928,
+      "archive_sha256": "284e96d9f0ba812a565809275e5316276a9a94c77b13a859f831ccc41489f39d",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144250338186Z/responses/theconversation.com/611c54775900cb00.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://thedigitalprojectmanager.com/",
+      "final_url": "https://thedigitalprojectmanager.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5600,
+      "error_body_sha256": "ce3cbe9789a441c0ffb03c746a0d29e1f9aa1139966fb9977062eda18e607094",
+      "attempts": 1,
+      "batch_id": "20261129T144250338186Z",
+      "target_index": 283,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-32",
+          "source_code": "TN3D-32",
+          "site_name_raw": "DPM (The Digital Project Manager)",
+          "site_url_raw": "https://thedigitalprojectmanager.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://thepeakperformancecenter.com/",
+      "final_url": "https://thepeakperformancecenter.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 148828,
+      "sha256": "c0c29576938e5a8889b1b8d62234c6f6b427038b204d5af0cd3263757be29846",
+      "attempts": 1,
+      "batch_id": "20261129T144250338186Z",
+      "target_index": 284,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-68",
+          "source_code": "TN3A2-68",
+          "site_name_raw": "The Peak Performance Center",
+          "site_url_raw": "https://thepeakperformancecenter.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 148828,
+      "response_sha256": "c0c29576938e5a8889b1b8d62234c6f6b427038b204d5af0cd3263757be29846",
+      "secret_redactions": [],
+      "archive_byte_count": 148828,
+      "archive_sha256": "c0c29576938e5a8889b1b8d62234c6f6b427038b204d5af0cd3263757be29846",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144250338186Z/responses/thepeakperformancecenter.com/5bdb522c7266c71a.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://thethrivingsmallbusiness.com/",
+      "final_url": "https://thethrivingsmallbusiness.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 14:42:55 GMT",
+      "etag": null,
+      "byte_count": 62947,
+      "sha256": "32033327f2b411af556a4ab3a4916558a48b132c46e62a9ca62cc6ce865a1bcf",
+      "attempts": 1,
+      "batch_id": "20261129T144250338186Z",
+      "target_index": 285,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-71",
+          "source_code": "TN3D-71",
+          "site_name_raw": "TSB (The Thriving Small Business) (by Patricia Lotich)",
+          "site_url_raw": "https://thethrivingsmallbusiness.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 62947,
+      "response_sha256": "32033327f2b411af556a4ab3a4916558a48b132c46e62a9ca62cc6ce865a1bcf",
+      "secret_redactions": [],
+      "archive_byte_count": 62947,
+      "archive_sha256": "32033327f2b411af556a4ab3a4916558a48b132c46e62a9ca62cc6ce865a1bcf",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144250338186Z/responses/thethrivingsmallbusiness.com/06a094dc4dbbdead.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://think.iafor.org/",
+      "final_url": "https://think.iafor.org/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5587,
+      "error_body_sha256": "50606852ac8f0649cc1da7a8727a53a3c9f249733003c2b254e2d84564113cd9",
+      "attempts": 1,
+      "batch_id": "20261129T144250338186Z",
+      "target_index": 286,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-52",
+          "source_code": "TN3A2-52",
+          "site_name_raw": "IAFOR (The International Academic Forum) : THINK",
+          "site_url_raw": "https://think.iafor.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://thinkjarcollective.com/",
+      "final_url": "https://thinkjarcollective.com/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"659473a9706248d4ca250c1290eea441\"",
+      "byte_count": 685966,
+      "sha256": "f020fb728183d61cac0c293304041874446b9bd8d0759c490bbfff6b81cbb842",
+      "attempts": 1,
+      "batch_id": "20261129T144250338186Z",
+      "target_index": 287,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-24",
+          "source_code": "TN3A2-24",
+          "site_name_raw": "Think Jar Collective",
+          "site_url_raw": "https://thinkjarcollective.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 685966,
+      "response_sha256": "f020fb728183d61cac0c293304041874446b9bd8d0759c490bbfff6b81cbb842",
+      "secret_redactions": [],
+      "archive_byte_count": 685966,
+      "archive_sha256": "f020fb728183d61cac0c293304041874446b9bd8d0759c490bbfff6b81cbb842",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144250338186Z/responses/thinkjarcollective.com/6e5eb1bf91e3c244.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://tpm-dti.com/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "attempts": 2,
+      "batch_id": "20261129T144250338186Z",
+      "target_index": 288,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-92",
+          "source_code": "TN3D-92",
+          "site_name_raw": "TPM (Transplant Procurement Management) Foundation : DTI (Donation & Transplantation Institute)",
+          "site_url_raw": "https://tpm-dti.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://transition-support.com/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T144250338186Z",
+      "target_index": 289,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-57",
+          "source_code": "TN3D-57",
+          "site_name_raw": "Transition Support (by David Hoyle)",
+          "site_url_raw": "https://transition-support.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    }
+  ]
+}
