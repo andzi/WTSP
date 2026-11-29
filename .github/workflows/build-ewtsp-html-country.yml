@@ -1,4 +1,4 @@
-name: Build country-by-country WTSP HTML mirror
+name: Build sequential WTSP HTML mirror
 
 on:
   push:
@@ -9,23 +9,29 @@ on:
   workflow_dispatch:
     inputs:
       country:
-        description: Country/region manuscript code
+        description: First country/region in the sequence
         required: true
         default: "JP"
         type: choice
-        options: [JP, CN, MY, RUL, UK, DE, KR, TW, MENA, AT, CZ, FI]
+        options: [JP, CN, MY, RUL, UK, DE, KR, TW, MENA, AT, CZ, FI, GR]
+      country_count:
+        description: Number of consecutive countries to process
+        required: true
+        default: "5"
+        type: choice
+        options: ["5", "13"]
       batch_size:
-        description: HTML pages per checkpoint (1–10)
+        description: HTML pages per durable checkpoint (1–10)
         required: false
         default: "5"
 
 permissions:
   contents: write
 
-# Shared with the old broad mirror so this HTML-only workflow supersedes it.
+# Serialize mirror runs; never cancel a running mirror because another push arrives.
 concurrency:
   group: ewtsp-path-faithful-mirror
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   mirror-html:
@@ -39,9 +45,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Mirror one country's HTML pages in small durable batches
+      - name: Mirror countries sequentially with durable page checkpoints
         env:
-          EWTSP_COUNTRY: ${{ inputs.country || 'GR' }}
+          EWTSP_START_COUNTRY: ${{ inputs.country || 'JP' }}
+          EWTSP_COUNTRY_COUNT: ${{ inputs.country_count || '5' }}
           EWTSP_HTML_BATCH_SIZE: ${{ inputs.batch_size || '5' }}
         shell: bash
         run: |
@@ -49,22 +56,80 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python -c "from pathlib import Path; p=Path('scripts/mirror_ewtsp_html_country.py'); compile(p.read_text(encoding='utf-8'), str(p), 'exec')"
-          while true; do
-            set +e
-            python scripts/mirror_ewtsp_html_country.py
-            code=$?
-            set -e
-            rm -rf scripts/__pycache__
-            git add -A
-            if ! git diff --cached --quiet; then git commit -m "Mirror ${{ inputs.country || 'GR' }} WTSP HTML checkpoint"; fi
-            pushed=0
-            for attempt in 1 2 3; do
-              git pull --rebase origin main
-              if git push origin HEAD:main; then pushed=1; break; fi
-              sleep $((attempt * 10))
+
+          COUNTRIES=(JP CN MY RUL UK DE KR TW MENA AT CZ FI GR)
+          START="${EWTSP_START_COUNTRY^^}"
+          LIMIT="$EWTSP_COUNTRY_COUNT"
+          BATCH="$EWTSP_HTML_BATCH_SIZE"
+          if [[ ! "$LIMIT" =~ ^[0-9]+$ ]] || (( LIMIT < 1 || LIMIT > ${#COUNTRIES[@]} )); then
+            echo "Invalid country count: $LIMIT"; exit 2
+          fi
+          start_found=0
+          processed=0
+          {
+            echo "## Sequential WTSP HTML mirror"
+            echo
+            echo "| Sequence | Country | Captured HTML | Failures | Verification |"
+            echo "|---:|---|---:|---:|---|"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          for country in "${COUNTRIES[@]}"; do
+            if [[ "$start_found" -eq 0 ]]; then
+              [[ "$country" == "$START" ]] && start_found=1
+              [[ "$start_found" -eq 1 ]] || continue
+            fi
+            (( processed < LIMIT )) || break
+            processed=$((processed + 1))
+            echo "::group::Country $processed/$LIMIT: $country"
+
+            while true; do
+              set +e
+              EWTSP_COUNTRY="$country" python scripts/mirror_ewtsp_html_country.py
+              code=$?
+              set -e
+              rm -rf scripts/__pycache__
+              git add -A
+              if ! git diff --cached --quiet; then
+                git commit -m "Mirror $country WTSP HTML checkpoint"
+              fi
+
+              pushed=0
+              for attempt in 1 2 3; do
+                git pull --rebase origin main
+                if git push origin HEAD:main; then pushed=1; break; fi
+                sleep $((attempt * 10))
+              done
+              if [[ "$pushed" -ne 1 ]]; then
+                echo "Checkpoint push failed for $country; stopping."; exit 1
+              fi
+
+              if [[ "$code" -eq 10 ]]; then
+                echo "Country $country has more pages; continuing from committed checkpoint."
+                continue
+              fi
+              if [[ "$code" -ne 0 ]]; then
+                echo "Country $country failed verification (exit $code); stopping for recovery."
+                exit "$code"
+              fi
+              break
             done
-            if [ "$pushed" -ne 1 ]; then echo "Checkpoint push failed; stopping."; exit 1; fi
-            if [ "$code" -eq 10 ]; then continue; fi
-            if [ "$code" -ne 0 ]; then echo "Country HTML verification incomplete."; exit "$code"; fi
-            break
+
+            STATE="data/ewtsp-html-mirror/$country.json"
+            python - "$STATE" "$processed" >> "$GITHUB_STEP_SUMMARY" <<'PY'
+          import json, pathlib, sys
+          p = pathlib.Path(sys.argv[1])
+          s = json.loads(p.read_text(encoding="utf-8"))
+          v = s.get("verification", {})
+          print(f"| {sys.argv[2]} | {s.get('country_code')} ({s.get('country')}) | {len(s.get('records', {}))} | {len(s.get('failures', []))} | {'PASS' if v.get('complete') else 'FAIL'} |")
+          if not v.get("complete"):
+              raise SystemExit("Checkpoint is not verified complete")
+          PY
+            echo "Country $country verified complete."
+            echo "::endgroup::"
           done
+
+          if [[ "$start_found" -ne 1 ]]; then
+            echo "Start country $START is not in the configured sequence."; exit 2
+          fi
+          echo
+          echo "Completed $processed country checkpoint(s) in this run."
