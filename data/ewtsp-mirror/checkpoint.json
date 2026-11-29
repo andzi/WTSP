@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
-    "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
-    "https://www.redalyc.org/pdf/810/81049426012.pdf",
-    "https://www.aedb.br/seget/arquivos/artigos14/2720384.pdf",
-    "http://www.abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf",
-    "https://core.ac.uk/download/pdf/157629615.pdf",
-    "https://repositorio.unesp.br/bitstream/handle/11449/139271/000865344.pdf?sequence=1&isAllowed=y",
-    "https://pdfs.semanticscholar.org/b826/758092ae24fd2edff3cfd56077280d8c8af5.pdf",
-    "https://ri.ufs.br/bitstream/riufs/7682/2/MelhoriasQFDServicoPublicoTRIZ.pdf",
-    "https://www.inf.ufpr.br/andrey/publicacoes/trizartigo.pdf",
     "http://www.singep.org.br/4singep/resultado/684.pdf",
     "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
     "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
@@ -1729,6 +1719,7 @@
     "http://sites.cjcu.edu.tw/wSiteFile/File/C0200/1611041456023%E5%AA%92%E9%AB%94%E7%B3%BB%E9%99%B3%E7%82%AB%E5%8A%A9%E5%8A%A9%E7%90%86%E6%95%99%E6%8E%88.pptx",
     "http://somim.org.mx/memorias/memorias2009/pdfs/A1/A1_19.pdf",
     "http://sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf",
+    "http://www.abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf",
     "http://www.bosd.ir/book-summary/TRIZ.pdf",
     "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
     "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
@@ -1746,10 +1737,13 @@
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan.html",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html",
     "http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
+    "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
     "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
+    "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
     "https://50years.acs.org.au/content/dam/acs/50-years/journals/jrpit/JRPIT46.4.287.pdf",
     "https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
     "https://cnll.fr/media/2019_CNLL-Syntec-Systematic-Open-Source-Study.pdf",
+    "https://core.ac.uk/download/pdf/157629615.pdf",
     "https://core.ac.uk/download/pdf/55624909.pdf",
     "https://core.ac.uk/download/pdf/82496832.pdf",
     "https://download.atlantis-press.com/article/10767.pdf",
@@ -1768,19 +1762,23 @@
     "https://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1",
     "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
     "https://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
+    "https://pdfs.semanticscholar.org/b826/758092ae24fd2edff3cfd56077280d8c8af5.pdf",
     "https://pnt.opole.pl/images/Ogloszenia/konkurs/TRIZ/triz-art-1.pdf",
     "https://prism.ucalgary.ca/bitstream/handle/1880/107674/Maris%20Stoletove%20-%20Inventive%20Problem%20Solving%20OERs%20-%20from%20Students%20to%20Students.pdf?sequence=1&isAllowed=y",
     "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC122016/jrc122016_c4lll_annex_ii.pdf",
     "https://publications.tno.nl/publication/34616147/nZhUls/heemels-2007-boderc.pdf",
+    "https://repositorio.unesp.br/bitstream/handle/11449/139271/000865344.pdf?sequence=1&isAllowed=y",
     "https://repub.eur.nl/pub/78752/Proefschrift-Reitsma-final-version.pdf",
     "https://research.tue.nl/files/93355511/633595.pdf",
     "https://research.utwente.nl/files/5363133/full_immersion.pdf",
+    "https://ri.ufs.br/bitstream/riufs/7682/2/MelhoriasQFDServicoPublicoTRIZ.pdf",
     "https://tfc20.eu/wp-content/uploads/TFC2020_PAPERS/pro_papers_TFC2020.zip",
     "https://trepo.tuni.fi/bitstream/handle/123456789/21341/Ryoppy.pdf?sequence=3",
     "https://triz-akademie.de/wp-content/uploads/2018/07/TRIZ-Future-2015_Gronauer-Naehler-TRIZ-as-an-amplifier-for-corporate-creativity-and-corporate-innovation-ability.pdf",
     "https://tspace.library.utoronto.ca/bitstream/1807/25586/16/Fung_Keith_KK_201011_MASc_thesis.pdf",
     "https://w4ra.org/wp-content/uploads/2020/03/WebSci20-ACM-DigDivDigHum-20_Proceedings-final-07July2020.pdf",
     "https://web.i-sim.org/conference/icsi2016/2016_ICSI_Proceedings.pdf",
+    "https://www.aedb.br/seget/arquivos/artigos14/2720384.pdf",
     "https://www.agileforinnovation.com/wp-content/uploads/2015/03/Systematic-Innovation-@-Agile-for-Innovation_2015.pdf",
     "https://www.ahu.edu.jo/AHUJournal/Admin_Site/Articles/Images/49760049-0571-4830-be02-5b893b92609e.pdf",
     "https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
@@ -1793,6 +1791,7 @@
     "https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf",
     "https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
     "https://www.imi.nu/userfiles/imi.nu/files/Towards%20a%20science%20of%20ideas%20august%202018.pdf",
+    "https://www.inf.ufpr.br/andrey/publicacoes/trizartigo.pdf",
     "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
     "https://www.koreascience.or.kr/article/JAKO201428764978393.pdf",
     "https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
@@ -2472,6 +2471,7 @@
     "https://www.polimi.it/fileadmin/_migrated/content_uploads/CV_KUCHARAVY_Dzmitry_07.pdf",
     "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
     "https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
+    "https://www.redalyc.org/pdf/810/81049426012.pdf",
     "https://www.redalyc.org/pdf/816/81629469012.pdf",
     "https://www.seecore.org/d/20071106p.pdf",
     "https://www.stou.ac.th/Schools/sst/main/KM/KM%20Post/56/EcoECD.pdf",
@@ -11084,6 +11084,78 @@
       "last_modified": "Fri, 02 Oct 2009 18:07:50 GMT",
       "etag": "\"4ac64176-1bdaec\"",
       "kind": "asset"
+    },
+    "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf": {
+      "url": "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+      "final_url": "https://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+      "path": "eWTSP/_linked-assets/www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 203897,
+      "sha256": "978b0c6200a85d7ce6d0ab9573e33da2b46b4d940f9b7f5767744ac8eab75b43",
+      "last_modified": null,
+      "etag": "W/\"31c79-TTzPiPSCJ5mDZvmZApdajxuDkMM\"",
+      "kind": "asset"
+    },
+    "https://www.aedb.br/seget/arquivos/artigos14/2720384.pdf": {
+      "url": "https://www.aedb.br/seget/arquivos/artigos14/2720384.pdf",
+      "final_url": "https://www.aedb.br/seget/arquivos/artigos14/2720384.pdf",
+      "path": "eWTSP/_linked-assets/www.aedb.br/seget/arquivos/artigos14/2720384.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 937561,
+      "sha256": "f80f1fd170955342ced389f14ad4f354b3b41b047c4caa0d8f115054d399d324",
+      "last_modified": "Thu, 10 Apr 2025 18:51:02 GMT",
+      "etag": "\"e4e59-63271113bd891\"",
+      "kind": "asset"
+    },
+    "http://www.abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf": {
+      "url": "http://www.abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf",
+      "final_url": "https://abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf",
+      "path": "eWTSP/_linked-assets/www.abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 650554,
+      "sha256": "8134022ad80dcef7a6432a465c2b2ec28b6cabb766bd0b6499f12829daaa8c9b",
+      "last_modified": "Thu, 11 Aug 2016 12:19:43 GMT",
+      "etag": "\"704818a4caf3d11:0\"",
+      "kind": "asset"
+    },
+    "https://pdfs.semanticscholar.org/b826/758092ae24fd2edff3cfd56077280d8c8af5.pdf": {
+      "url": "https://pdfs.semanticscholar.org/b826/758092ae24fd2edff3cfd56077280d8c8af5.pdf",
+      "final_url": "https://pdfs.semanticscholar.org/b826/758092ae24fd2edff3cfd56077280d8c8af5.pdf",
+      "path": "eWTSP/_linked-assets/pdfs.semanticscholar.org/b826/758092ae24fd2edff3cfd56077280d8c8af5.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1248477,
+      "sha256": "a3b460977ef6e94b1e8606b71c41c8344c9358d507852ed82b436f702a9b20b2",
+      "last_modified": "Mon, 17 Aug 2020 12:37:41 GMT",
+      "etag": "\"2e3e32bd0fba704119a3779fd0b9b61d\"",
+      "kind": "asset"
+    },
+    "https://ri.ufs.br/bitstream/riufs/7682/2/MelhoriasQFDServicoPublicoTRIZ.pdf": {
+      "url": "https://ri.ufs.br/bitstream/riufs/7682/2/MelhoriasQFDServicoPublicoTRIZ.pdf",
+      "final_url": "https://ri.ufs.br/bitstream/riufs/7682/2/MelhoriasQFDServicoPublicoTRIZ.pdf",
+      "path": "eWTSP/_linked-assets/ri.ufs.br/bitstream/riufs/7682/2/MelhoriasQFDServicoPublicoTRIZ.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 563026,
+      "sha256": "1d9f5bd866a3035b6e996191f83724eb31339742b3b522cfb4fbd731ce3a5e82",
+      "last_modified": "Mon, 09 Apr 2018 11:45:18 GMT",
+      "etag": null,
+      "kind": "asset"
+    },
+    "https://www.inf.ufpr.br/andrey/publicacoes/trizartigo.pdf": {
+      "url": "https://www.inf.ufpr.br/andrey/publicacoes/trizartigo.pdf",
+      "final_url": "https://www.inf.ufpr.br/andrey/publicacoes/trizartigo.pdf",
+      "path": "eWTSP/_linked-assets/www.inf.ufpr.br/andrey/publicacoes/trizartigo.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 193102,
+      "sha256": "dc973956ec03458abf850f4c416ad0a09fd209120b1d4dcb4f3934252ebb60ae",
+      "last_modified": "Thu, 10 Sep 2009 17:46:11 GMT",
+      "etag": "\"4aa93b63-2f24e\"",
+      "kind": "asset"
     }
   },
   "failures": [
@@ -11418,15 +11490,31 @@
     {
       "url": "http://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
       "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "https://www.redalyc.org/pdf/810/81049426012.pdf",
+      "error": "HTTPError: HTTP Error 502: Proxy Error"
+    },
+    {
+      "url": "https://core.ac.uk/download/pdf/157629615.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://repositorio.unesp.br/bitstream/handle/11449/139271/000865344.pdf?sequence=1&isAllowed=y",
+      "error": "TimeoutError: The read operation timed out"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T16:01:45.089168+00:00",
+  "updated_utc": "2026-11-29T16:03:29.905321+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 453,
-    "captures": 717,
-    "failures": 83
+    "remaining": 443,
+    "captures": 723,
+    "failures": 87
   },
   "failure_retry_passes": 0
 }
