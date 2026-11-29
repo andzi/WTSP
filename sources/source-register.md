@@ -68,3 +68,8 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 
 
 | S43 | South Korea TRIZ Sites — Stage 3a manuscript (Index v1.2 and Site Descriptions) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html | Min-Gyu Lee; posted 15 May 2024; index v1.2 dated 14 May 2024; 26 index rows and 26 site descriptions captured; KR-14 absent in source |
+
+
+| S44 | WTSP Forum 2023 Jan–Feb — Korea v0.7 correspondence | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023A.html | Toru Nakagawa and Min-Gyu Lee; posted 22 Jan 2023, updated through 13 Mar 2023; records v0.7 provenance and explicit no-publication request pending site-owner permission |
+| S45 | Korea v0.7 infographic and public summary PDF | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/Forum-2023-Figures/eWTSP-LinkedIn-Korea-230315.pdf | Min-Gyu Lee / Toru Nakagawa; 15 Mar 2023; public summary, not the underlying catalog workbook |
+| S46 | WTSP Report (6) — ETRIA TFC 2023 presentation slides | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/ETRIA-TFC2023-Figures/eTFC2023-WTSP6-Slides%20-S-230820.pdf | Toru Nakagawa and WTSP co-authors; source slide lists Korea v0.7 as 3 ◎, 1 ○, 22 □, 1 △ (27 total), alongside 72 sites detected in the 2021 survey |
