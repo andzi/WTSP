@@ -1,0 +1,23 @@
+{
+  "capture_timestamp_local": "2026-11-29T04:01:57.226089+00:00",
+  "capture_timestamp_utc": "20261129T040157Z",
+  "capture_method": "byte-preserving HTTP response-body download; no HTML rewriting",
+  "selection": "All unique source_url values in data/source-artifacts.jsonl where format is html or web_article and raw_archive is absent at workflow start.",
+  "files": [
+    {
+      "artifact_ids": [
+        "src-tw-stage3a-linkedin-announcement-2024"
+      ],
+      "requested_url": "https://www.linkedin.com/pulse/taiwan-part-world-wtsp-catalogs-triz-sites-manuscript-toru-nakagawa-bo8sc",
+      "final_url": "https://www.linkedin.com/pulse/taiwan-part-world-wtsp-catalogs-triz-sites-manuscript-toru-nakagawa-bo8sc",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 197628,
+      "sha256": "c4058203cea2931b6a64b5a3b5d15c7ac0189ba493fd53027f3657a46da7c244",
+      "path": "data/source-captures/unarchived-html/20261129T040157Z/TW/src-tw-stage3a-linkedin-announcement-2024/taiwan-part-world-wtsp-catalogs-triz-sites-manuscript-toru-nakagawa-bo8sc"
+    }
+  ],
+  "failures": []
+}
