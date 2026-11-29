@@ -1,0 +1,279 @@
+{
+  "batch_id": "20261129T143255702113Z",
+  "created_utc": "2026-11-29T14:33:50.468062+00:00",
+  "cursor_start": 110,
+  "cursor_end": 120,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "http://www.slideshare.net/",
+      "final_url": "https://www.slideshare.net/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 3038,
+      "sha256": "4965d403ea8006362b7b9527e254092d06a584fa5335eddaca51255af1efe08e",
+      "attempts": 1,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 110,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-04",
+          "source_code": "TN3B-04",
+          "site_name_raw": "Slide Share",
+          "site_url_raw": "http://www.slideshare.net/"
+        }
+      ],
+      "response_byte_count": 3038,
+      "response_sha256": "4965d403ea8006362b7b9527e254092d06a584fa5335eddaca51255af1efe08e",
+      "secret_redactions": [],
+      "archive_byte_count": 3038,
+      "archive_sha256": "4965d403ea8006362b7b9527e254092d06a584fa5335eddaca51255af1efe08e",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143255702113Z/responses/www.slideshare.net/e9162354d6562ff6.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.springerprofessional.de/en/",
+      "final_url": "https://www.springerprofessional.de/en",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 208576,
+      "sha256": "1486bd619aaa271ca87543c20a8e7d324f410b3dbbe66e2f705c6c994c4180df",
+      "attempts": 1,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 111,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-10",
+          "source_code": "DE-10",
+          "site_name_raw": "Springer: Professional",
+          "site_url_raw": "http://www.springerprofessional.de/en/"
+        }
+      ],
+      "response_byte_count": 208576,
+      "response_sha256": "1486bd619aaa271ca87543c20a8e7d324f410b3dbbe66e2f705c6c994c4180df",
+      "secret_redactions": [],
+      "archive_byte_count": 208576,
+      "archive_sha256": "1486bd619aaa271ca87543c20a8e7d324f410b3dbbe66e2f705c6c994c4180df",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143255702113Z/responses/www.springerprofessional.de/d20293bb7f1af352.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.start2think.com/",
+      "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=start2think.com",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5735,
+      "error_body_sha256": "9bb2383d2bf83aff3b0ebd56074df909a91f3e87308406387a096dc70949466a",
+      "attempts": 1,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 112,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-48",
+          "source_code": "TN3B-48",
+          "site_name_raw": "ASIT (Advanced Systematic Inventive Thinking) (start2think.com)",
+          "site_url_raw": "http://www.start2think.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.stiweb.org/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 113,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-27",
+          "source_code": "KR-27",
+          "site_name_raw": "Sharing and Technologies Inc. (STI)",
+          "site_url_raw": "http://www.stiweb.org/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.systematic-innovation.com/",
+      "final_url": "https://www.systematic-innovation.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": "W/\"648422aa711466fc7ce6a4a9916eb9ba\"",
+      "byte_count": 596539,
+      "sha256": "d9c1177ccfffb3e8599f5c8edff4eb4a8aa905d0c4124026f809233c03fa2857",
+      "attempts": 1,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 114,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-47",
+          "source_code": "TN2A-47",
+          "site_name_raw": "Systematic Innovation Inc.",
+          "site_url_raw": "http://www.systematic-innovation.com/"
+        }
+      ],
+      "response_byte_count": 596539,
+      "response_sha256": "d9c1177ccfffb3e8599f5c8edff4eb4a8aa905d0c4124026f809233c03fa2857",
+      "secret_redactions": [],
+      "archive_byte_count": 596539,
+      "archive_sha256": "d9c1177ccfffb3e8599f5c8edff4eb4a8aa905d0c4124026f809233c03fa2857",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143255702113Z/responses/www.systematic-innovation.com/661a2465281609ce.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.techdomepenang.org/",
+      "final_url": "http://www.techdomepenang.org/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12145,
+      "sha256": "06ef627be42f5120bdea711a7bb6689d3d4652217bd089508e7bea874d1bc0a3",
+      "attempts": 1,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 115,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-04",
+          "source_code": "MY-04",
+          "site_name_raw": "Tech Dome Penang",
+          "site_url_raw": "http://www.techdomepenang.org/"
+        }
+      ],
+      "response_byte_count": 12145,
+      "response_sha256": "06ef627be42f5120bdea711a7bb6689d3d4652217bd089508e7bea874d1bc0a3",
+      "secret_redactions": [],
+      "archive_byte_count": 12145,
+      "archive_sha256": "06ef627be42f5120bdea711a7bb6689d3d4652217bd089508e7bea874d1bc0a3",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143255702113Z/responses/www.techdomepenang.org/8aadf9370866c67e.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.ted.com/",
+      "final_url": "https://www.ted.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "\"5luw33d5ama5p5\"",
+      "byte_count": 474394,
+      "sha256": "da4ce4cd93a0cbcbb9bbe7c152ae2c76b31379601ea409f6b8f7dcf2c1c303e5",
+      "attempts": 1,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 116,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-05",
+          "source_code": "TN3B-05",
+          "site_name_raw": "TED - Ideas Worth Spreading",
+          "site_url_raw": "http://www.ted.com/"
+        }
+      ],
+      "response_byte_count": 474394,
+      "response_sha256": "da4ce4cd93a0cbcbb9bbe7c152ae2c76b31379601ea409f6b8f7dcf2c1c303e5",
+      "secret_redactions": [],
+      "archive_byte_count": 474394,
+      "archive_sha256": "da4ce4cd93a0cbcbb9bbe7c152ae2c76b31379601ea409f6b8f7dcf2c1c303e5",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143255702113Z/responses/www.ted.com/f92776defbb29c38.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.triz-austria.com/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 117,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DEx-04",
+          "source_code": "DEx-04",
+          "site_name_raw": "Triz-Austria.com (The Austrian TRIZ Website) (by Siegfried Luger)",
+          "site_url_raw": "http://www.triz-austria.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.triz-consulting.de/",
+      "final_url": "https://www.triz-consulting.de/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 317755,
+      "sha256": "dd2e52c73a46abcd06b81229469cdfa135e5b5d5872026e2a5cb27fdcfef4d8e",
+      "attempts": 1,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 118,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-12",
+          "source_code": "DE-12",
+          "site_name_raw": "TRIZ Consulting Group",
+          "site_url_raw": "http://www.triz-consulting.de/"
+        }
+      ],
+      "response_byte_count": 317755,
+      "response_sha256": "dd2e52c73a46abcd06b81229469cdfa135e5b5d5872026e2a5cb27fdcfef4d8e",
+      "secret_redactions": [],
+      "archive_byte_count": 317755,
+      "archive_sha256": "dd2e52c73a46abcd06b81229469cdfa135e5b5d5872026e2a5cb27fdcfef4d8e",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143255702113Z/responses/www.triz-consulting.de/6900d92298a5cc6a.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.triz-japan.org/english_top.html",
+      "status": "network_error",
+      "error": "<urlopen error timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 119,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-03",
+          "source_code": "JP-03",
+          "site_name_raw": "Japan TRIZ Society (NPO)",
+          "site_url_raw": "http://www.triz-japan.org/english_top.html"
+        }
+      ]
+    }
+  ]
+}

@@ -697,9 +697,75 @@
     "https://www.youtube.com/",
     "https://www.youtube.com/watch?v=G8w0rJhztJ4",
     "https://yawlfoundation.org/",
-    "https://zh.wikipedia.org/"
+    "https://zh.wikipedia.org/",
+    "http://abc-triz.com/",
+    "http://cxff.gzste.org/",
+    "http://cxff.hebsti.cn/front/index.aspx",
+    "http://cxff.hnkjt.gov.cn/",
+    "http://cxffw.qhinfo.net/",
+    "http://easytriz.com/",
+    "http://florescu.ucoz.ru/",
+    "http://gbtriz.com/products",
+    "http://jlproj.org/",
+    "http://jlprojmoodle.org/",
+    "http://meetsys.com/en",
+    "http://ratriz.ru/",
+    "http://rus.triz-guide.com/",
+    "http://triz-guide.com/",
+    "http://triz-summit.ru/",
+    "http://triz.by/",
+    "http://triz.es/",
+    "http://triz.hebut.edu.cn/",
+    "http://triz.org.ua/",
+    "http://trizkey.ru/",
+    "http://vikent.ru/",
+    "http://www.atriz.ru/",
+    "http://www.cqhitech.com/webHiTech/Default.aspx",
+    "http://www.creap.cn/",
+    "http://www.fjcxff.org.cn/",
+    "http://www.gramtriz.com/",
+    "http://www.hbtriz.cn/",
+    "http://www.jltriz.com/",
+    "http://www.jstriz.cn/",
+    "http://www.nxtriz.org.cn/",
+    "http://www.sntriz.cn/",
+    "http://www.target-invention.ru/",
+    "http://www.temm.ru/",
+    "http://www.triz-chance.ru/",
+    "http://www.triz-expert.ru/",
+    "http://www.triz-ri.ru/",
+    "http://www.triz-solver.com/",
+    "http://www.triz.gov.cn/",
+    "http://www.triz.natm.ru/",
+    "http://www.trizdiol.ru/",
+    "http://www.trizminsk.org/",
+    "http://www.zjkjpx.org/cxff/",
+    "https://4brain.ru/triz/",
+    "https://creatime.me/",
+    "https://ideal-solutions.ru/",
+    "https://l-kojevnikova.ru/",
+    "https://matriz.info/",
+    "https://otsm-triz.org/",
+    "https://otsm-triz.org/en",
+    "https://ru.wikibooks.org/wiki/Теория_решения_изобретательских_задач",
+    "https://ru.wikipedia.org/wiki/Теория_решения_изобретательских_задач",
+    "https://triz-summit.ru/en/",
+    "https://triztrainer.ru/",
+    "https://volga-triz.org/",
+    "https://www.altshuller.ru/",
+    "https://www.altshuller.ru/world/eng/index.asp",
+    "https://www.asiusa.com/",
+    "https://www.eaci.net/",
+    "https://www.educba.com/",
+    "https://www.facebook.com/pages/category/Community/Московский-ТРИЗ-Клуб-1529629404000803/",
+    "https://www.flowacademy.com.ua/",
+    "https://www.icu-triz.com/",
+    "https://www.metodolog.ru/",
+    "https://www.p41.be/",
+    "https://www.trizland.ru/",
+    "https://www.wallstreetmojo.com/"
   ],
-  "cursor": 110,
+  "cursor": 120,
   "occurrences_by_url": {
     "https://etria.eu/portal/": [
       {
@@ -5799,6 +5865,21 @@
         "location_raw": "",
         "languages_raw": "",
         "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html",
+        "capture_date": "2026-11-29"
+      },
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-04",
+        "catalog_family": "A",
+        "source_code": "RUL-04",
+        "source_row_order": 4,
+        "evaluation_raw": "◎",
+        "site_name_raw": "MATRIZ (The International TRIZ Association)",
+        "site_url_raw": "https://matriz.org",
+        "capture_url_candidate": "https://matriz.org",
+        "location_raw": "Ru",
+        "languages_raw": "Ru, En, Jp, Cn, Kr, Fr, Pl",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
         "capture_date": "2026-11-29"
       }
     ],
@@ -15933,6 +16014,23 @@
         ],
         "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html",
         "capture_date": "2026-11-29"
+      },
+      {
+        "source_dataset": "data/historical-records/x2tl/index-x2tl.jsonl",
+        "historical_record_id": "src-x2tl-index-html-2020:index-row:X2TL-02",
+        "catalog_family": "A",
+        "source_code": "X2TL-02",
+        "source_row_order": 2,
+        "evaluation_raw": "□",
+        "site_name_raw": "TRIZ University",
+        "site_url_raw": "https://trizuniversity.org/",
+        "capture_url_candidate": "https://trizuniversity.org/",
+        "location_raw": "uk",
+        "languages_raw": [
+          "en"
+        ],
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/Index-X2TL.html",
+        "capture_date": "2026-11-29"
       }
     ],
     "https://researchportal.bath.ac.uk/en/": [
@@ -16293,6 +16391,1144 @@
           "en"
         ],
         "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://abc-triz.com/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-08",
+        "catalog_family": "A",
+        "source_code": "RUL-08",
+        "source_row_order": 8,
+        "evaluation_raw": "□",
+        "site_name_raw": "ABC-TRIZ at Global Russian Academy of Modern TRIZ",
+        "site_url_raw": "http://abc-triz.com",
+        "capture_url_candidate": "http://abc-triz.com",
+        "location_raw": "De",
+        "languages_raw": "Ru, En",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://cxff.gzste.org/": [
+      {
+        "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+        "historical_record_id": "src-cn-index-html-2019:row:CN-03",
+        "catalog_family": "A",
+        "source_code": "CN-03",
+        "source_row_order": 3,
+        "evaluation_raw": "□",
+        "site_name_raw": "Innovation Method Website of Guizhou Province",
+        "site_url_raw": "http://cxff.gzste.org/",
+        "capture_url_candidate": "http://cxff.gzste.org/",
+        "location_raw": "cn",
+        "languages_raw": "cn",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://cxff.hebsti.cn/front/index.aspx": [
+      {
+        "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+        "historical_record_id": "src-cn-index-html-2019:row:CN-04",
+        "catalog_family": "A",
+        "source_code": "CN-04",
+        "source_row_order": 4,
+        "evaluation_raw": "○",
+        "site_name_raw": "Innovation Method Website of Hebei Province",
+        "site_url_raw": "http://cxff.hebsti.cn/front/index.aspx",
+        "capture_url_candidate": "http://cxff.hebsti.cn/front/index.aspx",
+        "location_raw": "cn",
+        "languages_raw": "cn",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://cxff.hnkjt.gov.cn/": [
+      {
+        "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+        "historical_record_id": "src-cn-index-html-2019:row:CN-05",
+        "catalog_family": "A",
+        "source_code": "CN-05",
+        "source_row_order": 5,
+        "evaluation_raw": "□",
+        "site_name_raw": "Innovation Method Website of Henan Province",
+        "site_url_raw": "http://cxff.hnkjt.gov.cn/",
+        "capture_url_candidate": "http://cxff.hnkjt.gov.cn/",
+        "location_raw": "cn",
+        "languages_raw": "cn",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://cxffw.qhinfo.net/": [
+      {
+        "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+        "historical_record_id": "src-cn-index-html-2019:row:CN-11",
+        "catalog_family": "A",
+        "source_code": "CN-11",
+        "source_row_order": 11,
+        "evaluation_raw": "□",
+        "site_name_raw": "Innovation Method Website of Qinghai Province",
+        "site_url_raw": "http://cxffw.qhinfo.net/",
+        "capture_url_candidate": "http://cxffw.qhinfo.net/",
+        "location_raw": "cn",
+        "languages_raw": "cn",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://easytriz.com/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-09",
+        "catalog_family": "A",
+        "source_code": "RUL-09",
+        "source_row_order": 9,
+        "evaluation_raw": "□",
+        "site_name_raw": "EASyTRIZ at Global Russian Academy of Modern TRIZ",
+        "site_url_raw": "http://easytriz.com",
+        "capture_url_candidate": "http://easytriz.com",
+        "location_raw": "De",
+        "languages_raw": "Ru, En",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://florescu.ucoz.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-20",
+        "catalog_family": "A",
+        "source_code": "RUL-20",
+        "source_row_order": 20,
+        "evaluation_raw": "◎",
+        "site_name_raw": "TRIZ-Art school of Roman Florescu \"TRIZ-CREATIVITY\"",
+        "site_url_raw": "http://florescu.ucoz.ru",
+        "capture_url_candidate": "http://florescu.ucoz.ru",
+        "location_raw": "Mo",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://gbtriz.com/products": [
+      {
+        "source_dataset": "data/historical-records/x2tl/index-x2tl.jsonl",
+        "historical_record_id": "src-x2tl-index-html-2020:index-row:X2TL-14",
+        "catalog_family": "A",
+        "source_code": "X2TL-14",
+        "source_row_order": 7,
+        "evaluation_raw": "□",
+        "site_name_raw": "GB .TRIZ (Guided Brainstorming LLC)",
+        "site_url_raw": "http://gbtriz.com/products",
+        "capture_url_candidate": "http://gbtriz.com/products",
+        "location_raw": "us",
+        "languages_raw": [
+          "en"
+        ],
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/Index-X2TL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://jlproj.org/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-22",
+        "catalog_family": "A",
+        "source_code": "RUL-22",
+        "source_row_order": 22,
+        "evaluation_raw": "□",
+        "site_name_raw": "Dedicated to Jonathan Livingston Project after Nikolai Khomenko",
+        "site_url_raw": "http://jlproj.org",
+        "capture_url_candidate": "http://jlproj.org",
+        "location_raw": "Ru",
+        "languages_raw": "Ru, En, Sp, Kr, Fr",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://jlprojmoodle.org/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-21",
+        "catalog_family": "A",
+        "source_code": "RUL-21",
+        "source_row_order": 21,
+        "evaluation_raw": "□",
+        "site_name_raw": "Site for schoolchildren and teachers on the base of OTSM-TRIZ",
+        "site_url_raw": "http://jlprojmoodle.org",
+        "capture_url_candidate": "http://jlprojmoodle.org",
+        "location_raw": "Ru",
+        "languages_raw": "Ru, En",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://meetsys.com/en": [
+      {
+        "source_dataset": "data/historical-records/x2tl/index-x2tl.jsonl",
+        "historical_record_id": "src-x2tl-index-html-2020:index-row:X2TL-09",
+        "catalog_family": "C",
+        "source_code": "X2TL-09",
+        "source_row_order": 4,
+        "evaluation_raw": "□",
+        "site_name_raw": "MeetSys",
+        "site_url_raw": "http://meetsys.com/en",
+        "capture_url_candidate": "http://meetsys.com/en",
+        "location_raw": "fr",
+        "languages_raw": [
+          "fr/en"
+        ],
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/Index-X2TL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://ratriz.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-18",
+        "catalog_family": "A",
+        "source_code": "RUL-18",
+        "source_row_order": 18,
+        "evaluation_raw": "○",
+        "site_name_raw": "Association of Russian Developers, Teachers and Users of TRIZ – RA TRIZ.",
+        "site_url_raw": "http://ratriz.ru",
+        "capture_url_candidate": "http://ratriz.ru",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://rus.triz-guide.com/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-12",
+        "catalog_family": "A",
+        "source_code": "RUL-12",
+        "source_row_order": 12,
+        "evaluation_raw": "◎",
+        "site_name_raw": "Institute of Innovative Design",
+        "site_url_raw": "http://rus.triz-guide.com/",
+        "capture_url_candidate": "http://rus.triz-guide.com/",
+        "location_raw": "Ru",
+        "languages_raw": "En, Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://triz-guide.com/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-12",
+        "catalog_family": "A",
+        "source_code": "RUL-12",
+        "source_row_order": 12,
+        "evaluation_raw": "◎",
+        "site_name_raw": "Institute of Innovative Design",
+        "site_url_raw": "http://triz-guide.com",
+        "capture_url_candidate": "http://triz-guide.com",
+        "location_raw": "Ru",
+        "languages_raw": "En, Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://triz-summit.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-36",
+        "catalog_family": "A",
+        "source_code": "RUL-36",
+        "source_row_order": 36,
+        "evaluation_raw": "◎",
+        "site_name_raw": "TRIZ Summit / TDS",
+        "site_url_raw": "http://triz-summit.ru/",
+        "capture_url_candidate": "http://triz-summit.ru/",
+        "location_raw": "Ru",
+        "languages_raw": "Ru, En",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://triz.by/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-28",
+        "catalog_family": "A",
+        "source_code": "RUL-28",
+        "source_row_order": 28,
+        "evaluation_raw": "□",
+        "site_name_raw": "TRIZ in business analysis",
+        "site_url_raw": "http://triz.by",
+        "capture_url_candidate": "http://triz.by",
+        "location_raw": "Ru",
+        "languages_raw": "Ru, En",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://triz.es/": [
+      {
+        "source_dataset": "data/historical-records/x2tl/index-x2tl.jsonl",
+        "historical_record_id": "src-x2tl-index-html-2020:index-row:X2TL-01",
+        "catalog_family": "A",
+        "source_code": "X2TL-01",
+        "source_row_order": 1,
+        "evaluation_raw": "∆",
+        "site_name_raw": "NEOTRIZ Innovation & Analytics",
+        "site_url_raw": "http://triz.es/",
+        "capture_url_candidate": "http://triz.es/",
+        "location_raw": "sp",
+        "languages_raw": [
+          "sp"
+        ],
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/Index-X2TL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://triz.hebut.edu.cn/": [
+      {
+        "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+        "historical_record_id": "src-cn-index-html-2019:row:CN-01",
+        "catalog_family": "A",
+        "source_code": "CN-01",
+        "source_row_order": 1,
+        "evaluation_raw": "◎",
+        "site_name_raw": "National Engineering Research Center for Technological Innovation Method and tool",
+        "site_url_raw": "http://triz.hebut.edu.cn/",
+        "capture_url_candidate": "http://triz.hebut.edu.cn/",
+        "location_raw": "cn",
+        "languages_raw": "cn",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://triz.org.ua/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-19",
+        "catalog_family": "A",
+        "source_code": "RUL-19",
+        "source_row_order": 19,
+        "evaluation_raw": "○",
+        "site_name_raw": "TRIZ encyclopedia",
+        "site_url_raw": "http://triz.org.ua",
+        "capture_url_candidate": "http://triz.org.ua",
+        "location_raw": "Ua",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://trizkey.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-37",
+        "catalog_family": "A",
+        "source_code": "RUL-37",
+        "source_row_order": 37,
+        "evaluation_raw": "□",
+        "site_name_raw": "TRIZ Key Technologies",
+        "site_url_raw": "http://trizkey.ru",
+        "capture_url_candidate": "http://trizkey.ru",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://vikent.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-30",
+        "catalog_family": "A",
+        "source_code": "RUL-30",
+        "source_row_order": 30,
+        "evaluation_raw": "◎",
+        "site_name_raw": "TRIZ Master Leonard Vikentjev",
+        "site_url_raw": "http://vikent.ru",
+        "capture_url_candidate": "http://vikent.ru",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.atriz.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-13",
+        "catalog_family": "A",
+        "source_code": "RUL-13",
+        "source_row_order": 13,
+        "evaluation_raw": "○",
+        "site_name_raw": "Academy of TRIZ",
+        "site_url_raw": "http://www.atriz.ru",
+        "capture_url_candidate": "http://www.atriz.ru",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.cqhitech.com/webHiTech/Default.aspx": [
+      {
+        "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+        "historical_record_id": "src-cn-index-html-2019:row:CN-13",
+        "catalog_family": "A",
+        "source_code": "CN-13",
+        "source_row_order": 13,
+        "evaluation_raw": "□",
+        "site_name_raw": "Innovation Method Website of Chongqing",
+        "site_url_raw": "http://www.cqhitech.com/webHiTech/Default.aspx",
+        "capture_url_candidate": "http://www.cqhitech.com/webHiTech/Default.aspx",
+        "location_raw": "cn",
+        "languages_raw": "cn",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.creap.cn/": [
+      {
+        "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+        "historical_record_id": "src-cn-index-html-2019:row:CN-15",
+        "catalog_family": "A",
+        "source_code": "CN-15",
+        "source_row_order": 15,
+        "evaluation_raw": "□",
+        "site_name_raw": "Creative Design Platform of Sichuan University",
+        "site_url_raw": "http://www.creap.cn/",
+        "capture_url_candidate": "http://www.creap.cn/",
+        "location_raw": "cn",
+        "languages_raw": "cn",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.fjcxff.org.cn/": [
+      {
+        "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+        "historical_record_id": "src-cn-index-html-2019:row:CN-02",
+        "catalog_family": "A",
+        "source_code": "CN-02",
+        "source_row_order": 2,
+        "evaluation_raw": "□",
+        "site_name_raw": "Innovation Method Website of Fujian Province",
+        "site_url_raw": "http://www.fjcxff.org.cn/",
+        "capture_url_candidate": "http://www.fjcxff.org.cn/",
+        "location_raw": "cn",
+        "languages_raw": "cn",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.gramtriz.com/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-07",
+        "catalog_family": "A",
+        "source_code": "RUL-07",
+        "source_row_order": 7,
+        "evaluation_raw": "◎",
+        "site_name_raw": "GRAMTRIZ (Global Russian Academy of Modern TRIZ) by Prof. Michael Orloff",
+        "site_url_raw": "http://www.gramtriz.com",
+        "capture_url_candidate": "http://www.gramtriz.com",
+        "location_raw": "De",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.hbtriz.cn/": [
+      {
+        "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+        "historical_record_id": "src-cn-index-html-2019:row:CN-07",
+        "catalog_family": "A",
+        "source_code": "CN-07",
+        "source_row_order": 7,
+        "evaluation_raw": "□",
+        "site_name_raw": "Innovation Method Website of Hubei Province",
+        "site_url_raw": "http://www.hbtriz.cn/",
+        "capture_url_candidate": "http://www.hbtriz.cn/",
+        "location_raw": "cn",
+        "languages_raw": "cn",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.jltriz.com/": [
+      {
+        "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+        "historical_record_id": "src-cn-index-html-2019:row:CN-08",
+        "catalog_family": "A",
+        "source_code": "CN-08",
+        "source_row_order": 8,
+        "evaluation_raw": "□",
+        "site_name_raw": "Innovation Method Website of Jilin Province",
+        "site_url_raw": "http://www.jltriz.com",
+        "capture_url_candidate": "http://www.jltriz.com",
+        "location_raw": "cn",
+        "languages_raw": "cn",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.jstriz.cn/": [
+      {
+        "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+        "historical_record_id": "src-cn-index-html-2019:row:CN-09",
+        "catalog_family": "A",
+        "source_code": "CN-09",
+        "source_row_order": 9,
+        "evaluation_raw": "□",
+        "site_name_raw": "Innovation Method Website of Jiangsu Province",
+        "site_url_raw": "http://www.jstriz.cn/",
+        "capture_url_candidate": "http://www.jstriz.cn/",
+        "location_raw": "cn",
+        "languages_raw": "cn",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.nxtriz.org.cn/": [
+      {
+        "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+        "historical_record_id": "src-cn-index-html-2019:row:CN-10",
+        "catalog_family": "A",
+        "source_code": "CN-10",
+        "source_row_order": 10,
+        "evaluation_raw": "□",
+        "site_name_raw": "Innovation Method Website of Ningxia Province",
+        "site_url_raw": "http://www.nxtriz.org.cn/",
+        "capture_url_candidate": "http://www.nxtriz.org.cn/",
+        "location_raw": "cn",
+        "languages_raw": "cn",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.sntriz.cn/": [
+      {
+        "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+        "historical_record_id": "src-cn-index-html-2019:row:CN-12",
+        "catalog_family": "A",
+        "source_code": "CN-12",
+        "source_row_order": 12,
+        "evaluation_raw": "□",
+        "site_name_raw": "Innovation Method Website of Shaanxi Province",
+        "site_url_raw": "http://www.sntriz.cn/",
+        "capture_url_candidate": "http://www.sntriz.cn/",
+        "location_raw": "cn",
+        "languages_raw": "cn",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.target-invention.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-16",
+        "catalog_family": "A",
+        "source_code": "RUL-16",
+        "source_row_order": 16,
+        "evaluation_raw": "□",
+        "site_name_raw": "Master TRIZ Nikolai Shpa-kovsky and Elena Novit-skaya",
+        "site_url_raw": "http://www.target-invention.ru",
+        "capture_url_candidate": "http://www.target-invention.ru",
+        "location_raw": "By",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.temm.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-35",
+        "catalog_family": "A",
+        "source_code": "RUL-35",
+        "source_row_order": 35,
+        "evaluation_raw": "□",
+        "site_name_raw": "The Theory of Evolution of Matter and Models",
+        "site_url_raw": "http://www.temm.ru",
+        "capture_url_candidate": "http://www.temm.ru",
+        "location_raw": "Ru",
+        "languages_raw": "Ru, En",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.triz-chance.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-26",
+        "catalog_family": "A",
+        "source_code": "RUL-26",
+        "source_row_order": 26,
+        "evaluation_raw": "○",
+        "site_name_raw": "System of consulting firms \"TRIZ-CHANCE\"",
+        "site_url_raw": "http://www.triz-chance.ru",
+        "capture_url_candidate": "http://www.triz-chance.ru",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.triz-expert.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-31",
+        "catalog_family": "A",
+        "source_code": "RUL-31",
+        "source_row_order": 31,
+        "evaluation_raw": "○",
+        "site_name_raw": "Group of TRIZ experts",
+        "site_url_raw": "http://www.triz-expert.ru",
+        "capture_url_candidate": "http://www.triz-expert.ru",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.triz-ri.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-25",
+        "catalog_family": "A",
+        "source_code": "RUL-25",
+        "source_row_order": 25,
+        "evaluation_raw": "○",
+        "site_name_raw": "Open business methods and technologies with TRIZ",
+        "site_url_raw": "http://www.triz-ri.ru",
+        "capture_url_candidate": "http://www.triz-ri.ru",
+        "location_raw": "Ru",
+        "languages_raw": "Ru, En, Cz",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.triz-solver.com/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-17",
+        "catalog_family": "A",
+        "source_code": "RUL-17",
+        "source_row_order": 17,
+        "evaluation_raw": "○",
+        "site_name_raw": "TRIZ-SOLVER.COM",
+        "site_url_raw": "http://www.triz-solver.com",
+        "capture_url_candidate": "http://www.triz-solver.com",
+        "location_raw": "Kor + Ru",
+        "languages_raw": "Ru + Eng",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.triz.gov.cn/": [
+      {
+        "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+        "historical_record_id": "src-cn-index-html-2019:row:CN-06",
+        "catalog_family": "A",
+        "source_code": "CN-06",
+        "source_row_order": 6,
+        "evaluation_raw": "□",
+        "site_name_raw": "Innovation Method Website of Heilongjiang Province",
+        "site_url_raw": "http://www.triz.gov.cn/",
+        "capture_url_candidate": "http://www.triz.gov.cn/",
+        "location_raw": "cn",
+        "languages_raw": "cn",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.triz.natm.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-32",
+        "catalog_family": "A",
+        "source_code": "RUL-32",
+        "source_row_order": 32,
+        "evaluation_raw": "□",
+        "site_name_raw": "TRIZ Internet-school",
+        "site_url_raw": "http://www.triz.natm.ru",
+        "capture_url_candidate": "http://www.triz.natm.ru",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.trizdiol.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-29",
+        "catalog_family": "A",
+        "source_code": "RUL-29",
+        "source_row_order": 29,
+        "evaluation_raw": "○",
+        "site_name_raw": "DIOL- company and TRIZ- consulting",
+        "site_url_raw": "http://www.trizdiol.ru",
+        "capture_url_candidate": "http://www.trizdiol.ru",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.trizminsk.org/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-10",
+        "catalog_family": "A",
+        "source_code": "RUL-10",
+        "source_row_order": 10,
+        "evaluation_raw": "○",
+        "site_name_raw": "Web-site by Nikolai Khomenko",
+        "site_url_raw": "http://www.trizminsk.org",
+        "capture_url_candidate": "http://www.trizminsk.org",
+        "location_raw": "By",
+        "languages_raw": "Ru, En, Lv, Cz",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "http://www.zjkjpx.org/cxff/": [
+      {
+        "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+        "historical_record_id": "src-cn-index-html-2019:row:CN-14",
+        "catalog_family": "A",
+        "source_code": "CN-14",
+        "source_row_order": 14,
+        "evaluation_raw": "□",
+        "site_name_raw": "Innovation Method Website of Zhejiang",
+        "site_url_raw": "http://www.zjkjpx.org/cxff/",
+        "capture_url_candidate": "http://www.zjkjpx.org/cxff/",
+        "location_raw": "cn",
+        "languages_raw": "cn",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://4brain.ru/triz/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-34",
+        "catalog_family": "A",
+        "source_code": "RUL-34",
+        "source_row_order": 34,
+        "evaluation_raw": "□",
+        "site_name_raw": "Soft-skills and TRIZ",
+        "site_url_raw": "https://4brain.ru/triz/",
+        "capture_url_candidate": "https://4brain.ru/triz/",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://creatime.me/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-06",
+        "catalog_family": "A",
+        "source_code": "RUL-06",
+        "source_row_order": 6,
+        "evaluation_raw": "○",
+        "site_name_raw": "Creatime",
+        "site_url_raw": "https://creatime.me/",
+        "capture_url_candidate": "https://creatime.me/",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://ideal-solutions.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-27",
+        "catalog_family": "A",
+        "source_code": "RUL-27",
+        "source_row_order": 27,
+        "evaluation_raw": "○",
+        "site_name_raw": "Ideal Solutions Company",
+        "site_url_raw": "https://ideal-solutions.ru",
+        "capture_url_candidate": "https://ideal-solutions.ru",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://l-kojevnikova.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-23",
+        "catalog_family": "A",
+        "source_code": "RUL-23",
+        "source_row_order": 23,
+        "evaluation_raw": "○",
+        "site_name_raw": "Custodian of the TRIZ Materials Fund in Chelyabinsk",
+        "site_url_raw": "https://l-kojevnikova.ru/",
+        "capture_url_candidate": "https://l-kojevnikova.ru/",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://matriz.info/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-04",
+        "catalog_family": "A",
+        "source_code": "RUL-04",
+        "source_row_order": 4,
+        "evaluation_raw": "◎",
+        "site_name_raw": "MATRIZ (The International TRIZ Association)",
+        "site_url_raw": "https://matriz.info",
+        "capture_url_candidate": "https://matriz.info",
+        "location_raw": "Ru",
+        "languages_raw": "Ru, En, Jp, Cn, Kr, Fr, Pl",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://otsm-triz.org/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-02",
+        "catalog_family": "A",
+        "source_code": "RUL-02",
+        "source_row_order": 2,
+        "evaluation_raw": "◎",
+        "site_name_raw": "OTSM by Nikolai Khomenko",
+        "site_url_raw": "https://otsm-triz.org",
+        "capture_url_candidate": "https://otsm-triz.org",
+        "location_raw": "By",
+        "languages_raw": "Ru, En",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://otsm-triz.org/en": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-02",
+        "catalog_family": "A",
+        "source_code": "RUL-02",
+        "source_row_order": 2,
+        "evaluation_raw": "◎",
+        "site_name_raw": "OTSM by Nikolai Khomenko",
+        "site_url_raw": "https://otsm-triz.org/en",
+        "capture_url_candidate": "https://otsm-triz.org/en",
+        "location_raw": "By",
+        "languages_raw": "Ru, En",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://ru.wikibooks.org/wiki/Теория_решения_изобретательских_задач": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-39",
+        "catalog_family": "A",
+        "source_code": "RUL-39",
+        "source_row_order": 39,
+        "evaluation_raw": "○",
+        "site_name_raw": "Wikibooks (about TRIZ)",
+        "site_url_raw": "https://ru.wikibooks.org/wiki/Теория_решения_изобретательских_задач",
+        "capture_url_candidate": "https://ru.wikibooks.org/wiki/Теория_решения_изобретательских_задач",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://ru.wikipedia.org/wiki/Теория_решения_изобретательских_задач": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-38",
+        "catalog_family": "A",
+        "source_code": "RUL-38",
+        "source_row_order": 38,
+        "evaluation_raw": "○",
+        "site_name_raw": "Wikipedia (about TRIZ)",
+        "site_url_raw": "https://ru.wikipedia.org/wiki/Теория_решения_изобретательских_задач",
+        "capture_url_candidate": "https://ru.wikipedia.org/wiki/Теория_решения_изобретательских_задач",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://triz-summit.ru/en/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-36",
+        "catalog_family": "A",
+        "source_code": "RUL-36",
+        "source_row_order": 36,
+        "evaluation_raw": "◎",
+        "site_name_raw": "TRIZ Summit / TDS",
+        "site_url_raw": "https://triz-summit.ru/en/",
+        "capture_url_candidate": "https://triz-summit.ru/en/",
+        "location_raw": "Ru",
+        "languages_raw": "Ru, En",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://triztrainer.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-15",
+        "catalog_family": "A",
+        "source_code": "RUL-15",
+        "source_row_order": 15,
+        "evaluation_raw": "□",
+        "site_name_raw": "Distant training in TRIZ basics",
+        "site_url_raw": "https://triztrainer.ru",
+        "capture_url_candidate": "https://triztrainer.ru",
+        "location_raw": "By",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://volga-triz.org/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-33",
+        "catalog_family": "A",
+        "source_code": "RUL-33",
+        "source_row_order": 33,
+        "evaluation_raw": "□",
+        "site_name_raw": "Public organization \"VOLGA-TRIZ\"",
+        "site_url_raw": "https://volga-triz.org",
+        "capture_url_candidate": "https://volga-triz.org",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://www.altshuller.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-01",
+        "catalog_family": "A",
+        "source_code": "RUL-01",
+        "source_row_order": 1,
+        "evaluation_raw": "◎",
+        "site_name_raw": "The official foundation of G.S. Altshuller",
+        "site_url_raw": "https://www.altshuller.ru",
+        "capture_url_candidate": "https://www.altshuller.ru",
+        "location_raw": "Ru",
+        "languages_raw": "Ru, En",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://www.altshuller.ru/world/eng/index.asp": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-01",
+        "catalog_family": "A",
+        "source_code": "RUL-01",
+        "source_row_order": 1,
+        "evaluation_raw": "◎",
+        "site_name_raw": "The official foundation of G.S. Altshuller",
+        "site_url_raw": "https://www.altshuller.ru/world/eng/index.asp",
+        "capture_url_candidate": "https://www.altshuller.ru/world/eng/index.asp",
+        "location_raw": "Ru",
+        "languages_raw": "Ru, En",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://www.asiusa.com/": [
+      {
+        "source_dataset": "data/historical-records/x2tl/index-x2tl.jsonl",
+        "historical_record_id": "src-x2tl-index-html-2020:index-row:X2TL-11",
+        "catalog_family": "C",
+        "source_code": "X2TL-11",
+        "source_row_order": 5,
+        "evaluation_raw": "□",
+        "site_name_raw": "ASI Consulting Group",
+        "site_url_raw": "https://www.asiusa.com/",
+        "capture_url_candidate": "https://www.asiusa.com/",
+        "location_raw": "us",
+        "languages_raw": [
+          "en"
+        ],
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/Index-X2TL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://www.eaci.net/": [
+      {
+        "source_dataset": "data/historical-records/x2tl/index-x2tl.jsonl",
+        "historical_record_id": "src-x2tl-index-html-2020:index-row:X2TL-06",
+        "catalog_family": "C",
+        "source_code": "X2TL-06",
+        "source_row_order": 3,
+        "evaluation_raw": "□",
+        "site_name_raw": "EACI (The European Association for Creativity & Innovation)",
+        "site_url_raw": "https://www.eaci.net/",
+        "capture_url_candidate": "https://www.eaci.net/",
+        "location_raw": "eu",
+        "languages_raw": [
+          "en"
+        ],
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/Index-X2TL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://www.educba.com/": [
+      {
+        "source_dataset": "data/historical-records/x1bz/index-x1bz.jsonl",
+        "historical_record_id": "src-x1bz-index-html-2020:index-row:X1BZ-01",
+        "catalog_family": "C",
+        "source_code": "X1BZ-01",
+        "source_row_order": 1,
+        "evaluation_raw": "○",
+        "site_name_raw": "eduCBA",
+        "site_url_raw": "https://www.educba.com/",
+        "capture_url_candidate": "https://www.educba.com/",
+        "location_raw": "USA",
+        "languages_raw": [
+          "en"
+        ],
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X1BZ-BusinessOriented/Index-X1BZ.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://www.facebook.com/pages/category/Community/Московский-ТРИЗ-Клуб-1529629404000803/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-40",
+        "catalog_family": "A",
+        "source_code": "RUL-40",
+        "source_row_order": 40,
+        "evaluation_raw": "□",
+        "site_name_raw": "Moscow TRIZ Club (in Facebook)",
+        "site_url_raw": "https://www.facebook.com/pages/category/Community/Московский-ТРИЗ-Клуб-1529629404000803/",
+        "capture_url_candidate": "https://www.facebook.com/pages/category/Community/Московский-ТРИЗ-Клуб-1529629404000803/",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://www.flowacademy.com.ua/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-24",
+        "catalog_family": "A",
+        "source_code": "RUL-24",
+        "source_row_order": 24,
+        "evaluation_raw": "○",
+        "site_name_raw": "Youth Flow Academy - International Children's University",
+        "site_url_raw": "https://www.flowacademy.com.ua",
+        "capture_url_candidate": "https://www.flowacademy.com.ua",
+        "location_raw": "Ua",
+        "languages_raw": "Ukr, Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://www.icu-triz.com/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-24",
+        "catalog_family": "A",
+        "source_code": "RUL-24",
+        "source_row_order": 24,
+        "evaluation_raw": "○",
+        "site_name_raw": "Youth Flow Academy - International Children's University",
+        "site_url_raw": "https://www.icu-triz.com",
+        "capture_url_candidate": "https://www.icu-triz.com",
+        "location_raw": "Ua",
+        "languages_raw": "Ukr, Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://www.metodolog.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-03",
+        "catalog_family": "A",
+        "source_code": "RUL-03",
+        "source_row_order": 3,
+        "evaluation_raw": "◎",
+        "site_name_raw": "Methodologist",
+        "site_url_raw": "https://www.metodolog.ru",
+        "capture_url_candidate": "https://www.metodolog.ru",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://www.p41.be/": [
+      {
+        "source_dataset": "data/historical-records/x2tl/index-x2tl.jsonl",
+        "historical_record_id": "src-x2tl-index-html-2020:index-row:X2TL-12",
+        "catalog_family": "C",
+        "source_code": "X2TL-12",
+        "source_row_order": 6,
+        "evaluation_raw": "□",
+        "site_name_raw": "Partners in Process Innovation",
+        "site_url_raw": "https://www.p41.be/",
+        "capture_url_candidate": "https://www.p41.be/",
+        "location_raw": "Belgium",
+        "languages_raw": [
+          "en"
+        ],
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/Index-X2TL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://www.trizland.ru/": [
+      {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-11",
+        "catalog_family": "A",
+        "source_code": "RUL-11",
+        "source_row_order": 11,
+        "evaluation_raw": "○",
+        "site_name_raw": "Center for Creative Technologies \"Ideal Solutions\" of group of authors",
+        "site_url_raw": "https://www.trizland.ru",
+        "capture_url_candidate": "https://www.trizland.ru",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    ],
+    "https://www.wallstreetmojo.com/": [
+      {
+        "source_dataset": "data/historical-records/x1bz/index-x1bz.jsonl",
+        "historical_record_id": "src-x1bz-index-html-2020:index-row:X1BZ-02",
+        "catalog_family": "C",
+        "source_code": "X1BZ-02",
+        "source_row_order": 2,
+        "evaluation_raw": "□",
+        "site_name_raw": "WallStreetMojo",
+        "site_url_raw": "https://www.wallstreetmojo.com/",
+        "capture_url_candidate": "https://www.wallstreetmojo.com/",
+        "location_raw": "USA",
+        "languages_raw": [
+          "en"
+        ],
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X1BZ-BusinessOriented/Index-X1BZ.html",
         "capture_date": "2026-11-29"
       }
     ]
@@ -17445,15 +18681,51 @@
         "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-tw-Taiwan-230716.html",
         "capture_date": "2026-11-29"
       }
+    },
+    {
+      "reason": "missing_or_invalid_http_scheme",
+      "occurrence": {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-05",
+        "catalog_family": "A",
+        "source_code": "RUL-05",
+        "source_row_order": 5,
+        "evaluation_raw": "◎",
+        "site_name_raw": "Education for a New Era",
+        "site_url_raw": "www.trizway.com",
+        "capture_url_candidate": "www.trizway.com",
+        "location_raw": "Ru",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
+    },
+    {
+      "reason": "missing_or_invalid_http_scheme",
+      "occurrence": {
+        "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+        "historical_record_id": "src-rul-index-html-2019:row:RUL-14",
+        "catalog_family": "A",
+        "source_code": "RUL-14",
+        "source_row_order": 14,
+        "evaluation_raw": "○",
+        "site_name_raw": "Master TRIZ Nikolai Shpakovsky and Elena Novitskaya",
+        "site_url_raw": "www.gnrtr.ru",
+        "capture_url_candidate": "www.gnrtr.ru",
+        "location_raw": "By",
+        "languages_raw": "Ru",
+        "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+        "capture_date": "2026-11-29"
+      }
     }
   ],
   "counts": {
-    "source_url_occurrences": 992,
-    "valid_unique_targets": 695,
-    "rejected_occurrences": 62,
-    "captured_html_candidates": 73,
+    "source_url_occurrences": 1062,
+    "valid_unique_targets": 761,
+    "rejected_occurrences": 64,
+    "captured_html_candidates": 79,
     "non_html_responses": 0,
-    "failures": 37,
+    "failures": 41,
     "redacted_response_bodies": 1,
     "redacted_token_occurrences": 1
   },
@@ -20343,9 +21615,278 @@
       "archive_path": "data/site-homepage-captures/batches/20261129T143204972847Z/responses/www.sirim.my/8f2b9878c2da81ac.html",
       "homepage_root_path": true,
       "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.slideshare.net/",
+      "final_url": "https://www.slideshare.net/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 3038,
+      "sha256": "4965d403ea8006362b7b9527e254092d06a584fa5335eddaca51255af1efe08e",
+      "attempts": 1,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 110,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-04",
+          "source_code": "TN3B-04",
+          "site_name_raw": "Slide Share",
+          "site_url_raw": "http://www.slideshare.net/"
+        }
+      ],
+      "response_byte_count": 3038,
+      "response_sha256": "4965d403ea8006362b7b9527e254092d06a584fa5335eddaca51255af1efe08e",
+      "secret_redactions": [],
+      "archive_byte_count": 3038,
+      "archive_sha256": "4965d403ea8006362b7b9527e254092d06a584fa5335eddaca51255af1efe08e",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143255702113Z/responses/www.slideshare.net/e9162354d6562ff6.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.springerprofessional.de/en/",
+      "final_url": "https://www.springerprofessional.de/en",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 208576,
+      "sha256": "1486bd619aaa271ca87543c20a8e7d324f410b3dbbe66e2f705c6c994c4180df",
+      "attempts": 1,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 111,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-10",
+          "source_code": "DE-10",
+          "site_name_raw": "Springer: Professional",
+          "site_url_raw": "http://www.springerprofessional.de/en/"
+        }
+      ],
+      "response_byte_count": 208576,
+      "response_sha256": "1486bd619aaa271ca87543c20a8e7d324f410b3dbbe66e2f705c6c994c4180df",
+      "secret_redactions": [],
+      "archive_byte_count": 208576,
+      "archive_sha256": "1486bd619aaa271ca87543c20a8e7d324f410b3dbbe66e2f705c6c994c4180df",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143255702113Z/responses/www.springerprofessional.de/d20293bb7f1af352.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.start2think.com/",
+      "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=start2think.com",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5735,
+      "error_body_sha256": "9bb2383d2bf83aff3b0ebd56074df909a91f3e87308406387a096dc70949466a",
+      "attempts": 1,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 112,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-48",
+          "source_code": "TN3B-48",
+          "site_name_raw": "ASIT (Advanced Systematic Inventive Thinking) (start2think.com)",
+          "site_url_raw": "http://www.start2think.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.stiweb.org/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 113,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-27",
+          "source_code": "KR-27",
+          "site_name_raw": "Sharing and Technologies Inc. (STI)",
+          "site_url_raw": "http://www.stiweb.org/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.systematic-innovation.com/",
+      "final_url": "https://www.systematic-innovation.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": "W/\"648422aa711466fc7ce6a4a9916eb9ba\"",
+      "byte_count": 596539,
+      "sha256": "d9c1177ccfffb3e8599f5c8edff4eb4a8aa905d0c4124026f809233c03fa2857",
+      "attempts": 1,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 114,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-47",
+          "source_code": "TN2A-47",
+          "site_name_raw": "Systematic Innovation Inc.",
+          "site_url_raw": "http://www.systematic-innovation.com/"
+        }
+      ],
+      "response_byte_count": 596539,
+      "response_sha256": "d9c1177ccfffb3e8599f5c8edff4eb4a8aa905d0c4124026f809233c03fa2857",
+      "secret_redactions": [],
+      "archive_byte_count": 596539,
+      "archive_sha256": "d9c1177ccfffb3e8599f5c8edff4eb4a8aa905d0c4124026f809233c03fa2857",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143255702113Z/responses/www.systematic-innovation.com/661a2465281609ce.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.techdomepenang.org/",
+      "final_url": "http://www.techdomepenang.org/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12145,
+      "sha256": "06ef627be42f5120bdea711a7bb6689d3d4652217bd089508e7bea874d1bc0a3",
+      "attempts": 1,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 115,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-04",
+          "source_code": "MY-04",
+          "site_name_raw": "Tech Dome Penang",
+          "site_url_raw": "http://www.techdomepenang.org/"
+        }
+      ],
+      "response_byte_count": 12145,
+      "response_sha256": "06ef627be42f5120bdea711a7bb6689d3d4652217bd089508e7bea874d1bc0a3",
+      "secret_redactions": [],
+      "archive_byte_count": 12145,
+      "archive_sha256": "06ef627be42f5120bdea711a7bb6689d3d4652217bd089508e7bea874d1bc0a3",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143255702113Z/responses/www.techdomepenang.org/8aadf9370866c67e.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.ted.com/",
+      "final_url": "https://www.ted.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "\"5luw33d5ama5p5\"",
+      "byte_count": 474394,
+      "sha256": "da4ce4cd93a0cbcbb9bbe7c152ae2c76b31379601ea409f6b8f7dcf2c1c303e5",
+      "attempts": 1,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 116,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-05",
+          "source_code": "TN3B-05",
+          "site_name_raw": "TED - Ideas Worth Spreading",
+          "site_url_raw": "http://www.ted.com/"
+        }
+      ],
+      "response_byte_count": 474394,
+      "response_sha256": "da4ce4cd93a0cbcbb9bbe7c152ae2c76b31379601ea409f6b8f7dcf2c1c303e5",
+      "secret_redactions": [],
+      "archive_byte_count": 474394,
+      "archive_sha256": "da4ce4cd93a0cbcbb9bbe7c152ae2c76b31379601ea409f6b8f7dcf2c1c303e5",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143255702113Z/responses/www.ted.com/f92776defbb29c38.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.triz-austria.com/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 117,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DEx-04",
+          "source_code": "DEx-04",
+          "site_name_raw": "Triz-Austria.com (The Austrian TRIZ Website) (by Siegfried Luger)",
+          "site_url_raw": "http://www.triz-austria.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.triz-consulting.de/",
+      "final_url": "https://www.triz-consulting.de/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 317755,
+      "sha256": "dd2e52c73a46abcd06b81229469cdfa135e5b5d5872026e2a5cb27fdcfef4d8e",
+      "attempts": 1,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 118,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-12",
+          "source_code": "DE-12",
+          "site_name_raw": "TRIZ Consulting Group",
+          "site_url_raw": "http://www.triz-consulting.de/"
+        }
+      ],
+      "response_byte_count": 317755,
+      "response_sha256": "dd2e52c73a46abcd06b81229469cdfa135e5b5d5872026e2a5cb27fdcfef4d8e",
+      "secret_redactions": [],
+      "archive_byte_count": 317755,
+      "archive_sha256": "dd2e52c73a46abcd06b81229469cdfa135e5b5d5872026e2a5cb27fdcfef4d8e",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143255702113Z/responses/www.triz-consulting.de/6900d92298a5cc6a.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.triz-japan.org/english_top.html",
+      "status": "network_error",
+      "error": "<urlopen error timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T143255702113Z",
+      "target_index": 119,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-03",
+          "source_code": "JP-03",
+          "site_name_raw": "Japan TRIZ Society (NPO)",
+          "site_url_raw": "http://www.triz-japan.org/english_top.html"
+        }
+      ]
     }
   ],
-  "updated_utc": "2026-11-29T14:32:52.951429+00:00",
-  "last_batch_id": "20261129T143204972847Z",
+  "updated_utc": "2026-11-29T14:33:50.468539+00:00",
+  "last_batch_id": "20261129T143255702113Z",
   "complete": false
 }
