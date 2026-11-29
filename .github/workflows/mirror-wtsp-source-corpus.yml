@@ -1,0 +1,46 @@
+name: Recursive byte-preserving WTSP source mirror
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_pages:
+        description: Maximum number of WTSP HTML pages to visit in this run
+        required: false
+        default: "5000"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/mirror-wtsp-source-corpus.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wtsp-full-source-mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Crawl WTSP source pages and linked files
+        env:
+          WTSP_MAX_PAGES: ${{ inputs.max_pages || '5000' }}
+        run: python scripts/mirror_wtsp_source_corpus.py
+      - name: Commit raw captures and exhaustive URL inventory
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/source-captures/full-mirror/ data/full-mirror-url-inventory.jsonl
+          git commit -m "Mirror WTSP source pages and linked files" || echo "No new mirror files"
+          git pull --rebase origin main
+          git push
