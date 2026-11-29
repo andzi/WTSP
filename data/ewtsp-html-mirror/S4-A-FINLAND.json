@@ -1,0 +1,38 @@
+{
+  "country_code": "S4-A-FINLAND",
+  "country": "Finland (4th-round survey)",
+  "folder_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/",
+  "queue": [],
+  "queued": [
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Finland-210602.html"
+  ],
+  "done": [
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Finland-210602.html"
+  ],
+  "records": {
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Finland-210602.html": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Finland-210602.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Finland-210602.html",
+      "path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Finland-210602.html",
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 44524,
+      "sha256": "519548d1506c8658218c570793ead92b38dbf0723df6970767b700b561c357c3",
+      "last_modified": "Mon, 16 Aug 2021 10:12:39 GMT"
+    }
+  },
+  "failures": [],
+  "skipped_links": [],
+  "updated_utc": "2026-11-29T22:28:36.073011+00:00",
+  "last_batch": {
+    "processed": 1,
+    "remaining": 0,
+    "captured_html": 1,
+    "failures": 0
+  },
+  "verification": {
+    "unresolved_same_country_html_links": [],
+    "rewritten_local_html_links": 0,
+    "complete": true
+  }
+}

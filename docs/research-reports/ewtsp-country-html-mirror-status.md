@@ -22,13 +22,14 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 | Belgium (4th-round survey) (S4-A-BELGIUM) | 1 | 0 | 0 | 0 | YES |
 | Czech Republic (4th-round survey) (S4-A-CZECHREPUBLIC) | 1 | 0 | 0 | 0 | YES |
 | Denmark (4th-round survey) (S4-A-DENMARK) | 1 | 0 | 0 | 0 | YES |
+| Finland (4th-round survey) (S4-A-FINLAND) | 1 | 0 | 0 | 0 | YES |
 | France (4th-round survey) (S4-A-FRANCE) | 1 | 0 | 0 | 0 | YES |
 | Taiwan (TW) | 1 | 0 | 0 | 0 | YES |
 | United Kingdom (UK) | 3 | 0 | 0 | 0 | YES |
 
 ## Current batch
 
-- Country: Czech Republic (4th-round survey) (S4-A-CZECHREPUBLIC)
+- Country: Finland (4th-round survey) (S4-A-FINLAND)
 - Batch size: 5
 - Captured HTML pages: 1
 - Remaining in this country queue: 0
@@ -40,7 +41,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 ## Source record
 
 - Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/
-- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-CzechRepublic-210730.html
+- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Finland-210602.html
 
 ## Failed URLs
 
