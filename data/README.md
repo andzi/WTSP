@@ -377,3 +377,12 @@ The Index extraction retains row order, source section anchor, cell text, cell H
 The parser is `scripts/extract_historical_source_pages.py`; the repeatable workflow is `.github/workflows/extract-tn3-historical-records.yml`. Re-run extraction after a new capture only by updating the explicit source mapping in the script. Existing curated files under `data/historical-records/` have not been overwritten.
 
 See [the dated extraction log](../logs/2026-11-29.md) for the capture references and extraction verification.
+
+
+## Byte-preserving TN3 original source archive (29 November 2026)
+
+- `source-captures/tn3-remaining/20261129T035559Z/` preserves the original Index and Sites HTML response bodies for TN3A2, TN3B, TN3C and TN3E (eight files, all HTTP 200).
+- The capture manifest records the requested/final URLs, response headers, byte counts and SHA-256 checksums. The files are archived as-is; they are not normalized HTML or derived transcriptions.
+- The earlier TN3D Index/Sites source pair is preserved at `source-captures/tn3d/20261129T030225Z/`.
+- Corresponding artifact metadata is registered in `source-artifacts.jsonl`; see [the archive report](../docs/research-reports/tn3-remaining-original-source-archive-2026-11-29.md).
+- Raw source preservation and structured historical records are separate. A raw capture does not imply a complete structured import or resolve source count discrepancies.
