@@ -20,6 +20,7 @@ QUEUE_PARTS = [
     Path("data/research-queues/homepage-capture-occurrences-part1.json"),
     Path("data/research-queues/homepage-capture-occurrences-part2.json"),
     Path("data/research-queues/homepage-capture-occurrences-part3.json"),
+    Path("data/research-queues/homepage-capture-occurrences-part4.json"),
 ]
 STATE_DIR = Path("data/site-homepage-state")
 STATE_FILE = STATE_DIR / "checkpoint.json"
