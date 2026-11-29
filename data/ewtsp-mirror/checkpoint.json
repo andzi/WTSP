@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://bibliotecadigital.ipb.pt/bitstream/10198/12827/1/PO11.pdf",
-    "https://repositorio.iscte-iul.pt/bitstream/10071/19758/1/PhD_Hugo_Mesquita_Fernandes.pdf",
-    "http://www.irdg.ie/wp-content/uploads/2014/11/Final-IRDG-Workshop-Materials-Darrell-Mann.pdf",
-    "https://www.ijee.ie/articles/Vol22-1/IJEE1618.pdf",
-    "https://www.ijee.ie/articles/Vol22-3/17_ijee1773.pdf",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.cambridgeconsultants.com/",
-    "https://www.leanbusinessireland.ie/includes/documents/2013%20LEAN%20EDUCATE%2001%20July%20For%20Web.pdf",
-    "https://afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf",
-    "http://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
-    "https://www.atiner.gr/presentations/MGT2017-0023.pdf",
     "https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
     "https://dtk.tankonyvtar.hu/xmlui/bitstream/handle/123456789/7577/G3_02_fejlesztes_modszertani_ismeretek.pdf?sequence=1&isAllowed=y",
     "http://publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
@@ -1624,6 +1614,7 @@
     "http://lipas.uwasa.fi/~tepa/Soderlin.pdf",
     "http://maestriaindustrial.itcelaya.edu.mx/wp-content/uploads/2017/05/asignaturas.pdf",
     "http://max-meijer.com/wp-content/uploads/2017/01/CV-Max-Meijer-.pdf",
+    "http://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
     "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
     "http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
     "http://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
@@ -1665,6 +1656,7 @@
     "http://www.inzynieriakreatywnosci.put.poznan.pl/prace/TMC_Matrix_13.pdf",
     "http://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015",
     "http://www.irbnet.de/daten/iconda/CIB15607.pdf",
+    "http://www.irdg.ie/wp-content/uploads/2014/11/Final-IRDG-Workshop-Materials-Darrell-Mann.pdf",
     "http://www.isassymposium.org/isas2019_winter/ENS_proceedings_isaswinter2019.pdf",
     "http://www.itmatamoros.edu.mx/wp-content/uploads/PDF/Posgrado/MEMORIA_COLOQUIO_2011.pdf",
     "http://www.laccei.org/LACCEI2005-Cartagena/Presentations/Tutorial_LeonRovira.pdf",
@@ -1690,6 +1682,8 @@
     "https://50years.acs.org.au/content/dam/acs/50-years/journals/jrpit/JRPIT46.4.287.pdf",
     "https://addi.ehu.es/bitstream/10810/32540/1/ADDI_Article%20Ch%26%20A.pdf",
     "https://addi.ehu.eus/bitstream/handle/10810/34610/TESIS_VELEZ_GARDOQUI_ALEXANDER.pdf?sequence=1&isAllowed=y",
+    "https://afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf",
+    "https://bibliotecadigital.ipb.pt/bitstream/10198/12827/1/PO11.pdf",
     "https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
     "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
     "https://cimat.repositorioinstitucional.mx/jspui/bitstream/1008/94/2/TE%20195.pdf",
@@ -1738,6 +1732,7 @@
     "https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
     "https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
     "https://repositorio.ipl.pt/bitstream/10400.21/11172/1/Design_AAbreu.pdf",
+    "https://repositorio.iscte-iul.pt/bitstream/10071/19758/1/PhD_Hugo_Mesquita_Fernandes.pdf",
     "https://repositorio.tec.mx/bitstream/handle/11285/568542/GutierrezFranco_TesisMaestria.pdf?sequence=11",
     "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
     "https://repositorio.unesp.br/bitstream/handle/11449/139271/000865344.pdf?sequence=1&isAllowed=y",
@@ -1766,6 +1761,7 @@
     "https://www.ai.org.mx/sites/default/files/04.el-papel-de-la-ingenieria-en-la-innovacion-y-en-la-ciencia-y-la-tecnologia.pdf",
     "https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
     "https://www.arma.org.au/wp-content/uploads/2017/03/innovative-design-guidebook-for-game-changers.pdf",
+    "https://www.atiner.gr/presentations/MGT2017-0023.pdf",
     "https://www.atlantis-press.com/article/25854154.pdf",
     "https://www.bioin.or.kr/InnoDS/data/upload/policy_rep/1271828055946.pdf",
     "https://www.coep.org.in/sites/default/files/txt,%20pdf,%20docx,%20odt,%20doc,%20wps,%20ppt,%20pptx,%20rar,%20tar,%20jpeg,%20gif,%20xlr,%20xlsx,%20zip/2Day_TRIZ_Brochure_15_16Dec2017_Final_draft.pdf",
@@ -1778,6 +1774,8 @@
     "https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf",
     "https://www.iati.co.il/files/files/ITTN-Brochure-program-2020%20(002).pdf",
     "https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
+    "https://www.ijee.ie/articles/Vol22-1/IJEE1618.pdf",
+    "https://www.ijee.ie/articles/Vol22-3/17_ijee1773.pdf",
     "https://www.imi.nu/userfiles/imi.nu/files/Towards%20a%20science%20of%20ideas%20august%202018.pdf",
     "https://www.imtex.in/pdf/2021/imtex_connect_2021_retrospect.pdf",
     "https://www.incite.at/upload/pdf/cvs/Dell_Michael_CV.pdf",
@@ -1787,6 +1785,7 @@
     "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
     "https://www.koreascience.or.kr/article/JAKO201428764978393.pdf",
     "https://www.ktu.edu.in/data/projects/ACECOLLEGE/Implementing%20the%20Theory%20of%20Problem%20Solving%20Methodology%20in%20Developing%20Innovative%20Products.pdf?=uWTI23gGiCWBGCam8u8IwC7sszxmNMDJ3FOYIvXCI16L4Kt4e5PmZLbRsqJkLZpXaOv9Dh03nuDC7l8TvIMPJ7KRCKlZHnUu6MZ5j6zF9TkG98deWV%2BU%2B9dcIA4Jhh6zeEDEHHCtx6NXQUtHvFh7zKwnuSI5OHWPZEmDgAQN2gc%3D",
+    "https://www.leanbusinessireland.ie/includes/documents/2013%20LEAN%20EDUCATE%2001%20July%20For%20Web.pdf",
     "https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
     "https://www.ogu.ac.jp/assets/css/add_style.css",
     "https://www.ogu.ac.jp/assets/css/style.css",
@@ -2329,6 +2328,7 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-SpanishLanguage-210709.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.auric.or.kr/",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.cambridgeconsultants.com/",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-UnfinishedManuscripts-Index.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog-Source/eWTSP-World%20Catalog-World/World-SourceDocuments.html",
@@ -11696,6 +11696,102 @@
       "last_modified": null,
       "etag": null,
       "kind": "asset"
+    },
+    "https://repositorio.iscte-iul.pt/bitstream/10071/19758/1/PhD_Hugo_Mesquita_Fernandes.pdf": {
+      "url": "https://repositorio.iscte-iul.pt/bitstream/10071/19758/1/PhD_Hugo_Mesquita_Fernandes.pdf",
+      "final_url": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/fb467fda-eb6b-48fd-8c38-8179c9e7ce85/content",
+      "path": "eWTSP/_linked-assets/repositorio.iscte-iul.pt/bitstream/10071/19758/1/PhD_Hugo_Mesquita_Fernandes.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "bytes": 4172588,
+      "sha256": "9545c8500e0ee5b0623a2dafb8ecc8b90cb3fc2600db6d159034111867e59ae8",
+      "last_modified": "Mon, 03 Feb 2020 10:36:43 GMT",
+      "etag": "\"aebfbe3ec6e378ec573833f871030a35\"",
+      "kind": "asset"
+    },
+    "http://www.irdg.ie/wp-content/uploads/2014/11/Final-IRDG-Workshop-Materials-Darrell-Mann.pdf": {
+      "url": "http://www.irdg.ie/wp-content/uploads/2014/11/Final-IRDG-Workshop-Materials-Darrell-Mann.pdf",
+      "final_url": "https://www.irdg.ie/wp-content/uploads/2014/11/Final-IRDG-Workshop-Materials-Darrell-Mann.pdf",
+      "path": "eWTSP/_linked-assets/www.irdg.ie/wp-content/uploads/2014/11/Final-IRDG-Workshop-Materials-Darrell-Mann.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 9639056,
+      "sha256": "5497cd0a7608903807bef43c94b0345156b387dad2fd69b61c97bee23a31ce26",
+      "last_modified": "Fri, 23 Jul 2021 17:12:18 GMT",
+      "etag": "\"60faf872-931490\"",
+      "kind": "asset"
+    },
+    "https://www.ijee.ie/articles/Vol22-1/IJEE1618.pdf": {
+      "url": "https://www.ijee.ie/articles/Vol22-1/IJEE1618.pdf",
+      "final_url": "https://www.ijee.ie/articles/Vol22-1/IJEE1618.pdf",
+      "path": "eWTSP/_linked-assets/www.ijee.ie/articles/Vol22-1/IJEE1618.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 132470,
+      "sha256": "2c53b40bfbfba9ccecc4a442227f956930d5cce68505f1e8210171a298d38fc7",
+      "last_modified": "Mon, 03 Apr 2017 13:38:22 GMT",
+      "etag": "\"20576-54c4345db316e\"",
+      "kind": "asset"
+    },
+    "https://www.ijee.ie/articles/Vol22-3/17_ijee1773.pdf": {
+      "url": "https://www.ijee.ie/articles/Vol22-3/17_ijee1773.pdf",
+      "final_url": "https://www.ijee.ie/articles/Vol22-3/17_ijee1773.pdf",
+      "path": "eWTSP/_linked-assets/www.ijee.ie/articles/Vol22-3/17_ijee1773.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 217235,
+      "sha256": "b8617d6dad96c51996b9defb9f749e2902c31e61f7f48988ff17545e67860ad4",
+      "last_modified": "Mon, 03 Apr 2017 13:38:25 GMT",
+      "etag": "\"35093-54c43460b0f56\"",
+      "kind": "asset"
+    },
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.cambridgeconsultants.com/": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.cambridgeconsultants.com/",
+      "final_url": "https://www.ogu.ac.jp/404.html",
+      "path": "eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.cambridgeconsultants.com/index.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 88271,
+      "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+      "last_modified": null,
+      "etag": null,
+      "kind": "page"
+    },
+    "https://www.leanbusinessireland.ie/includes/documents/2013%20LEAN%20EDUCATE%2001%20July%20For%20Web.pdf": {
+      "url": "https://www.leanbusinessireland.ie/includes/documents/2013%20LEAN%20EDUCATE%2001%20July%20For%20Web.pdf",
+      "final_url": "https://www.leanbusinessireland.ie/includes/documents/2013%20LEAN%20EDUCATE%2001%20July%20For%20Web.pdf",
+      "path": "eWTSP/_linked-assets/www.leanbusinessireland.ie/includes/documents/2013 LEAN EDUCATE 01 July For Web.pdf",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 12206,
+      "sha256": "e6d4debb7b8846ad190abb40d5ee287b26b95f311eaf28ee3ac305edf80270f7",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
+    },
+    "https://afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf": {
+      "url": "https://afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf",
+      "final_url": "https://afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf",
+      "path": "eWTSP/_linked-assets/afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 12233,
+      "sha256": "f5b241e34c2970f6c177aa74912b67096ff49bd76448ebdae3f12e275bc8c6b0",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
+    },
+    "https://www.atiner.gr/presentations/MGT2017-0023.pdf": {
+      "url": "https://www.atiner.gr/presentations/MGT2017-0023.pdf",
+      "final_url": "https://www.atiner.gr/presentations/MGT2017-0023.pdf",
+      "path": "eWTSP/_linked-assets/www.atiner.gr/presentations/MGT2017-0023.pdf",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 12171,
+      "sha256": "6729b1c073dd759e3f88598d2d90996948a2ef267e4d32e69e3e63ff21ff47f3",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
     }
   },
   "failures": [
@@ -12266,15 +12362,23 @@
     {
       "url": "https://socius.rc.iseg.ulisboa.pt/cv_membros/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1147)>"
+    },
+    {
+      "url": "https://bibliotecadigital.ipb.pt/bitstream/10198/12827/1/PO11.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "http://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T16:12:39.031724+00:00",
+  "updated_utc": "2026-11-29T16:12:53.992833+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 343,
-    "captures": 768,
-    "failures": 142
+    "remaining": 333,
+    "captures": 776,
+    "failures": 144
   },
   "failure_retry_passes": 0
 }
