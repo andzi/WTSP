@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/andzi/WTSP/blob/main/schemas/preliminary-code-candidate.schema.json",
+  "title": "WTSP Preliminary Record to Later Code Candidate",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "relationship_id",
+    "relationship_type",
+    "source_historical_record_id",
+    "source_artifact_id",
+    "target_external_code",
+    "target_occurrence_id",
+    "target_source_artifact_id",
+    "matching_method",
+    "identity_status",
+    "evidence_note",
+    "capture_date",
+    "capture_timestamp"
+  ],
+  "properties": {
+    "relationship_id": {
+      "type": "string",
+      "pattern": "^rel-tn3a-preliminary-mindtools-to-tn3a-04-candidate$"
+    },
+    "relationship_type": {
+      "const": "candidate_code_assignment_from_preliminary_record"
+    },
+    "source_historical_record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_artifact_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_external_code": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_occurrence_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_source_artifact_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "matching_method": {
+      "type": "string",
+      "minLength": 1
+    },
+    "identity_status": {
+      "const": "strong candidate; not exact-code resolved; no canonical merge"
+    },
+    "evidence_note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "capture_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "capture_timestamp": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}
