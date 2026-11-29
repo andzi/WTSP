@@ -107,7 +107,7 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 | S62 | TN3A Preliminary Internet Search (3A) detailed DOCX | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3A-CreatThinkMethod-190514.docx | Original DOCX response body preserved byte-for-byte; structural extraction produced 577 paragraphs and 68 preliminary candidate records (no final catalog codes), with one embedded image; see `data/extracted-source-records/tn3a/` |
 
 
-| S63 | Germany TRIZ and Around-TRIZ Sites — Sites-DE descriptions | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/Sites-DE.html | Toru Nakagawa; posted 16 Dec 2022, updated 30 Jan 2024; describes DE-01–36 and DEx-01–16; page verified, 52 description records not yet transcribed |
+| S63 | Germany TRIZ and Around-TRIZ Sites — Sites-DE descriptions | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/Sites-DE.html | Toru Nakagawa; posted 16 Dec 2022, updated 30 Jan 2024; all 52 descriptions (36 DE + 16 DEx) transcribed with raw HTML blocks; 51 narrative-bearing, DEx-16 no substantive narrative |
 
 | S64 | TN3E World WTSP Catalog — Sites-TN3E.html (primary-host companion site descriptions) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html | Primary-host artifact `src-tn3e-sites-primary-html-2022`; updated 18 May 2022; 63 visible anchors extracted with raw HTML blocks; TN3E-20 is Sites-only relative to the 62 visible Index rows |
 
