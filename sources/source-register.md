@@ -76,3 +76,10 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 
 
 | S47 | Taiwan TRIZ Sites — Stage 3a manuscript (Index and Site Descriptions) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-tw-Taiwan-230716.html | Ming-Hung Sung, Youn-Jan Lin and Toru Nakagawa; posted 16 Jul 2023; latest update 30 Jan 2024; 33 visible index rows and 11 site-description forms |
+
+
+| S48 | World WTSP Catalogs — Top Page | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html | Toru Nakagawa; current-active-version note says 17 Aug 2022, footer 2 Apr 2023; parent access point for A and C |
+| S49 | (A) World TRIZ Sites Catalogs — parent page | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A-TRIZSites-Catalogs.html | Toru Nakagawa; footer 22 Mar 2023; A3 and A3P explicitly marked under construction |
+| S50 | (A1) World TRIZ Sites Top Index (◎) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A1-TRIZTop-Index.html | Toru Nakagawa; latest update 22 Aug 2021; 23 ◎ entries; no TW- code found |
+| S51 | (A2) World TRIZ Sites Basic Index (◎○) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A2-TRIZBasic-Index.html | Toru Nakagawa; latest update 1 Dec 2020; 23 ◎ and 39 ○ entries; no TW- code found |
+| S52 | (A2P) World TRIZ Sites Basic Catalog for Print (◎○) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A2P-TRIZBasic-Catalog.html | Toru Nakagawa; latest update 22 Aug 2021; 23 ◎ and 39 ○ entries; no TW- code found |
