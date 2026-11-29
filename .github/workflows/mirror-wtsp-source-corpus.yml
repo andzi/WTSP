@@ -1,4 +1,4 @@
-name: Bounded resumable WTSP source mirror
+name: Bounded resumable WTSP source mirror (checkpointed v1.1)
 
 on:
   workflow_dispatch:
@@ -94,11 +94,13 @@ jobs:
           s = json.loads(p.read_text(encoding="utf-8"))
           counts = s.get("counts", {})
           remaining = len(s.get("queue", []))
+          unresolved = s.get("unresolved_failures", [])
           print("CUMULATIVE_COUNTS", json.dumps(counts))
           print("QUEUE_REMAINING", remaining)
+          print("UNRESOLVED_FAILURES", len(unresolved))
           if remaining:
               sys.exit(1)
-          if counts.get("failures", 0):
+          if unresolved:
               print("Mirror discovery queue drained, but unresolved failures remain; NOT COMPLETE.")
               sys.exit(1)
           print("Queue drained with no recorded failures. Independent scope reconciliation is still required before declaring the mirror complete.")
