@@ -3,31 +3,6 @@
   "created_utc": "2026-11-29T12:06:46.018176+00:00",
   "scope": "WTSP eWTSP HTML pages recursively plus explicitly linked recognized assets; excludes third-party catalog-listed sites.",
   "queue": [
-    "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC122016/jrc122016_c4lll_annex_ii.pdf",
-    "https://publik.tuwien.ac.at/files/PubDat_219534.pdf",
-    "https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
-    "https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
-    "https://repositorio.ipl.pt/bitstream/10400.21/11172/1/Design_AAbreu.pdf",
-    "https://repositorio.so.ucr.ac.cr/programas_ciencias_naturales/Ingenieria%20Industrial/2014/I%20CICLO%202014/II-0803%20Dise%C3%B1o%20e%20Ingenier%C3%ADa%20de%20Productos.docx",
-    "https://repositorio.tec.mx/bitstream/handle/11285/568542/GutierrezFranco_TesisMaestria.pdf?sequence=11",
-    "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
-    "https://repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf?sequence=1&isAllowed=y",
-    "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/assets/images/dspace-logo.svg",
-    "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/assets/unpar/images/favicon.ico",
-    "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/assets/unpar/images/unpar-logo.png",
-    "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/main.55e47e0f30803aa3.js",
-    "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/polyfills.a21c7a08c16e3dd0.js",
-    "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/runtime.c56e370efc5c71b7.js",
-    "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/styles.e382c7dd35ca1222.css",
-    "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/unpar-theme.css",
-    "https://research.tue.nl/files/93355511/633595.pdf",
-    "https://research.utwente.nl/files/5363133/full_immersion.pdf",
-    "https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
-    "https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
-    "https://servicios.cfia.or.cr/CFIAMAIL/Archivos/Taller%20CIEMI%202_IBXUwMO1ak.pdf",
-    "https://socius.rc.iseg.ulisboa.pt/cv_membros/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
-    "https://tfc20.eu/wp-content/uploads/TFC2020_PAPERS/pro_papers_TFC2020.zip",
-    "https://ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
     "https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
     "https://web.i-sim.org/conference/icsi2016/2016_ICSI_Proceedings.pdf",
     "https://www.aeipro.com/files/selected_proceedings/2010/sp10_0233_0241.3018.pdf",
@@ -2712,9 +2687,18 @@
     "https://prism.ucalgary.ca/bitstream/handle/1880/107674/Maris%20Stoletove%20-%20Inventive%20Problem%20Solving%20OERs%20-%20from%20Students%20to%20Students.pdf?sequence=1&isAllowed=y",
     "https://projekter.aau.dk/projekter/files/37174013/Mike%20master%20Thesis%20Project%20final%20edition.pdf",
     "https://publicacoes.riqual.org/ficheiros/TROIA_VII/TROIA_VII.pdf",
+    "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC122016/jrc122016_c4lll_annex_ii.pdf",
     "https://publications.tno.nl/publication/34616147/nZhUls/heemels-2007-boderc.pdf",
+    "https://publik.tuwien.ac.at/files/PubDat_219534.pdf",
+    "https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
+    "https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
     "https://remotevoicetechnologies.com/publications/Publications_2011_to_2018/25_AER_2018_Criteria_for_HE_Jakovljevic.pdf",
+    "https://repositorio.ipl.pt/bitstream/10400.21/11172/1/Design_AAbreu.pdf",
     "https://repositorio.iscte-iul.pt/bitstream/10071/19758/1/PhD_Hugo_Mesquita_Fernandes.pdf",
+    "https://repositorio.so.ucr.ac.cr/programas_ciencias_naturales/Ingenieria%20Industrial/2014/I%20CICLO%202014/II-0803%20Dise%C3%B1o%20e%20Ingenier%C3%ADa%20de%20Productos.docx",
+    "https://repositorio.tec.mx/bitstream/handle/11285/568542/GutierrezFranco_TesisMaestria.pdf?sequence=11",
+    "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
+    "https://repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf?sequence=1&isAllowed=y",
     "https://repositorio.unesp.br/bitstream/handle/11449/139271/000865344.pdf?sequence=1&isAllowed=y",
     "https://repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798.pdf?sequence=1",
     "https://repository.telkomuniversity.ac.id/open/index.php/download/flippingbook/assets/limitless/global/css/icons/fontawesome/styles.min.css",
@@ -2744,12 +2728,27 @@
     "https://repository.telkomuniversity.ac.id/pustaka/files/147837/dp/perancangan-desain-alat-bantu-jongkok-pada-toilet-duduk-menggunakan-metode-integrasi-design-around-dan-theory-of-inventive-problem-solving-triz-.pdf",
     "https://repository.uin-suska.ac.id/53567/9/fix.pdf",
     "https://repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih%20Sudharma%20Tjandra_Perancangan%20prototipe%20versi%20beta-p.pdf?sequence=1&isAllowed=y",
+    "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/assets/images/dspace-logo.svg",
+    "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/assets/unpar/images/favicon.ico",
+    "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/assets/unpar/images/unpar-logo.png",
+    "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/main.55e47e0f30803aa3.js",
+    "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/polyfills.a21c7a08c16e3dd0.js",
+    "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/runtime.c56e370efc5c71b7.js",
+    "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/styles.e382c7dd35ca1222.css",
+    "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/unpar-theme.css",
     "https://repository.unpar.ac.id/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
     "https://repub.eur.nl/pub/78752/Proefschrift-Reitsma-final-version.pdf",
+    "https://research.tue.nl/files/93355511/633595.pdf",
+    "https://research.utwente.nl/files/5363133/full_immersion.pdf",
     "https://ri.ufs.br/bitstream/riufs/7682/2/MelhoriasQFDServicoPublicoTRIZ.pdf",
     "https://riunet.upv.es/bitstream/handle/10251/7202/tesisUPV3154.pdf",
     "https://riunet.upv.es/bitstream/handle/10251/96142/IJC2017_Book_of_Proceedings.pdf?sequence=4",
     "https://rosetta.vn/triz/wp-content/uploads/sites/8/2019/01/Genrich_Altshuller_Father_of_TRIZ.pdf",
+    "https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
+    "https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
+    "https://servicios.cfia.or.cr/CFIAMAIL/Archivos/Taller%20CIEMI%202_IBXUwMO1ak.pdf",
+    "https://socius.rc.iseg.ulisboa.pt/cv_membros/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
+    "https://tfc20.eu/wp-content/uploads/TFC2020_PAPERS/pro_papers_TFC2020.zip",
     "https://theses.lib.polyu.edu.hk/bitstream/200/9681/1/991022168758603411.pdf",
     "https://tracker.metricool.com/c3po.jpg?hash=79cd6ca7881da73e0ff1b11bc3326c79",
     "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit&hl=en",
@@ -2757,6 +2756,7 @@
     "https://triz-akademie.de/wp-content/uploads/2018/07/TRIZ-Future-2015_Gronauer-Naehler-TRIZ-as-an-amplifier-for-corporate-creativity-and-corporate-innovation-ability.pdf",
     "https://tspace.library.utoronto.ca/bitstream/1807/25586/16/Fung_Keith_KK_201011_MASc_thesis.pdf",
     "https://turkiyepatenthareketi.org/wp-content/dosyalar/patentle-kazan-ktabi.pdf",
+    "https://ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
     "https://w3.braude.ac.il/wp-content/uploads/2020/02/5-Global-Entrepreneurship_Inventive-Thinking.pdf",
     "https://w4ra.org/wp-content/uploads/2020/03/WebSci20-ACM-DigDivDigHum-20_Proceedings-final-07July2020.pdf",
     "https://www.advancesincleanerproduction.net/10th/files/proceedings_10th.pdf",
@@ -3977,17 +3977,17 @@
   "counts": {
     "pages": 341,
     "assets": 1368,
-    "failures": 424
+    "failures": 449
   },
-  "updated_utc": "2026-11-29T17:57:43.685602+00:00",
-  "last_batch_id": "20261129T175335866449Z",
+  "updated_utc": "2026-11-29T18:16:37.787713+00:00",
+  "last_batch_id": "20261129T175745521345Z",
   "last_batch": {
-    "batch_id": "20261129T175335866449Z",
+    "batch_id": "20261129T175745521345Z",
     "processed": 25,
     "pages": 0,
     "assets": 0,
     "failures": 25,
-    "remaining": 79
+    "remaining": 54
   },
   "unresolved_failures": [
     {
@@ -4151,7 +4151,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "batch_id": "20261129T122102484938Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "http://gebrc.nccu.edu.tw/proceedings/APDSI/2004/pdf/119.pdf",
@@ -4270,7 +4270,7 @@
       "error_type": "HTTPError",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "batch_id": "20261129T123250044074Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
@@ -4279,7 +4279,7 @@
       "error_type": "HTTPError",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "batch_id": "20261129T123250044074Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "https://publik.tuwien.ac.at/files/PubDat_219534.pdf",
@@ -4287,7 +4287,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T123250044074Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "https://www.incite.at/upload/pdf/cvs/Dell_Michael_CV.pdf",
@@ -4477,7 +4477,7 @@
       "error_type": "HTTPError",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "batch_id": "20261129T125223089554Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "http://max-meijer.com/wp-content/uploads/2017/01/CV-Max-Meijer-.pdf",
@@ -4494,7 +4494,7 @@
       "error_type": "HTTPError",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "batch_id": "20261129T125223089554Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC122016/jrc122016_c4lll_annex_ii.pdf",
@@ -4503,7 +4503,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: ",
-      "batch_id": "20261129T125223089554Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "https://www.wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf",
@@ -4727,7 +4727,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T130649226559Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
@@ -4969,7 +4969,7 @@
       "error_type": "HTTPError",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "batch_id": "20261129T133517925659Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "https://fcav.uat.edu.mx/siaap/data/TMDE035%20Erick.pdf",
@@ -5127,7 +5127,7 @@
       "error_type": "HTTPError",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "batch_id": "20261129T134018966009Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
@@ -5136,7 +5136,7 @@
       "error_type": "HTTPError",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "batch_id": "20261129T134018966009Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "http://icqis.esce.ipvc.pt/book/proceed2019.pdf",
@@ -5163,7 +5163,7 @@
       "error_type": "HTTPError",
       "http_status": 403,
       "error": "HTTP Error 403: Forbidden",
-      "batch_id": "20261129T134018966009Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "https://socius.rc.iseg.ulisboa.pt/cv_membros/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
@@ -5171,7 +5171,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1147)>",
-      "batch_id": "20261129T134018966009Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "https://bibliotecadigital.ipb.pt/bitstream/10198/12827/1/PO11.pdf",
@@ -5205,7 +5205,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T134018966009Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "https://dtk.tankonyvtar.hu/xmlui/bitstream/handle/123456789/7577/G3_02_fejlesztes_modszertani_ismeretek.pdf?sequence=1&isAllowed=y",
@@ -5489,7 +5489,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T140255561279Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "http://revistaderecho.um.edu.uy/wp-content/uploads/2012/12/Rodr%C3%83%C2%ADguez-Arana-Etica-politica-y-urbanismo.pdf",
@@ -5507,7 +5507,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T140255561279Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "http://orton.catie.ac.cr/repdoc/A5203e/A5203e.pdf",
@@ -5524,7 +5524,7 @@
       "attempts": 3,
       "error_type": "URLError",
       "error": "<urlopen error timed out>",
-      "batch_id": "20261129T140255561279Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "http://funica.org.ni/index/images/pdf/Convocatoria%20Premio%202017%20mayo.pdf",
@@ -5904,7 +5904,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T154244626516Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/unpar-theme.css",
@@ -5913,7 +5913,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T154244626516Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/assets/unpar/images/favicon.ico",
@@ -5922,7 +5922,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T154244626516Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/assets/unpar/images/unpar-logo.png",
@@ -5931,7 +5931,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T154244626516Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/assets/images/dspace-logo.svg",
@@ -5940,7 +5940,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T154244626516Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/runtime.c56e370efc5c71b7.js",
@@ -5949,7 +5949,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T154301855794Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/polyfills.a21c7a08c16e3dd0.js",
@@ -5958,7 +5958,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T154301855794Z"
+      "batch_id": "20261129T175745521345Z"
     },
     {
       "requested_url": "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/main.55e47e0f30803aa3.js",
@@ -5967,7 +5967,7 @@
       "error_type": "HTTPError",
       "http_status": 404,
       "error": "HTTP Error 404: Not Found",
-      "batch_id": "20261129T154301855794Z"
+      "batch_id": "20261129T175745521345Z"
     }
   ],
   "retry_passes": 1,
