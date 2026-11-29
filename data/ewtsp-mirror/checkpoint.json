@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide20-TRIZSpirits.gif",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide21-FurtherStep.gif",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide22-Thanks.gif",
-    "https://core.ac.uk/download/pdf/82496832.pdf",
-    "https://core.ac.uk/download/pdf/55624909.pdf",
-    "https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
-    "http://irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
-    "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
-    "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y",
-    "https://www.thersa.org/globalassets/triz-rsa.pptx.pdf",
     "http://eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene%20Dathe_final%20print.pdf",
     "http://www.improve2011.it/Full_Paper/88.pdf",
     "https://www.esc-engineering.com/documentazione/Applicazione%20metodo%20TRIZ%20alla%20progettazione%20-%20esempio.pdf",
@@ -1805,11 +1795,17 @@
     "https://www2.mtec.or.th/th/e-magazine/admin/upload/284_57.pdf"
   ],
   "done": [
+    "http://irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/%EF%BF%BD",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-BasicInformation/MembershipApplicationForm.doc",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan.html",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html",
+    "https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
+    "https://core.ac.uk/download/pdf/55624909.pdf",
+    "https://core.ac.uk/download/pdf/82496832.pdf",
+    "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y",
+    "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
     "https://matriz.org/wp-content/uploads/2020/10/MATRIZ-Online-Forum-2020-Report-VS.pdf",
     "https://tfc20.eu/wp-content/uploads/TFC2020_PAPERS/pro_papers_TFC2020.zip",
     "https://www.ogu.ac.jp/assets/css/add_style.css",
@@ -2030,6 +2026,9 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide18-Roles.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide19-UserEval.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide2-Outline.gif",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide20-TRIZSpirits.gif",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide21-FurtherStep.gif",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide22-Thanks.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide3-Intro.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide4-Aims.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide5-Requirements.gif",
@@ -2478,7 +2477,8 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/epapers/e2023Papers/Narbut-2023/Altshuller-Narbut-Karelia%201982.jpg",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jpapers/2018Papers/Naka-WTSP-TFC2018/Naka-WTSP-TFC2018-Summary-4P-181109.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jpapers/2018Papers/Naka-WTSP-TRIZSympo2018/Naka-WTSP-TRIZSymp2018-Slides-180913.pdf",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jpapers/2019Papers/Naka-WTSP2-TRIZSymp2019/Naka-WTSP2-TRIZSymp2019-190905.pdf"
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jpapers/2019Papers/Naka-WTSP2-TRIZSymp2019/Naka-WTSP2-TRIZSymp2019-190905.pdf",
+    "https://www.thersa.org/globalassets/triz-rsa.pptx.pdf"
   ],
   "records": {
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html": {
@@ -10436,6 +10436,66 @@
       "last_modified": "Sat, 25 Sep 2021 14:58:03 GMT",
       "etag": "\"232db-5ccd31733f4c0\"",
       "kind": "asset"
+    },
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide20-TRIZSpirits.gif": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide20-TRIZSpirits.gif",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide20-TRIZSpirits.gif",
+      "path": "eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide20-TRIZSpirits.gif",
+      "http_status": 200,
+      "content_type": "image/gif",
+      "bytes": 144091,
+      "sha256": "08c1b359f9c9867abbd18f022592a6fe924851946d47181be22e090a9e6f0477",
+      "last_modified": "Sat, 25 Sep 2021 14:58:31 GMT",
+      "etag": "\"232db-5ccd318df33c0\"",
+      "kind": "asset"
+    },
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide21-FurtherStep.gif": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide21-FurtherStep.gif",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide21-FurtherStep.gif",
+      "path": "eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide21-FurtherStep.gif",
+      "http_status": 200,
+      "content_type": "image/gif",
+      "bytes": 144091,
+      "sha256": "57ab1839b4bfbec17769c17c549458a477d32fff0976e47a964ece48d9c3296f",
+      "last_modified": "Sat, 25 Sep 2021 14:59:56 GMT",
+      "etag": "\"232db-5ccd31df03300\"",
+      "kind": "asset"
+    },
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide22-Thanks.gif": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide22-Thanks.gif",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide22-Thanks.gif",
+      "path": "eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide22-Thanks.gif",
+      "http_status": 200,
+      "content_type": "image/gif",
+      "bytes": 144091,
+      "sha256": "a41b1e9d3a1bef42fe6f1f3b6f4e8695ce60d4e6687e0430261e4454eb91e352",
+      "last_modified": "Sat, 25 Sep 2021 15:01:13 GMT",
+      "etag": "\"232db-5ccd322872040\"",
+      "kind": "asset"
+    },
+    "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf": {
+      "url": "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
+      "final_url": "https://etheses.whiterose.ac.uk/id/eprint/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
+      "path": "eWTSP/_linked-assets/etheses.whiterose.ac.uk/18511/1/KHAIRUL MANAMI KAMARUDIN-PhD Thesis.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 9920183,
+      "sha256": "0b3b1c5d11fb02a4bc67de373985acc1c7d0d116997c7e810645df28f1d7bcdb",
+      "last_modified": "Wed, 25 Oct 2017 16:29:06 GMT",
+      "etag": "7806e978641ff8491590c40365688ecd",
+      "kind": "asset"
+    },
+    "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y": {
+      "url": "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y",
+      "final_url": "https://dspace.lib.cranfield.ac.uk/server/api/core/bitstreams/e06469c8-4f13-45cd-9a63-55e5d9963898/content",
+      "path": "eWTSP/_linked-assets/dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009__q_fa07a2033f.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "bytes": 158314,
+      "sha256": "a93ac0a1cb1f5e1558bad4e1db3dad3f4b486bf35caf73fa8da1b97c053daf3e",
+      "last_modified": "Thu, 01 Oct 2009 13:47:53 GMT",
+      "etag": "\"f73524daff332b9748f014abe326f5bc\"",
+      "kind": "asset"
     }
   },
   "failures": [
@@ -10546,15 +10606,35 @@
     {
       "url": "https://tfc20.eu/wp-content/uploads/TFC2020_PAPERS/pro_papers_TFC2020.zip",
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://core.ac.uk/download/pdf/82496832.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://core.ac.uk/download/pdf/55624909.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
+      "error": "URLError: <urlopen error [Errno 113] No route to host>"
+    },
+    {
+      "url": "http://irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.thersa.org/globalassets/triz-rsa.pptx.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T15:50:55.417811+00:00",
+  "updated_utc": "2026-11-29T15:51:10.343215+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 563,
-    "captures": 663,
-    "failures": 27
+    "remaining": 553,
+    "captures": 668,
+    "failures": 32
   },
   "failure_retry_passes": 0
 }
