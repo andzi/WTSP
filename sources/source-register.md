@@ -178,3 +178,12 @@ The complete visible Index/Sites pair is transcribed at `data/historical-records
 ## TN3D complete visible historical source-pair transcription — 29 November 2026
 
 The complete primary-host Index/Sites pair is transcribed at `data/historical-records/tn3d/`: 139 Index rows and 140 Sites anchors. 139 codes match; TN3D-132 is Sites-only. The Index's stated Yahoo result total of 223 and evaluation subtotal of 217 differ by six. The 140 visible Sites anchors correspond to the stated 140-site World Catalog subset; the Index has one fewer visible row. Raw row/block HTML fragments are retained alongside extracted text. See `data/historical-records/tn3d/extraction-report.md`.
+
+
+## TN3E source-visible primary-host HTML transcription — 29 November 2026
+
+The current captured primary-host Index exposes 62 coded rows; the Sites page exposes 63 anchors. 62 codes match and TN3E-20 is Sites-only. The pre-existing 63-row Index dataset also contains TN3E-20, but that code is not visible in the current captured Index HTML; the earlier dataset is retained and not overwritten. New raw-fragment-preserving outputs are under `data/historical-records/tn3e/source-visible/`. The Index declares 186 search results, says the top 96 are used, and displays evaluation subtotals of 92 (four-count gap against top-96). See the extraction report in that directory.
+
+## TN3C/TN3E host provenance clarification
+
+The TN3C and TN3E source-page response bodies in the 29 Nov TN3 capture batch were requested from `www.osaka-gu.ac.jp`, not the registered `www.ogjc.osaka-gu.ac.jp` aliases. The source-artifact register now has distinct primary-host IDs for TN3C Index/Sites and TN3E Index, and the existing TN3E Sites primary record includes the second capture copy. The old ogjc URLs remain separate failed aliases. The TN3C full extraction records now point to the primary-host artifact IDs.
