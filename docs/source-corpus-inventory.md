@@ -272,3 +272,10 @@ Nakagawa states that duplicate checking for sites imported from other WTSP surve
 
 
 The Germany manuscript's separate neglected-sites table contains 14 visible rows, now captured in `data/historical-records/de/neglected-sites-2022.jsonl`. These rows have no source site codes and the source omits their descriptions; they remain separate from the 52-row main Index. See [the neglected-sites capture report](research-reports/de-neglected-sites-capture-2026-11-29.md).
+
+
+## UK TRIZ and Around-TRIZ source pair — Stage 4b (2022)
+
+The published Index-UK page has 79 table rows: 29 UK-coded entries (15 TRIZ, 14 Around-TRIZ) plus 50 rows carrying external TN2A/TN2F/TN3 codes. The 29 local UK records and their 29 Sites-UK descriptions are captured separately. The external-code rows are cross-catalog references and remain pending a separate relationship capture; they are not merged into UK identities.
+
+Index-UK was updated 16 Dec 2022; Sites-UK footer says 2 Mar 2022. Several evaluation/role differences between the components are preserved. See [UK Stage 4b capture report](research-reports/uk-stage4b-source-pair-capture-2026-11-29.md).
