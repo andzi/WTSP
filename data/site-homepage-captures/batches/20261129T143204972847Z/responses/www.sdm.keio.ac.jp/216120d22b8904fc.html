@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en" id="en">
+<head>
+<meta charset="UTF-8">
+<title>SDM - Graduate School of System Design and Management, Keio University</title>
+<meta name="description" content="" />
+<meta name="keywords" content="" />
+<meta content="width=device-width initial-scale=1.0 minimum-scale=1.0 maximum-scale=1.0 user-scalable=no" name="viewport" />
+
+
+<link rel="alternate" type="application/atom+xml" title="Atom" href="xml/atom.xml" />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="xml/rsd.xml" />
+<link rel="alternate" type="application/rss+xml" title="このカテゴリのRSSフィード" href="index.xml" />
+
+<link rel="stylesheet" id="font-awesome-css"  href="../common/font-awesome/css/font-awesome.min.css" type="text/css" media="all" />
+<link type="text/css" rel="stylesheet" href="../common/style.css" />
+<link type="text/css" rel="stylesheet" href="../common/print.css" type="text/css" media="print" />
+
+<link href='../common/css/fullcalendar.css' rel='stylesheet' />
+<link href='../common/css/fullcalendar.print.css' rel='stylesheet' media='print' />
+
+
+
+<script type="text/javascript" src="../common/script.js"></script>
+
+
+<script src='../common/js/fullcalendar.min.js'></script>
+<script>
+	$(document).ready(function() {
+		$('#calendar').fullCalendar({
+			editable: true,
+			events: "json-events.php",
+			eventDrop: function(event, delta) {
+				alert(event.title + ' was moved ' + delta + ' days\n' +
+					'(should probably update your database)');
+			},
+			loading: function(bool) {
+				if (bool) $('#loading').show();
+				else $('#loading').hide();
+			}
+		});
+	});
+</script>
+
+
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-24642952-3', 'keio.ac.jp');
+  ga('send', 'pageview');
+</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WFM56WF');</script>
+<!-- End Google Tag Manager -->
+
+
+
+</head>
+
+<body id="top" class="home full">
+
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WFM56WF"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div id="page">
+  <div id="header">
+    <div id="header-inner" class="clearfix">
+     <div class="sub-navi navi clearfix">
+     <div class="container flex pR0">
+		<div class="row0">
+		<div class="fL sm-12">
+		<a href="index.html" class="brand">
+		<img src="../images/logoW-e.png" alt="SDM - Graduate School of System Design and Management, Keio University">
+		
+		</a>
+		</div>
+	<div class="fR lg-hide">
+	<ul>
+    <li><a href="access.html">Access</a></li>
+    <li><a href="https://wwwdc01.adst.keio.ac.jp/kj/sdm/contact-en.html">Contact</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li class="btn-language"><a href="../index.html">日本語</a></li>
+              <li>
+     <div class="search-box">
+     <form action="search.html">
+            <input type="text" name="q" value="" />
+            <input type="hidden" name="cx" value="016573792268654768036:4gu3ssd8zn0" />
+            <input type="hidden" name="cof" value="FORID:10" />
+            <input type="hidden" name="ie" value="UTF-8" />
+          </form>
+        </div>
+		</li>
+            </ul>
+        </div>
+        </div><!--/.row0-->
+        </div><!--/.container-->
+     </div><!--/.sub-navi-->
+
+   <div class="mega lg-hide">
+    <div class="">
+   
+     <ul class="mega-menu">
+  <li id="nav-about" class="menu__mega "><a href="about/message.html">About</a>
+    <div class="menu__second-level">
+      <ul>
+        <li ><a href="about/message.html">Message</a></li>
+        <li ><a href="about/introduction.html">Introduction</a></li>
+        <li ><a href="about/concept.html">Concept</a></li>
+        <li ><a href="about/history.html">History</a></li>
+        <li ><a href="about/fact.html">Fact</a></li>
+        <li ><a href="about/facilities.html">Facilities</a></li>
+        <li ><a href="about/media.html">Media</a></li>
+        <li ><a href="voice/index.html">VOICE</a></li>
+        <li ><a href="official_logo.html">Official logo of SDM, Use Permit Application</a></li>
+      </ul>
+    </div>
+  </li>
+  <li id="nav-admissions" class="menu__mega "><a class="h-hide" href="admission/index.html">Admissions</a>
+    <div class="menu__second-level">
+      <ul>
+        <li ><a href="admission/index.html">Admissions</a></li>
+        <li ><a href="admission/guidelines.html">Application Guidelines</a></li>
+        <li ><a href="admission/fees.html">Tuition and Fees</a></li>
+        <li ><a href="admission/documents.html">Documents</a></li>
+        <li ><a href="admission/nondegree.html">Non-degree Students (with credit)・Research Students</a></li>
+        <li ><a href="admission/financialaid.html">Financial Aid</a></li>
+        <li ><a href="admission/housing.html">Housing</a></li>
+        <li ><a href="admission/supportforstudentlife.html">Support for Student Life</a></li>
+        <li ><a href="https://wwwdc01.adst.keio.ac.jp/kj/sdm/precontact-en.html">Preliminary Contact</a></li>
+        <li ><a href="admission/schedule.html">Timetable / Course Syllabi</a></li>
+      </ul>
+    </div>
+  </li>
+  <li id="nav-faculty" class="menu__mega "><a href="faculty/index.html">Faculty</a>
+    <div class="menu__second-level">
+      <ul>
+        <li ><a href="faculty/index.html">Faculty</a></li>
+      </ul>
+    </div>
+  </li>
+  <li id="nav-education" class="menu__mega "><a href="education/education.html">Education</a>
+    <div class="menu__second-level">
+      <ul>
+        <li ><a href="education/policy.html">Policy</a></li>
+        <li ><a href="education/outline.html">Outline</a></li>
+        <li ><a href="education/curriculum.html">Curriculum</a></li>
+        <li ><a href="education/education.html">Education</a></li>
+        <li ><a href="education/curriculum2012/index.html">Two Master Courses</a></li>
+        <li ><a href="education/class/index.html">Classes</a></li>
+        <li ><a href="education/feature.html">Feature Classes (Design Project, SDM Special Lecture)</a></li>
+        <li ><a href="education/e-learning.html">e-learning</a></li>
+        <li ><a href="education/thesis.html">Thesis</a></li>
+        <li ><a href="international/exchange.html">Exchange Programs</a></li>
+        <li ><a href="education/career/index.html">Life after SDM</a></li>
+      </ul>
+    </div>
+  </li>
+  <li id="nav-research" class="menu__mega "><a href="research/labs.html">Research</a>
+    <div class="menu__second-level">
+      <ul>
+        <li ><a href="research/labs.html">Research</a></li>
+        <li ><a href="research/institute/index.html">SDM Research Institute</a></li>
+        <li ><a href="research/domestic.html">Collaborations in Japan</a></li>
+        <li ><a href="international/index.html">International Collaborations</a></li>
+        <li ><a href="research/details.html">Research Topics</a></li>
+       </ul>
+    </div>
+  </li>
+  <li id="nav-international" class="menu__mega "><a href="international/index.html" class="mega-menu-2line">International Collaborations</a>
+    <div class="menu__second-level">
+      <ul>
+        <li ><a href="international/index.html">International Collaborations</a></li>
+        <li ><a href="international/research.html">Educational and research activities</a></li>
+        <li ><a href="international/exchange.html">Exchange Programs</a></li>
+        <!--<li ><a href="international/designproject.html">Design Project</a></li>-->
+        <li ><a href="international/conference.html">International Conference Activities</a></li>
+      </ul>
+    </div>
+  </li>
+  <li id="nav-student" class="menu__mega "><a href="student/index.html">For Students</a>
+    <div class="menu__second-level">
+      <ul>
+        <li ><a href="student/index.html">For Students</a></li>
+        <li ><a href="student/from-office/index.html">Notification from the Administrative Office</a></li>
+        <li ><a href="student/guides/index.html">Registration Guides, Lecture Outlines, Timeslots </a></li>
+        <li ><a href="student/class-info/index.html">Class Cancellations/Make-up Classes Information</a></li>
+        <li ><a href="student/absence/index.html">Temporary Leave of Absence / Study Abroad / Withdrawal</a></li>
+        <li ><a href="student/master/index.html">Master's degree information</a></li>
+        <li ><a href="student/phd/index.html">Doctoral degree information</a></li>
+        <li ><a href="student/intl-scholarship/index.html">Scholarship Information for International Students</a></li>
+        <li ><a href="student/room-reservation/index.html">Discussion Room Reservation</a></li>
+        <li ><a href="student/lending/index.html">Loans of Equipment</a></li>
+        <li ><a href="https://www.students.keio.ac.jp/en/com/class/system/" target="_blank">Web system</a></li>
+        <li ><a href="https://www.students.keio.ac.jp/en/com/procedure/certificate/issue.html" target="_blank">Certificates</a></li>
+        <li ><a href="https://archiver.sdm.keio.ac.jp/cgi/e-student/login.cgi">e-learning</a></li>
+      </ul>
+    </div>
+  </li>
+  <li id="nav-alumni" class="menu__mega "><a class="mega-menu-2line">For Alumni</a>
+    <div class="menu__second-level">
+      <ul>
+        <li><a href="https://www.students.keio.ac.jp/en/other/alumni/cert-index.html">Certificates for Alumni</a></li>
+      </ul>
+    </div>
+  </li>
+  <li id="nav-others" class="menu__mega "><a class="mega-menu-2line">For Students of Other Graduate Schools</a>
+    <div class="menu__second-level">
+      <ul>
+        <li ><a href="admission/schedule.html">Timetable / Course Syllabi</a></li>
+      </ul>
+    </div>
+  </li>
+</ul>
+    
+    </div><!--/.container-->
+   </div><!--/.mega-->
+   </div>
+    <!--/#header-inner-->
+  </div>
+  <!--/#header-->
+  <div class="bg"></div>
+  <a id="menu-button" class="Fixed md-show" href="#menu">
+  <div></div>
+  <span></span>MENU</a>
+
+
+
+
+
+
+<div class="home-sliders">
+  <div id="slideren" class="slider-pro sp-no-js">
+    <div class="sp-slides">
+
+
+
+
+
+  
+      <div class="sp-slide">
+        <a href="voice/ioki.html">
+          <img class="sp-image" src="../images/voice-ioki-home.jpg" alt="">
+        </a>
+        <div class="slide-caption left">
+          <h3>SDM is an exciting place where the daily growth of both faculty members and students is palpable.<br>
+          <span class="dash">――</span><span>Associate Prof. Makoto IOKI</span></h3>
+          <a class="more" href="voice/ioki.html"><i class="fa fa-chevron-circle-right"></i>Read Interview</a>
+        </div>
+      </div>
+
+
+
+
+      <div class="sp-slide">
+        <a href="voice/nishimura.html">
+        <img class="sp-image" src="../images/voice-nishimura-home.jpg" alt="">
+        </a>
+        <div class="slide-caption">
+          <h3>The essence of learning at SDM is gaining a big-picture perspective without losing sight of the details.<br>
+          <span class="dash">――</span><span>Prof. Hidekazu NISHIMURA</span></h3>
+          <a class="more" href="voice/nishimura.html"><i class="fa fa-chevron-circle-right"></i>Read Interview</a>
+        </div>
+      </div>
+      <div class="sp-slide">
+        <a href="voice/shirasaka.html">
+          <img class="sp-image" src="../images/voice-shirasaka-home.jpg" alt="">
+        </a>
+        <div class="slide-caption">
+          <h3>At SDM, it's not about reaching predetermined goals. It's about transcending them.</h3>
+          <h3><span class="dash">――</span><span>Prof. Seiko SHIRASAKA</span></h3>
+          <a class="more" href="voice/shirasaka.html"><i class="fa fa-chevron-circle-right"></i>Read Interview</a>
+        </div>
+      </div>
+
+      <div class="sp-slide">
+        <a href="voice/toma_t.html">
+          <img class="sp-image" src="../images/voice-toma-home.jpg" alt="">
+        </a>
+        <div class="slide-caption">
+          <h3>We're aiming for true globalization to tackle issues that are currently ten years out.<br>
+          <span class="dash">――</span><span>Prof. Tetsuya Toma</span></h3>
+          <a class="more" href="voice/toma_t.html"><i class="fa fa-chevron-circle-right"></i>Read Interview</a>
+        </div>
+      </div>
+      <div class="sp-slide">
+        <a href="voice/Kohtake.html">
+          <img class="sp-image" src="../images/voice-kohtake-home.jpg" alt="">
+        </a>
+        <div class="slide-caption left">
+          <h3>SDM is where unique methodology and diversity trigger innovation.<br>
+          <span class="dash">――</span><span>Prof. Naohiko KOHTAKE</span></h3>
+          <a class="more" href="voice/Kohtake.html"><i class="fa fa-chevron-circle-right"></i>Read Interview</a>
+        </div>
+      </div>
+      <div class="sp-slide">
+        <a href="voice/n_simumba.html">
+          <img class="sp-image" src="../images/voice-simumba-home.jpg" alt="">
+        </a>
+        <div class="slide-caption left">
+          <h3>Keio SDM really welcomes people who are looking for a challenge, no matter where they're from in the world.<br>
+          <span class="dash">――</span><span>Naomi Simumba</span></h3>
+          <a class="more" href="voice/n_simumba.html"><i class="fa fa-chevron-circle-right"></i>Read Interview</a>
+        </div>
+      </div>
+      <!-- Prof. Yoshiki YAMAGATA -->
+      <div class="sp-slide">
+        <a href="voice/y_yamagata.html">
+          <img class="sp-image" src="../images/voice_yamagata_home.jpg" alt="Prof. Yoshiki YAMAGATA">
+        </a>
+        <div class="slide-caption left">
+          <h3>SDM Working with Many of Today’s Corporate Leaders.<br>
+          <span class="dash">――</span><span>Prof. Yoshiki YAMAGATA</span></h3>
+          <a class="more" href="voice/y_yamagata.html"><i class="fa fa-chevron-circle-right"></i>Read Interview</a>
+        </div>
+      </div>
+
+      <!-- Assistant Prof. Masahiro NIITSUMA -->
+      <div class="sp-slide">
+        <a href="voice/m_niitsuma.html">
+          <img class="sp-image" src="../images/voice_niitsuma_home.jpg" alt="Associate Prof. Masahiro NIITSUMA">
+        </a>
+        <div class="slide-caption left">
+          <h3>Seeing the Forest and the Trees: SDM Philosophy Continues to Inspire.<br>
+          <span class="dash">――</span><span>Associate Prof. Masahiro NIITSUMA</span></h3>
+          <a class="more" href="voice/m_niitsuma.html"><i class="fa fa-chevron-circle-right"></i>Read Interview</a>
+        </div>
+      </div>
+
+      <!-- Dr. Prafull Kasture -->
+      <div class="sp-slide">
+        <a href="voice/prafull_kasture.html">
+          <img class="sp-image" src="../img/voice/voice_prafull_kasture_home.jpg" alt="Dr. Prafull Kasture">
+        </a>
+        <div class="slide-caption left">
+          <h3>If engineering is a desert, then SDM is an oasis of expertise for problem-solving.<br>
+          <span class="dash">――</span><span>Dr. Prafull Kasture</span></h3>
+          <a class="more" href="voice/prafull_kasture.html"><i class="fa fa-chevron-circle-right"></i>Read Interview</a>
+        </div>
+      </div>
+
+      <!-- Dr. Steven Urueta -->
+      <div class="sp-slide">
+        <a href="voice/steven_urueta.html">
+          <img class="sp-image" src="../img/voice/voice_steven_urueta_home.jpg" alt="Dr. Steven Urueta">
+        </a>
+        <div class="slide-caption left">
+          <h3>I want to use technologies like AR/VR to complement rather than replace classroom instruction.<br>
+          <span class="dash">――</span><span>Dr. Steven Urueta</span></h3>
+          <a class="more" href="voice/steven_urueta.html"><i class="fa fa-chevron-circle-right"></i>Read Interview</a>
+        </div>
+      </div>
+
+    </div><!-- END slider -->
+  </div><!-- END col -->
+  <div class="slider-news">
+    <ul class="tabs">
+      <li><a>News</a></li>
+    </ul>
+    <div id="tabr1" class="tab-content">
+      <dl class="newslist fixheight">
+        
+          <dt>
+  2026.10.06
+</dt>
+          <dd><a target="_blank" href="2026/10/project-senior-assis-prof-nishino-et-al-receive-the-best-paper-award-and-the-best-paper-best-present.html">Project Senior Assis. Prof. Nishino et al. receive the Best Paper Award and the Best Paper and Presentation Award at SDSC 2026</a></dd>
+        
+          <dt>
+  2026.06.24
+</dt>
+          <dd><a target="_blank" href="2026/06/project-associate-professor-kodaka-and-colleagues-receive-the-ipsj-industrial-achievement-award-of-f.html">Project Associate Professor Kodaka and Colleagues Receive the IPSJ Industrial Achievement Award of FY2025 from the Information Processing Society of Japan</a></dd>
+        
+          <dt>
+  2025.06.09
+</dt>
+          <dd><a target="_blank" href="2025/06/yuka-kimura-receives-the-2024-paper-award-from-the-japan-society-of-material-cycles-and-waste-manage.html">Yuka Kimura Receives the 2024 Paper Award from the Japan Society of Material Cycles and Waste Management</a></dd>
+        
+          <dt>
+  2025.05.19
+</dt>
+          <dd><a target="_blank" href="2025/05/project-senior-assis-prof-nishino-et-al-won-the-best-paper-award-for-young-professionals-at-the-inst.html">Project Senior Assis. Prof. Nishino et al. won the "Best Paper Award for Young Professionals" at the Institute of Social Safety Science</a></dd>
+        
+          <dt>
+  2025.04.22
+</dt>
+          <dd><a target="_blank" href="2025/05/professor-naohiko-kohtake-graduate-school-of-system-design-and-management-keio-university-concurrent.html">Professor Naohiko Kohtake and Project Senior Assistant Professor Akihiko Nishino Receive the FY2025 Commendation for Science and Technology by the Minister of Education, Culture, Sports, Science and Technology, Japan - Science and Technology Award</a></dd>
+        
+      </dl>
+      <p class="taR morelink link"><a href="news/"><i class="fa fa-chevron-circle-right"></i>More</a></p>
+    </div>
+  </div><!-- END News -->
+</div><!-- END home-sliders -->
+
+
+
+<div class="section space transparent">
+  <div class="container">
+    <div class="row">
+      <div class="col_3 lg-4 xs-6">
+        <a class="banner hl2 bg-white block" href="../pdf/SDM2026_en.pdf">
+          <img src="../img/home/bnr-sdmPamphlet2026-en.jpg" alt="SDM Brochure">
+        </a>
+      </div>
+      <div class="col_3 lg-4 xs-6 gallery">
+        <a data-fancybox-type="iframe" class="banner hl2 bg-white block" href="https://www.youtube.com/embed/MhF1AGbxu6A?autoplay=1">
+          <img src="../images/bnr_movie_en.jpg" alt="">
+        </a>
+      </div>
+      <div class="col_3 lg-4 xs-6">
+        <a class="banner hl2 bg-white block" href="news/sdmnews/index.html">
+          <img src="../images/sdmnews_en.jpg" alt="">
+        </a>
+      </div>
+      <div class="col_3 lg-4 xs-6">
+        <a class="banner hl2 bg-white block" href="https://www.facebook.com/keiosdm">
+          <img src="../images/bnr_facebook.jpg" alt="">
+        </a>
+      </div>
+    </div><!-- /.row --> 
+  </div><!-- /.conatainer --> 
+</div><!-- /.section -->
+
+
+<div id="footer" class="section small">
+  <div class="container">
+    <ul class="sub-navi light">
+      <li id="subnavi01"><a href="https://www.keio.ac.jp/en/privacy-policy/" >Privacy Policy</a></li>
+      <li id="subnavi03"><a href="access.html">Access</a></li>
+      <li id="subnavi04"><a href="https://wwwdc01.adst.keio.ac.jp/kj/sdm/contact-en.html" target="_blank">Contact</a></li>
+      <li id="subnavi05"><a href="faq.html">FAQ</a></li>
+			<li id="subnavi06"><a href="index.html">Home</a></li>
+    </ul>
+			<ul class="snsicon rollover">
+				<li class="ffs13">Follow us</li>
+				<li><a class="noicon" href="https://www.facebook.com/keiosdm" class="exLink"><i class="fa fa-facebook-official"></i></a></li>
+				<li><a class="noicon exLink" href="https://www.youtube.com/user/keiosdm"><i class="fa fa-youtube-play"></i></a></li>
+			</ul>
+  </div>
+  <div id="footer-inner">
+    <div class="container">
+      <div class="row0">
+        <div class="col_8 md-12 sm-12">
+       <div class="col_4 sm-12 xs-space-m"><strong>SDM Office</strong> <br />
+				 E-mail: <a href="https://wwwdc01.adst.keio.ac.jp/kj/sdm/contact-en.html">&#115;&#100;&#109;&#064;&#105;&#110;&#102;&#111;&#046;&#107;&#101;&#105;&#111;&#046;&#097;&#099;&#046;&#106;&#112;</a></div>
+     <div class="col_8 sm-12 xs-space-m"><strong>Graduate School of System Design and Management, Keio University</strong><br />
+			 Collaboration Complex, 4-1-1 Hiyoshi, Kohoku-ku, <br />
+			 Yokohama, Kanagawa 223-8526 Japan</div>
+        </div>
+      </div><!-- /.row -->
+    </div><!-- /.container -->
+  </div><!-- /#footer-inner -->
+	<div class="container"><p id="copyright">&copy; Keio University.</p></div>
+</div><!--/#footer-->
+</div><!--/#page-->
+<p class="to-top"><a class="scroll" href="#header"><i class="fa fa-angle-up"></i></a></p>
+<nav id="menu">
+  <form class="search" action="../search.html" id="cse-search-box">
+    <input type="text" name="q" value="" />
+    <input type="hidden" name="cx" value="016573792268654768036:4gu3ssd8zn0" />
+    <input type="hidden" name="cof" value="FORID:10" />
+    <input type="hidden" name="ie" value="UTF-8" />
+  </form>
+<ul>
+  <li id="nav-about" class=" "><a href="about/message.html">About</a>
+      <ul>
+        <li ><a href="about/message.html">Message</a></li>
+        <li ><a href="about/introduction.html">Introduction</a></li>
+        <li ><a href="about/concept.html">Concept</a></li>
+        <li ><a href="about/history.html">History</a></li>
+        <li ><a href="about/fact.html">Fact</a></li>
+        <li ><a href="about/facilities.html">Facilities</a></li>
+        <li ><a href="about/media.html">Media</a></li>
+        <li ><a href="voice/index.html">VOICE</a></li>
+      </ul>
+  </li>
+  <li id="nav-admissions" class=" "><a class="h-hide" href="admission/index.html">Admissions</a>
+      <ul>
+        <li ><a href="admission/index.html">Admissions</a></li>
+        <li ><a href="admission/guidelines.html">Application Guidelines</a></li>
+        <li ><a href="admission/fees.html">Tuition and Fees</a></li>
+        <li ><a href="admission/documents.html">Documents</a></li>
+        <li ><a href="admission/nondegree.html">Non-degree Students (with credit)・Research Students</a></li>
+        <li ><a href="admission/financialaid.html">Financial Aid</a></li>
+        <li ><a href="admission/housing.html">Housing</a></li>
+        <li ><a href="admission/supportforstudentlife.html">Support for Student Life</a></li>
+        <li ><a href="https://wwwdc01.adst.keio.ac.jp/kj/sdm/precontact-en.html">Preliminary Contact</a></li>
+        <li ><a href="admission/schedule.html">Timetable / Course Syllabi</a></li>
+      </ul>
+  </li>
+  <li id="nav-faculty" class=" "><a href="faculty/index.html">Faculty</a>
+      <ul>
+        <li ><a href="faculty/index.html">Faculty</a></li>
+      </ul>
+  </li>
+  <li id="nav-education" class=" "><a href="education/education.html">Education</a>
+      <ul>
+        <li ><a href="education/policy.html">Policy</a></li>
+        <li ><a href="education/outline.html">Outline</a></li>
+        <li ><a href="education/curriculum.html">Curriculum</a></li>
+        <li ><a href="education/education.html">Education</a></li>
+        <li ><a href="education/curriculum2012/index.html">Two Master Courses</a></li>
+        <li ><a href="education/class/index.html">Classes</a></li>
+        <li ><a href="education/feature.html">Feature Classes (Design Project, SDM Special Lecture)</a></li>
+        <li ><a href="education/e-learning.html">e-learning</a></li>
+        <li ><a href="education/thesis.html">Thesis</a></li>
+        <li ><a href="international/exchange.html">Exchange Programs</a></li>
+        <li ><a href="education/career/index.html">Life after SDM</a></li>
+      </ul>
+  </li>
+  <li id="nav-research" class=" "><a href="research/labs.html">Research</a>
+      <ul>
+        <li ><a href="research/labs.html">Labs</a></li>
+        <li ><a href="research/institute/index.html">SDM Research Institute</a></li>
+        <li ><a href="research/domestic.html">Collaborations in Japan</a></li>
+        <li ><a href="international/index.html">International Collaborations</a></li>
+        <li ><a href="research/details.html">Research Topics</a></li>
+      </ul>
+  </li>
+  <li id="nav-international" class=" "><a href="international/index.html" class="mega-menu-2line">International Collaborations</a>
+      <ul>
+        <li ><a href="international/index.html">International Collaborations</a></li>
+        <li ><a href="international/research.html">Educational and research activities</a></li>
+        <li ><a href="international/exchange.html">Exchange Programs</a></li>
+        <!--<li ><a href="international/designproject.html">Design Project</a></li>-->
+        <li ><a href="international/conference.html">International Conference Activities</a></li>
+      </ul>
+  </li>
+  <li id="nav-student" class=""><a href="student/index.html">For Students</a>
+      <ul>
+        <li ><a href="../student/index.html">For Students</a></li>
+        <li ><a href="student/from-office/index.html">Notification from the Administrative Office</a></li>
+        <li ><a href="student/guides/index.html">Registration Guides, Lecture Outlines, Timeslots </a></li>
+        <li ><a href="student/class-info/index.html">Class Cancellations/Make-up Classes Information</a></li>
+        <li ><a href="student/absence/index.html">Temporary Leave of Absence / Study Abroad / Withdrawal</a></li>
+        <li ><a href="student/master/index.html">Master's degree information</a></li>
+        <li ><a href="student/phd/index.html">Doctoral degree information</a></li>
+        <li ><a href="student/intl-scholarship/index.html">Scholarship Information for International Students</a></li>
+        <li ><a href="student/room-reservation/index.html">Discussion Room Reservation</a></li>
+        <li ><a href="student/lending/index.html">Loans of Equipment</a></li>
+        <li ><a href="https://www.students.keio.ac.jp/en/com/class/system/index.html">Web System</a></li>
+        <li ><a href="https://www.students.keio.ac.jp/en/com/procedure/certificate/issue.html">Information about Certificates</a></li>
+        <li ><a href="http://archiver.sdm.keio.ac.jp/cgi/e-student/login.cgi">e-learning</a></li>
+      </ul>
+  </li>
+  <li id="nav-alumni" class=""><a>For Alumni</a>
+      <ul>
+        <li><a href="https://www.students.keio.ac.jp/en/other/alumni/cert-index.html">Certificates for Alumni</a></li>
+      </ul>
+  </li>
+  <li id="nav-others" class=""><a class="mega-menu-2line">For Students of Other Graduate Schools</a>
+    <ul>
+      <li ><a href="admission/schedule.html">Timetable / Course Syllabi</a></li>
+    </ul>
+  </li>
+</ul>
+</nav>
+
+
+</body></html>

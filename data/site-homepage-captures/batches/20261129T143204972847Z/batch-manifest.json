@@ -1,0 +1,307 @@
+{
+  "batch_id": "20261129T143204972847Z",
+  "created_utc": "2026-11-29T14:32:52.951012+00:00",
+  "cursor_start": 100,
+  "cursor_end": 110,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "http://www.psdc.org.my/",
+      "final_url": "https://www.psdc.org.my/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 50392,
+      "sha256": "35d860b7de2b228bae9593d4c795c5f1b42207d98c2377f6998f689aff22868b",
+      "attempts": 1,
+      "batch_id": "20261129T143204972847Z",
+      "target_index": 100,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-06",
+          "source_code": "MY-06",
+          "site_name_raw": "PSDC (Penang Skills Development Centre)",
+          "site_url_raw": "http://www.psdc.org.my/"
+        }
+      ],
+      "response_byte_count": 50392,
+      "response_sha256": "35d860b7de2b228bae9593d4c795c5f1b42207d98c2377f6998f689aff22868b",
+      "secret_redactions": [],
+      "archive_byte_count": 50392,
+      "archive_sha256": "35d860b7de2b228bae9593d4c795c5f1b42207d98c2377f6998f689aff22868b",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143204972847Z/responses/www.psdc.org.my/0e46e34f2e9d804a.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.pz.harvard.edu/",
+      "status": "network_error",
+      "error": "<urlopen error timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T143204972847Z",
+      "target_index": 101,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-60",
+          "source_code": "TN3A2-60",
+          "site_name_raw": "HGSE (Harvard Graduate School of Education) : Project Zero : Visible Thinking",
+          "site_url_raw": "http://www.pz.harvard.edu/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.qmeinno.com/",
+      "final_url": "https://www.qmeinno.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 13264,
+      "sha256": "e544ddb167f8ec274f8756fe65122104c2559dfd8df4cc4f26df046b67a68b81",
+      "attempts": 1,
+      "batch_id": "20261129T143204972847Z",
+      "target_index": 102,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-16",
+          "source_code": "KR-16",
+          "site_name_raw": "QM&E Innovation",
+          "site_url_raw": "http://www.qmeinno.com"
+        }
+      ],
+      "response_byte_count": 13264,
+      "response_sha256": "e544ddb167f8ec274f8756fe65122104c2559dfd8df4cc4f26df046b67a68b81",
+      "secret_redactions": [],
+      "archive_byte_count": 13264,
+      "archive_sha256": "e544ddb167f8ec274f8756fe65122104c2559dfd8df4cc4f26df046b67a68b81",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143204972847Z/responses/www.qmeinno.com/cfc247dcab986b83.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.researchgate.net/",
+      "final_url": "https://www.researchgate.net/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 21292,
+      "error_body_sha256": "4be79c6609897f42b6b36561d09580d61866220bbfef0b5125b10be58f757356",
+      "attempts": 1,
+      "batch_id": "20261129T143204972847Z",
+      "target_index": 103,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-20",
+          "source_code": "TN3B-20",
+          "site_name_raw": "Research Gate",
+          "site_url_raw": "http://www.researchgate.net/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.rnbdp.com/",
+      "final_url": "https://rnbdp.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 136528,
+      "sha256": "78de96d86364368b7eb590fe15cf4440ddad178a37c33693b4e5c261d00677f4",
+      "attempts": 1,
+      "batch_id": "20261129T143204972847Z",
+      "target_index": 104,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-17",
+          "source_code": "KR-17",
+          "site_name_raw": "R&BD Partners",
+          "site_url_raw": "http://www.rnbdp.com"
+        }
+      ],
+      "response_byte_count": 136528,
+      "response_sha256": "78de96d86364368b7eb590fe15cf4440ddad178a37c33693b4e5c261d00677f4",
+      "secret_redactions": [],
+      "archive_byte_count": 136528,
+      "archive_sha256": "78de96d86364368b7eb590fe15cf4440ddad178a37c33693b4e5c261d00677f4",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143204972847Z/responses/rnbdp.com/797aae338c62cb8c.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://www.rotmanithink.ca/",
+      "final_url": "http://www.rotmanithink.ca/",
+      "http_status": 200,
+      "content_type": "",
+      "last_modified": "Thu, 15 Jan 2026 14:15:36 GMT",
+      "etag": "\"dfp85myvyo0g-d2g\"",
+      "byte_count": 16936,
+      "sha256": "75c1362a2c3d1512d1b57193127fc36f671b18c2b1bbd27fe8b2acbf914c2af7",
+      "attempts": 1,
+      "batch_id": "20261129T143204972847Z",
+      "target_index": 105,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-73",
+          "source_code": "TN3B-73",
+          "site_name_raw": "University of Toronto : Rotman School of Management : I-Think （The I-Think initiative)",
+          "site_url_raw": "http://www.rotmanithink.ca/"
+        }
+      ],
+      "response_byte_count": 16936,
+      "response_sha256": "75c1362a2c3d1512d1b57193127fc36f671b18c2b1bbd27fe8b2acbf914c2af7",
+      "secret_redactions": [],
+      "archive_byte_count": 16936,
+      "archive_sha256": "75c1362a2c3d1512d1b57193127fc36f671b18c2b1bbd27fe8b2acbf914c2af7",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143204972847Z/responses/www.rotmanithink.ca/d8adb585b1f812b7.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.saylor.org/",
+      "final_url": "https://www.saylor.org/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Tue, 10 Nov 2026 18:46:04 GMT",
+      "etag": "\"6c045171315c4755f7f8ec1c0113d9d1\"",
+      "byte_count": 3474,
+      "sha256": "6cb849b4a2603d8f6372ad00000c69d8943370aca9722bc0e0cc227d6860d498",
+      "attempts": 1,
+      "batch_id": "20261129T143204972847Z",
+      "target_index": 106,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-89",
+          "source_code": "TN3B-89",
+          "site_name_raw": "Saylor.org : Saylor Academy",
+          "site_url_raw": "http://www.saylor.org/"
+        }
+      ],
+      "response_byte_count": 3474,
+      "response_sha256": "6cb849b4a2603d8f6372ad00000c69d8943370aca9722bc0e0cc227d6860d498",
+      "secret_redactions": [],
+      "archive_byte_count": 3474,
+      "archive_sha256": "6cb849b4a2603d8f6372ad00000c69d8943370aca9722bc0e0cc227d6860d498",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143204972847Z/responses/www.saylor.org/db573cc551b95fca.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.scirp.org/",
+      "final_url": "https://www.scirp.org/index",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 69741,
+      "sha256": "a250aec5936dd5832435bbc851cb4e057421dd5291369ba90745c86d91984ebf",
+      "attempts": 1,
+      "batch_id": "20261129T143204972847Z",
+      "target_index": 107,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-18",
+          "source_code": "TN3B-18",
+          "site_name_raw": "Scientific Research: An Academic Publisher",
+          "site_url_raw": "http://www.scirp.org/"
+        }
+      ],
+      "response_byte_count": 69741,
+      "response_sha256": "a250aec5936dd5832435bbc851cb4e057421dd5291369ba90745c86d91984ebf",
+      "secret_redactions": [],
+      "archive_byte_count": 69741,
+      "archive_sha256": "a250aec5936dd5832435bbc851cb4e057421dd5291369ba90745c86d91984ebf",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143204972847Z/responses/www.scirp.org/086fd926a9743ba2.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.sdm.keio.ac.jp/en/",
+      "final_url": "https://www.sdm.keio.ac.jp/en/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Tue, 06 Oct 2026 23:44:24 GMT",
+      "etag": "\"6ac587d8-69a6\"",
+      "byte_count": 27046,
+      "sha256": "4b9ae7d174a9c7040ede50d1230738f96b922d1d87a6897b94b05903bd4d7627",
+      "attempts": 1,
+      "batch_id": "20261129T143204972847Z",
+      "target_index": 108,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-60",
+          "source_code": "JP-60",
+          "site_name_raw": "Keio SDM (Keio University, Graduate School of System Design and Management)",
+          "site_url_raw": "http://www.sdm.keio.ac.jp/en/"
+        }
+      ],
+      "response_byte_count": 27046,
+      "response_sha256": "4b9ae7d174a9c7040ede50d1230738f96b922d1d87a6897b94b05903bd4d7627",
+      "secret_redactions": [],
+      "archive_byte_count": 27046,
+      "archive_sha256": "4b9ae7d174a9c7040ede50d1230738f96b922d1d87a6897b94b05903bd4d7627",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143204972847Z/responses/www.sdm.keio.ac.jp/216120d22b8904fc.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.sirim.my/",
+      "final_url": "https://www.sirim.my:443/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 14:32:52 GMT",
+      "etag": null,
+      "byte_count": 76392,
+      "sha256": "b4cb8085eb7c56ba7b696a5f5e2b773797fb42a1b5ea60146f9e6507fa9fd7eb",
+      "attempts": 1,
+      "batch_id": "20261129T143204972847Z",
+      "target_index": 109,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-16",
+          "source_code": "MY-16",
+          "site_name_raw": "SIRIM",
+          "site_url_raw": "http://www.sirim.my"
+        }
+      ],
+      "response_byte_count": 76392,
+      "response_sha256": "b4cb8085eb7c56ba7b696a5f5e2b773797fb42a1b5ea60146f9e6507fa9fd7eb",
+      "secret_redactions": [],
+      "archive_byte_count": 76392,
+      "archive_sha256": "b4cb8085eb7c56ba7b696a5f5e2b773797fb42a1b5ea60146f9e6507fa9fd7eb",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143204972847Z/responses/www.sirim.my/8f2b9878c2da81ac.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
