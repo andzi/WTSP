@@ -1,6 +1,6 @@
 # TN3A preliminary DOCX — visible candidate records
 
-Extraction timestamp (UTC): 2026-11-29T04:36:52.572174+00:00
+Extraction timestamp (UTC): 2026-11-29T04:38:07.890366+00:00
 
 - Preliminary DOCX paragraphs: **577**
 - Visible site candidate headings extracted: **68**
