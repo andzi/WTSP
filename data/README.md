@@ -315,3 +315,12 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - `historical-records/tn3e/preliminary-country-worthy-candidates-2019.jsonl` captures the 13 visible △ rows and one △－ row (Azrights) from the 19 Sep 2019 preliminary survey HTML. The table heading says 14 △, so one △ candidate is not rendered in the accessible HTML. These rows have no TN3E codes in the source; codes remain null.
 - The preliminary page states 186 search results, top 95 used, 91 neglected, and a 96-site heading; the interim grade groups sum to 92. The 17 － records are stated but not individually rendered in this HTML page.
 - The source says a detailed DOCX is attached, but the exact download URL remains unexposed. No guessed URL has been used. See [TN3E preliminary candidate-list audit](../docs/research-reports/tn3e-preliminary-candidate-list-audit-2026-11-29.md).
+
+
+## TN3D source-pair re-access (29 November 2026)
+
+- Primary-host sources are registered as S66 (`src-tn3d-index-html-2022`) and S67 (`src-tn3d-sites-html-2022`).
+- The Index source states 223 search results; original grade groups and interim grade groups each total 217; the simplified World Catalog says 140 ◎/○/□ entries. Preserve all three figures as distinct source claims.
+- The Index's visible deleted table lists TN3D-73, TN3D-74, TN3D-89, TN3D-104, TN3D-131, TN3D-92 and TN3D-130. The Sites page separately notes TN3D-132 was deleted because it duplicated TN3D-82; this Index/Sites discrepancy remains open.
+- Full row-level Index/Sites datasets are not yet imported. The existing seven TN3D Index and seven Sites records remain targeted cross-reference subsets.
+- See [TN3D source-pair re-access and count audit](../docs/research-reports/tn3d-source-pair-reaccess-and-count-audit-2026-11-29.md).
