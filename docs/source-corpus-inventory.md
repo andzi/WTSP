@@ -295,3 +295,8 @@ The TN3A2 World Index (194 sites; latest update 31 May 2022) has two targeted re
 ## MindTools cross-catalog identity candidate
 
 UK Index-UK and the TN3A2 Index explicitly cross-reference MindTools codes TN3A-04, TN3A2-22, TN3B-34 and TN3D-43. Their names and mindtools.com URLs match. This is recorded as a strong same-site candidate only; TN3A-04, TN3B-34 and TN3D-43 target records remain uncaptured and no canonical identity merge is assigned. See [candidate analysis](research-reports/mindtools-cross-catalog-identity-candidate-2026-11-29.md).
+
+
+### TN3B cross-reference subset update (2026-11-29)
+
+The targeted TN3B Index subset now contains ten records: four previously captured from TN2A cross-references and six added from the UK Index audit (TN3B-34, -30, -59, -45, -78, -77). The latter four include deleted-from-World-Catalog records; TN3B-77 also has a UK-vs-USA location discrepancy between the UK and TN3B indexes. This remains a partial TN3B import; see the [UK cross-catalog resolution report](research-reports/uk-index-cross-catalog-resolution-2026-11-29.md).
