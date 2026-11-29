@@ -11,7 +11,7 @@
 | DE | Index 52 | — | Neglected 14 | 3 | Index + neglected list; no Sites dataset captured |
 | JP | Index 26 | Sites 26 | — | 4 | Paired capture; equal row counts, source-level completeness audit still needed |
 | KR | Index 26 | Sites 26 | — | 4 | Paired capture; equal row counts, source-level completeness audit still needed |
-| MY | Index 18 | Sites 5 | — | 3 | Partial pair; 13-row count difference requires reconciliation |
+| MY | Index 18 (1 ◎, 4 □, 13 △) | Sites 5 (MY-01, -02, -05, -06, -07) | — | 3 | Five forms match all 1 ◎ + 4 □ records; 13 △ entries have no forms. Sites editor note says six, but five render (one-count discrepancy) |
 | TN2A | Final Index 49 | Sites 49 | Preliminary HTML 62 | 5 | Final pair code-aligned; preliminary HTML exposes 62 vs 81 declared; linked DOCX remains unavailable |
 | TN2F | Final Index 44 | Sites 44 | Preliminary 2019: 68; 2020 copy: 68 | Cross-reference Index 6; description subset 6 | Final pair captured; preliminary versions kept separate; 24 △ records remain preliminary-only |
 | TN3A | — | — | Preliminary targeted row 1 (no code) | 2 | One MindTools row captured; original coded TN3A Index/Sites pair not captured; linked DOCX unavailable |
@@ -20,7 +20,7 @@
 | TN3C | — | — | Targeted Index subset 18; description subset 2 | 2 | Targeted only; full Index/Sites pair not imported |
 | TN3D | — | — | Targeted Index subset 7; description subset 5 | 2 | Targeted only; full Index/Sites pair not imported |
 | TN3E | — | — | Targeted Index subset 13; description subset 1 | 2 | Targeted only; full Index/Sites pair not imported |
-| TW | Index 33 | Sites 11 | — | 2 | Partial pair; 22-row count difference requires reconciliation |
+| TW | Index 33 (11 World + 22 △) | Sites 11 | — | 2 | Eleven forms match the 11 World Catalog entries; 22 △ entries have no forms. Other source versions claim 12+22 and 11+19; TW-48 form body prints TW-15 |
 | UK | Local Index 29 | Sites 29 | External-code occurrences 50; 49 resolved | 3 | Local pair code-aligned; 49/50 external occurrences resolve to 48 unique historical records |
 
 ## 2. Aggregate repository snapshot
@@ -35,7 +35,7 @@
 ## 3. Interpretation and limits
 
 1. Equal Index/Sites row counts do not by themselves prove field-level completeness. JP and KR still need source-to-record audits.
-2. MY and TW have count differences (18 vs 5; 33 vs 11). Do not assume missing rows are errors until the source page structure and description availability are checked.
+2. MY and TW Sites counts are subsets of their Indexes, not automatically missing captures: MY's five forms cover its 1 ◎ + 4 □ rows; TW's 11 forms cover its 11 World Catalog rows. Preserve the remaining editor/version discrepancies and TW-48/TW-15 form-code mismatch.
 3. DE has an Index and neglected-sites file but no Sites dataset in the current tree.
 4. TN3B/C/D/E datasets are targeted cross-reference subsets, not complete imports. Their row counts must not be presented as full case totals.
 5. TN3A has only a preliminary no-code MindTools record; TN3A-04 remains a candidate linkage, not an exact-code resolution.
@@ -44,7 +44,7 @@
 
 ## 4. Recommended next capture order
 
-1. **MY and TW reconciliation:** establish whether the smaller Sites datasets are deliberate description-only subsets or incomplete captures.
+1. **MY/TW source discrepancy review:** resolve the MY six-versus-five editor note and compare TW's 11+22, 12+22 and 11+19 source claims; inspect the TW-48/TW-15 form mismatch without reassigning codes.
 2. **DE Sites source acquisition:** locate and capture the corresponding Sites page or document why no page exists.
 3. **TN3A original coded Index recovery:** inspect the registered DOCX if it becomes accessible; otherwise retain TN3A-04 as unresolved.
 4. **Full TN3B/C/D/E Index imports:** replace targeted-only coverage with complete, source-verified case imports while preserving current targeted files and their provenance.
@@ -53,3 +53,6 @@
 7. **TN2A preliminary DOCX recovery:** revisit the 19-row gap if the source file becomes accessible.
 
 This matrix is a dated coverage snapshot, not a claim that the WTSP source corpus is complete.
+
+
+See the [MY/TW Sites subset reconciliation report](my-tw-sites-subset-reconciliation-2026-11-29.md) for the row-by-row findings and source-version differences.
