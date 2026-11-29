@@ -54,7 +54,7 @@ def parse_line(line):
     cm=CODE_IN_TEXT.search(line); code=cm.group(0) if cm else None
     tail=line[cm.end():].strip() if cm else line
     ev=""
-    for sym in ("◎","○","□","△","－","−","◯","◉"):
+    for sym in ("◎","○","□","△","－","−","ー","◯","◉"):
         if tail.startswith(sym): ev=sym; tail=tail[len(sym):].strip(); break
     um=URL_RE.search(tail)
     name=clean(tail[:um.start()]) if um else clean(tail)
