@@ -308,3 +308,10 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - Full 63/63 Index–Sites comparison found 48 exact matches and 15 records with field differences (URL scheme/path/trailing slash, site-name spacing, language representation, role typo, and search-page count formatting/value). Preserve both page versions; do not overwrite either.
 - The 63 visible Index rows are grouped 6/21/30/6. The aggregate 95/96/92 source count discrepancies and unrendered 14 △ + 1 △－ remain unresolved.
 - See [TN3E Index capture and full Sites comparison](../docs/research-reports/tn3e-index-capture-and-full-sites-comparison-2026-11-29.md).
+
+
+## TN3E preliminary candidate records (29 November 2026)
+
+- `historical-records/tn3e/preliminary-country-worthy-candidates-2019.jsonl` captures the 13 visible △ rows and one △－ row (Azrights) from the 19 Sep 2019 preliminary survey HTML. The table heading says 14 △, so one △ candidate is not rendered in the accessible HTML. These rows have no TN3E codes in the source; codes remain null.
+- The preliminary page states 186 search results, top 95 used, 91 neglected, and a 96-site heading; the interim grade groups sum to 92. The 17 － records are stated but not individually rendered in this HTML page.
+- The source says a detailed DOCX is attached, but the exact download URL remains unexposed. No guessed URL has been used. See [TN3E preliminary candidate-list audit](../docs/research-reports/tn3e-preliminary-candidate-list-audit-2026-11-29.md).
