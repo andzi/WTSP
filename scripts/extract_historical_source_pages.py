@@ -38,10 +38,16 @@ def index_records(case, source_path):
     for tr in soup.find_all("tr"):
         cells = tr.find_all("td", recursive=False)
         codes = []
+        # Some Index rows have plain-text site codes rather than linked anchors.
+        for cell in cells:
+            m = CODE_RE.match(clean_text(cell))
+            if m and m.group(1).startswith(case + "-"):
+                codes.append(m.group(1))
         for a in tr.find_all("a", href=True):
             m = CODE_RE.match(clean_text(a))
             if m and m.group(1).startswith(case + "-"):
                 codes.append(m.group(1))
+        codes = list(dict.fromkeys(codes))
         if not codes:
             continue
         section_anchor = None
@@ -159,3 +165,5 @@ if __name__ == "__main__":
 # Preserve original Index section-anchor references rather than page-navigation text.
 
 # Re-extraction trigger for source-section anchors.
+
+# Index parser also detects unlinked plain-text code cells.
