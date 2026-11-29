@@ -1,6 +1,6 @@
 # TN3C complete visible source-pair extraction
 
-Extraction timestamp (UTC): 2026-11-29T04:24:02.586069+00:00
+Extraction timestamp (UTC): 2026-11-29T04:28:17.249742+00:00
 
 - Visible Index rows extracted: **99**
 - Sites description anchors extracted: **99**
