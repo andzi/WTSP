@@ -1,17 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B4-News2020/WTSP-Welcome-200425.PDF",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B5-News2021/TRIZSymp2021-Nakagawa-WTSP4-210801.pdf",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/ETRIA-TFC2023-Figures/eTFC2023-WTSP6-Slides%20-S-230820.pdf",
-    "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html",
-    "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan.html",
-    "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-BasicInformation/MembershipApplicationForm.doc",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B2-News2018/eWTSP-Situations-180822-H.gif",
-    "https://tfc20.eu/wp-content/uploads/TFC2020_PAPERS/pro_papers_TFC2020.zip",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig1-Aims.gif",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig2-Welcome.gif",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig3-UserView.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig4-DeveloperView.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig5-TRIZSites.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig6-AroundTRIZSites.gif",
@@ -1960,7 +1949,11 @@
   "done": [
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/%EF%BF%BD",
+    "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-BasicInformation/MembershipApplicationForm.doc",
+    "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan.html",
+    "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html",
     "https://matriz.org/wp-content/uploads/2020/10/MATRIZ-Online-Forum-2020-Report-VS.pdf",
+    "https://tfc20.eu/wp-content/uploads/TFC2020_PAPERS/pro_papers_TFC2020.zip",
     "https://www.ogu.ac.jp/assets/css/add_style.css",
     "https://www.ogu.ac.jp/assets/css/style.css",
     "https://www.ogu.ac.jp/assets/img/common/apple-touch-icon.png",
@@ -1988,6 +1981,8 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B4-News2020/WTSP-JCS2020-PresentationWTSP3/JCS2020-Nakagawa-WTSP-Talk-201024-S.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B4-News2020/WTSP-JCS2020-PresentationWTSP3/JCS2020-Nakagawa-WTSP-Talk-201025-WV.mp4",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B4-News2020/WTSP-JCS2020-PresentationWTSP3/JCS2020-Nakagawa-WTSP3-Paper-200916.pdf",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B4-News2020/WTSP-Welcome-200425.PDF",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B5-News2021/TRIZSymp2021-Nakagawa-WTSP4-210801.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B5-News2021/TRIZSymp2021-Nakagawa-WTSP4-WV-210902.mp4",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B6-News2022/TRIZSymp2022-Nakagawa-WTSP5-220828.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B6-News2022/Video-JTS-220829B-Comp.mp4",
@@ -2050,6 +2045,7 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B2-News2018/eWTSP-News2018-Letters5MIC-181118.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B2-News2018/eWTSP-News2018-PreliminarySearch-180919.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B2-News2018/eWTSP-News2018-Trial-Japan1-180127.html",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B2-News2018/eWTSP-Situations-180822-H.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019-index.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eFig-TFC2019-CrucialIssue.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eFig-TFC2019-TRIZSprits.gif",
@@ -2111,6 +2107,9 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-1-MOF2020/MOF2020-ToruNakagawa-WTSP-200901_Eng.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-2-TRIZCON2020/TRIZCON2020-ToruNakagawa-WTSP-201020-S.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-2-TRIZCON2020/TRIZCON2020-ToruNakagawa-WTSP-201020-WV.mp4",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig1-Aims.gif",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig2-Welcome.gif",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig3-UserView.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/eTFC2020-Nakagawa-WTSP3-201011-WV.mp4",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/eTFC2020-Nakagawa-WTSP3-PaperPublished-L1_Pag_7-14.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/eTFC2020-Nakagawa-WTSP3-Talk-201008-S.pdf",
@@ -8001,6 +8000,114 @@
       "last_modified": "Mon, 01 Apr 2019 16:37:17 GMT",
       "etag": "\"1198c-5857aa22e4940\"",
       "kind": "asset"
+    },
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B4-News2020/WTSP-Welcome-200425.PDF": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B4-News2020/WTSP-Welcome-200425.PDF",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B4-News2020/WTSP-Welcome-200425.PDF",
+      "path": "eWTSP/_linked-assets/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B4-News2020/WTSP-Welcome-200425.PDF",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 176629,
+      "sha256": "d995339e3159c39df860eefc2cc5d5a5394b82a22079e89f89c0ed1a02bbc13c",
+      "last_modified": "Sat, 25 Apr 2020 07:16:32 GMT",
+      "etag": "\"2b1f5-5a41842e49400\"",
+      "kind": "asset"
+    },
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B5-News2021/TRIZSymp2021-Nakagawa-WTSP4-210801.pdf": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B5-News2021/TRIZSymp2021-Nakagawa-WTSP4-210801.pdf",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B5-News2021/TRIZSymp2021-Nakagawa-WTSP4-210801.pdf",
+      "path": "eWTSP/_linked-assets/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B5-News2021/TRIZSymp2021-Nakagawa-WTSP4-210801.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 769561,
+      "sha256": "7cf0d3e350a1a6dc9fa1891bc1c571ad3508efe7a9f04e1a872c5af331cd399a",
+      "last_modified": "Sat, 25 Sep 2021 04:37:30 GMT",
+      "etag": "\"bbe19-5ccca6bf17680\"",
+      "kind": "asset"
+    },
+    "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html": {
+      "url": "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html",
+      "path": "eWTSP/eWTSP-index.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 390443,
+      "sha256": "52d4face3479fff35cdf31ccf75d08252ab46018f2ab94478f25abf8bd915749",
+      "last_modified": "Sat, 18 May 2024 02:06:14 GMT",
+      "etag": "\"5f52b-618b0e9acf180\"",
+      "kind": "page"
+    },
+    "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan.html": {
+      "url": "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan.html",
+      "path": "eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 109947,
+      "sha256": "14983feb41e4cf34f91d0d88712f1d6d27c68dfac3ca5d88d12f09cc0953c902",
+      "last_modified": "Sat, 04 Jan 2020 15:37:14 GMT",
+      "etag": "\"1ad7b-59b52334f1e80\"",
+      "kind": "page"
+    },
+    "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-BasicInformation/MembershipApplicationForm.doc": {
+      "url": "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-BasicInformation/MembershipApplicationForm.doc",
+      "final_url": "https://www.ogu.ac.jp/404.html",
+      "path": "eWTSP/eWTSP-BasicInformation/MembershipApplicationForm.doc",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 88271,
+      "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
+    },
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B2-News2018/eWTSP-Situations-180822-H.gif": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B2-News2018/eWTSP-Situations-180822-H.gif",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B2-News2018/eWTSP-Situations-180822-H.gif",
+      "path": "eWTSP/eWTSP-B2-News2018/eWTSP-Situations-180822-H.gif",
+      "http_status": 200,
+      "content_type": "image/gif",
+      "bytes": 45378,
+      "sha256": "8ec1ed760ec104a7848c2aa44336d06d8956cd4a57b4805e71988485d2430572",
+      "last_modified": "Wed, 22 Aug 2018 15:04:33 GMT",
+      "etag": "\"b142-5740775c52240\"",
+      "kind": "asset"
+    },
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig1-Aims.gif": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig1-Aims.gif",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig1-Aims.gif",
+      "path": "eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig1-Aims.gif",
+      "http_status": 200,
+      "content_type": "image/gif",
+      "bytes": 38789,
+      "sha256": "d814275dc55f858c94f3c2df10232a8264c6a237ee01dc3e50c273b9db64ea4d",
+      "last_modified": "Tue, 03 Nov 2020 13:56:43 GMT",
+      "etag": "\"9785-5b3343b975cc0\"",
+      "kind": "asset"
+    },
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig2-Welcome.gif": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig2-Welcome.gif",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig2-Welcome.gif",
+      "path": "eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig2-Welcome.gif",
+      "http_status": 200,
+      "content_type": "image/gif",
+      "bytes": 338233,
+      "sha256": "3c25db9b9dda32a801da66f54d2ef69aae826d9e1185f77ccb58f3bb741bbfc5",
+      "last_modified": "Tue, 03 Nov 2020 14:01:32 GMT",
+      "etag": "\"52939-5b3344cd12700\"",
+      "kind": "asset"
+    },
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig3-UserView.gif": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig3-UserView.gif",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig3-UserView.gif",
+      "path": "eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/Fig3-UserView.gif",
+      "http_status": 200,
+      "content_type": "image/gif",
+      "bytes": 18820,
+      "sha256": "6275aa8d96ad017267850cc410108e86d1d2895e55bb716d9e7ae9dceb6b30c1",
+      "last_modified": "Tue, 03 Nov 2020 14:03:10 GMT",
+      "etag": "\"4984-5b33452a88380\"",
+      "kind": "asset"
     }
   },
   "failures": [
@@ -8107,15 +8214,19 @@
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B4-News2020/WTSP-JCS2020-PresentationWTSP3/JCS2020-Nakagawa-WTSP-Talk-201025-WV.mp4",
       "error": "ValueError: response >100MiB"
+    },
+    {
+      "url": "https://tfc20.eu/wp-content/uploads/TFC2020_PAPERS/pro_papers_TFC2020.zip",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T15:45:45.271046+00:00",
+  "updated_utc": "2026-11-29T15:46:00.022565+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 740,
-    "captures": 464,
-    "failures": 26
+    "remaining": 729,
+    "captures": 473,
+    "failures": 27
   },
   "failure_retry_passes": 0
 }
