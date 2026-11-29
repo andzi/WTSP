@@ -2,7 +2,8 @@
 
 **Capture timestamp:** 2026-11-29T01:57:53+02:00  
 **Historical source:** Toru Nakagawa, preliminary survey dated 15–16 March 2019; posted 18 March and updated through 7 April 2019.  
-**Source URL:** https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html  
+**Transcribed source URL:** https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html  
+**Original B3-News page independently verified:** https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2A-English-190315.html  
 **Dataset:** `data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl`
 
 ## 1. Scope and source identity
@@ -23,7 +24,7 @@ The source reports 106 sites found and grade totals of ◎ 6, ○ 13, □ 29, �
 
 ## 2. What is visible in the accessible HTML table
 
-The HTML table currently exposes **62 site rows**, transcribed into the repository:
+The original B3-News HTML page exposes **62 site rows** in its full rendered table (719 extracted lines), matching the 62-row count in the separately registered catalog-folder capture. The 62 visible rows are transcribed into the repository:
 
 | Historical grade | Declared count in page | Visible rows transcribed |
 |---|---:|---:|
@@ -34,7 +35,7 @@ The HTML table currently exposes **62 site rows**, transcribed into the reposito
 | － | 25 | 0 (explicitly omitted) |
 | **Total top-ranked** | **81** | **62** |
 
-There is an unresolved difference of **19 rows** between the stated 81 top-ranked sites and the 62 rows visible in the accessible HTML extraction. The HTML table may be incomplete, or some table rows may not be exposed by the current page representation. Do not invent the missing rows or treat the 62-row capture as a complete 81-row list.
+There is an unresolved difference of **19 rows** between the stated 81 top-ranked sites and the 62 rows visible in the accessible HTML extraction. The accessible HTML itself does not expose the remaining 19 rows. The missing portion is exactly 1 □ and 18 △ relative to the declared grade totals. Do not invent the missing rows or treat the 62-row capture as a complete 81-row list. The original source page links to a DOCX containing the original 106 search outputs; that exact link target is verified, but the file could not be downloaded.
 
 ## 3. Dataset structure and fidelity
 
@@ -62,12 +63,12 @@ The preliminary page contains an explicit link to the Word source file:
 The verified link is:
 https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inEnglish-190315A.docx
 
-Web retrieval and a container download attempt failed. No local DOCX file or checksum was created. Its acquisition status is unknown/unacquired, not archived.
+Following the explicit page link resolved the exact URL above. The web retrieval returned an unsupported-content-type error and the container download failed due unavailable network access. No local DOCX file or checksum was created. Its acquisition status is link-verified but unacquired, not archived.
 
 ## 6. Next steps
 
-1. Investigate the 19-row difference between the declared 81 and the 62 visible HTML rows.
-2. Attempt to retrieve the linked DOCX through another verified route; do not guess a path.
+1. Acquire the linked DOCX through an available verified file-transfer route; its exact URL is already known, so do not guess alternate filenames or paths.
+2. Compare the DOCX's original 106 search outputs and the 81 top-ranked candidates against the 62 visible HTML rows; identify the missing 1 □ and 18 △ records only from that source.
 3. Locate and separately capture the later final TN2A Index-TN2A.html and Sites-TN2A.html artifacts through explicit verified links.
 4. Compare the preliminary survey rows against final TN2A records without overwriting either source.
 5. Keep all current website verification and current editorial evaluation separate from this 2019 survey.
