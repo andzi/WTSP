@@ -1,0 +1,56 @@
+{
+  "cluster_id": "mindtools-cross-catalog-cluster-2026-11-29",
+  "cluster_label": "MindTools",
+  "cluster_status": "all_four_exact_code_records_captured; same-site hypothesis supported by matching name/domain and explicit source cross-references; canonical identity merge not assigned",
+  "members": [
+    {
+      "site_code": "TN3A-04",
+      "historical_record_id": "src-tn3a-index-html-2019:row:TN3A-04",
+      "source_artifact_id": "src-tn3a-index-html-2019",
+      "dataset_path": "data/historical-records/tn3a/index-tn3a.jsonl",
+      "site_name_raw": "MindTools",
+      "site_url_raw": "https://www.mindtools.com /",
+      "evaluation_raw": "○",
+      "source_notes_raw": "See TN3D-43"
+    },
+    {
+      "site_code": "TN3A2-22",
+      "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-22",
+      "source_artifact_id": "src-tn3a2-index-html-2022",
+      "dataset_path": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+      "site_name_raw": "Mind Tools",
+      "site_url_raw": "https://www.mindtools.com/",
+      "evaluation_raw": "○L←□",
+      "source_notes_raw": "See TN3D-43"
+    },
+    {
+      "site_code": "TN3B-34",
+      "historical_record_id": "src-tn3b-index-html-2022:TN3B-34",
+      "source_artifact_id": "src-tn3b-index-html-2022",
+      "dataset_path": "data/historical-records/tn3b/index-tn3b.jsonl",
+      "site_name_raw": "MindTools",
+      "site_url_raw": "http://www.mindtools.com",
+      "evaluation_raw": "○L←○□L",
+      "source_notes_raw": "See TN3D-43"
+    },
+    {
+      "site_code": "TN3D-43",
+      "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-43",
+      "source_artifact_id": "src-tn3d-index-primary-html-2022",
+      "dataset_path": "data/historical-records/tn3d/index-tn3d.jsonl",
+      "site_name_raw": "MindTools",
+      "site_url_raw": "https://www.mindtools.com/",
+      "evaluation_raw": "○",
+      "source_notes_raw": "Including: TN3A2-22, TN3B-34"
+    }
+  ],
+  "evidence": [
+    "All four exact site codes have source Index records in the repository.",
+    "All four source rows use the MindTools name and mindtools.com domain.",
+    "TN3A-04, TN3A2-22 and TN3B-34 explicitly cross-reference TN3D-43; TN3D-43 explicitly includes TN3A2-22 and TN3B-34.",
+    "The UK Index also cross-references TN3A-04 and TN3B-34; TN3A-04 is now resolved to the final TN3A Index row.",
+    "The preliminary TN3A no-code MindTools observation is separately linked to TN3A-04 by exact name and hyperlink target."
+  ],
+  "resolution_boundary": "Keep all historical codes and source records distinct. This cluster records strong same-site evidence but does not create a canonical site ID or merge catalog records.",
+  "date": "2026-11-29"
+}
