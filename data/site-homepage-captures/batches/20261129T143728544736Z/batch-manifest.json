@@ -1,0 +1,358 @@
+{
+  "batch_id": "20261129T143728544736Z",
+  "created_utc": "2026-11-29T14:37:37.222640+00:00",
+  "cursor_start": 180,
+  "cursor_end": 190,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://en.wikipedia.org/",
+      "final_url": "https://en.wikipedia.org/wiki/Main_Page",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 12:42:42 GMT",
+      "etag": null,
+      "byte_count": 260764,
+      "sha256": "5376cb6c2a35251a333dbbfee4a69dc7e3a015cfbf93c65cd3964e6c11bd2433",
+      "attempts": 1,
+      "batch_id": "20261129T143728544736Z",
+      "target_index": 180,
+      "source_occurrence_count": 6,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-03",
+          "source_code": "TN2F-03",
+          "site_name_raw": "Wikipedia",
+          "site_url_raw": "https://en.wikipedia.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:03",
+          "source_code": "",
+          "site_name_raw": "Wikipedia",
+          "site_url_raw": "https://en.wikipedia.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:03",
+          "source_code": "",
+          "site_name_raw": "Wikipedia",
+          "site_url_raw": "https://en.wikipedia.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-01",
+          "source_code": "TN3C-01",
+          "site_name_raw": "Wikipedia",
+          "site_url_raw": "https://en.wikipedia.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-08",
+          "source_code": "TN3D-08",
+          "site_name_raw": "Wikipedia",
+          "site_url_raw": "https://en.wikipedia.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-04",
+          "source_code": "TN3E-04",
+          "site_name_raw": "Wikipedia",
+          "site_url_raw": "https://en.wikipedia.org/"
+        }
+      ],
+      "response_byte_count": 260764,
+      "response_sha256": "5376cb6c2a35251a333dbbfee4a69dc7e3a015cfbf93c65cd3964e6c11bd2433",
+      "secret_redactions": [],
+      "archive_byte_count": 260764,
+      "archive_sha256": "5376cb6c2a35251a333dbbfee4a69dc7e3a015cfbf93c65cd3964e6c11bd2433",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143728544736Z/responses/en.wikipedia.org/a84d071ec579b605.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://en.wikipedia.org/wiki/Creativity_techniques",
+      "final_url": "https://en.wikipedia.org/wiki/Creativity_techniques",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 22 Nov 2026 14:51:07 GMT",
+      "etag": null,
+      "byte_count": 208966,
+      "sha256": "2b4bf3a45318f3489a1b32ed60a2c1787792854d20d19788a80080cb5eaab024",
+      "attempts": 1,
+      "batch_id": "20261129T143728544736Z",
+      "target_index": 181,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-19",
+          "source_code": "TN3A2-19",
+          "site_name_raw": "Creativity Techniques (Wikipedia)",
+          "site_url_raw": "https://en.wikipedia.org/wiki/Creativity_techniques"
+        }
+      ],
+      "response_byte_count": 208966,
+      "response_sha256": "2b4bf3a45318f3489a1b32ed60a2c1787792854d20d19788a80080cb5eaab024",
+      "secret_redactions": [],
+      "archive_byte_count": 208966,
+      "archive_sha256": "2b4bf3a45318f3489a1b32ed60a2c1787792854d20d19788a80080cb5eaab024",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143728544736Z/responses/en.wikipedia.org/6f10d9f32e733029.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://engineering-innovation-management.cmu.edu/",
+      "final_url": "https://engineering.cmu.edu/etim/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Tue, 15 Sep 2026 21:04:19 GMT",
+      "etag": "\"bd2c-65b8be4e4ec22\"",
+      "byte_count": 48428,
+      "sha256": "4004bed41b5d32d465ffd0c6f8cc37ae9d76981d99ffb09c56ee5c71ab9dea67",
+      "attempts": 1,
+      "batch_id": "20261129T143728544736Z",
+      "target_index": 182,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-135",
+          "source_code": "TN3D-135",
+          "site_name_raw": "CMU (Carnegie Mellon University) : ETIM (MS in Engineering & Technology Innovation Management)",
+          "site_url_raw": "https://engineering-innovation-management.cmu.edu/"
+        }
+      ],
+      "response_byte_count": 48428,
+      "response_sha256": "4004bed41b5d32d465ffd0c6f8cc37ae9d76981d99ffb09c56ee5c71ab9dea67",
+      "secret_redactions": [],
+      "archive_byte_count": 48428,
+      "archive_sha256": "4004bed41b5d32d465ffd0c6f8cc37ae9d76981d99ffb09c56ee5c71ab9dea67",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143728544736Z/responses/engineering.cmu.edu/515a153b66e0b70c.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://english.kookumin.ac.kr/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T143728544736Z",
+      "target_index": 183,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-11",
+          "source_code": "KR-11",
+          "site_name_raw": "Kookmin University",
+          "site_url_raw": "https://english.kookumin.ac.kr/"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://etria.eu/",
+      "final_url": "https://etria.eu/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Thu, 12 Oct 2023 14:50:30 GMT",
+      "etag": "\"353-607860fb6b1fc\"",
+      "byte_count": 851,
+      "sha256": "5e371fb77ba5b4f79b8b9a8b7d8f8116fd51f0e976f30a6dbc9c6c222efbfb3a",
+      "attempts": 1,
+      "batch_id": "20261129T143728544736Z",
+      "target_index": 184,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:003",
+          "source_code": "",
+          "site_name_raw": "ETRIA (The European TRIZ Association)",
+          "site_url_raw": "https://etria.eu/"
+        }
+      ],
+      "response_byte_count": 851,
+      "response_sha256": "5e371fb77ba5b4f79b8b9a8b7d8f8116fd51f0e976f30a6dbc9c6c222efbfb3a",
+      "secret_redactions": [],
+      "archive_byte_count": 851,
+      "archive_sha256": "5e371fb77ba5b4f79b8b9a8b7d8f8116fd51f0e976f30a6dbc9c6c222efbfb3a",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143728544736Z/responses/etria.eu/4f5b5b3128ba4518.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://etria.eu/portal/",
+      "final_url": "https://etria.eu/portal/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 14:37:34 GMT",
+      "etag": null,
+      "byte_count": 23535,
+      "sha256": "7e5649a6db5e48229e7695fa5d6f773aec43d305f8bf7935d6ca15dfd987caa7",
+      "attempts": 1,
+      "batch_id": "20261129T143728544736Z",
+      "target_index": 185,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-01",
+          "source_code": "DE-01",
+          "site_name_raw": "ETRIA (the European TRIZ Association)",
+          "site_url_raw": "https://etria.eu/portal/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-03",
+          "source_code": "TN2A-03",
+          "site_name_raw": "ETRIA (The European TRIZ Association)",
+          "site_url_raw": "https://etria.eu/portal/"
+        }
+      ],
+      "response_byte_count": 23535,
+      "response_sha256": "7e5649a6db5e48229e7695fa5d6f773aec43d305f8bf7935d6ca15dfd987caa7",
+      "secret_redactions": [],
+      "archive_byte_count": 23535,
+      "archive_sha256": "7e5649a6db5e48229e7695fa5d6f773aec43d305f8bf7935d6ca15dfd987caa7",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143728544736Z/responses/etria.eu/bd8c676167a89e19.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://exchange.prx.org/",
+      "final_url": "https://exchange.prx.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "\"d97b2b8dd1df00f56063225b8a3e4475\"",
+      "byte_count": 10960,
+      "sha256": "58d80225db2d180190fa082a7cb0f499141dfccff9ea0c6251d654993bbe177d",
+      "attempts": 1,
+      "batch_id": "20261129T143728544736Z",
+      "target_index": 186,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:60",
+          "source_code": "",
+          "site_name_raw": "X PRX",
+          "site_url_raw": "https://exchange.prx.org/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:60",
+          "source_code": "",
+          "site_name_raw": "X PRX",
+          "site_url_raw": "https://exchange.prx.org/"
+        }
+      ],
+      "response_byte_count": 10960,
+      "response_sha256": "58d80225db2d180190fa082a7cb0f499141dfccff9ea0c6251d654993bbe177d",
+      "secret_redactions": [],
+      "archive_byte_count": 10960,
+      "archive_sha256": "58d80225db2d180190fa082a7cb0f499141dfccff9ea0c6251d654993bbe177d",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143728544736Z/responses/exchange.prx.org/8ee9af6ba5fa01ce.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://firefly-consulting.com/",
+      "final_url": "https://firefly-consulting.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Wed, 18 Nov 2026 23:26:17 GMT",
+      "etag": "\"e657-66095567321e6\"",
+      "byte_count": 58967,
+      "sha256": "b0f8ff33dc0391e95a4a3f42adee9b62c52dc99c59270481568bb6149c9e80be",
+      "attempts": 1,
+      "batch_id": "20261129T143728544736Z",
+      "target_index": 187,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:56",
+          "source_code": "",
+          "site_name_raw": "Firefly Consulting",
+          "site_url_raw": "https://firefly-consulting.com/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:56",
+          "source_code": "",
+          "site_name_raw": "Firefly Consulting",
+          "site_url_raw": "https://firefly-consulting.com/"
+        }
+      ],
+      "response_byte_count": 58967,
+      "response_sha256": "b0f8ff33dc0391e95a4a3f42adee9b62c52dc99c59270481568bb6149c9e80be",
+      "secret_redactions": [],
+      "archive_byte_count": 58967,
+      "archive_sha256": "b0f8ff33dc0391e95a4a3f42adee9b62c52dc99c59270481568bb6149c9e80be",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143728544736Z/responses/firefly-consulting.com/ca8c56d04abd058f.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://francescocirillo.com/",
+      "final_url": "https://francescocirillo.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12118,
+      "sha256": "f3938d6ae43129bbd5df75a3703ce798f27a6289d0987a01ce996a967aecd825",
+      "attempts": 1,
+      "batch_id": "20261129T143728544736Z",
+      "target_index": 188,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-136",
+          "source_code": "TN3D-136",
+          "site_name_raw": "Francesco Cirillo (Cirillo Consulting GmbH)",
+          "site_url_raw": "https://francescocirillo.com/"
+        }
+      ],
+      "response_byte_count": 12118,
+      "response_sha256": "f3938d6ae43129bbd5df75a3703ce798f27a6289d0987a01ce996a967aecd825",
+      "secret_redactions": [],
+      "archive_byte_count": 12118,
+      "archive_sha256": "f3938d6ae43129bbd5df75a3703ce798f27a6289d0987a01ce996a967aecd825",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T143728544736Z/responses/francescocirillo.com/bba1800fb8984ecd.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://freeflowpartners.co.nz/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -5] No address associated with hostname>",
+      "attempts": 2,
+      "batch_id": "20261129T143728544736Z",
+      "target_index": 189,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-40",
+          "source_code": "TN2A-40",
+          "site_name_raw": "Free Flow Partners",
+          "site_url_raw": "https://freeflowpartners.co.nz/"
+        }
+      ]
+    }
+  ]
+}
