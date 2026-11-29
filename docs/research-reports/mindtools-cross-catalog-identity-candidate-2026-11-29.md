@@ -22,3 +22,5 @@
 TN3A2-22 is captured in the TN3A2 targeted dataset. TN3A-04, TN3B-34 and TN3D-43 remain unresolved because the relevant source-case records are not yet imported into the repository. The candidate cluster is therefore recorded as an editorial identity hypothesis, not a canonical merge. No canonical site ID is assigned.
 
 Machine-readable candidate record: `data/relationships/mindtools-alias-candidate-2022.jsonl`.
+
+**Update (29 Nov 2026):** The TN3D Index row for TN3D-43 confirms the same MindTools URL and explicitly includes TN3A2-22 and TN3B-34. The older UK Index points to TN3A-04 and TN3B-34. Three of the four code records are now captured; TN3A-04 remains a source-code reference without its own captured target record. No canonical merge has been made.
