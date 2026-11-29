@@ -9,18 +9,18 @@
 |---|---:|
 | Source occurrences | 50 |
 | Unique external codes | 49 |
-| Occurrences matched to an existing captured record | 12 |
-| Unique external codes matched | 11 |
-| Unresolved occurrences | 38 |
-| Unique unresolved external codes | 38 |
+| Occurrences matched to an existing captured record | 13 |
+| Unique external codes matched | 12 |
+| Unresolved occurrences | 37 |
+| Unique unresolved external codes | 37 |
 
-Resolved codes: TN2A-04, TN2A-47, TN2A-09, TN2A-33, TN2A-08, TN2A-17, TN2A-35, TN2A-46, TN2F-29, TN3D-16 and TN3B-75. TN2F-29 appears twice in the UK index (TRIZ and Around-TRIZ) but resolves to the same captured TN2F record.
+Resolved codes: TN2A-04, TN2A-47, TN2A-09, TN2A-33, TN2A-08, TN2A-17, TN2A-35, TN2A-46, TN2F-29, TN3D-16, TN3B-75 and TN3A2-14. TN2F-29 appears twice in the UK index (TRIZ and Around-TRIZ) but resolves to the same captured TN2F record.
 
 ## 2. Why some codes remain unresolved
 
 - TN2A and TN2F are represented by complete final Index captures in this repository; the referenced codes listed above resolve exactly.
 - TN3B, TN3C, TN3D and TN3E are represented only by targeted cross-reference subsets, not complete case imports. Codes absent from those subsets remain unresolved; absence from a targeted subset does not prove that the original WTSP case never contained the code.
-- TN3A and TN3A2 have no historical-records dataset in the current repository tree, so TN3A-04 and TN3A2-14 remain unresolved pending source capture.
+- TN3A2-14 has now been captured as a targeted one-record subset and resolves exactly; the full TN3A2 index (194 sites) is still not imported. TN3A-04 remains unresolved because no corresponding TN3A source record is present in the current historical-records tree.
 
 ## 3. Resolution rules
 
@@ -31,3 +31,5 @@ Resolved codes: TN2A-04, TN2A-47, TN2A-09, TN2A-33, TN2A-08, TN2A-17, TN2A-35, T
 5. Record a null target for unresolved codes; never invent missing records.
 
 Machine-readable results are in `data/relationships/uk-index-cross-catalog-resolution-2022.jsonl`, validated by `schemas/cross-catalog-resolution.schema.json`.
+
+**Update:** TN3A2-14 (Skills You Need) was captured from the TN3A2 index and now resolves to `src-tn3a2-index-html-2022:TN3A2-14`. The targeted capture is not a full TN3A2 import.
