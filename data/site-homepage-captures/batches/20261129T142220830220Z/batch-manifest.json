@@ -1,0 +1,268 @@
+{
+  "batch_id": "20261129T142220830220Z",
+  "created_utc": "2026-11-29T14:22:28.859783+00:00",
+  "cursor_start": 60,
+  "cursor_end": 70,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "http://www.basicknowledge101.com/",
+      "final_url": "http://www.basicknowledge101.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12077,
+      "sha256": "9a24c874b35518a28280dffa8eb8359da8d404d5e020bc05bb2e7ae98768ae0d",
+      "attempts": 1,
+      "batch_id": "20261129T142220830220Z",
+      "target_index": 60,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-82",
+          "source_code": "TN3B-82",
+          "site_name_raw": "BK101 (Basic Knowledge 101) (Howard Polley)",
+          "site_url_raw": "http://www.basicknowledge101.com/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142220830220Z/responses/www.basicknowledge101.com/ba396403c6cc5c44.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.climerconsulting.com/",
+      "final_url": "http://www.climerconsulting.com/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 52,
+      "error_body_sha256": "889403e5cfbb7981f7a26aced0d7492524e5397d6996f7fccd67562d2a4a71a3",
+      "attempts": 1,
+      "batch_id": "20261129T142220830220Z",
+      "target_index": 61,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-42",
+          "source_code": "TN3B-42",
+          "site_name_raw": "Climer Consulting (Dr. Amy Climer)",
+          "site_url_raw": "http://www.climerconsulting.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.cybernet.jp/",
+      "final_url": "https://www.cybernet.co.jp/index.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Tue, 24 Nov 2026 00:21:21 GMT",
+      "etag": "\"24d16-660fab0966240\"",
+      "byte_count": 150806,
+      "sha256": "46cebd147d24f9f4276c315a733ebc9d0dd29e79f8113c12c7b0b7cc67ce057f",
+      "attempts": 1,
+      "batch_id": "20261129T142220830220Z",
+      "target_index": 62,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-07",
+          "source_code": "JP-07",
+          "site_name_raw": "Cybernet Systems Co., Ltd.",
+          "site_url_raw": "http://www.cybernet.jp/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142220830220Z/responses/www.cybernet.co.jp/354cb09c1a90d53b.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://www.emeraldinsight.com/",
+      "final_url": "https://www.emerald.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5544,
+      "error_body_sha256": "736d824650b7cc68ab1eabb46443820a5788053ae0cf9e054cd92b7bd464d541",
+      "attempts": 1,
+      "batch_id": "20261129T142220830220Z",
+      "target_index": 63,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-75",
+          "source_code": "TN3B-75",
+          "site_name_raw": "Emerald Publising : Emerald Insight",
+          "site_url_raw": "http://www.emeraldinsight.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.fastcompany.com/",
+      "final_url": "https://www.fastcompany.com/",
+      "http_status": 403,
+      "content_type": "text/html;charset=utf-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 775,
+      "error_body_sha256": "a76f955110dd198b1e722a54e49547521b4367b911afb7af6adda4b14d654166",
+      "attempts": 1,
+      "batch_id": "20261129T142220830220Z",
+      "target_index": 64,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-24",
+          "source_code": "TN3B-24",
+          "site_name_raw": "Fast Company",
+          "site_url_raw": "http://www.fastcompany.com/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.ic.gc.ca/eic/site/cipointernet-internetopic.nsf/eng/h_wr00000.html",
+      "final_url": "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Fri, 27 Nov 2026 21:20:32 GMT",
+      "etag": "\"1795814432\"",
+      "byte_count": 75599,
+      "sha256": "6e4b6561767b1e57b67dfcdcbff29a265a0420e807b4d2e0c8a47c5486b02bca",
+      "attempts": 1,
+      "batch_id": "20261129T142220830220Z",
+      "target_index": 65,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-34",
+          "source_code": "TN3E-34",
+          "site_name_raw": "Canadian Intellectual Property Office",
+          "site_url_raw": "http://www.ic.gc.ca/eic/site/cipointernet-internetopic.nsf/eng/h_wr00000.html"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142220830220Z/responses/ised-isde.canada.ca/d2991bcbf260cefa.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://www.idea-triz.com/",
+      "final_url": "https://idea-triz.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"2b717-1fCymbt9D+ztUQPSmy7iXfLdT4M\"",
+      "byte_count": 177943,
+      "sha256": "76e185b52821f8bda4d854079cc91c2251802d3abfb1ffd58b6b1947d4d95d5d",
+      "attempts": 1,
+      "batch_id": "20261129T142220830220Z",
+      "target_index": 66,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-09",
+          "source_code": "JP-09",
+          "site_name_raw": "IDEA Corp. (Mamoru Zenko)",
+          "site_url_raw": "http://www.idea-triz.com/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142220830220Z/responses/idea-triz.com/873869ed199bfa16.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://www.ideou.com/",
+      "final_url": "https://www.ideou.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"sfr:computation:v2:11cf664e3f574792448e4be5a5d62c1a32bc142c8771111365ee626f781038a6:7fc5b72cf0615c23ee697ebd2a7bb754\"",
+      "byte_count": 2919825,
+      "sha256": "9a43cb4041b1da43dd75d0315eb8ac65a3c49a08a6189c37a95ee01f3e5d61c0",
+      "attempts": 1,
+      "batch_id": "20261129T142220830220Z",
+      "target_index": 67,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-21",
+          "source_code": "TN3B-21",
+          "site_name_raw": "IDEO : IDEO U (IDEO University)",
+          "site_url_raw": "http://www.ideou.com/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142220830220Z/responses/www.ideou.com/2aed8e6b596596db.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.ie.nthu.edu.tw/",
+      "final_url": "https://ieem.site.nthu.edu.tw/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Tue, 24 Nov 2026 13:57:09 GMT",
+      "etag": null,
+      "byte_count": 52226,
+      "sha256": "2bf1ea7b4dfc78f9e669b46dd7eb0af31a6778c715e4826fac7a55f001be8185",
+      "attempts": 1,
+      "batch_id": "20261129T142220830220Z",
+      "target_index": 68,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tw/index-tw.jsonl",
+          "historical_record_id": "src-tw-stage3a-html-2024:index:TW-20",
+          "source_code": "TW-20",
+          "site_name_raw": "NTHU (National Tsing Hua University) : IE (Department of Industrial Engineering and Engineering Management)",
+          "site_url_raw": "http://www.ie.nthu.edu.tw/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142220830220Z/responses/ieem.site.nthu.edu.tw/32c7c8bc44551917.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://www.iemtc.com/",
+      "final_url": "http://www.iemtc.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Mon, 18 Aug 2025 15:00:50 GMT",
+      "etag": null,
+      "byte_count": 21920,
+      "sha256": "122a5dd8d3e81a486765f53f32dd41e5b0af73b45d1a341465b842efe10b37e7",
+      "attempts": 1,
+      "batch_id": "20261129T142220830220Z",
+      "target_index": 69,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-07",
+          "source_code": "MY-07",
+          "site_name_raw": "IEM (Institution of Engineers、Malaysia) : TC (Training Centre)",
+          "site_url_raw": "http://www.iemtc.com/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142220830220Z/responses/www.iemtc.com/9cd136e21e9310f3.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
