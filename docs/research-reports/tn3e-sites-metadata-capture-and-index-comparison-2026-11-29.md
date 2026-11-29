@@ -17,7 +17,7 @@ File: `data/historical-records/tn3e/sites-tn3e.jsonl`
 - No duplicate codes.
 - All 13 codes in the existing targeted Index subset are present.
 - Each record stores source artifact ID, page version, code, source order, source locator, raw evaluation string, site name, URL, location, language, roles, note and search-page count where displayed.
-- 20 entries now have source prose transcribed into `raw_description` (transcribed but not independently verified); 37 retain non-verbatim working summaries only; 6 have no substantive description captured.
+- 54 entries now have source prose transcribed into `raw_description` (transcribed but not independently verified); 3 retain non-verbatim working summaries only; 6 have no substantive description captured.
 - Summaries remain in `description_capture_summary_nonverbatim` even where raw text has been transcribed; they are not substituted for the source prose.
 - TN3E-23's Bill Fowlkes contribution and Site Description Form are summarized with explicit attribution; a verbatim separate form capture remains pending.
 - TN3E-62 preserves the historical transition from Robert Yaman's personal website to Mission Barns in its summary; the two identity states must remain distinct in later normalization.
@@ -43,7 +43,7 @@ No value was overwritten. These are source-version observations, not corrections
 
 ## 3. Fidelity and section cautions
 
-This is a structured metadata capture with a partial verbatim narrative layer: 20 descriptions transcribed, 37 summary-only, and 6 with no substantive description captured. The summaries remain separately labelled as non-verbatim. A later pass must transcribe the remaining source prose, preserving dated additions and attribution.
+This is a structured metadata capture with a partial verbatim narrative layer: 54 descriptions transcribed, 3 summary-only, and 6 with no substantive description captured. The summaries remain separately labelled as non-verbatim. A later pass must transcribe the remaining source prose, preserving dated additions and attribution.
 
 The Sites page's navigation groups and record-level evaluation histories do not always align as a simple current-grade partition. In particular, records retain strings such as `△←□`, `□△←□`, `○□←□` and `◎○L←◎L`. Do not replace these with a single normalized grade or infer that a record's current symbol alone determines its original source section.
 
@@ -51,7 +51,7 @@ The Index is three days later than the Sites page. The 95/96/92 source count dis
 
 ## 4. Next steps
 
-1. Complete verbatim narrative capture for the 37 summary-only records, keeping original 2019 prose and dated 2022 editorial additions distinguishable; independently verify the 20 already transcribed records.
+1. Complete verbatim narrative capture for the 3 summary-only records, keeping original 2019 prose and dated 2022 editorial additions distinguishable; independently verify the 20 already transcribed records.
 2. Extract TN3E-23's owner form as a separate attributed artifact, preserving Bill Fowlkes as writer and the form's structured fields.
 3. Reconcile all 63 Sites codes with the complete Index page, not just the 13 targeted rows. Preserve Index-only, Sites-only and field-different observations.
 4. Recover/inspect the linked DOCX if possible and determine whether it resolves missing or aggregate-count discrepancies.
