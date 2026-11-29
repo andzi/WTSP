@@ -1,0 +1,64 @@
+name: Build country-by-country WTSP HTML mirror
+
+on:
+  workflow_dispatch:
+    inputs:
+      country:
+        description: Country team code (JP, CN, MY, RUL, UK, DE)
+        required: true
+        default: "JP"
+        type: choice
+        options: [JP, CN, MY, RUL, UK, DE]
+      batch_size:
+        description: HTML pages per checkpoint (1–10)
+        required: false
+        default: "5"
+
+permissions:
+  contents: write
+
+# Shared with the old broad mirror so this HTML-only workflow supersedes it.
+concurrency:
+  group: ewtsp-path-faithful-mirror
+  cancel-in-progress: true
+
+jobs:
+  mirror-html:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Mirror one country's HTML pages in small durable batches
+        env:
+          EWTSP_COUNTRY: \${{ inputs.country }}
+          EWTSP_HTML_BATCH_SIZE: \${{ inputs.batch_size || '5' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -m py_compile scripts/mirror_ewtsp_html_country.py
+          while true; do
+            set +e
+            python scripts/mirror_ewtsp_html_country.py
+            code=$?
+            set -e
+            git add -A eWTSP-html data/ewtsp-html-mirror docs/research-reports/ewtsp-country-html-mirror-status.md
+            if ! git diff --cached --quiet; then git commit -m "Mirror \${{ inputs.country }} WTSP HTML checkpoint"; fi
+            pushed=0
+            for attempt in 1 2 3; do
+              git pull --rebase origin main
+              if git push origin HEAD:main; then pushed=1; break; fi
+              sleep $((attempt * 10))
+            done
+            if [ "$pushed" -ne 1 ]; then echo "Checkpoint push failed; stopping."; exit 1; fi
+            if [ "$code" -eq 10 ]; then continue; fi
+            if [ "$code" -ne 0 ]; then echo "Country HTML verification incomplete."; exit "$code"; fi
+            break
+          done
