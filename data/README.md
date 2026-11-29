@@ -324,3 +324,8 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - The Index's visible deleted table lists TN3D-73, TN3D-74, TN3D-89, TN3D-104, TN3D-131, TN3D-92 and TN3D-130. The Sites page separately notes TN3D-132 was deleted because it duplicated TN3D-82; this Index/Sites discrepancy remains open.
 - Full row-level Index/Sites datasets are not yet imported. The existing seven TN3D Index and seven Sites records remain targeted cross-reference subsets.
 - See [TN3D source-pair re-access and count audit](../docs/research-reports/tn3d-source-pair-reaccess-and-count-audit-2026-11-29.md).
+
+
+## TN3D full capture checkpoint
+
+The primary TN3D Index's 140 World Catalog entries reconcile to its three section totals (16 ◎ + 38 ○ + 86 □); composite grades are included. Seven separately deleted records sit outside that set. The 223 search hits and 217 grade allocations are earlier, distinct counts. See [TN3D source-pair audit](../docs/research-reports/tn3d-source-pair-reaccess-and-count-audit-2026-11-29.md). Full TN3D Index and Sites datasets are still pending; the existing cross-reference subsets must remain unchanged.
