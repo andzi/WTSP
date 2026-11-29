@@ -137,7 +137,7 @@ report=["# TN3C complete visible source-pair extraction","",f"Extraction timesta
  f"- Duplicate Index codes: {', '.join(idxdup) or 'none'}",
  f"- Duplicate Sites codes: {', '.join(stsdup) or 'none'}","",
  "## Historical count statements retained","",
- "The Index page says Yahoo Japan returned 194 sites. Its displayed evaluation subtotals are 10 ◎ + 26 ○ + 64 □ + 33 △ + 56 irrelevant/neglected = 189. The 12-count excess is unresolved and is not filled by inference.",
+ "The Index page says Yahoo Japan returned 194 sites. Its displayed evaluation subtotals are 3 ◎ + 36 ○ + 78 □ + 70 △ + 19 irrelevant/neglected = 206. The 12-count excess is unresolved and is not filled by inference.",
  "",
  "The extraction counts only visible coded Index rows and named Sites anchors. Differences between Index and Sites are reported as source discrepancies, not silently repaired.","",
  "## Preservation","",
