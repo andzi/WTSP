@@ -26,9 +26,9 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 
 ## Current batch
 
-- Country: Germany (DE)
+- Country: South Korea (KR)
 - Batch size: 5
-- Captured HTML pages: 3
+- Captured HTML pages: 1
 - Remaining in this country queue: 0
 - Failures: 0
 - Unresolved same-country HTML links: 0
@@ -37,8 +37,8 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 
 ## Source record
 
-- Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/
-- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/Index-DE.html, https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/Sites-DE.html
+- Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/
+- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html
 
 ## Failed URLs
 
