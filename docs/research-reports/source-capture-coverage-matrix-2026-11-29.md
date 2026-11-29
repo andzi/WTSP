@@ -81,3 +81,8 @@ The TN3E companion Sites-page code inventory is stored in `data/research-notes/t
 ## TN3E Sites metadata capture and targeted Index comparison
 
 The full code-labelled Sites sequence TN3E-01–TN3E-63 is now represented in `data/historical-records/tn3e/sites-tn3e.jsonl`. Metadata fields were captured for all 63. Narrative fidelity remains partial: 20 raw-description transcriptions (unverified), 37 summary-only records, and 6 without substantive descriptions. The 13-record targeted Index subset is 13/13 code-matched; 10 records match on compared fields and three have differences: TN3E-33 and TN3E-53 trailing slash in URL, TN3E-54 role-label capitalization. The 95/96/92 source count discrepancy remains unresolved. See [TN3E Sites metadata capture and Index comparison](tn3e-sites-metadata-capture-and-index-comparison-2026-11-29.md).
+
+
+## TN3E Index complete rendered-table audit
+
+The primary Index currently renders 63 unique code-labelled rows in four groups: 6 ◎, 21 ○, 30 □ and 6 deleted. These cover TN3E-01–TN3E-63 exactly. The new code inventory is `data/research-notes/tn3e-index-code-inventory.jsonl`; field-level Index transcription is still pending. The 95/96/92 source counts and the unrendered 14 △ + 1 △－ remain unresolved. The earlier 60-row estimate is superseded. See [TN3E Index complete rendered-table audit](tn3e-index-complete-rendered-table-audit-2026-11-29.md).
