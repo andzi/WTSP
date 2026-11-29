@@ -124,6 +124,10 @@ The final Index-TN2A.html and Sites-TN2A.html pages have been found through the 
 
 The original 2F preliminary HTML page has now been recovered at the verified WTSP B3-News2019 URL. It contains all 68 rows: 6 ◎, 11 ○, 27 □ and 24 △. All 68 are captured separately in `data/historical-records/tn2f/preliminary-2f-2019.jsonl`. This artifact assigns no TN2F-## codes, so the historical records retain `original_site_code: null`. The companion DOCX link is visible but the binary remains unacquired. See the TN2F full visible-pair quality report for the relationship between this preliminary survey and the later 44-row Index/Sites pair.
 
+## TN2F preliminary survey — 2020 catalog-folder copy
+
+A second rendering of the preliminary 2F page is stored in the TN2F catalog folder and reports a 2 May 2020 update. Its 68 rows are preserved separately in `data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl`. A rendered-table comparison with the 2019 B3-News version identifies a URL-scheme difference for Ideation International (TN2F preliminary row 4). Raw HTML and DOCX binaries remain unacquired.
+
 ## TN2F full visible source pair
 
 All 44 visible Index rows and 44 matching Sites anchors (TN2F-01 through TN2F-44) have been transcribed into separate historical datasets. The 68-site aggregate includes 24 △ country-worthy candidates that are not displayed in the paired ◎/○/□ World Catalog tables. The visible table sections contain 7 ◎, 10 ○ and 27 □ (44 total), while the top summary says 6 ◎ and 11 ○; both source statements are preserved. Narrative/form transcription and a complete raw-HTML field diff remain partial. See [TN2F full visible-pair import quality report](research-reports/tn2f-full-import-quality-2026-11-29.md).
