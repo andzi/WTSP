@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/andzi/WTSP/blob/main/schemas/cross-catalog-occurrence.schema.json",
+  "title": "WTSP Published Country Index Cross-Catalog Occurrence",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "relationship_id",
+    "relationship_type",
+    "source_artifact_id",
+    "source_url",
+    "source_country_code",
+    "source_component",
+    "source_component_row_order",
+    "external_site_code",
+    "evaluation_raw",
+    "site_name_raw",
+    "site_url_raw",
+    "location_raw",
+    "language_raw",
+    "roles_raw",
+    "related_catalog_codes",
+    "source_note_raw",
+    "site_search_pages_count_raw",
+    "identity_resolution_status",
+    "capture_date",
+    "capture_timestamp",
+    "evidence"
+  ],
+  "properties": {
+    "relationship_id": {
+      "type": "string",
+      "pattern": "^rel-uk-index-(triz|around)-[0-9]{2}$"
+    },
+    "relationship_type": {
+      "const": "published_country_index_external_code_occurrence"
+    },
+    "source_artifact_id": {
+      "const": "src-uk-index-html-2022"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "source_country_code": {
+      "const": "UK"
+    },
+    "source_component": {
+      "type": "string",
+      "enum": [
+        "TRIZ Sites in UK",
+        "Around-TRIZ Sites in UK"
+      ]
+    },
+    "source_component_row_order": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "external_site_code": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evaluation_raw": {
+      "type": "string",
+      "minLength": 1
+    },
+    "site_name_raw": {
+      "type": "string",
+      "minLength": 1
+    },
+    "site_url_raw": {
+      "type": "string",
+      "minLength": 1
+    },
+    "location_raw": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language_raw": {
+      "type": "string",
+      "minLength": 1
+    },
+    "roles_raw": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "related_catalog_codes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_note_raw": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "site_search_pages_count_raw": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "identity_resolution_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "capture_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "capture_timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "evidence": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}
