@@ -114,7 +114,7 @@ def main():
    try:parser.feed(p.read_text(encoding="utf-8",errors="replace"))
    except Exception:continue
    for v in parser.items:
-    if v and not v.startswith(SKIP):
+    if v and not v.startswith(SKIP) and "_linked-assets/" not in v:
      x=norm(urljoin(u,v))
      if branch(x) and x not in mapping:missing.add((u,x))
  sm_missing=sorted(set(seeds)-set(s["records"]))
