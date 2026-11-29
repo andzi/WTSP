@@ -18,7 +18,7 @@ The companion Sites page opens on the primary `www.osaka-gu.ac.jp` host and expo
 - original descriptions and later editor notes;
 - owner-contributed form material (notably TN3E-23, submitted by Bill Fowlkes, site owner).
 
-The highest code observed is TN3E-63. This is a useful companion source for investigating records not exposed by the Index page's browser-readable rendering. It does not by itself prove that every record implied by the Index's 95/96/92 count statements is present.
+The code-labelled records have now been inventoried in source order as TN3E-01 through TN3E-63: 63 rows, 63 unique codes, no gaps in the code sequence. All 13 codes in the existing targeted Index subset occur in this inventory. This is a code-presence inventory only; it does not yet transcribe or validate every row's metadata, and it does not prove that every record implied by the Index's 95/96/92 count statements is present.
 
 ## 2. Version relationship and limits
 
@@ -37,7 +37,7 @@ Registered the source as:
 - Source-register entry: S64
 - Source URL: the primary Sites-TN3E page linked above.
 
-The existing 13-record TN3E targeted Index subset remains unchanged. No site descriptions were copied wholesale into the repository during this access check.
+The 63-code inventory is stored at `data/research-notes/tn3e-sites-code-inventory.jsonl`. Validation confirms 63 rows, 63 unique codes, exact sequential coverage TN3E-01–TN3E-63, and 13/13 existing targeted Index codes present. Each inventory row is explicitly marked `full_field_capture_status: pending`; this is not a full historical Index or Sites dataset. The existing 13-record TN3E targeted Index subset remains unchanged. No site descriptions were copied wholesale into the repository during this access check.
 
 ## 4. Next steps
 
