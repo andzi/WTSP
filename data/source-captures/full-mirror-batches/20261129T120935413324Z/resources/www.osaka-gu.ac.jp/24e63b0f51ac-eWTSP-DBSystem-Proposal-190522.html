@@ -1,0 +1,808 @@
+<!DOCTYPE html PUBLIC "-//w3c//dtd html 4.0 transitional//en">
+<html>
+<head>
+<meta http-equiv="Content-Type"
+ content="text/html; charset=iso-8859-1">
+<meta name="Author" content="Toru Nakagawa">
+<meta name="GENERATOR"
+ content="Mozilla/4.7 [ja] (Win98; I) [Netscape]">
+<title>Proposal of the WTSP Database System (May 24, 2019, Toru Nakagawa)</title>
+<link href="../../eforum/eTRIZHPStyle.css" rel="stylesheet" type="text/css">
+<link href="../../eTRIZHPStyle.css" rel="stylesheet" type="text/css">
+<style type="text/css">
+<!--
+p.MsoNormal {
+margin:0mm;
+margin-bottom:.0001pt;
+text-indent:10.0pt;
+line-height:120%;
+layout-grid-mode:char;
+font-size:10.5pt;
+font-family:"Century","serif";
+}
+span.msoIns {
+text-decoration:underline;
+text-underline:single;
+color:teal;
+}
+-->
+</style>
+</head>
+<body bgcolor="#FFFFFF">
+<p><a name="Top"></a></p>
+<table width="100%"  border="0" cellpadding="5">
+  <tr>
+    <td valign="top" class="style10bBK"><img src="../../Item2.GIF"  
+ height="15" width="15" align="texttop">&nbsp; WTSP Database System: Proposal</td>
+    <td rowspan="4"><p align="center"><img src="../TRIZSites-Logo-Q-171125.gif" width="327" height="179"></p>
+      <p align="center"><img src="../../eforum/e2017Forum/eNaka-WorldTRIZSitesProject2017/Banner-WorldTRIZSitesProject.png" width="204" height="53"></p></td>
+  </tr>
+  <tr>
+    <td class="style14bR"><p class="style12bR">Proposal of the WTSP Database System  for the World TRIZ-related Sites Project (WTSP) </p></td>
+  </tr>
+  <tr>
+    <td class="style12bR"><blockquote>
+      <p>      Toru Nakagawa (WTSP Project Leader, OGU),<br>
+May 21, 2019 </p>
+    </blockquote></td>
+  </tr>
+  <tr>
+    <td class="style10sBK"><p>Posted:&nbsp; May 24,  2019; Updated Nov. 20, 2020</p></td>
+  </tr>
+</table>
+<p align="right" class="style9sG">For going to Japanese&nbsp;pages, press&nbsp;<a
+ href="../../../WTSP/WTSP-DBSystem/WTSP-DBSystem-Proposal-190524.html"><img src="../../Jap.GIF"
+ hspace="5"  
+ style="border: 0px solid ; height: 16px; width: 24px;"  alt=""
+ align="absmiddle" width="24" height="16" border="0"></a><a
+ href="../../../WTSP/WTSP-B2-News2018-index.html"></a><a
+ href="../../../WTSP/WTSP-B2-News2018/WTSP-Trial-Japan1-180125.html"></a><a
+ href="../../../WTSP/WTSP-index.html"></a><a
+ href="../../../jforum/2017Forum/Naka-WorldTRIZSitesProject2017/Naka-WTSP-Invitation-171207.htm"></a><a
+ href="../../../jforum/2017Forum/Naka-TFC2016-PersonalReport/Naka-TFC2016-Report-170206.htm"></a><a
+ href="../../jforum/2017Forum/Naka-TFC2016-PersonalReport/Naka-TFC2016-Report-170206.htm"></a><a
+ href="../../jforum/2013Forum/ETRIATFC2013/ETRIATFC2013-NakaReport-131109.htm"></a><a
+ href="../../jforum/2013Forum/JapanTRIZSymp2013/JapanTRIZSymp2013-NakaReport-131107.htm"></a><a
+ href="../../jforum/2011Forum/TRIZSymp2011Rep/jTRIZSymp2011RepTN.html"></a>buttons.&nbsp;</p>
+<p class="style12bR" style="font-family: Century;"><span class="style12bBL" style="font-family: Century;"><img src="../../Item2.GIF" width="15" height="15"> Editor's Note (Toru Nakagawa, Nov. 20, 2020)</span></p>
+<blockquote class="style10sBL">
+  <p>This proposal was not chosen for actual implementation because of practical reasons (see e.g. <a href="../eWTSP-B3-News2019/eWTSP-News2019-NewStrategy-190725.html"><img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a> (Jul. 25, 2019)).&nbsp; Nebertheless, the Multiple Sets of Indexing Systems written in Section 2 (and its detailed document&nbsp;<a href="eWTSP-CatalogSystem-IndexSchemes.html"><img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a>) are chosen to be used fully in the WTSP Catalog System.&nbsp; See WTSP (A4) Guidelines <a href="../eWTSP-A4-Guidelines.html"><img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a>.</p>
+  <p>&nbsp;</p>
+</blockquote>
+<p class="style12bR" style="font-family: Century;"><img src="../../Item2.GIF" width="15" height="15"> Editor's Note (Toru Nakagawa, May 23, 2019)</p>
+<blockquote>
+  <p class="style10sG">This is an important proposal for our World TRIZ-related Sites Project (WTSP).&nbsp; <br>
+  Yesterday, May 22, 2019, I finished writing this proposal and sent it to over 70 WTSP Members with the email saying:</p>
+  <blockquote>
+    <p class="style10sG">Dear WTSP Members, This is my proposal to you concerning to the PS in my last email (on May 17, 2019). </p>
+    <blockquote>
+      <p class="style10sG">PS:     Since we are going to cover various 'TRIZ-related Sites     in a wider sense', we will encounter many sites interesting     and useful in different aspects.     <br>
+     &nbsp;&nbsp;&nbsp; How widely should we cover them?     <br>
+    &nbsp;&nbsp;&nbsp; How can we classify them?     <br>
+   &nbsp;&nbsp;&nbsp; How can we arrange them?     <br>
+  &nbsp;&nbsp;&nbsp; Which criteria should we have in selecting and evaluating them?     ...     <br>
+  These are the questions we have from the beginning.     At the current stage of starting the '3rd round' survey     with broader keywords, we now need to face with these questions.     </p>
+      <p class="style10sG">I am going to find solutions to these problems in two basic     approaches.     <br>
+      One is a practical bottom-up approach, where we meet many     different sites and handle them one by one, as I am doing     in the '3rd round' surveys.     <br>
+      The other is a systematized top-down approach, where we     need to think various schemes/frameworks of categorization.     Concerning to the scopes in different methodologies, for example,     we should list up various methodologies and try to     categorize/classify them first.     This approach needs trials and discussions in the WTSP project.     
+      I have been thinking about this approach for a couple of months,     and got a basic idea in early April.     </p>
+      <p class="style10sG">In a separate page (of &quot;TRIZ Home Page in Japan&quot;), I will describe my proposal, with the hope     that our WTSP Catalogs will become a handy and useful WTSP     Database.     (Please give me a couple of days.) </p>
+    </blockquote>
+    <p class="style10sG">I have just finished writing a full proposal and   attach it here with 4 PDF files and a Gif image. </p>
+    <p class="style10sG">I am proposing to build &quot;WTSP Database System&quot; as shown in the Gif   image.   <br>
+    It accepts the description of individual Web sites in a   standard format, containing the answers in the aspects of   Location, Language, Role, Application phase, Application   fields, Methods, and Evaluation.   <br>
+    The key to our system is these Multiple sets of Indexing   Schemes from the aspects mentioned above. </p>
+    <p class="style10sG">Then the WTSP Database System can generate WTSP Indexes   and WTSP Catalogs in various ways of hierarchical   classification and arrangements, as specified by the   control input.   <br>
+    It also serves as an on-line Query System using the   same mechanism of hierarchical classification. </p>
+    <p class="style10sG">I tried to write down the proposal conceptually in detail   so that software professionals can implement the   solution.<br>
+I wish some of you and you company would generously   implement this proposal of WTSP Database System. </p>
+    <p class="style10sG">Having the WTSP Database System, we will be able to   concentrate our efforts to survey and describe good   Web sites in TRIZ and relevant methodologies.   Such survey and description of Web sites need to be done   by the collaboration of WTSP Members and many other   TRIZ colleagues. </p>
+    <p class="style10sG">Please take a look at the Figure and read the Proposal. I am going to post this Proposal in TRIZ Home Page in Japan   in a few days. <br>
+    Looking forward to your comments and collaborations, <br>
+    Best wishes, Toru </p>
+  </blockquote>
+  <p class="style10sG">Here I am posting the full set of my proposal, in HTML and in PDF. </p>
+  <p class="style10sG"><a name="Contents"></a>&nbsp; </p>
+  <p class="style10bR">Table of Contents:</p>
+  <blockquote>
+    <p class="style10bBL">Proposal of the WTSP Database System  for the World TRIZ-related Sites Project (WTSP)&nbsp; &nbsp;==&gt; PDF <a href="eWTSP-DBSystem-Proposal-190522.pdf"><img src="../../EnglPDF.GIF" width="33" height="16" hspace="2" border="0" align="absmiddle"></a></p>
+    <p class="style10sBL"><a href="#Summary">Summary:</a></p>
+    <p class="style10sBL"><a href="#Structure">1.&nbsp; Overall  Structure of the WTSP Database System</a></p>
+    <p class="style10sBL"><a href="#IndexScheme">2.&nbsp; Multiple  Sets of Indexing Schemes</a></p>
+    <p class="style10sBL"><a href="#SiteDescription">3. Description of Individual Sites</a></p>
+    <blockquote>
+      <p class="style10sBL">3.1&nbsp;  Description of Individual Sites at the early stages<br>
+        3.2 Description of Individual Sites at the Editing stage just before  Registration in the WTSP DB System</p>
+    </blockquote>
+    <p class="style10sBL"><a href="#SiteDB">4.&nbsp; Structure  of the WTSP Database of TRIZ-related Sites</a></p>
+    <blockquote>
+      <p class="style10sBL">4.1&nbsp;  Registration of Data of Individual Sites<br>
+        4.2&nbsp; Index Table of all the TRIZ-related  Sites Stored in the Database</p>
+    </blockquote>
+    <p class="style10sBL"><a href="#Usage">5.&nbsp; Usage of  the WTSP Database System:&nbsp; Site Search  and Building WTSP Catalogs</a></p>
+    <blockquote>
+      <p class="style10sBL">5.1&nbsp; Users&rsquo;  Needs to use the WTSP Catalogs and the WTSP Database System<br>
+        5.2&nbsp; Usage of WTSP Database System as a  WTSP Query System<br>
+        5.3&nbsp; Usage of WTSP Database System as the  WTSP Catalog Generator</p>
+    </blockquote>
+    <p class="style10sBL"><a href="#IndexingSystem">6.&nbsp; Database  Indexing System:&nbsp; The Core Mechanism of  the WTSP Database System</a></p>
+    <blockquote>
+      <p class="style10sBL">6.1&nbsp; Use of the Database Indexing System for  Answering to Queries<br>
+        6.2&nbsp;  Mechanism of Hierarchically-classifying Indexing System</p>
+    </blockquote>
+    <p class="style10sBL"><a href="#Implementation">7.&nbsp; Implementation of the Present Proposal and  Possible Effects</a></p>
+    <blockquote>
+      <p class="style10sBL">7.1&nbsp; Implementation of the Present Proposal<br>
+        7. 2&nbsp;  Possible Effects of the Present Proposal</p>
+    </blockquote>
+    <p class="style10sBL"><a href="#Attached">Note:&nbsp;&nbsp;Subsequent pages and files: </a>  </p>
+  </blockquote>
+</blockquote>
+<p class="style10sG">&nbsp;</p>
+<table width="100%" border="1" cellspacing="1" cellpadding="3">
+  <tr class="style9sBL">
+    <td><p><a href="#Top">Top of this page</a></p></td>
+    <td><a href="#Contents">Table of Contents</a></td>
+    <td><p><a href="#Summary">Summary</a></p></td>
+    <td><p><a href="#Structure">Structure</a></p></td>
+    <td><p><a href="#IndexScheme">Indexing Schemes</a></p></td>
+    <td><p><a href="#SiteDescription">Site Description</a></p></td>
+    <td><p><a href="#SiteDB">Site Database</a></p></td>
+    <td><p><a href="#Usage">Usage</a></p></td>
+    <td><p><a href="#IndexingSystem">Indexing System</a></p></td>
+    <td><p><a href="#Implementation">Implementation</a></p></td>
+    <td><a href="eWTSP-DBSystem-Proposal-190522.pdf">PDF <img src="../../EnglPDF.GIF" width="33" height="16" hspace="2" border="0" align="absmiddle"></a></td>
+    <td>&nbsp;</td>
+    <td>Japanese page <a
+ href="../../../WTSP/WTSP-DBSystem/WTSP-DBSystem-Proposal-190524.html"><img src="../../Jap.GIF"
+ hspace="5"  
+ style="border: 0px solid ; height: 16px; width: 24px;"  alt=""
+ align="absmiddle" width="24" height="16" border="0"></a></td>
+  </tr>
+</table>
+<br>
+<table width="100%" border="1" cellspacing="1" cellpadding="3">
+  <tr class="style9sBL">
+    <td><p><a href="eWTSP-DBSystem-Proposal-190522.html">WTSP DB System Proposal <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p><a href="eWTSP-DBSystem-Figure-190518.pdf">Figure <img src="../../EnglPDF.GIF" width="33" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p><a href="eWTSP-CatalogSystem-IndexSchemes.html">Indexing Schemes <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p><a href="eWTSP-DBSystem-SiteRegForm-190522.pdf">Site Registration Form <img src="../../EnglPDF.GIF" width="33" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p>&nbsp;</p></td>
+    <td><p>&nbsp;</p></td>
+    <td><p>&nbsp;</p></td>
+    <td><p>&nbsp;</p></td>
+  </tr>
+</table>
+<p>&nbsp;</p>
+<hr>
+<p><a name="Paper" id="Paper"></a>&nbsp;</p>
+<blockquote>
+  <p align="center" class="style12bR">Proposal of  the WTSP  Database System <br>
+    for the World TRIZ-related Sites Project (WTSP)</p>
+  <p align="center" class="style12bR">Toru Nakagawa  (WTSP Project Leader, OGU)<br>
+    May 21, 2019</p>
+  <p align="center" class="style12bR">&nbsp;</p>
+</blockquote>
+<h2 class="style12bR"><a name="Summary"></a> </h2>
+<h2 class="style12bR">Summary:</h2>
+<blockquote>
+  <p class="style10sBK">Our WTSP project has  been working to survey useful and important TRIZ-related Web sites in the world  and to accumulate the descriptions of individual sites.&nbsp; And we now expect several hundred of sites to  be included in the World WTSP Catalogs and even more in various Country WTSP  Catalogs together.&nbsp; </p>
+  <p class="style10sBK">Thus we need to  consider and design how widely we should include various TRIZ-related sites,  what kind of criteria we should use in selecting and evaluating the sites, how  we can classify and arrange such sites in our Catalogs, etc.&nbsp; Furthermore, our questions are: what are the desires  of users who would use our WTSP Catalogs? and how can we provide our Catalogs  in the form suitable for the users?</p>
+  <p class="style10sBK">Considering these  questions, we get <span class="style10bBK">the following findings</span>:</p>
+  <blockquote>
+    <p class="style10sBK">(a) People want to  find useful/reliable TRIZ-related Web sites from <span class="style10bBK">various aspects of their own  interests.</span></p>
+    <p class="style10sBK">(b) Such aspects may  include: Location country, Description language, Type or role of the site,  Application phase, Application fields, Methods, Importance and evaluation of  sites, etc. </p>
+    <p class="style10sBK">(c) Users sometimes  want to have a limited number of recommended sites by their input of queries,  while some other times to take a close look of Catalogs of many recommended  sites arranged in some systematic manner.</p>
+    <p class="style10sBK">(d) Categorization  and ordering of sites need to be done in various ways as the users specify in  their own ways of using multiple aspects.&nbsp;  Thus the WTSP system should be flexible to output the sites in any  specified and hierarchical ways of categorization and ordering. </p>
+    <p class="style10sBK">(e) For responding  such users&rsquo; inquiries, individual sites need to have information concerning to  such various aspects.</p>
+    <p class="style10sBK">(f) And for making  the site information consistent, the scheme of categorization in each aspect  should be set beforehand, in a way systematic yet practical for actual use. </p>
+    <p class="style10sBK">(g) For making the  overall WTSP system flexible and easy to maintain, we assume a flat database of  individual site descriptions and a flexible and powerful system for handling  multiple categorization schemes to set up the indexes of sites as specified by  the users. </p>
+    <p class="style10sBK">(h) Thus, we should  build the <span class="style10bBK">WTSP Database System</span>, where the Database Indexing System serves at  the core to handle multiple sets of Indexing Schemes for displaying the data of  the WTSP sites according to the user&rsquo;s specification while keeping the database  of the WTSP TRIZ-related sites stable.</p>
+    <p class="style10sBK">(i) In this manner,  once the WTSP Database System is built, the WTSP project may concentrate its  efforts for surveying the sites, describing their introductions, registering them,  and update them whenever necessary. </p>
+    <p class="style10sBK">(j) According to  this proposal, the WTSP Catalogs we originally planned turn into handy and  powerful WTSP Database System of referring to the TRIZ-related Web sites (in a  wider sense) in the world.&nbsp; It can be  used on-line for referring sites and for generating customized WTSP Catalogs  and also off-line for making standard sets of WTSP Catalogs at the World and  Country levels. </p>
+  </blockquote>
+  <p class="style10sBK">The proposed  structure of the WTSP Database System is illustrated in <span class="style10bBK">Fig. 1</span>, and is  explained in the text below. </p>
+  <p class="style10sBK">&nbsp;</p>
+  <p><a name="Structure"></a> </p>
+</blockquote>
+<p class="style12bR">1.&nbsp; Overall Structure of the WTSP Database System</p>
+<blockquote>
+  <p class="style10sBK"><span class="style10bBK">See Fig. 1&nbsp; Structure of the  WTSP Database System</span><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  (Proposal by Toru Nakagawa Apr. 29, 2019; Minor revision&nbsp; May 18, 2019)</p>
+  <p class="style10sBK">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ref. &nbsp;&nbsp;<span class="style10sBL">eWTSP-DBSystem-Figure-190518.pdf</span>&nbsp; <a href="eWTSP-DBSystem-Figure-190518.pdf"><img src="../../EnglPDF.GIF" width="33" height="16" hspace="2" border="0" align="absmiddle"></a>&nbsp;<span class="style10sBL"> (File name changed.&nbsp; TN, May 23, 2019)</span></p>
+  <p align="center">&nbsp;</p>
+  <p align="center"><img src="eWTSP-DBSystem-Figure-190522 .gif" width="729" height="952"></p>
+</blockquote>
+<p class="style12bR"><a name="IndexScheme"></a> </p>
+<p class="style12bR">2.&nbsp; Multiple Sets of Indexing Schemes</p>
+<blockquote>
+  <p class="style10sBK"><span class="style10bBK">Indexing Scheme</span> means a system of categories in one aspect of users&rsquo; interest.&nbsp; </p>
+  <p class="style10sBK">We should have  multiple sets of Indexing Schemes corresponding to various aspects from which  users want to see.<br>
+    We should set up such aspects independent from each other and covering most of  users&rsquo; needs as the whole.</p>
+  <p class="style10sBK">In each aspect, we  should have <span class="style10bBK">a system of categories</span> (or answers to users&rsquo; questions) in which we  can characterize and classify the individual sites.&nbsp; Each category should be clear in the meaning,  should be distinguishable from other categories, while all the categories as a  whole can cover the full range of views in the aspect.&nbsp; </p>
+  <p class="style10sBK">A flat system of  categories, i.e., a single level of category system, is easier to handle.&nbsp; However, using sub-categories is often useful  for practice, for characterizing the sites in some more detail or for grouping some  sub-categories into a category.&nbsp;  Two-level category system is often needed/used in practice. </p>
+  <p class="style10sBK"><span class="style10bBK">Defining the aspects  and defining the system of categories</span> in each aspect appropriately are very  important.&nbsp; If such definitions are poor  or instable, it is difficult for us to characterize individual sites properly;  any mistakes (due to misunderstanding) and any changes afterward would cause a  lot of confusions in building the WTSP Database and in using the outputs of the  WTSP DB System. </p>
+  <p class="style10sBK">We should always be  prepared for multiple answers by individual WTSP sites and also missing answer. <br>
+    For example, the aspect of Location Country and aspect of Description Language  for a site seem to be clear and unique, you may think.&nbsp; But various sites are operated in multiple  countries and in multiple languages (e.g., Amazon sites in many countries and  in different languages in each site, a consulting firm working in many  countries, an international conference held at different countries year after  year, etc.).&nbsp; The site location is sometimes  not shown explicitly (e.g., domain names with .com and @google.com can be used  by any site located at any country in the world.</p>
+  <p class="style10sBK">Multiple answers of  each aspect are more common in the cases of aspects of Roles of sites,  Application phases, Application fields, and Methods.&nbsp; For example, a Web site is operated by a TRIZ  developer company who develops software tools, develops new methods, gives  seminars and consultations, delivers TRIZ information actively and publicly,  teaches at universities, etc.&nbsp; Thus the  Web site has multiple answers to the question of Roles of the site.&nbsp; </p>
+  <p class="style10sBK">With all these  understandings, the present proposal has defined the Multiple sets of Indexing  Schemes.&nbsp; Their main concepts are shown  in Table 1, while their full details in the .xlsx file attached : eWTSP-IndexingSchemes-190518.xlsx  .  </p>
+  <blockquote>
+    <p class="style10sBK"><span class="style10bBK">&nbsp;&nbsp; Table  1.&nbsp; Concepts of Multiple sets of Indexing  Schemes<br>
+    </span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span class="style10bBL">See details in a separate <a href="eWTSP-CatalogSystem-IndexSchemes.html">HTML page&nbsp;&nbsp; <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></span> (posted May 24, 2019)</p>
+  </blockquote>
+  <table width="95%" border="1" align="center" cellpadding="5" cellspacing="1">
+    <tr class="style10bBK">
+      <td width="88" valign="top"><p align="center" class="style10bBK">Scheme</p></td>
+      <td width="104" valign="top"><p align="center" class="style10bBK">Aspect</p></td>
+      <td width="478" valign="top"><p align="center" class="style10bBK">Note</p></td>
+    </tr>
+    <tr>
+      <td width="88"><p class="style10sBK">Scheme A</p></td>
+      <td width="104" class="style10bBK"><p class="style10bBK">Location</p></td>
+      <td width="478"><p class="style10sBK">The 'Location' intends    to locate the site in terms of countries, in the form of Region-Country.&nbsp; Use the Country code which are used to    specify URL. Should be prepared for multiple answers and missing answer.&nbsp; </p></td>
+    </tr>
+    <tr>
+      <td width="88"><p class="style10sBK">Scheme B</p></td>
+      <td width="104" class="style10bBK"><p class="style10bBK">Language</p></td>
+      <td width="478"><p class="style10sBK">Language(s) used in the    site itself are to be shown here.&nbsp;    Multiple answers should be expected in this scheme, because some sites    are operated in multiple languages.&nbsp; </p></td>
+    </tr>
+    <tr>
+      <td width="88"><p class="style10sBK">Scheme C</p></td>
+      <td width="104" class="style10bBK"><p class="style10bBK">Roles</p></td>
+      <td width="478"><p class="style10sBK">Roles of the sites (or    roles of the site owners) are to be shown here.&nbsp; Multiple answers need to be expected both    in the main categories and in the sub-categories.&nbsp; </p></td>
+    </tr>
+    <tr>
+      <td width="88"><p class="style10sBK">Scheme D</p></td>
+      <td width="104" class="style10bBK"><p class="style10bBK">Application phases</p></td>
+      <td width="478"><p class="style10sBK">Along the process of    problem solving (in a general sense), the phase(s) of interests are to be    shown here.&nbsp; Answers may be generic or    specific. <br>
+        Multiple answers need to be expected both in the main categories and in the    sub-categories.&nbsp;&nbsp; </p></td>
+    </tr>
+    <tr>
+      <td width="88"><p class="style10sBK">Scheme E</p></td>
+      <td width="104" class="style10bBK"><p class="style10bBK">Application fields</p></td>
+      <td width="478"><p class="style10sBK">Fields of application    are categorized here.&nbsp; Answers may be    generic or specific. <br>
+        Multiple answers need to be expected both in the main categories and in the    sub-categories.</p></td>
+    </tr>
+    <tr>
+      <td width="88"><p class="style10sBK">Scheme F</p></td>
+      <td width="104" class="style10bBK"><p class="style10bBK">Methods</p></td>
+      <td width="478"><p class="style10sBK">Various methods to be    applied in each stage of problem solving.&nbsp;    Methods are listed here in generic terms instead of names of    individual methods. <br>
+        Answers may be generic or specific. <br>
+        Multiple answers need to be expected both in the main categories and in the    sub-categories.&nbsp;&nbsp; </p></td>
+    </tr>
+    <tr>
+      <td width="88"><p class="style10sBK">Scheme X</p></td>
+      <td width="104" class="style10bBK"><p class="style10bBK">Evaluation</p></td>
+      <td width="478"><p class="style10sBK">Final evaluation of    individual sites are shown here in the 5 grades.&nbsp; The answer should be either one of the 5    grades shown in the 'Main-category column'.</p></td>
+    </tr>
+  </table>
+  <p>&nbsp;</p>
+  <p class="style10sBK">All the details of  these <span class="style10sBL">Indexing Schemes should be discussed further and revised</span> as soon as  possible, because they have to be used in the description of individual  sites.&nbsp; </p>
+  <p><a name="SiteDescription"></a> </p>
+</blockquote>
+<p class="style12bR">3. Description of Individual  Sites</p>
+<blockquote>
+  <p class="style10sBK">Description of  individual sites is the source document for our WTSP Catalogs (or WTSP Database  System), and<br>
+    the WTSP project members pay most of their efforts for surveying Web sites  worthy/suitable to include in our system and for describing them appropriately.</p>
+  <p class="style10sBK">Thus <span class="style10bBK">specifying how  to describe individual sites</span> is very important in our project.&nbsp; <br>
+    We need to think about how to describe site during our early stages of survey/evaluation/description/editing  process and during the later stages of registration/usage process in the WTSP  Database System.&nbsp; </p>
+  <p class="style10sBK"><span class="style10bBK">In the earlier stages</span>,  i.e., while surveying, evaluating, describing, and editing process, we would  like to describe individual sites in an easy and relaxed way, adding  information step by step as we understand the site and recognize the importance  of the site in our WTSP Catalogs. We should note that at these stages many  people are working in parallel, more or less separately, with multiple survey  results. Thus using our Bitrix24 platform, i.e., a groupware system where many  people can work in parallel on Cloud, must be a good choice. </p>
+  <p class="style10sBK">On the other hand,<span class="style10bBK"> at the final stages</span>, i.e., registering and using the described sites in our  WTSP System, we should have thorough information about the individual sites  described in a fixed/standard format.&nbsp;  For the integrity of the WTSP Database System, some WTSP members should  construct/maintain and operate the database of the sites consistently.&nbsp; &nbsp;</p>
+  <p class="style10bR">3.1&nbsp; Description of Individual Sites at the early  stages </p>
+  <p class="style10sBK">The information we  need to have for each site is described in an informal way in Fig. 1.&nbsp; The contents of information about the sites  we need in the earlier stages are explained in Table 2. &nbsp; Such information, however, &nbsp;may be written in a relaxed format (such as in  the MS Word) and may be added/refined step by step.  </p>
+  <p class="style10bBK">Table 2.&nbsp; Contents of  information to be described about Individual Sites in the earlier stages</p>
+  <table width="95%" border="1" align="center" cellpadding="5" cellspacing="1">
+    <tr>
+      <td width="197" valign="top"><p class="style10bBK">Main items</p></td>
+      <td width="180" valign="top"><p class="style10bBK">sub-items</p></td>
+      <td width="293" valign="top"><p class="style10bBK">explanation</p></td>
+    </tr>
+    <tr>
+      <td width="197" rowspan="3" valign="top"><p class="style10sBK">(1) <span class="style10bBK">Basic Information</span></p></td>
+      <td width="180" valign="top"><p class="style10sBK"><span class="style10bBK">Site name&nbsp;&nbsp;</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ##</p></td>
+      <td width="293" valign="top"><p class="style10sBK">Name or title of the    site as given by the site owner</p></td>
+    </tr>
+    <tr>
+      <td width="180" valign="top"><p class="style10sBK"><span class="style10bBK">Site domain URL</span>&nbsp;&nbsp; ##</p></td>
+      <td width="293" valign="top"><p class="style10sBK">URL of the site domain,    for accessing in the Internet</p></td>
+    </tr>
+    <tr>
+      <td width="180" valign="top"><p class="style10sBK">Single-line site    description&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; #</p></td>
+      <td width="293" valign="top"><p class="style10sBK">Desirable to write for    complementing the site name</p></td>
+    </tr>
+    <tr>
+      <td width="197" rowspan="7" valign="top"><p class="style10sBK">(2) <span class="style10bBK">Answers to the    Indexing Schemes</span></p>
+        <p>&nbsp;</p>
+        <p>&nbsp;</p>
+        <p class="style10sBK">&nbsp; (See details in <br>
+        <a href="eWTSP-CatalogSystem-IndexSchemes.html">HTML page&nbsp;&nbsp; <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a>      )</p></td>
+      <td width="180" valign="top"><p class="style10sBK">A. Location&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ##</p></td>
+      <td width="293" valign="top"><p class="style10sBK">Country of the site    location.&nbsp; Sometimes multiple    locations. Sometimes unknown.</p></td>
+    </tr>
+    <tr>
+      <td width="180" valign="top"><p class="style10sBK">B. Language&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ##</p></td>
+      <td width="293" valign="top"><p class="style10sBK">Language used in the    site.&nbsp; Sometimes multiple languages.</p></td>
+    </tr>
+    <tr>
+      <td width="180" valign="top"><p class="style10sBK">C. Role&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ##</p></td>
+      <td width="293" valign="top"><p class="style10sBK">Roles of the site/site    owner.&nbsp; Maybe multiple answers.&nbsp; Desirable at the early stage.</p></td>
+    </tr>
+    <tr>
+      <td width="180" valign="top"><p class="style10sBK">D. Application phase <br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; #</p></td>
+      <td width="293" valign="top"><p class="style10sBK">Phases of problem    solving (in a general sense).&nbsp; May be    filled later. </p></td>
+    </tr>
+    <tr>
+      <td width="180" valign="top"><p class="style10sBK">E. Application fields<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; #</p></td>
+      <td width="293" valign="top"><p class="style10sBK">Fields of    application/work.&nbsp; May be filled later.</p></td>
+    </tr>
+    <tr>
+      <td width="180" valign="top"><p class="style10sBK">F. Methods&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; #</p></td>
+      <td width="293" valign="top"><p class="style10sBK">Methods applied in    various phases.&nbsp; May be filled later.</p></td>
+    </tr>
+    <tr>
+      <td width="180" valign="top"><p class="style10sBK">X. Evaluation&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ##</p></td>
+      <td width="293" valign="top"><p class="style10sBK">Desirable to evaluate in    the early stage of surveying, because we want to make more efforts on highly-    evaluated sites instead of poorly-evaluated ones.&nbsp; <br>
+        Some relaxed ways of writing uncertain/tentative/intermediate evaluation are    acceptable in practice.</p></td>
+    </tr>
+    <tr>
+      <td width="197" valign="top"><p class="style10sBK">(3) <span class="style10bBK">Description of the    site</span></p></td>
+      <td width="180" valign="top"><p class="style10sBK">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; #</p></td>
+      <td width="293" valign="top"><p class="style10sBK">Brief introduction of    the site, in 5 - 10 lines, in a free format.&nbsp;    Answers in (2) can support (3).&nbsp;&nbsp;&nbsp; </p></td>
+    </tr>
+    <tr>
+      <td width="197" valign="top"><p class="style10sBK">(4) Full description of    the site</p></td>
+      <td width="180" valign="top"><p class="style10sBK">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (#)</p></td>
+      <td width="293" valign="top"><p class="style10sBK">Optional.&nbsp; Desirable only for highly evaluated sites. Getting    support by the site owner may be desirable. </p></td>
+    </tr>
+    <tr>
+      <td width="197" rowspan="4" valign="top"><p class="style10sBK">(5)<span class="style10bBK"> Information source</span></p></td>
+      <td width="180" valign="top"><p class="style10sBK">Tentative site code&nbsp; ##</p></td>
+      <td width="293" valign="top"><p class="style10sBK">For identifying the site    in some survey report.&nbsp; May be written    in any style. </p></td>
+    </tr>
+    <tr>
+      <td width="180" valign="top"><p class="style10sBK">Author and date&nbsp;&nbsp;&nbsp; ##</p></td>
+      <td width="293" valign="top"><p class="style10sBK">The person responsible    for this site description, and date of description</p></td>
+    </tr>
+    <tr>
+      <td width="180" valign="top"><p class="style10sBK">Description note&nbsp;&nbsp;&nbsp;&nbsp; #</p></td>
+      <td width="293" valign="top"><p class="style10sBK">Write about the stage of    description/revision, and any remarks for future work, etc.</p></td>
+    </tr>
+    <tr>
+      <td width="180" valign="top"><p class="style10sBK">Source file&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; #</p></td>
+      <td width="293" valign="top"><p class="style10sBK">Show the document&nbsp; (such as the file name) which contains this    description.</p></td>
+    </tr>
+  </table>
+  <blockquote>
+    <p class="style10sBK">Note:&nbsp; ##:&nbsp;  Must describe this item, at the early stage of describing.<br>
+     &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; #:&nbsp;&nbsp; Must describe this item, possibly at some  later stage of describing<br>
+     &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (#):&nbsp;&nbsp; Optional.&nbsp;  Desirable only for highly evaluated sites.&nbsp; </p>
+    <p class="style10sBK">&nbsp;</p>
+  </blockquote>
+  <p class="style10bR">&nbsp;3.2 Description of Individual Sites at the  Editing stage just before Registration in the WTSP DB System</p>
+  <p class="style10sBK">For the purpose of  reliable and consist site descriptions inside the WTSP Database System, we have  to edit the description of individual sites in the standard format.&nbsp; This editing process must be done by WTSP  members instead of the computer software.&nbsp;  The manuscripts of site descriptions, sometimes written by different  persons on the same site, should be edited into a final revised form for the  registration.&nbsp; Thus the work need to be  done by persons who would visit the site, can read the site sometimes written  in languages other than English, and have enough background knowledge to  evaluate the usefulness and importance of the site. &nbsp;This means the necessity of collaboration by many  people in the WTSP project. </p>
+  <p class="style10sBK">The <span class="style10bBK">Site  Registration Form</span> to be filled in at this stage is shown in the PDF file  <a href="eWTSP-DBSystem-SiteRegForm-190522.pdf"><img src="../../EnglPDF.GIF" width="33" height="16" hspace="2" border="0" align="absmiddle"></a> attached, even though the original file is Excel.&nbsp; Since the contents and the style of the Form  are essentially the same with those of Table 2, the Form is not shown here. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+  <p class="style10sBK">This process of  filling in the Site Registration Form should be supported by an <span class="style10bBK">Input assistant  system </span>which may help coding the data (such as the Answers to Indexing Schemes)  correctly.&nbsp; For example, when the editor  select an Answer to Indexing Scheme, the Input Assistant system copies the code  in its full style (e.g., A-at-Austria for Country Austria, and de-German for  Language German) and set in the Form, for the purpose to avoid any careless  mistakes and confusion.&nbsp;</p>
+  <p><a name="SiteDB"></a> </p>
+</blockquote>
+<p class="style12bR">&nbsp;4.&nbsp;  Structure of the WTSP Database of TRIZ-related Sites</p>
+<blockquote>
+  <p class="style10bR">4.1&nbsp; Registration of Data of Individual Sites</p>
+  <p class="style10sBK">The information  describing individual sites in the Site Registration Form is now registered  into the WTSP Database System.&nbsp; The Form  is read by the WTSP Database System and is stored in the System automatically.&nbsp;&nbsp; </p>
+  <p class="style10sBK"><span class="style10bBK">At the time of  registration,</span> the DB System checks the input data from several points.&nbsp; <br>
+    First it checks whether the data are written without apparent mistakes.&nbsp; Whether all necessary information is provided  in the correct format, whether the answers to Indexing Schemes are correctly  coded (without inconsistency with the coding rule stored in the Database  System), etc.&nbsp; </p>
+  <p class="style10sBK">It also check if the  site to be registered is new or not in the Database.&nbsp; If there is a registered site with the same  site domain URL, it checks the site name for confirming the same site, and  revise the site data with the new information, while keeping the old data for  the purpose of version control and informing the System user about the revision  of the site data.&nbsp; <br>
+    If the Site is found new, the System registers the new site in the Database  System by giving a new Site Registration No., Hyperlink to the site description  inside the database, and (optionally) Hyperlink to the full description  file.&nbsp; At the same time, the Answers to  Indexing Schemes are made into short code (e.g., A-at for Country Austria, and  de for Language German) in order to save the memory space and to make the later  handling easier.&nbsp; </p>
+  <p class="style10bR">4.2&nbsp; Index Table of all the TRIZ-related Sites  Stored in the Database</p>
+  <p class="style10sBK">Using such  information of individual sites, the WTSP DB System maintains a (conceptually)<span class="style10bBK"> Index Table of all the TRIZ-related sites</span> registered in the DB System.&nbsp; The table holds the information of individual  sites, as shown below briefly.&nbsp; This Index Table plays the central role for generating WTSP Indexes and Catalogs in the  way of categorization and arrangement as specified by the users. </p>
+  <p>&nbsp;</p>
+  <p class="style10bBK">&nbsp; Table  3.&nbsp; Contents of Index Table of all the  TRIZ-related Sites Stored in the Database </p>
+  <table width="95%" border="1" align="center" cellpadding="5" cellspacing="1">
+    <tr>
+      <td width="130" valign="top"><p class="style10bBK">Group of items</p></td>
+      <td width="170" valign="top"><p class="style10bBK">Items</p></td>
+      <td width="215" valign="top"><p class="style10bBK">cell type</p></td>
+      <td width="169" valign="top"><p class="style10bBK">Note</p></td>
+    </tr>
+    <tr>
+      <td width="130" rowspan="3" valign="top"><p class="style10bBK">Information for DB    management</p></td>
+      <td width="170" valign="top"><p class="style10bBK">Site Registration No.</p></td>
+      <td width="215" valign="top"><p class="style10sBK">string (or Integer)</p></td>
+      <td width="169" rowspan="3" valign="top"><p class="style10sBK">$$: Given by the System</p></td>
+    </tr>
+    <tr>
+      <td width="170" valign="top"><p class="style10bBK">Hyperlink to the site    description</p></td>
+      <td width="215" valign="top"><p class="style10sBK">string (Hyperlink)</p></td>
+    </tr>
+    <tr>
+      <td width="170" valign="top"><p class="style10sBK">Hyperlink to the full    description file</p></td>
+      <td width="215" valign="top"><p class="style10sBK">string (Hyperlink)</p></td>
+    </tr>
+    <tr>
+      <td width="130" rowspan="3" valign="top"><p class="style10sBK">Basic Site Information </p></td>
+      <td width="170" valign="top"><p class="style10sBK">Site name</p></td>
+      <td width="215" valign="top"><p class="style10sBK">string</p></td>
+      <td width="169" rowspan="3" valign="top"><p class="style10sBK">##: Taken from Site    Registration Form</p></td>
+    </tr>
+    <tr>
+      <td width="170" valign="top"><p class="style10sBK">Site domain URL</p></td>
+      <td width="215" valign="top"><p class="style10sBK">string (URL)</p></td>
+    </tr>
+    <tr>
+      <td width="170" valign="top"><p class="style10sBK">Single-line site    description </p></td>
+      <td width="215" valign="top"><p class="style10sBK">string</p></td>
+    </tr>
+    <tr>
+      <td width="130" rowspan="7" valign="top"><p class="style10sBK">Answers to Indexing    Schemes</p></td>
+      <td width="170" valign="top"><p class="style10sBK">A. Location&nbsp; </p></td>
+      <td width="215" valign="top"><p class="style10sBK">string (multiple answers    in a cell)</p></td>
+      <td width="169" rowspan="7" valign="top"><p class="style10sBK">## Taken from Site    Registration Form and re-written in the standard form</p></td>
+    </tr>
+    <tr>
+      <td width="170" valign="top"><p class="style10sBK">B. Language&nbsp; </p></td>
+      <td width="215" valign="top"><p class="style10sBK">string (multiple answers    in a cell)</p></td>
+    </tr>
+    <tr>
+      <td width="170" valign="top"><p class="style10sBK">C. Role&nbsp;&nbsp;&nbsp; </p></td>
+      <td width="215" valign="top"><p class="style10sBK">string (multiple answers    in a cell)</p></td>
+    </tr>
+    <tr>
+      <td width="170" valign="top"><p class="style10sBK">D. Application phase </p></td>
+      <td width="215" valign="top"><p class="style10sBK">string (multiple answers    in a cell)</p></td>
+    </tr>
+    <tr>
+      <td width="170" valign="top"><p class="style10sBK">E. Application fields</p></td>
+      <td width="215" valign="top"><p class="style10sBK">string (multiple answers    in a cell)</p></td>
+    </tr>
+    <tr>
+      <td width="170" valign="top"><p class="style10sBK">F. Methods&nbsp;&nbsp;&nbsp; </p></td>
+      <td width="215" valign="top"><p class="style10sBK">string (multiple answers    in a cell)</p></td>
+    </tr>
+    <tr>
+      <td width="170" valign="top"><p class="style10sBK">X. Evaluation&nbsp;&nbsp; </p></td>
+      <td width="215" valign="top"><p class="style10sBK">string</p></td>
+    </tr>
+  </table>
+  <blockquote>
+    <p class="style10sBK">Note that the  Description of site (in 5-10 line) and the Full description of site are not  included in this Index Table.</p>
+  </blockquote>
+  <p class="style10sBK"><a name="Usage"></a> </p>
+</blockquote>
+<p class="style12bR">5.&nbsp; Usage of the WTSP Database System:&nbsp; Site Search and Building WTSP Catalogs</p>
+<blockquote>
+  <p class="style10sBK">Before discussing  about the functions and mechanisms of our WTSP Database System, we should  better discuss about the <span class="style10bBK">users&rsquo; needs</span> and then the specifications of <span class="style10bBK">usage of  the WTSP Data Base System. </span></p>
+  <p class="style10bR">5.1&nbsp; Users&rsquo; Needs to use the WTSP Catalogs and the  WTSP Database System</p>
+  <p class="style10sBK">Basic interests for  users to use (or refer) the WTSP Catalogs either on-line or off-line are  considered here first.&nbsp; <br>
+    Such interests are supposed to be essentially the same when users use the new  WTSP Database System mostly on-line. </p>
+  <blockquote>
+    <p class="style10sBK">Users want to find a  number of TRIZ-related Web sites in the world having the characteristics as  specified by the user&rsquo;s query and recommended by the WTSP project.&nbsp; </p>
+    <p class="style10sBK">Basic interests of  users for using the WTSP Database System (mostly on-line) are essentially the same  with the interests for browsing (or reading) the WTSP Catalogs (already built  in a desirable manner) either on-line or off-line. </p>
+  </blockquote>
+  <p class="style10sBK">Users want to find a  number of TRIZ-related Web sites in the world having the characteristics as  specified by the user&rsquo;s query and recommended by the WTSP project.&nbsp; <span class="style10bBK">Typical queries by the users </span>may be:</p>
+  <blockquote>
+    <p class="style10sBK">(1) I am a <span class="style10bBK">new comer in TRIZ</span>.&nbsp; Can you recommend me some TRIZ Web sites  reliable and easy to follow?</p>
+    <p class="style10sBK">(2) I am an engineer and have much interest in the<span class="style10bBK"> TRIZ ways of problem solving</span>.&nbsp; Can you  recommend me some Web sites which describe them in a systematic manner?</p>
+    <p class="style10sBK">(3) I learned the TRIZ method to some extent, and am  now eager to read<span class="style10bBK"> actual case studies</span> in industries.&nbsp; In which Web sites can we read TRIZ case  studies?</p>
+    <p class="style10sBK">(4) I am told that TRIZ has unique strength in  <span class="style10bBK">understanding the future trends and problems</span> in technologies.&nbsp; In which Web sites can we learn about it?</p>
+    <p class="style10sBK">(5) I am interested in <span class="style10bBK">creativity and creative  problem solving in general</span>. &nbsp;What kinds  of new and old approaches are there? And how TRIZ can be positioned in such a  general perspective?&nbsp; Which Web sites,  TRIZ or not, do you recommend?</p>
+    <p class="style10sBK">(6) Many people talk about <span class="style10bBK">Innovation</span>.&nbsp; But it is a very difficult process.&nbsp; Can you recommend us some good Web sites?</p>
+    <p class="style10sBK">(7) Extension of TRIZ <span class="style10bBK">application out of engineering </span>is interesting to me. Are there Web sites which discuss about application of  TRIZ to the areas of business, economy, human-relationship, social problems,  etc.?</p>
+    <p class="style10sBK">(8) TRIZ was originally developed in Russia.&nbsp; What are the advanced/unique TRIZ approaches  <span class="style10bBK">in Russia nowadays</span>?&nbsp; Application of TRIZ  to children education and to university education?&nbsp; Which Web sites are available in Russian and  in English?</p>
+    <p class="style10sBK">(9) I learned <span class="style10bBK">Malaysia </span>is very successful in  proliferating TRIZ in the country.&nbsp; Where  can we learn their approaches?</p>
+    <p class="style10sBK">(10)<span class="style10bBK"> P.R. China</span> is also very active in promoting TRIZ  recently.&nbsp; What kind of activities and  TRIZ methods do they have?&nbsp; In which Web  sites can we learn them, in Chinese and in English?</p>
+    <p class="style10sBK">(11) We know USA has many active TRIZ  consultants.&nbsp; But how about the  activities and approaches by <span class="style10bBK">industries and universities in USA</span>?&nbsp; In which Web sites can we follow their activities  and approaches?</p>
+    <p class="style10sBK">(12) We are an industrial company in country XX and  thinking to <span class="style10bBK">introduce TRIZ training/consulting</span>. Are there any good  professionals and opportunities in our country or nearby?&nbsp; We would like to learn their approaches  beforehand in their Web sites.&nbsp; Could you  recommend us some?</p>
+    <p class="style10sBK">....</p>
+  </blockquote>
+  <p class="style10sBK">There can be much  more questions.&nbsp; It is not easy to answer  these questions and recommend suitable Web sites matching their specific  interests.&nbsp; But our WTSP Catalogs/DB  System can answer them much better than any internet searches.&nbsp; We are prepared for answering such queries by  using various mechanisms. &nbsp;</p>
+  <p class="style10sBK">Our fundamental  mechanism is having surveyed relevant Web sites widely in the world and having  the storage of good Web sites with evaluations and categorization in many  aspects.&nbsp; </p>
+  <p class="style10sBK">On the basis of such  a repository of selected TRIZ-related Websites, we provide the WTSP Database  System with <span class="style10bBK">two basic types of usage.&nbsp;</span>  They are shown at the middle row in Fig. 1.&nbsp; I.e., </p>
+  <blockquote>
+    <p class="style10sBK">Usage A:&nbsp; Usage  as a WTSP Query System:<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;With the input of some categories, users  obtain some brief Index or brief Catalog of WTSP sites recommended in the  specified categories.</p>
+    <p class="style10sBK">Usage B:&nbsp; Usage  as a WTSP Catalog Generator. <br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; For generating various types of WTSP  Indexes and WTSP Catalogs of recommended TRIZ-related sites which are selected,  categorized, and ordered just as specified by the users&rsquo; control input. </p>
+  </blockquote>
+  <p class="style10sBK">Usage of these two  types are discussed further below for clarifying the needs and possible ways of  services. </p>
+  <p class="style10bR">5.2 &nbsp;Usage of WTSP Database System as a WTSP Query  System</p>
+  <p class="style10sBK">(1) A typical approach for  answering users&rsquo; queries is to carry out the <span class="style10bBK">keyword search inside the WTSP  Database</span>. </p>
+  <p class="style10sBK">Since WTSP Database System has  accumulated many selected Web sites in much condensed fom of expression, the  keyword search should work quite effectively.&nbsp;  Various information in Basic information of site (especially site name),  Answers to Indexing Schemes in multiple aspects, and Descriptions of site will  serve to give us some specific and characteristic keywords close to the user&rsquo;s  interest.&nbsp; Since the range of data to be  searched is limited inside the WTSP Database, the keyword search may be quick  if installed appropriately.&nbsp;&nbsp;&nbsp; </p>
+  <p class="style10sBK">Even though this  approach has not been investigated much yet, we would like to pursue it later  in the WTSP Project.</p>
+  <p class="style10sBK">(2)&nbsp; Another approach in our main interest for  answering the queries is to make a full <span class="style10bBK">use of the categorizations of  individual Web sites</span> in multiple aspects. </p>
+  <p class="style10sBK">For this mechanism,  we ask the users to <span class="style10bBK">formulate their queries</span> in the form of specifying various  categories of interests.&nbsp; Then the WTSP  DB System extracts recommendable Web sites which match the specified categories  and have high evaluation. </p>
+  <blockquote>
+    <p class="style10sBK">Our Instruction on the Query Specification may be:&nbsp; E.g., in case (1) mentioned above </p>
+    <p class="style10sBK">Specify explicitly the categories of sites you want  to extract:<br>
+      &nbsp;&nbsp; E.g.,&nbsp;&nbsp;  C. Roles:&nbsp; (a) Information sending  site, (g) Information sharing<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; E. Application fields:&nbsp; (a) General/universal,&nbsp; (c) Engineering <br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; X. Evaluation:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (5) &#9678;Most important, (4) &#12295; Important in  the World WTSP Catalogs<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; Output specification&nbsp;&nbsp;&nbsp; (Yes) With  site description</p>
+    <p class="style10sBK">Use default values for the categories implicit for  your query:<br>
+      &nbsp;&nbsp; E.g.,&nbsp;&nbsp;  A. Site Location:&nbsp;&nbsp;&nbsp; Not  specified&nbsp; (i.e., in the whole world)<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; B. Site Language:&nbsp;&nbsp; Not specified&nbsp; (i.e., in English) <br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; Max number of output  sites:&nbsp;&nbsp; Not specified&nbsp; (i.e., 30)<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; Ordering of sites&nbsp;&nbsp;&nbsp; Not specified (i.e., In the order of  Evaluation, and then Site Registration No.)</p>
+  </blockquote>
+  <p class="style10sBK">Our WTSP Database System is  expected to have the function to check all the Web sites stored in our Database,  to select the sites which match with these categories (exactly or with some  tolerance), and to list them up in the arrangement as expected by the  user.&nbsp; This mechanism will be discussed  later in Section 6.</p>
+  <p class="style10bR">&nbsp;5.3&nbsp;  Usage of WTSP Database System as the WTSP Catalog Generator</p>
+  <p class="style10sBK">The second type of  usage of the WTSP Database System is to <span class="style10bBK">generate various WTSP Indexes (and  Catalogs)</span> of TRIZ-related Web sites.&nbsp;  <span class="style10bBK">WTSP Indexes</span> show the sites with their Basic Site Information (i.e.,  Site name, Site domain URL, and Single-line description) and Site Evaluation only,  while <span class="style10bBK">WTSP Catalogs</span> show the sites with their full information stored in the  WTSP Database (i.e., Basic Site Information, Answers to Index Schemes in  multiple aspects, and Site description).&nbsp;&nbsp; </p>
+  <p class="style10sBK">This way of usage is  carried out primarily by the WTSP project.&nbsp;  The project wants to make several types of WTSP Indexes and WTSP  Catalogs, as the outputs to be shown publicly.&nbsp; </p>
+  <p class="style10sBK">We originally  planned to make Country WTSP Catalogs for individual countries, first in their  own language and then in English, and then to make World WTSP Catalogs in  English first and then in various languages by translation.&nbsp; We should note the situation that over 50  countries actually use TRIZ, and several hundred of Web sites we are going to  include in our World WTSP Catalogs.&nbsp; We  would like to build many and various types of WTSP Catalogs smoothly on the  basis of our WTSP Database.</p>
+  <p class="style10sBK">Let&rsquo;s consider <span class="style10bBK">what  types of World WTSP Catalogs</span> are wanted by various users.&nbsp; For showing our several hundred of  recommendable TRIZ-related sites, what kinds of classification and arrangement  are suitable?&nbsp; Here are some ideas:</p>
+  <blockquote>
+    <p class="style10sBK">(1) <span class="style10bBK">Classify with Evaluation first</span> and then with  alphabetical order of the Site name:<br>
+      I.e., List the Most important sites first (&#9678;, probably a few tens of sites) in  the alphabetical order of Site name, and then Important sites (&#12295;, probably  several tens), and finally the sites Worthy in World WTSP (&#9633;, probably a  few hundred). &nbsp;Show the sites only  written in English.</p>
+    <p class="style10sBK">(2) <span class="style10bBK">Classify with the Language</span> (of the site) and show  the highly evaluated sites only:<br>
+      I.e., List the sites in English first (&#9678;and&#12295;, in the alphabetical order), then in Russian, in German, in French,  in Spanish, in Japanese, in Korean, in Chinese, ....&nbsp; Show the site name in the original language  and then in English translation.</p>
+    <p class="style10sBK">(3) <span class="style10bBK">Classify with the Location</span> of the site:<br>
+      I.e., List the sites in individual countries (au-Austria, be-Belgium, etc.) in  A-Europe Region first, then those in B-Russia Region, C-Mid East, D-Asia, and  so on.&nbsp; In each country, the sites may be  arranged according to Evaluation and then Site name.</p>
+    <p class="style10sBK">(4) <span class="style10bBK">Classify with the Roles</span> of the site:<br>
+      I.e., List the (TRIZ-related) Information sending sites first, then Promoter  organizations, Public organizations, Academia, Developer organizations, ... and  so on.&nbsp; In each Role, the sites may be  arranged according to Evaluation and then Location. &nbsp;</p>
+    <p class="style10sBK">(5) <span class="style10bBK">Classify with the Application fields</span>:<br>
+      I.e., General/universal first, then Science, Engineering (and its  sub-categories), Biological and medical, .. and so on.&nbsp; In this classification, many sites may appear  in multiple categories (or sub-categories). &nbsp;</p>
+    <p class="style10sBK">(6) <span class="style10bBK">Classify with the Methods</span>:<br>
+      I.e., Methods for Team Formation (and its sub-categories) first; then Needs and  problem finding; Statistical, logical, and systematic thinking; Creative  thinking; Systems analysis; Use of knowledge; and so on.&nbsp; In this classification, many sites may appear  in multiple categories (or sub-categories).</p>
+  </blockquote>
+  <p class="style10sBK">All these types of  classifications correspond to some kinds of interest by users.&nbsp; Some types of classification of the sites are  much better than a simple list of sites in the alphabetical order of Site  name.&nbsp; It is clear that no single way of  classification/arrangement works to satisfy various users&rsquo; needs and that there  are various needs of different types of classifications, especially with  hierarchical combinations of classifications.&nbsp;&nbsp; </p>
+  <p class="style10sBK">Hence our solution  proposal is to install a mechanism for<span class="style10bBK"> accepting various classification of  sites in hierarchical combination of multiple aspects</span> as requested by the users  (either WTSP Editors or general users outside WTSP project).&nbsp; <br>
+    This is quite a challenge for us, and its construction is discussed in the  following section. </p>
+  <p class="style10sBK">We should consider first  what kind of control input we need to prepare for specifying the WTSP Catalogs  we want to obtain:</p>
+  <blockquote>
+    <p class="style10sBK"><span class="style10bBK">Specification of control input</span>:</p>
+    <blockquote>
+      <p class="style10sBK">Specify the aspect of classification at the first  priority level:<br>
+        &nbsp;&nbsp;&nbsp; The aspect of classification<br>
+        &nbsp;&nbsp;&nbsp; The range of categories to be  selected&nbsp; (specify at the category level,  not at the sub-category level)<br>
+        &nbsp;&nbsp;&nbsp; The way of arranging the  categories:&nbsp; usually in the default  way.&nbsp; Either category or sub-category  level. </p>
+      <p class="style10sBK">Specify the aspect of classification at the second  priority level:<br>
+        &nbsp;&nbsp;&nbsp; The aspect of classification<br>
+        &nbsp;&nbsp;&nbsp; The range of categories to be  selected&nbsp; (specify at the category level)<br>
+        &nbsp;&nbsp;&nbsp; The way of arranging the  categories:&nbsp; usually in the default  way.&nbsp; Category level only. </p>
+      <p class="style10sBK">Specify the aspect of classification at the third  priority level:<br>
+        &nbsp;&nbsp;&nbsp; The aspect of classification<br>
+        &nbsp;&nbsp;&nbsp; The range of categories to be  selected&nbsp; (specify at the category level)<br>
+        &nbsp;&nbsp;&nbsp; The way of arranging the  categories:&nbsp; usually in the default  way.&nbsp; Category level only. </p>
+      <p class="style10sBK">Similarly to the maximal (lowest) priority level&nbsp;&nbsp; (Max is 4th level ?)</p>
+    </blockquote>
+    <p class="style10sBK"><span class="style10bBK">Example of control input </span>for the Case (4) mentioned  above:</p>
+    <blockquote>
+      <p class="style10sBK">First priority level:&nbsp;&nbsp;&nbsp; Aspect: Roles;&nbsp; Selection range: All;&nbsp; Arranging:&nbsp;  Sub-category level<br>
+        Second priority level:&nbsp; Aspect:  Evaluation;&nbsp; Selection: All (i.e., &#9678;&#9675;&#9633;);&nbsp; Arranging: Category level<br>
+        Third priority level:&nbsp;&nbsp; Aspect:  Location;&nbsp; Selection: All;&nbsp; Arranging: Category level (i.e., Region  level)<br>
+        Lowest level (default):&nbsp; Aspect&nbsp; Site Registration No., Selection: All;  Arranging:&nbsp; (default) increasing order</p>
+    </blockquote>
+  </blockquote>
+  <p class="style10sBK"><span class="style10bBK">For building Country  WTSP Catalogs </span>for each counry, this type of mechanism is also necessary and  should work well.&nbsp; <br>
+    For such a purpose, only the Web sites located in the country (as specified by  the Aspect of Location) are selected, while the Evaluation aspect should be  specified as &#9678;&#9675;&#9633; and &#9651;. </p>
+  <p class="style10sBK">This way of using  the WTSP Database System is usually carried out by the WTSP project administrators  for building several standard sets of World WTSP Catalogs of TRIZ-related Web  sites. </p>
+  <p class="style10sBK">Such usage should be  made open to all WTSP Members for making some custom World WTSP Catalogs and  Country WTSP Catalogs.&nbsp; It means that any  user can use WTSP Database System in this manner if the user joins the WTSP  project as a voluntary member.&nbsp; </p>
+  <p><a name="IndexingSystem"></a> </p>
+</blockquote>
+<p class="style12bR">6.&nbsp; Database Indexing System:&nbsp; The Core Mechanism of the WTSP Database  System</p>
+<blockquote>
+  <p class="style10sBK">As shown in Fig. 1,  our WTSP Database System works to get Query or Control Input from the user and  generates Indexes or Catalogs of TRIZ-related Web sites by using Database of  WTSP web sites as the source data and using Multiple sets of Indexing Schemes  for the support of various types of categorization.&nbsp; <br>
+    Thus the <span class="style10bBK">Database Indexing System</span> is the core mechanism for generating  variously-categorized WTSP Indexes/Catalogs.</p>
+  <p class="style10sBK">The Database  Indexing System has been designed recently in the WTSP project.&nbsp; But it is conceptually designed for general  use without limited to the WTSP Database System.&nbsp; </p>
+  <p class="style10sBK">The main components  that the Database Indexing System handles are:<br>
+    &nbsp;&nbsp;&nbsp;&nbsp; Index Table of all the TRIZ-related  Sites (see Section 4.2) and <br>
+    &nbsp;&nbsp;&nbsp;&nbsp; Multiple sets of Indexing Schemes.  (see Section 2.)</p>
+  <p class="style10sBK">We now assume we  have a reliable WTSP Site Database and the summary of information of each site  is copied correctly in the Index Table of WTSP TRIZ-related Sites. &nbsp;</p>
+  <p class="style10bR">6.1&nbsp; Use of the Database Indexing System for  Answering to Queries</p>
+  <p class="style10sBK">Now we should think  how we can answer to user&rsquo;s queries by using our Database Indexing System. </p>
+  <p class="style10sBK">As we discussed in  Section 5.2, we should<span class="style10bBK"> formulate our queries</span> in a set of query  specifications.&nbsp; An example of Query  Specification is reproduced here:&nbsp; </p>
+  <blockquote>
+    <p class="style10sBK">Specify explicitly the categories of sites you want  to extract:<br>
+      &nbsp;&nbsp; E.g.,&nbsp;&nbsp;  C. Roles:&nbsp; (a) Information sending  site, (g) Information sharing<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; E. Application fields:&nbsp; (a) General/universal,&nbsp; (c) Engineering <br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; X. Evaluation:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (5) &#9678;Most important, (4) &#12295; Important in  the World WTSP Catalogs<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Output specification&nbsp;&nbsp;&nbsp; (Y) With site description</p>
+    <p class="style10sBK">Use default values for the categories implicit for  your query:<br>
+      &nbsp;&nbsp; E.g.,&nbsp;&nbsp;  A. Site Location:&nbsp;&nbsp;&nbsp; Not  specified&nbsp; (i.e., in the whole world)<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; B. Site Language:&nbsp;&nbsp; Not specified&nbsp; (i.e., in English) <br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Max number of output  sites:&nbsp;&nbsp; Not specified&nbsp; (i.e., 30)<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ordering of sites&nbsp;&nbsp;&nbsp; Not specified (i.e., In the order of  Evaluation, and then Site Registration No.)</p>
+  </blockquote>
+  <p class="style10sBK">For the Query  System, users want to have recommendations of a limited number of sites as  requested in various ways.&nbsp; Thus  selecting sites which match with the explicit and implicit requests should be  the most important process.&nbsp; We may copy  the data of only the selected sites into the Temporary Index Table of WTSP sites.&nbsp; Then the selected sites are to be rearranged  in some appropriate order for output.&nbsp;  Thus <span class="style10bBK">our process</span> may be:</p>
+  <blockquote>
+    <p class="style10sBK">(1) Make sure about the selection requests for all  the aspects in the user&rsquo; query.</p>
+    <p class="style10sBK">(2) Check each site if it matches the selection  requests for all the aspects (e.g., (in the case of above example)&nbsp; Roles, Application fields, Evaluation, and  Site Language), and copy the site data of only the selected site into the  Temporary Index Table.&nbsp; For the cells  allowing multiple answers, if any one of the multiple answers matches the  request, then the site passes the selection. </p>
+    <p class="style10sBK">(3) Sort the selected sites in the Temporary Index Table in the requested way (in the default way in this example, in the order of  Evaluation and then Site Registration Number). </p>
+    <p class="style10sBK">(4) Output the sites in the Temporary Index Table in  the Index style.</p>
+    <p class="style10sBK">(5) By adding the Site description, output Brief WTSP  Catalog of recommended sites in an appropriate layout.</p>
+  </blockquote>
+  <p class="style10bR">6.2&nbsp; Mechanism of Hierarchically-classifying  Indexing System</p>
+  <p class="style10sBK">Let&rsquo;s consider how  to perform <span class="style10bBK">rearranging the data in a Index Table in accordance to the user&rsquo;s  specification</span> concerning to some of their column data.&nbsp; </p>
+  <p class="style10sBK">A well-known tool  for this kind of operation is the data sorting in MS Excel file.&nbsp; In such a data sorting, Excel allows to  specify the control in a way:</p>
+  <blockquote>
+    <p class="style10sBK">Primary level of sorting with the value of column i1  cell in the increasing/decreasing order,<br>
+      Secondary level of sorting with the value of column i2 cell in the  increasing/decreasing order, <br>
+      Third level of sorting with the value of column i3 cell in the  increasing/decreasing order,<br>
+      ... and so on.</p>
+  </blockquote>
+  <p class="style10sBK">In this sorting  system, the cells in columns i1, i2, i3, etc. have simple data which can be  sorted in either increasing or decreasing order.&nbsp; The cells may have numbers or strings (which  allow to be sorte in the alphabetical order).</p>
+  <p class="style10sBK">When we consider to  apply this hierarchical sorting mechanism to our Index Table of WTSP Sites, there  are three <span class="style10bBK">difficulties we need to solve</span>:</p>
+  <blockquote>
+    <p class="style10sBK">(a) In the cells of Answers to Indexing Schemes there  can be multiple answers.&nbsp; We would like  to handle all the multiple answers are correct answers<br>
+      (b) The Answers to Indexing Schemes are actually two-levels, i.e., Category  level and Sub-category level.&nbsp;&nbsp; <br>
+      (c) We would like to add the function of selecting data in the specified range. </p>
+  </blockquote>
+  <p class="style10sBK">Our current solution  to these problems are:</p>
+  <blockquote>
+    <p class="style10sBK">The problem (a) means that multiple data in a cell  need to be expanded into multiple set of data.&nbsp;  Since this expansion makes the data set large quickly, we are going to  limit such expansion only at the primary level of sorting.&nbsp; At the second, third, or later levels of  sorting, we are going to handle the multiple answers in a cell as if a single  answer with a lengthy word.&nbsp; </p>
+    <p class="style10sBK">In this manner of handling, the problem (b) is  relevant only at the primary level of sorting.&nbsp;  The answer (after expansion) is expressed by two digits code,  representing the category and the sub-category, and may be sorted naturally at  once.</p>
+    <p class="style10sBK">The selection function needed in problem (c) can be  implemented by copying only the selected data into a temporary Index Table.</p>
+  </blockquote>
+  <p class="style10sBK"><span class="style10bBK">Thus our solution</span> can be a modification of the algorithm developed in the previous section  6.1.&nbsp; Check the sites to be selected and  put a temporary selection mark in the Index Table.&nbsp; Then copy the data of the site to be selected  one by one into the Temporary Index Table with necessary expansion of the  multiple data in the first-priority sorting aspect. And then sort the data in  the Temporary Index Table in the requested way of hierarchical sorting, to get  the sites classified and arranged in the order just to be output as the WTSP  Index/Catalog. The algorithm can be described in some more detail as:&nbsp;&nbsp; </p>
+  <blockquote>
+    <p class="style10sBK">(1) Make sure about the selection requests for all  the aspects in the user&rsquo; query.</p>
+    <p class="style10sBK">(2) Check each site if it matches the selection  requests for all the aspects. For the cells allowing multiple answers, if any  one of the multiple answers matches the request, then the cell passes the  selection.&nbsp; For the sites which have  passed the selection check, put a mark of Selection Pass in a temporary  additional column of the Index Table. </p>
+    <p class="style10sBK">(3) Copy the site data of the selected sites only in  the Index Table into the Temporary Index Table with the special care of Expansion  of the multiple data for the first-priority sorting aspect.&nbsp; The Expansion process is necessary only if  the aspect for the first-priority sorting allows multiple answers.&nbsp; Check the cell of the specified aspect, and  if it has multiple answers to be selected, then copy the site data into the  Temporary Index Table multiple times while specially putting the multiple  answers individually at the cells of the multiple rows in the Temporary Index Table. </p>
+    <p class="style10sBK">(4) Sort all the sites in the Temporary Index Table in  the requested (hierarchical) way. &nbsp;An the  result, the Temporary Index Table has the data of the sites to be output exactly  in the requested order, with the detailed classification and selection. </p>
+    <p class="style10sBK">(5) Output the sites in the Temporary Index Table in  the WTSP Index style.</p>
+    <p class="style10sBK">(6) By adding the Site description, output the WTSP  Catalog in the appropriate layout.</p>
+  </blockquote>
+  <p><a name="Implementation"></a> </p>
+</blockquote>
+<p class="style12bR">7.&nbsp; Implementation of the Present Proposal and  Possible Effects</p>
+<blockquote>
+  <p class="style10sBK">As is presented so  far, this document proposes a new software system called the WTSP Database  System for handling many Web site data accumulated by the WTSP project,  generating various WTSP Catalogs easily, and for serving to reply users&rsquo;  queries.&nbsp; The structure, mechanism, and  usage of the software are described well conceptually in detail. And its merit  for the WTSP project and for the users of WTSP Catalogs/Database System are  expected to be large.&nbsp; </p>
+  <p class="style10bR">7.1&nbsp; Implementation of the Present Proposal</p>
+  <p class="style10sBK">Hence we should  consider to make this proposal into reality, by implementing the software.&nbsp; We need to discuss several points:</p>
+  <blockquote>
+    <p class="style10sBK">(1) It is of course <span class="style10bBK">desirable to build the WTSP  Database System as quickly as possible</span>, for completing the First Edition of  World WTSP Catalogs before the ETRIA TFC2019 to be held on Oct. 9-11, 2019. But  I am not sure whether such a goal is practical or not. </p>
+    <p class="style10sBK">(2) The WTSP Database Software should be built as an  independent application tool.&nbsp; Software  itself and the data to be handled are expected to be too large to  build/operate/store inside our WTSP platform under the Bitrix24 groupware system. </p>
+    <p class="style10sBK">(3) For implementing the software, <span class="style10bBK">professional  capability in software development is necessary</span>.&nbsp; I am not sure how many man-months and how  many months are required for the implementation. </p>
+    <p class="style10sBK">(4) A number of WTSP Members and their companies have  such capability, I suppose.&nbsp; So it should  be nice if some of them would volunteer to build the WTSP Database System and  to operate it in the WTSP project in future. </p>
+    <p class="style10sBK">(5) Our WTSP project has been operated on the  voluntary basis.&nbsp; Thus it is desirable  that the Members and their companies working for the implementation/operation  of the WTSP Database System can find some merit or can get <span class="style10bBK">some voluntary  support for their work and costs</span>.&nbsp; This  is an issue we need to find solutions in future. </p>
+    <p class="style10sBK">(6) Once the WTSP Data base System is implemented,  the WTSP project can concentrate its efforts for surveying and describing many  good Web sites, while various WTSP Catalogs can be built semi-automatically  with the System. Users either read (or browse) such Catalogs or use the  Database System as an on-line Query System.</p>
+    <p class="style10sBK">(7) One possible merit of building/operating the WTSP  Database System exists in the<span class="style10bBK"> general capability of the software</span>.&nbsp; Namely, the software can be built in a way to  be used various purposes in various application field by adapting some of the  modules and preparing various indexing schemes and data formats.&nbsp; WTSP Database System may serve as a useful  prototype for developing Catalog Generation/Inquiry Systems in various fields.</p>
+  </blockquote>
+  <p class="style10bR">7. 2&nbsp; Possible Effects of the Present Proposal </p>
+  <p class="style10sBK">We now consider  possible effects of the present proposal when it is actually implemented. </p>
+  <blockquote>
+    <p class="style10sBK">(1) When the WTSP Database System is implemented  successfully, Web sites described properly in the WTSP Registration Form can be  reflected smoothly in various World/Country WTSP Catalogs and also in the  on-line WTSP Query System.&nbsp; </p>
+    <p class="style10sBK">(2) Thus the WTSP project can/should work mostly in  surveying/describing/registering/updating the TRIZ-related Web sites.&nbsp; This part of work should be done by persons  who actually visited the site, read a number of important pages (sometimes  written in languages other than English), have enough background knowledge to  evaluate site, and are fair in describing the introductions.&nbsp; The quality of the WTSP Catalogs depends on  the quality of survey and quality of the site descriptions. </p>
+    <p class="style10sBK">(3) The WTSP Catalogs will be used for reading (or  browsing) various sites somewhat systematically.&nbsp; Many users will also use the WTSP Database  System on-line as a Query System and for making custom-made brief WTSP  Catalogs.&nbsp; The results from the WTSP  Database System will be much higher in quality than ordinary Internet searches  in the field of TRIZ and relevant methods.&nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;</p>
+    <p class="style10sBK">(4) Once the WTSP Database System obtain good  reputation in its usefulness and quality, owners of TRIZ-related sites would  find the merits of their sites being registered in the WTSP System and demerits  of being missed in it.&nbsp; Thus it is  important for the success of WTSP project to obtain good reputations concerning  to its First Edition. </p>
+    <p class="style10sBK">(5) The WTSP Database System will make good effects  on the proliferation of useful and good Web sites in TRIZ (and related  methodologies) and the proliferation of the TRIZ and relevant methodologies. </p>
+    <p class="style10sBK">(6) Collaboration of many TRIZ colleagues in the  world on the voluntary basis is the most important aims of this WTSP project.&nbsp; We wish this also come true!&nbsp; </p>
+  </blockquote>
+  <p class="style10sBK">Let&rsquo;s work Together ! Connected !!</p>
+  <p class="style10sBK">&nbsp;</p>
+  <hr>
+  <p><a name="Attached"></a> </p>
+  <p class="style10bR">Note:&nbsp; Subsequent pages and files: :</p>
+  <blockquote>
+    <p class="style10sBK">(1) Structure of the  WTSP Database System &nbsp;Proposal by Toru  Nakagawa: &nbsp;<a href="eWTSP-DBSystem-Figure-190518.pdf">Figure in PDF <img src="../../EnglPDF.GIF" width="33" height="16" hspace="2" border="0" align="absmiddle"></a></p>
+<p class="style10sBK">(2)&nbsp; Multiple Sets of Indexing Schemes for the WTSP Catalog System: &nbsp; <a href="eWTSP-CatalogSystem-IndexSchemes.html">HTML page&nbsp;&nbsp;&nbsp;<img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p>
+<p class="style10sBK">(3) WTSP&nbsp; Site Registration Form :&nbsp;<a href="eWTSP-DBSystem-SiteRegForm-190522.pdf"> in PDF <img src="../../EnglPDF.GIF" width="33" height="16" hspace="2" border="0" align="absmiddle"></a><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+</blockquote>
+  <p>&nbsp;</p>
+</blockquote>
+<table width="100%" border="1" cellspacing="1" cellpadding="3">
+  <tr class="style9sBL">
+    <td><p><a href="#Top">Top of this page</a></p></td>
+    <td><a href="#Contents">Table of Contents</a></td>
+    <td><p><a href="#Summary">Summary</a></p></td>
+    <td><p><a href="#Structure">Structure</a></p></td>
+    <td><p><a href="#IndexScheme">Indexing Schemes</a></p></td>
+    <td><p><a href="#SiteDescription">Site Description</a></p></td>
+    <td><p><a href="#SiteDB">Site Database</a></p></td>
+    <td><p><a href="#Usage">Usage</a></p></td>
+    <td><p><a href="#IndexingSystem">Indexing System</a></p></td>
+    <td><p><a href="#Implementation">Implementation</a></p></td>
+    <td><a href="eWTSP-DBSystem-Proposal-190522.pdf">PDF <img src="../../EnglPDF.GIF" width="33" height="16" hspace="2" border="0" align="absmiddle"></a></td>
+    <td>&nbsp;</td>
+    <td>Japanese page <a
+ href="../../../WTSP/WTSP-DBSystem/WTSP-DBSystem-Proposal-190524.html"><img src="../../Jap.GIF"
+ hspace="5"  
+ style="border: 0px solid ; height: 16px; width: 24px;"  alt=""
+ align="absmiddle" width="24" height="16" border="0"></a></td>
+  </tr>
+</table>
+<br>
+<table width="100%" border="1" cellspacing="1" cellpadding="3">
+  <tr class="style9sBL">
+    <td><p><a href="eWTSP-DBSystem-Proposal-190522.html">WTSP DB System Proposal <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p><a href="eWTSP-DBSystem-Figure-190518.pdf">Figure <img src="../../EnglPDF.GIF" width="33" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p><a href="eWTSP-CatalogSystem-IndexSchemes.html">Indexing Schemes <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p><a href="eWTSP-DBSystem-SiteRegForm-190522.pdf">Site Registration Form <img src="../../EnglPDF.GIF" width="33" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p>&nbsp;</p></td>
+    <td><p>&nbsp;</p></td>
+    <td><p>&nbsp;</p></td>
+    <td><p>&nbsp;</p></td>
+  </tr>
+</table>
+<p>&nbsp;</p>
+<table width="100%" border="1" cellspacing="1" cellpadding="3">
+  <tr>
+    <td><p><span class="style9sBL"><a href="#Top">Top of this page</a></span></p></td>
+    <td><p class="style9sBL"><a href="../index.html">WTSP Welcome page <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p><span class="style9sBL"><a href="../eWTSP-index.html">WTSP Index page <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></span></p></td>
+    <td><p><span class="style9sBL"><a href="../eWTSP-A1-Policies.html">(A1) Policies</a></span> <a href="../eWTSP-A1-Policies.html"><img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-A2-Organization.html">(A2) Organization <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-A3-Platform.html">(A3) Platform <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-A4-Guidelines.html">(A4) Guidelines <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-A5-Accesses.html">(A5) Access to the Project Outputs <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../eWTSP-A6-Outputs.html">(A6) Publicized Outputs <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td bgcolor="#FFFFFF" class="style9sBL"><a href="../eWTSP-A7-WorkingManuscripts.html">(A7) Current Working Manyscripts of WTSP Catalogs&nbsp; <span class="style12bBL"><img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></span></a></td>
+    <td bgcolor="#FFFF99" class="style9sBL"><a href="../eWTSP-A8-World WTSPCatalogs.html">(A8) World WTSP Catalogs (Current Active Version) <span class="style12bBL"><img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></span></a></td>
+  </tr>
+  <tr>
+    <td><p class="style9sBL"><a href="../eWTSP-B1-News2017-index.html">(B1)  WTSP News 2017<img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p><a href="../eWTSP-B2-News2018-index.html" class="style9sBL">(B2)  WTSP News 2018<img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><a href="../eWTSP-B3-News2019-index.html" class="style9sBL">(B3)  WTSP News 2019<img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></td>
+    <td><a href="../eWTSP-B4-News2020-index.html" class="style9sBL">(B4)  WTSP News 2020<img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></td>
+    <td>&nbsp;</td>
+    <td><p class="style9sBL"><a href="../eWTSP-B2-News2018/eWTSP-News2018-Appeal-180625.html">WTSP Appeal (Jun. 2018) <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../../epapers/e2018Papers/eNaka-WTSP-TFC2018/eNaka-WTSP-TFC2018-181108.html">WTSP Paper (1) ETRIA TFC2018 <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eNaka-WTSP2-ETRIATFC2019-191016.html">WTSP Paper (2) ETRIA TFC2019 <img src="../../Engl.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td><p class="style9sBL"><a href="../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf">Summary slides (TFC 2019) <img src="../../EnglPDF.GIF" width="33" height="16" hspace="2" border="0" align="absmiddle"></a></p></td>
+    <td>&nbsp;</td>
+    <td><span class="style9sBL">Japanese page of WTSP Index page<a href="../../../WTSP/WTSP-index.html"><img src="../../Jap.GIF" width="24" height="16" hspace="2" border="0" align="absmiddle"></a></span></td>
+  </tr>
+</table>
+<br>
+<table border="1" cellpadding="2" width="100%">
+  <tbody>
+    <tr >
+      <td class="style9sG"><a href="../../indexGeneral.html">General Index&nbsp;<img src="../../Engl.GIF" nosave=""
+ style="border: 0px solid ; height: 16px; width: 24px;" title="" alt=""></a></td>
+      <td class="style9sG"><a
+ href="../../indexGeneral.html#editorial0">(A) Editorial</a></td>
+      <td class="style9sBL"><a
+ href="../../indexGen-LinkRef.html#ref0">(B) References</a></td>
+      <td class="style9sG"><a
+ href="../../indexGen-LinkRef.html#links0">Links</a></td>
+      <td class="style9sG"><a
+ href="../../indexGen-LinkRef.html#news0">News &amp; activities</a></td>
+      <td class="style9sG"><a
+ href="../../indexGen-LinkRef.html#soft0">Software tools</a></td>
+      <td class="style9sG"><a
+ href="../../indexGen-Paper.html#papers0">(C) Papers, case studies, articles, </a></td>
+      <td class="style9sG" style="vertical-align: top;"><a
+ href="../../indexGen-Paper.html#lec0">Lectures, course materials</a></td>
+      <td class="style9sG" style="vertical-align: top;"><a
+ href="../../indexGen-Forum.html#forum0">(D) Forum</a></td>
+      <td bgcolor="#DDCC99" class="style9sG"><a href="../../eTRIZJapan-Search.html">Search in this site</a><a
+ href="../../indexGen-Forum.html#forum0"></a></td>
+      <td class="style9sG"><a href="../../../indexGeneral.html">General Index&nbsp;<img
+ src="../../Jap.GIF" hspace="5" nosave=""
+ style="border: 0px solid ; height: 16px; width: 24px;" title="" alt=""></a></td>
+    </tr>
+    <tr class="style9sBL">
+      <td class="style9sG"><a href="../../index.html">Home Page<img src="../../Engl.GIF" alt=""
+ hspace="2" border="0" align="absmiddle"
+ style="border: 0px solid ; height: 16px; width: 24px;" title="" nosave=""></a></td>
+      <td class="style9sBL"><a href="../../eTRIZinfo.html">New Information<img src="../../Engl.GIF" alt=""
+ hspace="2" border="0" align="absmiddle"
+ style="border: 0px solid ; height: 16px; width: 24px;" title="" nosave=""></a></td>
+      <td bgcolor="#FFCCFF" onclick="window.location.href='eC/index.html'" 
+onmouseout="this.style.backgroundColor='#FFCCFF'"
+onmouseover="this.style.backgroundColor='#FF99FF'"><a href="../../eC/index.html">for children and highschool students</a></td>
+      <td  bgcolor="#FFFF99" onclick="window.location.href='eS/index.html'" 
+onmouseout="this.style.backgroundColor='#FFFF99'"
+onmouseover="this.style.backgroundColor='#FFFF33'"><a href="../../eS/index.html">for students and the general public</a></td>
+      <td bgcolor="#CCFFCC" onclick="window.location.href='eE/index.html'" 
+onmouseout="this.style.backgroundColor='#CCFFCC'"
+onmouseover="this.style.backgroundColor='#99FF99'"><a href="../../eE/index.html">for engineers (introduction)</a></td>
+      <td bgcolor="#99CCFF" onclick="window.location.href='eP/index.html'"  
+onmouseout="this.style.backgroundColor='#99CCFF'"
+onmouseover="this.style.backgroundColor='#6699FF'"><a href="../../eP/index.html">for Practitioners</a></td>
+      <td style="vertical-align: top;"><a href="../../eCrePS/eCrePS-Doc.html">CrePS System Documents</a></td>
+      <td class="style9sBL" style="vertical-align: top;"><a href="../../eCrePS/eCrePS-USIT/eCrePS-USIT-Doc.html">USIT Manual &amp; Case Studies</a></td>
+      <td bgcolor="#EEEEEE" class="style9sBL" style="vertical-align: top;"><a href="../../eSickafusMemorial/index-EdSickafus-MemorialArchives.html">Dr. Ed Sickafus Memorial Archives (USIT)</a></td>
+      <td bgcolor="#66FF00" class="style9sBL"><a href="../../eTRIZJapan-Search.html"><span class="style9sBL" style="vertical-align: top;"></span></a><span class="style9sBL" style="vertical-align: top;"><a href="../index.html">WTSP (World TRIZ Sites Project</a>)</span></a></td>
+      <td class="style9sG"><a href="../../../index.html">Home Page<img src="../../Jap.GIF"
+ hspace="2" nosave=""
+ style="border: 0px solid ; height: 16px; width: 24px;" title="" alt=""
+ align="middle"></a></td>
+    </tr>
+  </tbody>
+</table>
+<p class="style9sG" style="font-family: Century;"><i>Last updated on&nbsp;Apr. 2, 2020..&nbsp;&nbsp;&nbsp;&nbsp; Access point:&nbsp; Editor: </i><a href="mailto:nakagawa@ogu.ac.jp">nakagawa@ogu.ac.jp</a></p>
+<p class="style9sG" style="font-family: Century;">&nbsp;</p>
+</body>
+</html>
