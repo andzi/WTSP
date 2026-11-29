@@ -6,7 +6,7 @@ on:
       batch_size:
         description: URLs per durable checkpoint
         required: false
-        default: "30"
+        default: "10"
   push:
     branches: [main]
     paths:
@@ -17,7 +17,7 @@ permissions:
   contents: write
 concurrency:
   group: ewtsp-path-faithful-mirror
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   mirror:
     runs-on: ubuntu-latest
@@ -32,7 +32,7 @@ jobs:
           python-version: "3.x"
       - name: Build in bounded batches and commit every checkpoint
         env:
-          EWTSP_BATCH_SIZE: ${{ inputs.batch_size || '30' }}
+          EWTSP_BATCH_SIZE: ${{ inputs.batch_size || '10' }}
         shell: bash
         run: |
           set -euo pipefail
