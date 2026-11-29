@@ -1,0 +1,359 @@
+{
+  "batch_id": "20261129T145716769092Z",
+  "created_utc": "2026-11-29T14:57:31.499089+00:00",
+  "cursor_start": 660,
+  "cursor_end": 670,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.tukorea.ac.kr/",
+      "final_url": "https://www.tukorea.ac.kr/intro/index.html",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "last_modified": "Wed, 28 Oct 2026 01:28:33 GMT",
+      "etag": "W/\"3272-1793150913000\"",
+      "byte_count": 3272,
+      "sha256": "b9118f0a907fe50762f4a6b6c76c3ded8c2e9ee962285e5de40a0434ab33d7f0",
+      "attempts": 1,
+      "batch_id": "20261129T145716769092Z",
+      "target_index": 660,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-13",
+          "source_code": "KR-13",
+          "site_name_raw": "Tech University of Korea",
+          "site_url_raw": "https://www.tukorea.ac.kr",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html"
+        }
+      ],
+      "response_byte_count": 3272,
+      "response_sha256": "b9118f0a907fe50762f4a6b6c76c3ded8c2e9ee962285e5de40a0434ab33d7f0",
+      "secret_redactions": [],
+      "archive_byte_count": 3272,
+      "archive_sha256": "b9118f0a907fe50762f4a6b6c76c3ded8c2e9ee962285e5de40a0434ab33d7f0",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145716769092Z/responses/www.tukorea.ac.kr/39013da94e968906.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.tukorea.ac.kr/en/index.do",
+      "final_url": "https://www.tukorea.ac.kr/en/index.do",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 63539,
+      "sha256": "c985c2d00a193cbf3ef8ad1a9fa081efcaf0f5b16c606b29e2e6f91fe54f2042",
+      "attempts": 1,
+      "batch_id": "20261129T145716769092Z",
+      "target_index": 661,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-13",
+          "source_code": "KR-13",
+          "site_name_raw": "Tech University of Korea",
+          "site_url_raw": "https://www.tukorea.ac.kr/en/index.do",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html"
+        }
+      ],
+      "response_byte_count": 63539,
+      "response_sha256": "c985c2d00a193cbf3ef8ad1a9fa081efcaf0f5b16c606b29e2e6f91fe54f2042",
+      "secret_redactions": [],
+      "archive_byte_count": 63539,
+      "archive_sha256": "c985c2d00a193cbf3ef8ad1a9fa081efcaf0f5b16c606b29e2e6f91fe54f2042",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145716769092Z/responses/www.tukorea.ac.kr/e3c7674e8da44da2.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.tutorialspoint.com/",
+      "final_url": "https://www.tutorialspoint.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 167096,
+      "sha256": "8aebdffa00784bac69fa49a524b6527fe8f13a659e8b3e015ee9bb11f1fb7e61",
+      "attempts": 1,
+      "batch_id": "20261129T145716769092Z",
+      "target_index": 662,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-26",
+          "source_code": "TN3D-26",
+          "site_name_raw": "TutorialsPoint",
+          "site_url_raw": "https://www.tutorialspoint.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 167096,
+      "response_sha256": "8aebdffa00784bac69fa49a524b6527fe8f13a659e8b3e015ee9bb11f1fb7e61",
+      "secret_redactions": [],
+      "archive_byte_count": 167096,
+      "archive_sha256": "8aebdffa00784bac69fa49a524b6527fe8f13a659e8b3e015ee9bb11f1fb7e61",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145716769092Z/responses/www.tutorialspoint.com/129338717766c2ab.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.udemy.com/",
+      "final_url": "https://www.udemy.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5585,
+      "error_body_sha256": "d7164dca92e2fb9597fe7ee885ace570beb6a8cc5d035ec7e19e07f4266b7df4",
+      "attempts": 1,
+      "batch_id": "20261129T145716769092Z",
+      "target_index": 663,
+      "source_occurrence_count": 4,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:057",
+          "source_code": "",
+          "site_name_raw": "Udemy",
+          "site_url_raw": "https://www.udemy.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:65",
+          "source_code": "",
+          "site_name_raw": "Udemy",
+          "site_url_raw": "https://www.udemy.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:65",
+          "source_code": "",
+          "site_name_raw": "Udemy",
+          "site_url_raw": "https://www.udemy.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-47",
+          "source_code": "TN3E-47",
+          "site_name_raw": "Udemy",
+          "site_url_raw": "https://www.udemy.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.unhcr.org/",
+      "final_url": "https://www.unhcr.org/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 182629,
+      "error_body_sha256": "70197f6506f75156d2f9b67a1747f2a52332e9f1c03dfcd96d0e74469021c2f6",
+      "attempts": 1,
+      "batch_id": "20261129T145716769092Z",
+      "target_index": 664,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-47",
+          "source_code": "TN3C-47",
+          "site_name_raw": "UNHCR (The UN Refugee Agency)",
+          "site_url_raw": "https://www.unhcr.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.uni-stuttgart.de/",
+      "final_url": "https://www.uni-stuttgart.de/",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 14:29:24 GMT",
+      "etag": null,
+      "byte_count": 163067,
+      "sha256": "981b9ae04ace9c1981c65762f7723f2a529cae09c1ac7065b2e887182a6c91dc",
+      "attempts": 1,
+      "batch_id": "20261129T145716769092Z",
+      "target_index": 665,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-61",
+          "source_code": "TN3E-61",
+          "site_name_raw": "University of Stuttgart",
+          "site_url_raw": "https://www.uni-stuttgart.de/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 163067,
+      "response_sha256": "981b9ae04ace9c1981c65762f7723f2a529cae09c1ac7065b2e887182a6c91dc",
+      "secret_redactions": [],
+      "archive_byte_count": 163067,
+      "archive_sha256": "981b9ae04ace9c1981c65762f7723f2a529cae09c1ac7065b2e887182a6c91dc",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145716769092Z/responses/www.uni-stuttgart.de/7ba69a6f601c4573.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.upcounsel.com/",
+      "final_url": "https://www.upcounsel.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 74149,
+      "sha256": "27d3d4fadebb735f52b5c3e476f581884fe05c62ae1bab4c39c96a36bd474cfd",
+      "attempts": 1,
+      "batch_id": "20261129T145716769092Z",
+      "target_index": 666,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-40",
+          "source_code": "TN3E-40",
+          "site_name_raw": "UpCounsel",
+          "site_url_raw": "https://www.upcounsel.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 74149,
+      "response_sha256": "27d3d4fadebb735f52b5c3e476f581884fe05c62ae1bab4c39c96a36bd474cfd",
+      "secret_redactions": [],
+      "archive_byte_count": 74149,
+      "archive_sha256": "27d3d4fadebb735f52b5c3e476f581884fe05c62ae1bab4c39c96a36bd474cfd",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145716769092Z/responses/www.upcounsel.com/2935d3e8c5d39891.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.usaidassist.org/",
+      "final_url": "https://www.urc-chs.com/projects/assist",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Tue, 04 Aug 2026 06:13:49 GMT",
+      "etag": null,
+      "byte_count": 209557,
+      "sha256": "72d8d502a1b44ffcb1e584dfc6f84c0b66cee0f5cef22ce1cab75667d7be3017",
+      "attempts": 1,
+      "batch_id": "20261129T145716769092Z",
+      "target_index": 667,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:050",
+          "source_code": "",
+          "site_name_raw": "USAID ASSIST Project (USAID Applying Science to Strengthen and Improve Systems Project)",
+          "site_url_raw": "https://www.usaidassist.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        }
+      ],
+      "response_byte_count": 209557,
+      "response_sha256": "72d8d502a1b44ffcb1e584dfc6f84c0b66cee0f5cef22ce1cab75667d7be3017",
+      "secret_redactions": [],
+      "archive_byte_count": 209557,
+      "archive_sha256": "72d8d502a1b44ffcb1e584dfc6f84c0b66cee0f5cef22ce1cab75667d7be3017",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145716769092Z/responses/www.urc-chs.com/f4adc34b6c430c62.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.utem.edu.my/",
+      "final_url": "https://www.utem.edu.my/en/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 14:57:27 GMT",
+      "etag": null,
+      "byte_count": 120152,
+      "sha256": "cb1f656fd6c1a7c608411e2195616f34a823080ee9f7a7eb59d68882633a9aff",
+      "attempts": 1,
+      "batch_id": "20261129T145716769092Z",
+      "target_index": 668,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-14",
+          "source_code": "MY-14",
+          "site_name_raw": "UTeM (Universiti Teknologi Malaysia Melaka)",
+          "site_url_raw": "https://www.utem.edu.my/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY.html"
+        }
+      ],
+      "response_byte_count": 120152,
+      "response_sha256": "cb1f656fd6c1a7c608411e2195616f34a823080ee9f7a7eb59d68882633a9aff",
+      "secret_redactions": [],
+      "archive_byte_count": 120152,
+      "archive_sha256": "cb1f656fd6c1a7c608411e2195616f34a823080ee9f7a7eb59d68882633a9aff",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145716769092Z/responses/www.utem.edu.my/090d197465a8ca47.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.uthm.edu.my/",
+      "final_url": "https://www.uthm.edu.my/en/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 14:57:30 GMT",
+      "etag": null,
+      "byte_count": 111499,
+      "sha256": "f3134e729ae3607f440b484d9b0898c8c972e7e3e0b29ca2eb2fe3f5773c3c5c",
+      "attempts": 1,
+      "batch_id": "20261129T145716769092Z",
+      "target_index": 669,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-17",
+          "source_code": "MY-17",
+          "site_name_raw": "UTHM (Universiti Tun Hussein Onn Malaysia)",
+          "site_url_raw": "https://www.uthm.edu.my/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY.html"
+        }
+      ],
+      "response_byte_count": 111499,
+      "response_sha256": "f3134e729ae3607f440b484d9b0898c8c972e7e3e0b29ca2eb2fe3f5773c3c5c",
+      "secret_redactions": [],
+      "archive_byte_count": 111499,
+      "archive_sha256": "f3134e729ae3607f440b484d9b0898c8c972e7e3e0b29ca2eb2fe3f5773c3c5c",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145716769092Z/responses/www.uthm.edu.my/48893d1fa7f83b3d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
