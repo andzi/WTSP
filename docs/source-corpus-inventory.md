@@ -334,3 +334,8 @@ The MY and TW Sites page counts are description-form subsets of their Index page
 ## Germany Sites-DE source discovery
 
 A separate Sites-DE page is verified and registered (S63). Its editor note states that it contains descriptions for DE-01–36 and DEx-01–16 (52 codes), matching the 52-row DE Index dataset. The page has not yet been transcribed into a Sites JSONL. See [DE Sites-DE source discovery](research-reports/de-sites-source-discovery-2026-11-29.md).
+
+
+## Germany Sites-DE page (2022–2024)
+
+The verified Sites-DE page explicitly covers DE-01–DE-36 and DEx-01–DEx-16 (52 anchors). A companion source-anchor dataset, `data/historical-records/de/sites-de-2024.jsonl`, now records all 52 codes, source locators, Index-record links and description-availability status. It is not a full prose transcription: 46 anchors show narrative text, three show only an editor note, and three have no substantive description text visible. DE-03's owner-contributed Standard Form and close introduction remain separately registered artifacts. See [Germany Sites-DE source-anchor capture report](research-reports/de-sites-anchor-capture-2026-11-29.md).
