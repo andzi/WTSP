@@ -1,0 +1,318 @@
+{
+  "batch_id": "20261129T144547565249Z",
+  "created_utc": "2026-11-29T14:45:58.374395+00:00",
+  "cursor_start": 360,
+  "cursor_end": 370,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.cencenelec.eu/",
+      "final_url": "https://www.cencenelec.eu/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 85868,
+      "sha256": "4ba5de9aacbbe470156f505c7a7c54cf399a2c711de221a15052c10dfe67cee1",
+      "attempts": 1,
+      "batch_id": "20261129T144547565249Z",
+      "target_index": 360,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-74",
+          "source_code": "TN3C-74",
+          "site_name_raw": "CEN and CENELEC (European Committees for Standardization)",
+          "site_url_raw": "https://www.cencenelec.eu/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 85868,
+      "response_sha256": "4ba5de9aacbbe470156f505c7a7c54cf399a2c711de221a15052c10dfe67cee1",
+      "secret_redactions": [],
+      "archive_byte_count": 85868,
+      "archive_sha256": "4ba5de9aacbbe470156f505c7a7c54cf399a2c711de221a15052c10dfe67cee1",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144547565249Z/responses/www.cencenelec.eu/78ff46a718f756e1.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.cephei.eu/en/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T144547565249Z",
+      "target_index": 361,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DEx-03",
+          "source_code": "DEx-03",
+          "site_name_raw": "CEPHEI (CEPHEI Project for Industrial e-Learning)",
+          "site_url_raw": "https://www.cephei.eu/en/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.certiprof.com/",
+      "final_url": "https://certiprof.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"sfr:computation:v2:531b22dacde67e68e653e62bdc3a66255f195c1606487dbdb4ed048e4151175b:b20128d9778a09603bb6855c09920884\"",
+      "byte_count": 339293,
+      "sha256": "dd847e2e95468fdfc6b07dcd57cb023f3213e734e33789d92a2125b36db035a6",
+      "attempts": 1,
+      "batch_id": "20261129T144547565249Z",
+      "target_index": 362,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-55",
+          "source_code": "TN3C-55",
+          "site_name_raw": "CertiProf",
+          "site_url_raw": "https://www.certiprof.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 339293,
+      "response_sha256": "dd847e2e95468fdfc6b07dcd57cb023f3213e734e33789d92a2125b36db035a6",
+      "secret_redactions": [],
+      "archive_byte_count": 339293,
+      "archive_sha256": "dd847e2e95468fdfc6b07dcd57cb023f3213e734e33789d92a2125b36db035a6",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144547565249Z/responses/certiprof.com/44a0b21067227229.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.changwon.ac.kr/eng/",
+      "final_url": "https://www.changwon.ac.kr/eng/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 51,
+      "sha256": "2475c069ff4e06817aaf83ab023821527f3bde5207bb996c2be659799b9364cd",
+      "attempts": 1,
+      "batch_id": "20261129T144547565249Z",
+      "target_index": 363,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-09",
+          "source_code": "KR-09",
+          "site_name_raw": "Changwon National University",
+          "site_url_raw": "https://www.changwon.ac.kr/eng/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html"
+        }
+      ],
+      "response_byte_count": 51,
+      "response_sha256": "2475c069ff4e06817aaf83ab023821527f3bde5207bb996c2be659799b9364cd",
+      "secret_redactions": [],
+      "archive_byte_count": 51,
+      "archive_sha256": "2475c069ff4e06817aaf83ab023821527f3bde5207bb996c2be659799b9364cd",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144547565249Z/responses/www.changwon.ac.kr/5a7022cf95afe01e.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.changwon.ac.kr/kor/",
+      "final_url": "https://www.changwon.ac.kr/kor/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 120,
+      "sha256": "63adb6772ede09ff82ecb75dd6978a0194ade417c673e140eed76c4dff70108d",
+      "attempts": 1,
+      "batch_id": "20261129T144547565249Z",
+      "target_index": 364,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-09",
+          "source_code": "KR-09",
+          "site_name_raw": "Changwon National University",
+          "site_url_raw": "https://www.changwon.ac.kr/kor/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html"
+        }
+      ],
+      "response_byte_count": 120,
+      "response_sha256": "63adb6772ede09ff82ecb75dd6978a0194ade417c673e140eed76c4dff70108d",
+      "secret_redactions": [],
+      "archive_byte_count": 120,
+      "archive_sha256": "63adb6772ede09ff82ecb75dd6978a0194ade417c673e140eed76c4dff70108d",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144547565249Z/responses/www.changwon.ac.kr/03fa35d59bab9459.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.cigionline.org/",
+      "final_url": "https://www.cigionline.org/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5547,
+      "error_body_sha256": "d0313e984f6d843e1c9e11713fc539514479a0c2ad4b300feaf18c1a6b22b21f",
+      "attempts": 1,
+      "batch_id": "20261129T144547565249Z",
+      "target_index": 365,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-46",
+          "source_code": "TN3E-46",
+          "site_name_raw": "CIGI (Centre for International Governance Innovation)",
+          "site_url_raw": "https://www.cigionline.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.cio.com/",
+      "final_url": "https://www.cio.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 322730,
+      "sha256": "8fbac02c06c66f13855114c16b3ee84fbf74652d45b49d05226ce1adedb0f632",
+      "attempts": 1,
+      "batch_id": "20261129T144547565249Z",
+      "target_index": 366,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-31",
+          "source_code": "TN3D-31",
+          "site_name_raw": "CIO",
+          "site_url_raw": "https://www.cio.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 322730,
+      "response_sha256": "8fbac02c06c66f13855114c16b3ee84fbf74652d45b49d05226ce1adedb0f632",
+      "secret_redactions": [],
+      "archive_byte_count": 322730,
+      "archive_sha256": "8fbac02c06c66f13855114c16b3ee84fbf74652d45b49d05226ce1adedb0f632",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144547565249Z/responses/www.cio.com/5b093f80a6e270ae.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.city.ac.uk/",
+      "final_url": "https://www.citystgeorges.ac.uk/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5573,
+      "error_body_sha256": "b8dd50920f12f44febeb3e3f4c963d6bc5b12bcd34387ae9faf3bbab22451b58",
+      "attempts": 1,
+      "batch_id": "20261129T144547565249Z",
+      "target_index": 367,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-27",
+          "source_code": "TN3E-27",
+          "site_name_raw": "City, University of London",
+          "site_url_raw": "https://www.city.ac.uk/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.classcentral.com/",
+      "final_url": "https://www.classcentral.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 279191,
+      "sha256": "d457c5a285018562c87883eab86e8a539d02b0e10ccc5b50c5e19d88796c0afb",
+      "attempts": 1,
+      "batch_id": "20261129T144547565249Z",
+      "target_index": 368,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-12",
+          "source_code": "TN3C-12",
+          "site_name_raw": "Class Central",
+          "site_url_raw": "https://www.classcentral.com",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 279191,
+      "response_sha256": "d457c5a285018562c87883eab86e8a539d02b0e10ccc5b50c5e19d88796c0afb",
+      "secret_redactions": [],
+      "archive_byte_count": 279191,
+      "archive_sha256": "d457c5a285018562c87883eab86e8a539d02b0e10ccc5b50c5e19d88796c0afb",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144547565249Z/responses/www.classcentral.com/a35a5f382976389c.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.clinlabnavigator.com/",
+      "final_url": "https://clinlabnavigator.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 471763,
+      "sha256": "bd71bafd3d075c3cfcf2c25b40a88cbb682840706ffe94f42eedf307f355a0e4",
+      "attempts": 1,
+      "batch_id": "20261129T144547565249Z",
+      "target_index": 369,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-73",
+          "source_code": "TN3D-73",
+          "site_name_raw": "ClinLab Navigator",
+          "site_url_raw": "https://www.clinlabnavigator.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 471763,
+      "response_sha256": "bd71bafd3d075c3cfcf2c25b40a88cbb682840706ffe94f42eedf307f355a0e4",
+      "secret_redactions": [],
+      "archive_byte_count": 471763,
+      "archive_sha256": "bd71bafd3d075c3cfcf2c25b40a88cbb682840706ffe94f42eedf307f355a0e4",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144547565249Z/responses/clinlabnavigator.com/4ac2614eba001a9f.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    }
+  ]
+}
