@@ -16,11 +16,11 @@ Matching was performed on normalized hostnames for research comparison only. The
 | Preliminary rows not carried into the final visible index | 15 |
 | Later-inserted final records absent from preliminary list | 2 |
 
-The 47 matched sites plus 15 preliminary-only entries account for all 62 visible preliminary rows. The two final additions are TN2A-47 Systematic Innovation Inc. and TN2A-48 AULIVE. The final index itself still has one □ row unaccounted for relative to its declared 24 □ entries.
+The 47 matched sites plus 15 visible preliminary-only entries account for the 62 rows actually captured from the preliminary HTML. This is not a complete preliminary-to-final reconciliation: the preliminary page declares 81 top-ranked sites, so 19 additional preliminary rows (1 □ and 18 △ by the grade totals) are not visible in the HTML and cannot yet be matched. The two final additions are TN2A-47 Systematic Innovation Inc. and TN2A-48 AULIVE. The final index itself still has one □ row unaccounted for relative to its declared 24 □ entries.
 
 ## 2. Preliminary-only records
 
-The following 15 preliminary entries do not appear in the final visible TN2A index. They were all △ (Country-worthy) in the preliminary list:
+The following 15 **visible** preliminary entries do not appear in the final visible TN2A index. They were all △ (Country-worthy) in the preliminary list. They are not necessarily the complete preliminary-only set because 18 of the 33 declared △ rows are absent from the HTML capture:
 
 - TRIZTI
 - ASME (The American Society of Mechanical Engineers)
@@ -61,11 +61,11 @@ The meanings of L and all composite marks are not inferred here. The exact strin
 - Hostname matching is an identity-reconciliation aid, not proof that two historical records are identical in every respect.
 - URL changes, names and evaluations remain source-specific observations.
 - The final source pair is a later editorial state, not a destructive correction of the preliminary survey.
-- The 19-row discrepancy in the preliminary page (81 top-ranked claimed vs 62 visible) is separate from the final index's one-row □ discrepancy.
+- The 19-row discrepancy in the preliminary page (81 top-ranked claimed vs 62 visible: 1 □ and 18 △ not exposed) is separate from the final index's one-row □ discrepancy. The original page links to a DOCX containing the original 106 search outputs; its exact URL is verified but the binary is not yet acquired.
 - No current website availability or quality is inferred.
 
 ## 5. Next steps
 
-1. Investigate the 19 missing preliminary rows and the one missing final □ row independently.
+1. Acquire the linked preliminary DOCX and identify the 19 missing preliminary rows (1 □ and 18 △) without guessing. Investigate the final Index's missing □ row independently.
 2. Review all explicit cross-references to TN3 survey records (for example TN3B-07, TN3D-08, TN3D-10, TN3B-04, TN3C-03, TN3C-23, TN3D-16, TN3B-35, TN3D-11, TN3E-20, TN3B-75 and TN3D-45).
 3. Preserve cross-case references as relationships, not duplicate-site deletion instructions.
