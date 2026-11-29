@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y",
-    "https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
-    "https://addi.ehu.es/bitstream/10810/32540/1/ADDI_Article%20Ch%26%20A.pdf",
-    "https://addi.ehu.eus/bitstream/handle/10810/34610/TESIS_VELEZ_GARDOQUI_ALEXANDER.pdf?sequence=1&isAllowed=y",
-    "https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf",
-    "https://digitum.um.es/xmlui/bitstream/10201/46942/1/TESIS-Carlos%20Garc%C3%ADa%20Moreno.pdf",
-    "https://repositorio.ipl.pt/bitstream/10400.21/11172/1/Design_AAbreu.pdf",
-    "https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
-    "http://icqis.esce.ipvc.pt/book/proceed2019.pdf",
-    "https://www.isel.pt/media/uploads/tinymce/SIGQ_2016_Relatorio_Internacionalizacao_aprovado_CG_04_12_2017.pdf",
     "https://ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
     "https://socius.rc.iseg.ulisboa.pt/cv_membros/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
     "https://bibliotecadigital.ipb.pt/bitstream/10198/12827/1/PO11.pdf",
@@ -1335,6 +1325,7 @@
     "http://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf",
     "http://iaidres.org.mx/assets/gestion_de_desarrollo_empresarial_capitulo_4.pdf",
     "http://iats17.firat.edu.tr/images/Proceedings2/Chapter-8.pdf",
+    "http://icqis.esce.ipvc.pt/book/proceed2019.pdf",
     "http://ijergs.org/files/documents/INNOVATION32.pdf",
     "http://ijiset.com/vol2/v2s1/IJISET_V2_I1_75.pdf",
     "http://img.shinhan.com/cib/ko/data/FSB_0606_10.pdf",
@@ -1427,6 +1418,8 @@
     "http://www7b.biglobe.ne.jp/~most/kannbugyouseki20150208.pdf",
     "https://4.interreg-sudoe.eu/contenido-dinamico/libreria-ficheros/6677BB7E-997C-4300-68A1-CF2542F1A3A7.pdf",
     "https://50years.acs.org.au/content/dam/acs/50-years/journals/jrpit/JRPIT46.4.287.pdf",
+    "https://addi.ehu.es/bitstream/10810/32540/1/ADDI_Article%20Ch%26%20A.pdf",
+    "https://addi.ehu.eus/bitstream/handle/10810/34610/TESIS_VELEZ_GARDOQUI_ALEXANDER.pdf?sequence=1&isAllowed=y",
     "https://afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf",
     "https://bu.edu.eg/portal/uploads/Education/Methodology/2204/publications/Al-Azab%20Mohammad%20Al-Azab%20Zahran_dr%20(4).docx",
     "https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
@@ -1440,9 +1433,12 @@
     "https://core.ac.uk/download/pdf/82496832.pdf",
     "https://cpdm.iisc.ac.in/cpdm/ideaslab/paper_scans/UID_38.pdf",
     "https://cumminscollege.org/wp-content/uploads/2019/03/How-to-Develop-a-New-Product-that-Will-Be-a-Market-Winner-Dr-Simon.pdf",
+    "https://digitum.um.es/xmlui/bitstream/10201/46942/1/TESIS-Carlos%20Garc%C3%ADa%20Moreno.pdf",
     "https://download.atlantis-press.com/article/10767.pdf",
     "https://downloads.hindawi.com/journals/specialissues/523905.pdf",
     "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y",
+    "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y",
+    "https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf",
     "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
     "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
     "https://europark.arp.pl/aktualnosci/innowacje-za-pomoca-triz-wprowadzenie/program_triz_5.06_v2-3.pdf",
@@ -1478,6 +1474,7 @@
     "https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
     "https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
     "https://remotevoicetechnologies.com/publications/Publications_2011_to_2018/25_AER_2018_Criteria_for_HE_Jakovljevic.pdf",
+    "https://repositorio.ipl.pt/bitstream/10400.21/11172/1/Design_AAbreu.pdf",
     "https://repositorio.iscte-iul.pt/bitstream/10071/19758/1/PhD_Hugo_Mesquita_Fernandes.pdf",
     "https://repositorio.tec.mx/bitstream/handle/11285/568542/GutierrezFranco_TesisMaestria.pdf?sequence=11",
     "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
@@ -1493,12 +1490,14 @@
     "https://riunet.upv.es/bitstream/handle/10251/7202/tesisUPV3154.pdf",
     "https://riunet.upv.es/bitstream/handle/10251/96142/IJC2017_Book_of_Proceedings.pdf?sequence=4",
     "https://rosetta.vn/triz/wp-content/uploads/sites/8/2019/01/Genrich_Altshuller_Father_of_TRIZ.pdf",
+    "https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
     "https://tfc20.eu/wp-content/uploads/TFC2020_PAPERS/pro_papers_TFC2020.zip",
     "https://theses.lib.polyu.edu.hk/bitstream/200/9681/1/991022168758603411.pdf",
     "https://trepo.tuni.fi/bitstream/handle/123456789/21341/Ryoppy.pdf?sequence=3",
     "https://triz-akademie.de/wp-content/uploads/2018/07/TRIZ-Future-2015_Gronauer-Naehler-TRIZ-as-an-amplifier-for-corporate-creativity-and-corporate-innovation-ability.pdf",
     "https://tspace.library.utoronto.ca/bitstream/1807/25586/16/Fung_Keith_KK_201011_MASc_thesis.pdf",
     "https://turkiyepatenthareketi.org/wp-content/dosyalar/patentle-kazan-ktabi.pdf",
+    "https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
     "https://w3.braude.ac.il/wp-content/uploads/2020/02/5-Global-Entrepreneurship_Inventive-Thinking.pdf",
     "https://w4ra.org/wp-content/uploads/2020/03/WebSci20-ACM-DigDivDigHum-20_Proceedings-final-07July2020.pdf",
     "https://web.i-sim.org/conference/icsi2016/2016_ICSI_Proceedings.pdf",
@@ -1534,6 +1533,7 @@
     "https://www.incite.at/upload/pdf/cvs/Dell_Michael_CV.pdf",
     "https://www.inf.ufpr.br/andrey/publicacoes/trizartigo.pdf",
     "https://www.ipowner.org/wp-content/uploads/2019/12/TRIZ-Level-1-Practitioner-Workshop-18-19-February-2020.pdf",
+    "https://www.isel.pt/media/uploads/tinymce/SIGQ_2016_Relatorio_Internacionalizacao_aprovado_CG_04_12_2017.pdf",
     "https://www.jocpr.com/articles/cutting-tools-evaluation-model-based-on-triz-and-ahpfce.pdf",
     "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
     "https://www.koreascience.or.kr/article/JAKO201428764978393.pdf",
@@ -15848,15 +15848,55 @@
     {
       "url": "http://di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf",
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
+    },
+    {
+      "url": "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://addi.ehu.es/bitstream/10810/32540/1/ADDI_Article%20Ch%26%20A.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://addi.ehu.eus/bitstream/handle/10810/34610/TESIS_VELEZ_GARDOQUI_ALEXANDER.pdf?sequence=1&isAllowed=y",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://digitum.um.es/xmlui/bitstream/10201/46942/1/TESIS-Carlos%20Garc%C3%ADa%20Moreno.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://repositorio.ipl.pt/bitstream/10400.21/11172/1/Design_AAbreu.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "http://icqis.esce.ipvc.pt/book/proceed2019.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.isel.pt/media/uploads/tinymce/SIGQ_2016_Relatorio_Internacionalizacao_aprovado_CG_04_12_2017.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T16:42:23.889774+00:00",
+  "updated_utc": "2026-11-29T16:43:15.908715+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 60,
+    "remaining": 50,
     "captures": 1077,
-    "failures": 107
+    "failures": 117
   },
   "failure_retry_passes": 1
 }
