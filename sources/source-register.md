@@ -108,3 +108,5 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 
 
 | S63 | Germany TRIZ and Around-TRIZ Sites — Sites-DE descriptions | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/Sites-DE.html | Toru Nakagawa; posted 16 Dec 2022, updated 30 Jan 2024; describes DE-01–36 and DEx-01–16; page verified, 52 description records not yet transcribed |
+
+| S64 | TN3E World WTSP Catalog — Sites-TN3E.html (companion site descriptions) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html | Toru Nakagawa; posted 19 Sep 2019, updated 18 May 2022; opened 29 Nov 2026; exposes coded TN3E site entries through TN3E-63 and description/form material; row-by-row reconciliation with the Index (updated 31 May 2022) remains pending |
