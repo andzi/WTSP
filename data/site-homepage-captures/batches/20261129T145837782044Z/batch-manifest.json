@@ -1,0 +1,266 @@
+{
+  "batch_id": "20261129T145837782044Z",
+  "created_utc": "2026-11-29T15:00:54.323589+00:00",
+  "cursor_start": 710,
+  "cursor_end": 720,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "http://triz.by/",
+      "final_url": "http://triz.by/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12040,
+      "sha256": "1d59ab121e35ddf78a9decd8a400c54c6a537d9a8d04a2f19b82f02e1f69f6c0",
+      "attempts": 1,
+      "batch_id": "20261129T145837782044Z",
+      "target_index": 710,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-28",
+          "source_code": "RUL-28",
+          "site_name_raw": "TRIZ in business analysis",
+          "site_url_raw": "http://triz.by",
+          "capture_url_candidate": "http://triz.by",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 12040,
+      "response_sha256": "1d59ab121e35ddf78a9decd8a400c54c6a537d9a8d04a2f19b82f02e1f69f6c0",
+      "secret_redactions": [],
+      "archive_byte_count": 12040,
+      "archive_sha256": "1d59ab121e35ddf78a9decd8a400c54c6a537d9a8d04a2f19b82f02e1f69f6c0",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145837782044Z/responses/triz.by/0b84f31c2cc38b73.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://triz.es/",
+      "final_url": "https://triz.es/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 163836,
+      "sha256": "e49b1c2447a8422efd12bf3a7503b47ab53ee9694105fcd49cc42cec0044d89e",
+      "attempts": 1,
+      "batch_id": "20261129T145837782044Z",
+      "target_index": 711,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/x2tl/index-x2tl.jsonl",
+          "historical_record_id": "src-x2tl-index-html-2020:index-row:X2TL-01",
+          "source_code": "X2TL-01",
+          "site_name_raw": "NEOTRIZ Innovation & Analytics",
+          "site_url_raw": "http://triz.es/",
+          "capture_url_candidate": "http://triz.es/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/Index-X2TL.html"
+        }
+      ],
+      "response_byte_count": 163836,
+      "response_sha256": "e49b1c2447a8422efd12bf3a7503b47ab53ee9694105fcd49cc42cec0044d89e",
+      "secret_redactions": [],
+      "archive_byte_count": 163836,
+      "archive_sha256": "e49b1c2447a8422efd12bf3a7503b47ab53ee9694105fcd49cc42cec0044d89e",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145837782044Z/responses/triz.es/6bd3ee693bea5024.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://triz.hebut.edu.cn/",
+      "final_url": "https://triz.hebut.edu.cn/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Thu, 05 Nov 2026 12:18:03 GMT",
+      "etag": "\"6aec73fb-6796\"",
+      "byte_count": 26518,
+      "sha256": "23fe89131c0466162838996b6c6f06e5e568b3faeb6970ed22f8bd0a38bad2c5",
+      "attempts": 1,
+      "batch_id": "20261129T145837782044Z",
+      "target_index": 712,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+          "historical_record_id": "src-cn-index-html-2019:row:CN-01",
+          "source_code": "CN-01",
+          "site_name_raw": "National Engineering Research Center for Technological Innovation Method and tool",
+          "site_url_raw": "http://triz.hebut.edu.cn/",
+          "capture_url_candidate": "http://triz.hebut.edu.cn/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html"
+        }
+      ],
+      "response_byte_count": 26518,
+      "response_sha256": "23fe89131c0466162838996b6c6f06e5e568b3faeb6970ed22f8bd0a38bad2c5",
+      "secret_redactions": [],
+      "archive_byte_count": 26518,
+      "archive_sha256": "23fe89131c0466162838996b6c6f06e5e568b3faeb6970ed22f8bd0a38bad2c5",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145837782044Z/responses/triz.hebut.edu.cn/e86dc7964dcb2929.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://triz.org.ua/",
+      "final_url": "https://triz.org.ua/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Tue, 11 May 2021 14:05:56 GMT",
+      "etag": "W/\"8a92-609a8f44-1f8b263ebdd66770;gz\"",
+      "byte_count": 35474,
+      "sha256": "ffccec6505c7519b6ec314795697049bc24a05207b42688297b8e27009f6971e",
+      "attempts": 1,
+      "batch_id": "20261129T145837782044Z",
+      "target_index": 713,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-19",
+          "source_code": "RUL-19",
+          "site_name_raw": "TRIZ encyclopedia",
+          "site_url_raw": "http://triz.org.ua",
+          "capture_url_candidate": "http://triz.org.ua",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ],
+      "response_byte_count": 35474,
+      "response_sha256": "ffccec6505c7519b6ec314795697049bc24a05207b42688297b8e27009f6971e",
+      "secret_redactions": [],
+      "archive_byte_count": 35474,
+      "archive_sha256": "ffccec6505c7519b6ec314795697049bc24a05207b42688297b8e27009f6971e",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145837782044Z/responses/triz.org.ua/073753b9e85111de.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://trizkey.ru/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "attempts": 2,
+      "batch_id": "20261129T145837782044Z",
+      "target_index": 714,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-37",
+          "source_code": "RUL-37",
+          "site_name_raw": "TRIZ Key Technologies",
+          "site_url_raw": "http://trizkey.ru",
+          "capture_url_candidate": "http://trizkey.ru",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://vikent.ru/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T145837782044Z",
+      "target_index": 715,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-30",
+          "source_code": "RUL-30",
+          "site_name_raw": "TRIZ Master Leonard Vikentjev",
+          "site_url_raw": "http://vikent.ru",
+          "capture_url_candidate": "http://vikent.ru",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.atriz.ru/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "attempts": 2,
+      "batch_id": "20261129T145837782044Z",
+      "target_index": 716,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/rul/index-rul.jsonl",
+          "historical_record_id": "src-rul-index-html-2019:row:RUL-13",
+          "source_code": "RUL-13",
+          "site_name_raw": "Academy of TRIZ",
+          "site_url_raw": "http://www.atriz.ru",
+          "capture_url_candidate": "http://www.atriz.ru",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.cqhitech.com/webHiTech/Default.aspx",
+      "status": "network_error",
+      "error": "<urlopen error timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T145837782044Z",
+      "target_index": 717,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+          "historical_record_id": "src-cn-index-html-2019:row:CN-13",
+          "source_code": "CN-13",
+          "site_name_raw": "Innovation Method Website of Chongqing",
+          "site_url_raw": "http://www.cqhitech.com/webHiTech/Default.aspx",
+          "capture_url_candidate": "http://www.cqhitech.com/webHiTech/Default.aspx",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.creap.cn/",
+      "status": "network_error",
+      "error": "<urlopen error timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T145837782044Z",
+      "target_index": 718,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+          "historical_record_id": "src-cn-index-html-2019:row:CN-15",
+          "source_code": "CN-15",
+          "site_name_raw": "Creative Design Platform of Sichuan University",
+          "site_url_raw": "http://www.creap.cn/",
+          "capture_url_candidate": "http://www.creap.cn/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.fjcxff.org.cn/",
+      "status": "network_error",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "attempts": 2,
+      "batch_id": "20261129T145837782044Z",
+      "target_index": 719,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/cn/index-cn.jsonl",
+          "historical_record_id": "src-cn-index-html-2019:row:CN-02",
+          "source_code": "CN-02",
+          "site_name_raw": "Innovation Method Website of Fujian Province",
+          "site_url_raw": "http://www.fjcxff.org.cn/",
+          "capture_url_candidate": "http://www.fjcxff.org.cn/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html"
+        }
+      ]
+    }
+  ]
+}
