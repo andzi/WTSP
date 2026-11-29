@@ -32,7 +32,8 @@ SOURCE_DOCS = "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Wo
 USER_AGENT = "WTSP-ArchiveBot/2.0 (research preservation; https://github.com/andzi/WTSP)"
 BATCH_SIZE = max(1, min(int(os.getenv("WTSP_BATCH_SIZE", "25")), 100))
 TIMEOUT = int(os.getenv("WTSP_TIMEOUT_SECONDS", "60"))
-MAX_BYTES = int(os.getenv("WTSP_MAX_RESPONSE_BYTES", str(1024 * 1024 * 1024)))
+DEFAULT_MAX_BYTES = 1024 * 1024 * 1024 if os.getenv("WTSP_USE_LFS") == "1" else 100 * 1024 * 1024
+MAX_BYTES = int(os.getenv("WTSP_MAX_RESPONSE_BYTES", str(DEFAULT_MAX_BYTES)))
 MAX_RETRIES = 3
 STAMP = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
 BATCH_ID = STAMP
