@@ -1,0 +1,38 @@
+{
+  "country_code": "S4-D-PAKISTAN",
+  "country": "Pakistan (4th-round survey)",
+  "folder_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/",
+  "queue": [],
+  "queued": [
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Pakistan-210917.html"
+  ],
+  "done": [
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Pakistan-210917.html"
+  ],
+  "records": {
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Pakistan-210917.html": {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Pakistan-210917.html",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Pakistan-210917.html",
+      "path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Pakistan-210917.html",
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 36258,
+      "sha256": "398954d9d0376c11453d5ff5a6981eae7cb436290ba904a2e8e8967de0c175bb",
+      "last_modified": "Thu, 07 Oct 2021 01:03:46 GMT"
+    }
+  },
+  "failures": [],
+  "skipped_links": [],
+  "updated_utc": "2026-11-29T22:29:40.836935+00:00",
+  "last_batch": {
+    "processed": 1,
+    "remaining": 0,
+    "captured_html": 1,
+    "failures": 0
+  },
+  "verification": {
+    "unresolved_same_country_html_links": [],
+    "rewritten_local_html_links": 0,
+    "complete": true
+  }
+}
