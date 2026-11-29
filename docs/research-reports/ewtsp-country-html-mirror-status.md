@@ -72,12 +72,13 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 | South Africa (4th-round survey) (S4-H-SOUTHAFRICA) | 1 | 0 | 0 | 0 | YES |
 | Arabic Language (4th-round survey) (S4-L-ARABICLANGUAGE) | 1 | 0 | 0 | 0 | YES |
 | Portuguese Language (4th-round survey) (S4-L-PORTUGUESELANGUAGE) | 1 | 0 | 0 | 0 | YES |
+| Spanish Language (4th-round survey) (S4-L-SPANISHLANGUAGE) | 1 | 0 | 0 | 0 | YES |
 | Taiwan (TW) | 1 | 0 | 0 | 0 | YES |
 | United Kingdom (UK) | 3 | 0 | 0 | 0 | YES |
 
 ## Current batch
 
-- Country: Portuguese Language (4th-round survey) (S4-L-PORTUGUESELANGUAGE)
+- Country: Spanish Language (4th-round survey) (S4-L-SPANISHLANGUAGE)
 - Batch size: 5
 - Captured HTML pages: 1
 - Remaining in this country queue: 0
@@ -89,7 +90,7 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 ## Source record
 
 - Country folder: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/
-- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html
+- Seed pages: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-SpanishLanguage-210709.html
 
 ## Failed URLs
 
