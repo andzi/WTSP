@@ -9,10 +9,10 @@
 |---|---:|
 | Source occurrences | 50 |
 | Unique external codes | 49 |
-| Occurrences matched to an existing captured record | 35 |
-| Unique external codes matched | 34 |
-| Unresolved occurrences | 15 |
-| Unique unresolved external codes | 15 |
+| Occurrences matched to an existing captured record | 37 |
+| Unique external codes matched | 36 |
+| Unresolved occurrences | 13 |
+| Unique unresolved external codes | 13 |
 
 Resolved codes: TN2A-04, TN2A-47, TN2A-09, TN2A-33, TN2A-08, TN2A-17, TN2A-35, TN2A-46, TN2F-29, TN3D-16, TN3B-75, TN3A2-14, TN3B-34, TN3B-30, TN3B-59, TN3B-45, TN3B-78 and TN3B-77. TN2F-29 appears twice in the UK index (TRIZ and Around-TRIZ) but resolves to the same captured TN2F record.
 
@@ -47,3 +47,8 @@ Six previously unresolved codes were found in the complete rendered TN3B Index a
 ## 6. TN3C cross-reference records added
 
 Sixteen previously unresolved TN3C codes were found in Index-TN3C and captured: TN3C-22, -20, -21, -52, -63, -80, -81, -85, -68, -76, -101, -73, -45, -113, -117 and -108. TN3C-22, -21, -63 and -101 carry evaluation history strings that differ from the UK Index; these remain preserved independently. The TN3C index was opened through the `www.osaka-gu.ac.jp` host after the registered `ogjc` host timed out. The TN3C import remains partial.
+
+
+## 7. TN3D cross-reference records added
+
+Two remaining TN3D codes were captured from Index-TN3D: TN3D-04 (Project Smart) and TN3D-43 (MindTools). TN3D-43's current Index note includes TN3A2-22 and TN3B-34, whereas the older UK Index note includes TN3A-04 and TN3B-34. The code references are preserved by source version; TN3A-04 remains unresolved. The TN3D subset now contains seven targeted records, not a full case import.
