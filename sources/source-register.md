@@ -75,7 +75,7 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 | S46 | WTSP Report (6) — ETRIA TFC 2023 presentation slides | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/ETRIA-TFC2023-Figures/eTFC2023-WTSP6-Slides%20-S-230820.pdf | Toru Nakagawa and WTSP co-authors; source slide lists Korea v0.7 as 3 ◎, 1 ○, 22 □, 1 △ (27 total), alongside 72 sites detected in the 2021 survey |
 
 
-| S47 | Taiwan TRIZ Sites — Stage 3a manuscript (Index and Site Descriptions) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-tw-Taiwan-230716.html | Ming-Hung Sung, Youn-Jan Lin and Toru Nakagawa; posted 16 Jul 2023; latest update 30 Jan 2024; 33 Index rows (11 World, 22 △) and 11 description forms; 11 summaries stored separately (168 words) |
+| S47 | Taiwan TRIZ Sites — Stage 3a manuscript (Index and Site Descriptions) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-tw-Taiwan-230716.html | Ming-Hung Sung, Youn-Jan Lin and Toru Nakagawa; latest update 30 Jan 2024; 33 Index rows (11 World, 22 △) and all 11 source-present forms transcribed with raw HTML; 22 △ entries remain form-less by source design; TW-48 form body prints TW-15 |
 
 
 | S48 | World WTSP Catalogs — Top Page | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html | Toru Nakagawa; current-active-version note says 17 Aug 2022, footer 2 Apr 2023; parent access point for A and C |
