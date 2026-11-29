@@ -178,6 +178,6 @@ Consequences:
 
 **Consequences:**
 - Import the 44 actual Index rows and 44 matching Sites anchors.
-- Keep the 24 △ candidates as an unresolved separate source-acquisition question; do not infer their identities.
+- Preserve the 24 △ candidates in a separate preliminary-survey dataset, linked to the 2019 source artifact and without synthetic TN2F site codes. Do not mix them into the later 44-row coded Index/Sites pair.
 - Preserve both grade-count statements as historical source evidence.
 - Link the interpretation to the TN2F full visible-pair quality report.
