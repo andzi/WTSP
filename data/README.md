@@ -180,3 +180,12 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 
 
 - `research-notes/tw-stage3a-count-reconciliation.jsonl` — four source-specific count claims for the Taiwan manuscript (July 2023 note, 4 Feb 2024 LinkedIn announcement, visible Stage 3a Index table, and 2024 unfinished-manuscript index). The LinkedIn article is source S53. Counts remain distinct and unnormalized.
+
+
+## Malaysia TRIZ Sites — Stage 4b source manuscript
+
+- `historical-records/my/index-my.jsonl` — 18 Index rows (MY-01–MY-18), last updated 27 Apr 2023.
+- `historical-records/my/sites-my.jsonl` — five visible site-description records (MY-01, MY-02, MY-05, MY-06, MY-07); page last updated 6 Jun 2020.
+- The Sites page editor note claims six ◎○□ records, but only five are present in its rendered content. The Index has one ◎ and four □ records (five total); no sixth description is invented.
+- The 2023 Source Documents register labels both files revised on 7 May 2023, but the Sites page's own footer remains 2020. The separate MY-01 Site Introduction was updated 27 Apr 2023 and is a distinct artifact.
+- [Malaysia Stage 4b capture report](../docs/research-reports/my-stage4b-import-quality-2026-11-29.md).
