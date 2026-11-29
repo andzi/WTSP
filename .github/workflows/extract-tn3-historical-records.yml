@@ -33,6 +33,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/extracted-source-records/
+          if git diff --cached --quiet; then
+            echo "No extraction changes; outputs are already current."
+            exit 0
+          fi
           git commit -m "Extract TN3 historical Index and Sites records"
           git pull --rebase origin main
           git push
