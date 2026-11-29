@@ -1,0 +1,22 @@
+{
+  "source_artifact_id": "src-tn3a-preliminary-docx-2019",
+  "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3A-CreatThinkMethod-190514.docx",
+  "capture_timestamp_utc": "2026-11-29T04:36:52.572174+00:00",
+  "docx_paragraph_count": 577,
+  "visible_preliminary_site_candidates": 68,
+  "declared_search_result_total": 117,
+  "declared_evaluated_candidates": 68,
+  "declared_quick_evaluation_not_shown": 40,
+  "declared_count_subtotal": 108,
+  "unreconciled_declared_count_gap": 9,
+  "declared_evaluation_counts": {
+    "◎": 1,
+    "○": 4,
+    "□": 15,
+    "△": 3,
+    "－": 45
+  },
+  "declared_evaluation_sum": 68,
+  "candidate_codes_assigned": 0,
+  "note": "The source itself states 117 sites listed, 68 evaluated candidates, and 40 quick-evaluated irrelevant/neglected sites not shown. 68+40=108, leaving a 9-site gap. The extracted 68 visible headings match the stated evaluated-candidate subtotal; no missing sites are invented."
+}
