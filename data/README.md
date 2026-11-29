@@ -189,3 +189,6 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 - The Sites page editor note claims six ◎○□ records, but only five are present in its rendered content. The Index has one ◎ and four □ records (five total); no sixth description is invented.
 - The 2023 Source Documents register labels both files revised on 7 May 2023, but the Sites page's own footer remains 2020. The separate MY-01 Site Introduction was updated 27 Apr 2023 and is a distinct artifact.
 - [Malaysia Stage 4b capture report](../docs/research-reports/my-stage4b-import-quality-2026-11-29.md).
+
+
+- `research-notes/my-stage4b-world-integration-check.jsonl` records the Malaysia source-set comparison against A2, A2P and the A parent page. MY-01 (◎) is present in A2/A2P; MY-02, MY-05, MY-06 and MY-07 (□) are not found, and A3 remains under construction. This is partial Stage 5 integration evidence, not proof about unpublished files.
