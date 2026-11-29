@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://www.redalyc.org/pdf/816/81629469012.pdf",
-    "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
-    "http://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
-    "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
-    "https://www.redalyc.org/pdf/810/81049426012.pdf",
-    "https://core.ac.uk/download/pdf/157629615.pdf",
-    "https://repositorio.unesp.br/bitstream/handle/11449/139271/000865344.pdf?sequence=1&isAllowed=y",
-    "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
-    "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
-    "http://openaccess.ogu.edu.tr:8080/xmlui/bitstream/handle/11684/481/10065344.pdf?sequence=1&isAllowed=y",
     "http://earsiv.cankaya.edu.tr:8080/xmlui/bitstream/handle/20.500.12416/4741/%C3%87elebi%20Yaz%C4%B1c%C4%B1o%C4%9Flu%2C%20N.%20Mine.pdf?sequence=1&isAllowed=y",
     "http://iats17.firat.edu.tr/images/Proceedings2/Chapter-8.pdf",
     "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
@@ -1397,11 +1387,13 @@
     "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
     "http://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
     "http://oktatas.ch.bme.hu/oktatas/konyvek/fizkem/Biomimetikus/irodalom/Biomimetics%20-%20its%20practice%20and%20theory.pdf",
+    "http://openaccess.ogu.edu.tr:8080/xmlui/bitstream/handle/11684/481/10065344.pdf?sequence=1&isAllowed=y",
     "http://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
     "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf",
     "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
     "http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
     "http://real.mtak.hu/93337/1/Deutsch_Hoffer_konyv.pdf",
+    "http://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
     "http://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
     "http://repository.ubaya.ac.id/4315/13/Aplikasi%20Metode%20TRIZ%20dalam%20Upaya%20Perbaikan%20Kualitas%20Layanan_2013.pdf",
     "http://scholar.unand.ac.id/49015/32/04.%20Daftar%20Pustaka.pdf",
@@ -1416,6 +1408,7 @@
     "http://www.alicavusoglu.av.tr/wp-content/uploads/2015/04/patentlekazan.pdf",
     "http://www.ask-force.org/web/Delft-Hygroscop/Vincent-Systematic-Technology-2002.pdf",
     "http://www.bosd.ir/book-summary/TRIZ.pdf",
+    "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
     "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
     "http://www.emprenur.edu.uy/sites/default/files/publicaciones/small_plan_de_negocios_para_emprendedores_cc_by-sa_3.0.pdf",
     "http://www.eng.uwaterloo.ca/~jzelek/teaching/syde361/TRIZ40.pdf",
@@ -1439,6 +1432,7 @@
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan.html",
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html",
     "http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
+    "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
     "http://www.scielo.org.mx/pdf/iit/v11n2/v11n2a10.pdf",
     "http://www.set-science.com/manage/uploads/ISASWINTER-2019(ENS)_0084/SETSCI_ISASWINTER-2019(ENS)_0084_0018.pdf",
     "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
@@ -1460,6 +1454,7 @@
     "https://cm-consulting.ch/pdf/InsightARIZ100106.pdf",
     "https://cnll.fr/media/2019_CNLL-Syntec-Systematic-Open-Source-Study.pdf",
     "https://conf.kln.ac.lk/scse/images/Site/Resources/SCSE2019_Proceedings.pdf",
+    "https://core.ac.uk/download/pdf/157629615.pdf",
     "https://core.ac.uk/download/pdf/55624909.pdf",
     "https://core.ac.uk/download/pdf/82496832.pdf",
     "https://cpdm.iisc.ac.in/cpdm/ideaslab/paper_scans/UID_38.pdf",
@@ -1467,6 +1462,7 @@
     "https://download.atlantis-press.com/article/10767.pdf",
     "https://downloads.hindawi.com/journals/specialissues/523905.pdf",
     "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y",
+    "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
     "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
     "https://europark.arp.pl/aktualnosci/innowacje-za-pomoca-triz-wprowadzenie/program_triz_5.06_v2-3.pdf",
     "https://fhi.nl/app/uploads/sites/64/2018/11/Using-TRIZ-for-Systematic-Reliability-Engineering-Erik-Veninga-V2i.pdf",
@@ -1494,6 +1490,8 @@
     "https://publications.tno.nl/publication/34616147/nZhUls/heemels-2007-boderc.pdf",
     "https://remotevoicetechnologies.com/publications/Publications_2011_to_2018/25_AER_2018_Criteria_for_HE_Jakovljevic.pdf",
     "https://repositorio.iscte-iul.pt/bitstream/10071/19758/1/PhD_Hugo_Mesquita_Fernandes.pdf",
+    "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
+    "https://repositorio.unesp.br/bitstream/handle/11449/139271/000865344.pdf?sequence=1&isAllowed=y",
     "https://repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798.pdf?sequence=1",
     "https://repository.telkomuniversity.ac.id/pustaka/files/147837/dp/perancangan-desain-alat-bantu-jongkok-pada-toilet-duduk-menggunakan-metode-integrasi-design-around-dan-theory-of-inventive-problem-solving-triz-.pdf",
     "https://repository.uin-suska.ac.id/53567/9/fix.pdf",
@@ -2482,6 +2480,8 @@
     "https://www.polimi.it/fileadmin/_migrated/content_uploads/CV_KUCHARAVY_Dzmitry_07.pdf",
     "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
     "https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
+    "https://www.redalyc.org/pdf/810/81049426012.pdf",
+    "https://www.redalyc.org/pdf/816/81629469012.pdf",
     "https://www.sdu.dk/-/media/files/om_sdu/institutter/mci/uddannelse/forskningsbaseret+efteruddannelse+2014/trizlevel1certification.pdf",
     "https://www.seecore.org/d/20071106p.pdf",
     "https://www.seeport.at/wp-content/uploads/2019/08/Sergei-Ikovenko_Design-for-Patentability_P%C3%B6rtschach_2019-09.pdf",
@@ -15394,6 +15394,30 @@
       "last_modified": null,
       "etag": null,
       "kind": "asset"
+    },
+    "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf": {
+      "url": "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
+      "final_url": "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
+      "path": "eWTSP/_linked-assets/www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 543589,
+      "sha256": "6bf8f07b623534f022e245b45970f4f66fd589843b7ddf1e66e3d52c8a7ba2e5",
+      "last_modified": "Thu, 27 Oct 2016 19:31:49 GMT",
+      "etag": "\"b407a8-84b65-53fddcaf61340\"",
+      "kind": "asset"
+    },
+    "https://repositorio.unesp.br/bitstream/handle/11449/139271/000865344.pdf?sequence=1&isAllowed=y": {
+      "url": "https://repositorio.unesp.br/bitstream/handle/11449/139271/000865344.pdf?sequence=1&isAllowed=y",
+      "final_url": "https://repositorio.unesp.br/server/api/core/bitstreams/50f018d3-72fd-450d-8f0f-28535e06e99c/content",
+      "path": "eWTSP/_linked-assets/repositorio.unesp.br/bitstream/handle/11449/139271/000865344__q_7a79c1490e.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "bytes": 969738,
+      "sha256": "2f5e303d0289282a1ae5efc3595e874a7286ddddd876903df1f658f01fd1c48c",
+      "last_modified": "Tue, 07 Jun 2016 17:16:18 GMT",
+      "etag": "\"b97b9ed20f54719cbbb396d42f0ff406\"",
+      "kind": "asset"
     }
   },
   "failures": [
@@ -15632,15 +15656,47 @@
     {
       "url": "https://www.ahu.edu.jo/AHUJournal/Admin_Site/Articles/Images/49760049-0571-4830-be02-5b893b92609e.pdf",
       "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
+      "url": "https://www.redalyc.org/pdf/816/81629469012.pdf",
+      "error": "HTTPError: HTTP Error 502: Proxy Error"
+    },
+    {
+      "url": "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.redalyc.org/pdf/810/81049426012.pdf",
+      "error": "HTTPError: HTTP Error 502: Proxy Error"
+    },
+    {
+      "url": "https://core.ac.uk/download/pdf/157629615.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
+      "error": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+    },
+    {
+      "url": "http://openaccess.ogu.edu.tr:8080/xmlui/bitstream/handle/11684/481/10065344.pdf?sequence=1&isAllowed=y",
+      "error": "URLError: <urlopen error timed out>"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T16:37:31.235729+00:00",
+  "updated_utc": "2026-11-29T16:39:19.825418+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 110,
-    "captures": 1075,
-    "failures": 59
+    "remaining": 100,
+    "captures": 1077,
+    "failures": 67
   },
   "failure_retry_passes": 1
 }
