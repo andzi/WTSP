@@ -1,0 +1,386 @@
+{
+  "batch_id": "20261129T144808059583Z",
+  "created_utc": "2026-11-29T14:48:22.717305+00:00",
+  "cursor_start": 420,
+  "cursor_end": 430,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.forbes.com/",
+      "final_url": "https://www.forbes.com/",
+      "http_status": 403,
+      "content_type": "text/html;charset=utf-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 770,
+      "error_body_sha256": "d6dcbf6c1d6e22d50580df4a5ace3d4d7218d1091ec11a19a775c010b4359e39",
+      "attempts": 1,
+      "batch_id": "20261129T144808059583Z",
+      "target_index": 420,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-69",
+          "source_code": "TN3B-69",
+          "site_name_raw": "Forbes",
+          "site_url_raw": "https://www.forbes.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/Index-TN3B.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-14",
+          "source_code": "TN3C-14",
+          "site_name_raw": "Forbes",
+          "site_url_raw": "https://www.forbes.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-19",
+          "source_code": "TN3E-19",
+          "site_name_raw": "Forbes",
+          "site_url_raw": "https://www.forbes.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.forum-institut.de/",
+      "final_url": "https://forum-institut.de/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 328989,
+      "sha256": "a1c1d54671e18ddc3f093e57f5cf0abc88f2bb2038cc417b04f04a2081254dc5",
+      "attempts": 1,
+      "batch_id": "20261129T144808059583Z",
+      "target_index": 421,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-59",
+          "source_code": "TN3E-59",
+          "site_name_raw": "FORUM Institute for Management",
+          "site_url_raw": "https://www.forum-institut.de/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 328989,
+      "response_sha256": "a1c1d54671e18ddc3f093e57f5cf0abc88f2bb2038cc417b04f04a2081254dc5",
+      "secret_redactions": [],
+      "archive_byte_count": 328989,
+      "archive_sha256": "a1c1d54671e18ddc3f093e57f5cf0abc88f2bb2038cc417b04f04a2081254dc5",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144808059583Z/responses/forum-institut.de/bce84217aa3b1281.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.futurelearn.com/",
+      "final_url": "https://www.futurelearn.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5548,
+      "error_body_sha256": "7bd5795553b26bc39a514465b6733c470279a92fa518a61347f05ae06ceac7d6",
+      "attempts": 1,
+      "batch_id": "20261129T144808059583Z",
+      "target_index": 422,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-45",
+          "source_code": "TN3C-45",
+          "site_name_raw": "Open University (The Open University) : Future Learn",
+          "site_url_raw": "https://www.futurelearn.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.gartner.com/",
+      "final_url": "https://www.gartner.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 10009,
+      "error_body_sha256": "113a37d7d98e507bb261c283b3e4b49ea614059ccbd0abf5c9ce8780f815b345",
+      "attempts": 1,
+      "batch_id": "20261129T144808059583Z",
+      "target_index": 423,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-10",
+          "source_code": "TN3C-10",
+          "site_name_raw": "Gartner",
+          "site_url_raw": "https://www.gartner.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.gen-triz.com/",
+      "final_url": "https://www.gen-triz.com/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"8eab68809991d977346a07b21e981426\"",
+      "byte_count": 433254,
+      "sha256": "ca7ab1d5bb09c6aab9652ebc2f9539b103943224b82abc50f35b43c52dcca566",
+      "attempts": 1,
+      "batch_id": "20261129T144808059583Z",
+      "target_index": 424,
+      "source_occurrence_count": 6,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:010",
+          "source_code": "",
+          "site_name_raw": "GEN-TRIZ",
+          "site_url_raw": "https://www.gen-triz.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-10",
+          "source_code": "TN2A-10",
+          "site_name_raw": "GEN-TRIZ",
+          "site_url_raw": "https://www.gen-triz.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-07",
+          "source_code": "TN2F-07",
+          "site_name_raw": "GEN-TRIZ",
+          "site_url_raw": "https://www.gen-triz.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:07",
+          "source_code": "",
+          "site_name_raw": "GEN-TRIZ",
+          "site_url_raw": "https://www.gen-triz.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:07",
+          "source_code": "",
+          "site_name_raw": "GEN-TRIZ",
+          "site_url_raw": "https://www.gen-triz.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-21",
+          "source_code": "TN3E-21",
+          "site_name_raw": "GEN-TRIZ",
+          "site_url_raw": "https://www.gen-triz.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 433254,
+      "response_sha256": "ca7ab1d5bb09c6aab9652ebc2f9539b103943224b82abc50f35b43c52dcca566",
+      "secret_redactions": [],
+      "archive_byte_count": 433254,
+      "archive_sha256": "ca7ab1d5bb09c6aab9652ebc2f9539b103943224b82abc50f35b43c52dcca566",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144808059583Z/responses/www.gen-triz.com/29525ad78c7a103a.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.getabstract.com/",
+      "final_url": "https://www.getabstract.com/en/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Mon, 31 Dec 1979 23:00:00 GMT",
+      "etag": "\"19791231T230000Z\"",
+      "byte_count": 155643,
+      "sha256": "e415423607651db991017611329c392d6fac891be4e983e921dd6f0b640ef577",
+      "attempts": 1,
+      "batch_id": "20261129T144808059583Z",
+      "target_index": 425,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DEx-05",
+          "source_code": "DEx-05",
+          "site_name_raw": "getAbstract",
+          "site_url_raw": "https://www.getabstract.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ],
+      "response_byte_count": 155643,
+      "response_sha256": "e415423607651db991017611329c392d6fac891be4e983e921dd6f0b640ef577",
+      "secret_redactions": [],
+      "archive_byte_count": 155643,
+      "archive_sha256": "e415423607651db991017611329c392d6fac891be4e983e921dd6f0b640ef577",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144808059583Z/responses/www.getabstract.com/81127143b306affb.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.globaltranz.com/",
+      "final_url": "https://www.globaltranz.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 583747,
+      "sha256": "55384383f55b8a66978c746e77c56d97d9e96ed045ea4535219e96af29eb1448",
+      "attempts": 1,
+      "batch_id": "20261129T144808059583Z",
+      "target_index": 426,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-138",
+          "source_code": "TN3D-138",
+          "site_name_raw": "GlobalTranz",
+          "site_url_raw": "https://www.globaltranz.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 583747,
+      "response_sha256": "55384383f55b8a66978c746e77c56d97d9e96ed045ea4535219e96af29eb1448",
+      "secret_redactions": [],
+      "archive_byte_count": 583747,
+      "archive_sha256": "55384383f55b8a66978c746e77c56d97d9e96ed045ea4535219e96af29eb1448",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144808059583Z/responses/www.globaltranz.com/9f889227862b54e7.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.gov.uk/",
+      "final_url": "https://www.gov.uk/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"6de403f3efa98dc4f6ecd838e9d7a700\"",
+      "byte_count": 85520,
+      "sha256": "6de403f3efa98dc4f6ecd838e9d7a700ab2681319fe410c36463d741ba4912ea",
+      "attempts": 1,
+      "batch_id": "20261129T144808059583Z",
+      "target_index": 427,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-52",
+          "source_code": "TN3C-52",
+          "site_name_raw": "GOV.UK (Government of the United Kingdom)",
+          "site_url_raw": "https://www.gov.uk",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 85520,
+      "response_sha256": "6de403f3efa98dc4f6ecd838e9d7a700ab2681319fe410c36463d741ba4912ea",
+      "secret_redactions": [],
+      "archive_byte_count": 85520,
+      "archive_sha256": "6de403f3efa98dc4f6ecd838e9d7a700ab2681319fe410c36463d741ba4912ea",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144808059583Z/responses/www.gov.uk/a604eb8a03efa82d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.gov.uk/government/organisations/intellectual-property-office",
+      "final_url": "https://www.gov.uk/government/organisations/intellectual-property-office",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"984114f7f100adce1891f21bf30953da\"",
+      "byte_count": 128178,
+      "sha256": "984114f7f100adce1891f21bf30953dac216f2bf3b206cf14c888feba89990ed",
+      "attempts": 1,
+      "batch_id": "20261129T144808059583Z",
+      "target_index": 428,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-33",
+          "source_code": "TN3E-33",
+          "site_name_raw": "GOV.UK (Government of the United Kingdom) : Intellectual Property Office",
+          "site_url_raw": "https://www.gov.uk/government/organisations/intellectual-property-office",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 128178,
+      "response_sha256": "984114f7f100adce1891f21bf30953dac216f2bf3b206cf14c888feba89990ed",
+      "secret_redactions": [],
+      "archive_byte_count": 128178,
+      "archive_sha256": "984114f7f100adce1891f21bf30953dac216f2bf3b206cf14c888feba89990ed",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144808059583Z/responses/www.gov.uk/4d444cdf73d11bf1.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.greyb.com/",
+      "final_url": "https://greyb.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Fri, 27 Nov 2026 10:02:57 GMT",
+      "etag": null,
+      "byte_count": 597094,
+      "sha256": "1a398bb03e6a9065107230528f8be121b1ed451cf927599fdbaab92b0139792b",
+      "attempts": 1,
+      "batch_id": "20261129T144808059583Z",
+      "target_index": 429,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-44",
+          "source_code": "TN3E-44",
+          "site_name_raw": "GreyB",
+          "site_url_raw": "https://www.greyb.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 597094,
+      "response_sha256": "1a398bb03e6a9065107230528f8be121b1ed451cf927599fdbaab92b0139792b",
+      "secret_redactions": [],
+      "archive_byte_count": 597094,
+      "archive_sha256": "1a398bb03e6a9065107230528f8be121b1ed451cf927599fdbaab92b0139792b",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144808059583Z/responses/greyb.com/f574d260ee54e611.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    }
+  ]
+}
