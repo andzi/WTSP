@@ -267,3 +267,6 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 
 - `research-notes/tw-site-description-summaries.jsonl` — 11 separate non-verbatim summaries/notes (168 words total) linked to Taiwan Stage 3a historical records; no editorial summary remains in the raw records.
 - [MY/TW Sites subset reconciliation report](../docs/research-reports/my-tw-sites-subset-reconciliation-2026-11-29.md).
+
+
+- [DE Sites-DE source discovery report](../docs/research-reports/de-sites-source-discovery-2026-11-29.md) — the source page exists and covers 36 DE + 16 DEx codes; structured Sites records remain to be transcribed.
