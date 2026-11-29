@@ -262,3 +262,10 @@ The 2023 Source Documents register says both Index-MY and Sites-MY were revised 
 ## Malaysia Stage 4b — World Catalog integration check
 
 A2 and A2P both include MY-01 (◎). Searches of their rendered pages did not find MY-02, MY-05, MY-06 or MY-07 (the four □ sites). The A parent page marks A3/A3P under construction. Thus the Malaysia source set has evidence of partial Stage 5 integration for MY-01, while the four □ entries are not evidenced as integrated into a published A3 component. The 13 △ entries remain country-catalog material. Machine-readable comparison: `data/research-notes/my-stage4b-world-integration-check.jsonl`; see [Malaysia Stage 4b report](research-reports/my-stage4b-import-quality-2026-11-29.md).
+
+
+## Germany TRIZ/Around-TRIZ country manuscript — Stage 4b (Dec 2022)
+
+The Germany manuscript page (posted 16 Dec 2022, updated 29 Dec 2022) combines 19 TRIZ sites in Germany (DE-01–19), 17 Around-TRIZ sites (DE-20–36), 16 sites found outside Germany (DEx-01–16), extensive site descriptions and a separate neglected-sites table. The 52-row Index is captured in `data/historical-records/de/index-de-2022.jsonl`; the descriptions and neglected-sites table remain pending.
+
+Nakagawa states that duplicate checking for sites imported from other WTSP survey cases had not been completed on 15 Dec 2022. DE-03, DE-12 and DE-29 are described as manually inserted because they were missing from the survey. DEx records are out-of-Germany observations and must not be merged as German sites. See [Germany Stage 4b index capture report](research-reports/de-stage4b-index-capture-2026-11-29.md).
