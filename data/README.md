@@ -329,3 +329,8 @@ Do not use the pilot as a complete import or as an endorsement of current site s
 ## TN3D full capture checkpoint
 
 The Index's stated 140 World Catalog total matches the arithmetic of its historical section totals (16 ◎ + 38 ○ + 86 □), but those headings do not prove current rendered section counts after 2022 re-evaluations. Full code inventory remains pending. The 223 search hits and 217 grade allocations are earlier, distinct counts. See [TN3D source-pair audit](../docs/research-reports/tn3d-source-pair-reaccess-and-count-audit-2026-11-29.md). Full TN3D Index and Sites datasets are still pending; the existing cross-reference subsets must remain unchanged.
+
+
+## Byte-preserving source captures
+
+Original source-page response bodies and directly linked case-specific source documents are stored separately from normalized historical records under `data/source-captures/<case-code>/<capture-id>/`. Each capture folder contains the downloaded original bytes plus `capture-manifest.json` with source URL, HTTP metadata, byte count and SHA-256. Do not edit captured files in place; create a new timestamped capture for a later retrieval. The first TN3D capture is `data/source-captures/tn3d/20261129T030225Z/` (Index HTML, Sites HTML, and linked source documents). Only the DOCX whose filename identifies TN3D is the TN3D working manuscript; other linked DOCX files are shared navigation links and are retained with their exact URLs in the manifest.
