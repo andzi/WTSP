@@ -67,7 +67,7 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 | S42 | WTSP Unfinished Source Data Manuscripts — index page | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-UnfinishedManuscripts-Index.html | Toru Nakagawa; posted 19 Jun 2023; header latest update 15 May 2024, footer 22 Oct 2023; 19 visible manuscript entries captured, child link destinations not exposed |
 
 
-| S43 | South Korea TRIZ Sites — Stage 3a manuscript (Index v1.2 and Site Descriptions) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html | Min-Gyu Lee; posted 15 May 2024; index v1.2 dated 14 May 2024; 26 index rows and 26 site descriptions captured; KR-14 absent in source |
+| S43 | South Korea TRIZ Sites — Stage 3a manuscript (Index v1.2 and Site Descriptions) | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html | Min-Gyu Lee; posted 15 May 2024; Index v1.2 dated 14 May and Sites descriptions 16 Apr 2024; all 26 original narratives transcribed with raw HTML blocks; KR-14 absent in source |
 
 
 | S44 | WTSP Forum 2023 Jan–Feb — Korea v0.7 correspondence | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023A.html | Toru Nakagawa and Min-Gyu Lee; posted 22 Jan 2023, updated through 13 Mar 2023; records v0.7 provenance and explicit no-publication request pending site-owner permission |
