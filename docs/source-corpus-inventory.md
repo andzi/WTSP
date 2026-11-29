@@ -122,7 +122,7 @@ The original B3-News page is separately registered as S35 and `src-tn2a-pre2a-b3
 
 ## TN2A final source pair
 
-The final Index-TN2A.html and Sites-TN2A.html pages have been found through the published A1 index's explicit site-code links. The 49 visible index rows and 49 site-description anchors are captured separately. The source declares 6 ◎, 15 ○, 24 □, 3 neglected and 2 later-inserted entries (50 total), but only 49 rows are visible; one □ row remains unresolved. Six site records contain narrative text; the Sites page editor note says descriptions were not documented well because survey coverage was prioritized. See [TN2A final import quality report](research-reports/tn2a-final-import-quality-2026-11-29.md).
+The final Index-TN2A.html and Sites-TN2A.html pages have been found through the published A1 index's explicit site-code links. The 49 visible index rows and 49 site-description anchors are captured separately. The source declares 6 ◎, 15 ○, 24 □, 3 neglected and 2 later-inserted entries (50 total), but only 49 rows are visible; one □ row remains unresolved. A cross-source arithmetic comparison suggests this may be the same underlying □ record not visible in the preliminary HTML: 28 visible preliminary □ rows minus five later reclassifications equals 23 visible final □ rows, while 29 declared minus five equals the final header's 24. This is a plausible reconciliation, not an identified record. Six site records contain narrative text; the Sites page editor note says descriptions were not documented well because survey coverage was prioritized. See [TN2A final import quality report](research-reports/tn2a-final-import-quality-2026-11-29.md).
 
 ## TN2F preliminary survey source (2019)
 
@@ -140,7 +140,7 @@ The earlier six-record TN2F cross-reference subset remains preserved as a separa
 
 ## TN3C/TN3D/TN3E cross-reference subsets
 
-Eight TN2A source references have been followed into TN3C, TN3D and TN3E: LinkedIn, Research Gate, Wikipedia, YouTube, Amazon, ScienceDirect, ToolsHero and NCBI. Eight Index records, eight Sites records and eight typed cross-reference relationships are captured. Several descriptions are partial because the full pages timed out; see the report for fidelity details.
+Eight TN2A source references have been followed into TN3C, TN3D and TN3E: LinkedIn, Research Gate, Wikipedia, YouTube, Amazon, ScienceDirect, ToolsHero and NCBI. Eight Index records, eight Sites records and nine directional cross-reference relationships (including one reverse-source mismatch assertion) are captured. The original www.osaka-gu.ac.jp Sites pages are now accessible; eight editorial non-verbatim summaries are stored in data/research-notes/tn3cde-site-description-summaries.jsonl. Existing raw historical descriptions remain separate.
 
 ## TN3B cross-reference subset
 
@@ -148,11 +148,11 @@ The TN2A final index references TN3B-04 (SlideShare), TN3B-07 (The TRIZ Journal)
 
 ## TN2A preliminary/final comparison
 
-The 62 visible preliminary 2A rows and 49 visible final TN2A rows have been compared by hostname for research purposes: 47 matches, 15 preliminary-only △ records, and two later-inserted final records (TN2A-47 and TN2A-48). The final index still has one □ row unaccounted for relative to its declared count. See [TN2A preliminary-to-final comparison report](research-reports/tn2a-preliminary-final-comparison-2026-11-29.md). This comparison does not merge or delete source records.
+The 62 visible preliminary 2A rows and 49 visible final TN2A rows have been compared by hostname for research purposes: 47 matches, 15 visible preliminary-only △ records, and two later-inserted final records (TN2A-47 and TN2A-48). The preliminary page declares 81 top-ranked sites, leaving 19 rows not visible (1 □, 18 △). The missing preliminary □ may be the same underlying record implied by the final Index's one-row □ discrepancy; this is a plausible arithmetic reconciliation, not a verified identity. See [TN2A preliminary-to-final comparison report](research-reports/tn2a-preliminary-final-comparison-2026-11-29.md). This comparison does not merge or delete source records.
 
 ## TN2A preliminary survey artifact
 
-The Source Documents register lists the later final pair `Index-TN2A.html` / `Sites-TN2A.html`. Separately, it lists the preliminary survey page `eWTSP-News2019-Pre2A-English-190315.html` as the submitted TN2A working material. The preliminary page is now captured as its own artifact with 62 visible rows. Its page-level counts state 81 top-ranked sites (6 ◎, 13 ○, 29 □, 33 △), but only 62 rows are visible in the accessible table extraction (6 ◎, 13 ○, 28 □, 15 △); the 19-row difference remains unresolved. Its linked DOCX was verified but could not be downloaded. See [TN2A preliminary import quality report](research-reports/tn2a-preliminary-import-quality-2026-11-29.md).
+The Source Documents register lists the later final pair `Index-TN2A.html` / `Sites-TN2A.html`. The original preliminary B3-News page is now separately registered as S35, in addition to the catalog-folder copy used for the 62-row capture. The original page declares 81 top-ranked sites (6 ◎, 13 ○, 29 □, 33 △), but only 62 rows are visible in the accessible table (6 ◎, 13 ○, 28 □, 15 △); 19 rows are not exposed. The linked DOCX target is verified as SearchTRIZ-Yahoo-World-inEnglish-190315A.docx (S34) but could not be downloaded. See [TN2A preliminary import quality report](research-reports/tn2a-preliminary-import-quality-2026-11-29.md).
 
 ## 6. Acquisition priorities
 
