@@ -415,3 +415,12 @@ See [the dated extraction log](../logs/2026-11-29.md) for the capture references
 ## Linked original source assets — discovery and capture in progress
 
 The workflow `.github/workflows/archive-linked-source-assets.yml` scans every archived registered HTML source page for linked documents, images, archives, audio and video, resolves relative URLs against the original page URL, and preserves each unique response body without transformation. The first run is underway. Early manual inspection has already identified additional TN2A/TN2F preliminary Word files, Korea and Japan PDFs, World Catalog print PDFs, and original site-introduction figures/slides. The first run completed successfully on 29 Nov 2026: 180 unique linked URLs discovered, 9 already archived, and 158 newly archived (62,949,431 bytes). A primary-host recovery then captured 12 of the 13 old-ogjc-host TLS failures; one PNG request returned a soft 404 HTML page and remains unresolved. All 158 original-host files and 12 valid alternate-host copies are present in the Git tree with matching byte sizes. `data/linked-assets.jsonl` provides 180 individually addressable records: 158 original-host captures, 12 valid primary-host recoveries, 9 pre-existing archived source artifacts, and one unresolved soft-404 URL. Each record retains provenance and source-page references where available. The capture manifests remain authoritative for exact HTTP provenance; these files are not to be conflated with the 61 registered source-page artifacts. See [linked source assets archive report](../docs/research-reports/linked-source-assets-archive-2026-11-29.md).
+
+
+## TN3A2 complete visible source-pair extraction
+
+- `historical-records/tn3a2/index-tn3a2.jsonl` — 95 visible historical Index rows.
+- `historical-records/tn3a2/sites-tn3a2.jsonl` — 96 visible Sites anchors and description blocks.
+- `historical-records/tn3a2/extraction-manifest.json` and `extraction-report.md` — code-level comparison and source count statements.
+
+95 codes match between Index and Sites; TN3A2-07 appears only in Sites. The Index's visible TN3A2-20a row is retained as its own record even though its hyperlink target points to TN3A2-20. The page's Yahoo search-result total (194) and displayed evaluation subtotal (170) remain separate unresolved source claims. Raw HTML row/block fragments are retained in the extracted records, and original response bodies remain in the source-capture archive. This is a historical transcription, not current website verification.
