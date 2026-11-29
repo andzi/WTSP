@@ -386,3 +386,11 @@ See [the dated extraction log](../logs/2026-11-29.md) for the capture references
 - The earlier TN3D Index/Sites source pair is preserved at `source-captures/tn3d/20261129T030225Z/`.
 - Corresponding artifact metadata is registered in `source-artifacts.jsonl`; see [the archive report](../docs/research-reports/tn3-remaining-original-source-archive-2026-11-29.md).
 - Raw source preservation and structured historical records are separate. A raw capture does not imply a complete structured import or resolve source count discrepancies.
+
+
+## Repository-wide raw HTML source archive (29 November 2026)
+
+- `source-captures/unarchived-html/20261129T035758Z/` preserves 37 additional original HTML response bodies across JP, TN2A, TN2F, TN3A, TN3E, MY, DE, KR, TW, UK, RUL and WORLD/WORLD-A.
+- The capture manifest contains source URLs, final URLs, HTTP response metadata, byte counts and SHA-256 checksums. Every archived path and byte count was checked against the Git tree.
+- `source-artifacts.jsonl` now has 55 unique records; 47 have a `raw_archive` reference. Two old TN3D ogjc mirror URLs failed TLS hostname verification; their equivalent primary www-host pages are archived separately, and the failed aliases are explicitly recorded as such.
+- Six remaining unarchived artifact records are non-HTML (DOCX/PDF/web article) and require their own source-preserving capture path. See [repository-wide HTML source archive report](../docs/research-reports/repository-wide-html-source-archive-2026-11-29.md).
