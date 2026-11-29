@@ -20,6 +20,9 @@ COUNTRIES = {
     "KR": {"country": "South Korea", "folder": "eWTSP-Outputs/eWTSP-D-Asia", "files": ["eWTSP-Output-D-kr-Korea-240429.html"], "crawl_links": False},
     "TW": {"country": "Taiwan", "folder": "eWTSP-Outputs/eWTSP-D-Asia", "files": ["eWTSP-Output-D-tw-Taiwan-230716.html"], "crawl_links": False},
     "MENA": {"country": "MENA Arabic Region", "folder": "eWTSP-Outputs/eWTSP-C-MidEast", "files": ["eWTSP-Outputs-C-MENA-230829.html"], "crawl_links": False},
+    "AT": {"country": "Austria", "folder": "eWTSP-Outputs/eWTSP-A-Europe", "files": ["eWTSP-Outputs-A-Austria-230723.html"], "crawl_links": False},
+    "CZ": {"country": "Czech Republic", "folder": "eWTSP-Outputs/eWTSP-A-Europe", "files": ["eWTSP-Outputs-A-CzechRepublic-230726.html"], "crawl_links": False},
+    "FI": {"country": "Finland", "folder": "eWTSP-Outputs/eWTSP-A-Europe", "files": ["eWTSP-Outputs-A-Finland-230729.html"], "crawl_links": False},
 }
 OUT = Path("eWTSP-html")
 STATE_DIR = Path("data/ewtsp-html-mirror")
