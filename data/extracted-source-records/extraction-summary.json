@@ -1,0 +1,26 @@
+{
+  "method": "BeautifulSoup HTML extraction; source snapshots are unchanged",
+  "records": {
+    "TN3D": {
+      "index": 139,
+      "sites": 140
+    },
+    "TN3A2": {
+      "index": 94,
+      "sites": 95
+    },
+    "TN3B": {
+      "index": 101,
+      "sites": 102
+    },
+    "TN3C": {
+      "index": 118,
+      "sites": 118
+    },
+    "TN3E": {
+      "index": 62,
+      "sites": 63
+    }
+  },
+  "warnings": []
+}
