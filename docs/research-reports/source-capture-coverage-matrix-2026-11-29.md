@@ -213,11 +213,12 @@ The source-case table above is the earlier matrix snapshot. Subsequent source-fi
 | RUL — Russian-language country team (A) | Original source, 2020 revision and later outputs copy preserved separately | 40 | 40 | 40/40 codes match; source header says 35 but 40 visible rows/anchors |
 | X1BZ — Business-oriented SIG (C mapping) | 2 | 2 | 2 | 2/2 codes match; tentative grades and source differences retained |
 | X2TL — Tools SIG (A/C row-level mapping) | 14 | 7 | 7 | 7/7 Index/Sites codes match; 5 cross-references and 2 ∆－ source observations remain in source dataset |
+| TN3A — Creative Thinking Methods (C) | 20 final Index rows; 68 preliminary DOCX headings | 20 | 20 | 20/20 code match; TN3A-04 MindTools confirmed; preliminary 117/68/40/9 arithmetic gap remains |
 
 Current repository counts at the post-import snapshot:
 - 19 case folders under `data/historical-records/`;
-- 57 historical-record JSONL files;
-- 79 source-artifact manifest records, 73 with a `raw_archive.path`;
-- 93 source-register entries (S01–S93).
+- 59 historical-record JSONL files;
+- 81 source-artifact manifest records, 75 with a `raw_archive.path`;
+- 95 source-register entries (S01–S95).
 
 These are repository inventory counts, not unique-site counts and not website-homepage capture counts. The earlier baseline values (15 folders, 31 JSONL files, 64 artifact records and 63 source-register entries) describe the pre-import matrix snapshot only.
