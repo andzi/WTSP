@@ -101,3 +101,7 @@ All sources below are original WTSP materials published on Toru Nakagawa's TRIZ 
 
 
 | S60 | TN3A2 Creative Think Method — World Index | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html | Toru Nakagawa; posted 28 Jul 2019, updated 31 May 2022; 194 sites; targeted TN3A2-14 and TN3A2-22 captures only |
+
+
+| S61 | TN3A Preliminary Internet Search (3A) HTML | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre3A-CreatThinkMehtod-190514.html | Toru Nakagawa; dated 14 May 2019, posted 18 May 2019, last updated 2 Apr 2020; targeted MindTools row captured without an original code; page count discrepancy 117 vs 68+40 |
+| S62 | TN3A Preliminary Internet Search (3A) detailed DOCX | https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3A-CreatThinkMethod-190514.docx | Exact linked file; unsupported by viewer and direct download failed; binary not captured or inspected |
