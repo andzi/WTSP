@@ -25,7 +25,7 @@ The DEx group is explicitly separated by Nakagawa because the websites were dete
 - It uses fourth-round internet survey results, followed by visits to individual websites, role assignment, five-grade evaluation and separate TRIZ/Around-TRIZ categorization.
 - The editor explicitly says some sites were missing from the survey and were inserted manually, including Modern TRIZ Academy (DE-03), TRIZ Consulting Group (DE-12) and VDI Group (DE-29). TOM SPIKE was noted as missing and not yet included.
 - More than ten sites were found outside Germany and assigned DEx codes; these are not Germany-based sites.
-- About ten △/－ or － sites were omitted from the main catalog and listed in a separate neglected-sites table at the bottom of the source page. That table is not included in the 52-row index dataset.
+- Fourteen △/－ or － sites are listed in a separate neglected-sites table at the bottom of the source page. They are captured separately in `data/historical-records/de/neglected-sites-2022.jsonl`, not included in the 52-row main index dataset.
 - The editor says duplicate checking for sites imported from other WTSP survey cases had not yet been completed on 15 Dec 2022. Preserve this caveat.
 
 ## 3. Evaluation and source fidelity
