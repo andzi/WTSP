@@ -1,0 +1,471 @@
+{
+  "batch_id": "20261129T145114313537Z",
+  "created_utc": "2026-11-29T14:52:03.406820+00:00",
+  "cursor_start": 510,
+  "cursor_end": 520,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.liberatingstructures.com/",
+      "final_url": "https://www.liberatingstructures.com/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"23d7cf3d228fcb28c80a1c39ddb456f3\"",
+      "byte_count": 1388342,
+      "sha256": "3a54baf74b872d14f77e3c1377727467c2679c14043e1f8e06abc744a4a29b98",
+      "attempts": 1,
+      "batch_id": "20261129T145114313537Z",
+      "target_index": 510,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-42",
+          "source_code": "TN2F-42",
+          "site_name_raw": "Liberating Structures",
+          "site_url_raw": "https://www.liberatingstructures.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:42",
+          "source_code": "",
+          "site_name_raw": "Liberating Structures",
+          "site_url_raw": "https://www.liberatingstructures.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:42",
+          "source_code": "",
+          "site_name_raw": "Liberating Structures",
+          "site_url_raw": "https://www.liberatingstructures.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 1388342,
+      "response_sha256": "3a54baf74b872d14f77e3c1377727467c2679c14043e1f8e06abc744a4a29b98",
+      "secret_redactions": [],
+      "archive_byte_count": 1388342,
+      "archive_sha256": "3a54baf74b872d14f77e3c1377727467c2679c14043e1f8e06abc744a4a29b98",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145114313537Z/responses/www.liberatingstructures.com/3494bd6d7064b602.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.lifehack.org/",
+      "final_url": "https://www.lifehack.org/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 67172,
+      "sha256": "11e378d31a86ae07c7a3fe6316f2ad7bb16d536778fb049f9a0e5b44676535f1",
+      "attempts": 1,
+      "batch_id": "20261129T145114313537Z",
+      "target_index": 511,
+      "source_occurrence_count": 4,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:68",
+          "source_code": "",
+          "site_name_raw": "Lifehack",
+          "site_url_raw": "https://www.lifehack.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:68",
+          "source_code": "",
+          "site_name_raw": "Lifehack",
+          "site_url_raw": "https://www.lifehack.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-35",
+          "source_code": "TN3A2-35",
+          "site_name_raw": "Life Hack",
+          "site_url_raw": "https://www.lifehack.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3b/index-tn3b.jsonl",
+          "historical_record_id": "src-tn3b-index-html-2022:TN3B-64",
+          "source_code": "TN3B-64",
+          "site_name_raw": "Life Hack",
+          "site_url_raw": "https://www.lifehack.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/Index-TN3B.html"
+        }
+      ],
+      "response_byte_count": 67172,
+      "response_sha256": "11e378d31a86ae07c7a3fe6316f2ad7bb16d536778fb049f9a0e5b44676535f1",
+      "secret_redactions": [],
+      "archive_byte_count": 67172,
+      "archive_sha256": "11e378d31a86ae07c7a3fe6316f2ad7bb16d536778fb049f9a0e5b44676535f1",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145114313537Z/responses/www.lifehack.org/727f9c4fe0ceab6b.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.linkedin.com/",
+      "final_url": "https://www.linkedin.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 139260,
+      "sha256": "e8ea12985792b1874d40938914e288e5fa9b46a5895e0f32754155348b954949",
+      "attempts": 1,
+      "batch_id": "20261129T145114313537Z",
+      "target_index": 512,
+      "source_occurrence_count": 8,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-21",
+          "source_code": "DE-21",
+          "site_name_raw": "LinkedIn",
+          "site_url_raw": "https://www.linkedin.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:015",
+          "source_code": "",
+          "site_name_raw": "LinkedIn",
+          "site_url_raw": "https://www.linkedin.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-15",
+          "source_code": "TN2A-15",
+          "site_name_raw": "LinkedIn",
+          "site_url_raw": "https://www.linkedin.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-17",
+          "source_code": "TN2F-17",
+          "site_name_raw": "LinkedIn",
+          "site_url_raw": "https://www.linkedin.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:17",
+          "source_code": "",
+          "site_name_raw": "LinkedIn",
+          "site_url_raw": "https://www.linkedin.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:17",
+          "source_code": "",
+          "site_name_raw": "LinkedIn",
+          "site_url_raw": "https://www.linkedin.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-03",
+          "source_code": "TN3C-03",
+          "site_name_raw": "LinkedIn",
+          "site_url_raw": "https://www.linkedin.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        },
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-05",
+          "source_code": "UK-05",
+          "site_name_raw": "LinkedIn",
+          "site_url_raw": "https://www.linkedin.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html"
+        }
+      ],
+      "response_byte_count": 139260,
+      "response_sha256": "e8ea12985792b1874d40938914e288e5fa9b46a5895e0f32754155348b954949",
+      "secret_redactions": [],
+      "archive_byte_count": 139260,
+      "archive_sha256": "e8ea12985792b1874d40938914e288e5fa9b46a5895e0f32754155348b954949",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145114313537Z/responses/www.linkedin.com/31d9e011b5a0eede.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.liverpool.ac.uk/",
+      "final_url": "https://www.liverpool.ac.uk/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 102453,
+      "sha256": "a3d92067498267e231f58490f0a324334cdb483d7d701e091959682f0c1817f5",
+      "attempts": 1,
+      "batch_id": "20261129T145114313537Z",
+      "target_index": 513,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-13",
+          "source_code": "UK-13",
+          "site_name_raw": "University of Liverpool",
+          "site_url_raw": "https://www.liverpool.ac.uk/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html"
+        }
+      ],
+      "response_byte_count": 102453,
+      "response_sha256": "a3d92067498267e231f58490f0a324334cdb483d7d701e091959682f0c1817f5",
+      "secret_redactions": [],
+      "archive_byte_count": 102453,
+      "archive_sha256": "a3d92067498267e231f58490f0a324334cdb483d7d701e091959682f0c1817f5",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145114313537Z/responses/www.liverpool.ac.uk/e559884ffd075e25.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.livetiles.nyc/",
+      "status": "network_error",
+      "error": "<urlopen error timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T145114313537Z",
+      "target_index": 514,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-79",
+          "source_code": "TN3A2-79",
+          "site_name_raw": "LiveTiles",
+          "site_url_raw": "https://www.livetiles.nyc/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.london.edu/",
+      "final_url": "https://www.london.edu/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "\"h986n64251b59e\"",
+      "byte_count": 520682,
+      "sha256": "4f10548746649629e5fd668f07704e2a07a0376aaf2635ac20921191fca307e2",
+      "attempts": 1,
+      "batch_id": "20261129T145114313537Z",
+      "target_index": 515,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-85",
+          "source_code": "TN3C-85",
+          "site_name_raw": "London Business School",
+          "site_url_raw": "https://www.london.edu/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 520682,
+      "response_sha256": "4f10548746649629e5fd668f07704e2a07a0376aaf2635ac20921191fca307e2",
+      "secret_redactions": [],
+      "archive_byte_count": 520682,
+      "archive_sha256": "4f10548746649629e5fd668f07704e2a07a0376aaf2635ac20921191fca307e2",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145114313537Z/responses/www.london.edu/924e6c97fb7c457c.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.macat.com/",
+      "final_url": "https://www.macat.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 12197,
+      "sha256": "4dd53e58211d0d27b44ceed58f60d52611401cbaa1928882e74f732d2fc27f73",
+      "attempts": 1,
+      "batch_id": "20261129T145114313537Z",
+      "target_index": 516,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-81",
+          "source_code": "TN3A2-81",
+          "site_name_raw": "Macat - Critical thinking tools",
+          "site_url_raw": "https://www.macat.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 12197,
+      "response_sha256": "4dd53e58211d0d27b44ceed58f60d52611401cbaa1928882e74f732d2fc27f73",
+      "secret_redactions": [],
+      "archive_byte_count": 12197,
+      "archive_sha256": "4dd53e58211d0d27b44ceed58f60d52611401cbaa1928882e74f732d2fc27f73",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145114313537Z/responses/www.macat.com/59484fe41fddd9bb.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.machinedesign.com/",
+      "final_url": "https://www.machinedesign.com/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 399770,
+      "sha256": "8dddf9bf3c266a0e687850dec713049e772d369666694cdd5f4a3b338e975707",
+      "attempts": 1,
+      "batch_id": "20261129T145114313537Z",
+      "target_index": 517,
+      "source_occurrence_count": 4,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:045",
+          "source_code": "",
+          "site_name_raw": "MachineDesign",
+          "site_url_raw": "https://www.machinedesign.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-44",
+          "source_code": "TN2A-44",
+          "site_name_raw": "MachineDesign",
+          "site_url_raw": "https://www.machinedesign.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:63",
+          "source_code": "",
+          "site_name_raw": "Machine Design",
+          "site_url_raw": "https://www.machinedesign.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:63",
+          "source_code": "",
+          "site_name_raw": "Machine Design",
+          "site_url_raw": "https://www.machinedesign.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 399770,
+      "response_sha256": "8dddf9bf3c266a0e687850dec713049e772d369666694cdd5f4a3b338e975707",
+      "secret_redactions": [],
+      "archive_byte_count": 399770,
+      "archive_sha256": "8dddf9bf3c266a0e687850dec713049e772d369666694cdd5f4a3b338e975707",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145114313537Z/responses/www.machinedesign.com/d9336db8acf32c9a.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.macmillanihe.com/",
+      "final_url": "https://www.macmillanlearning.com/college/us",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 76418,
+      "sha256": "8024b7aea09c3019e8504067205dc555675489f37682ca4c79a7cad0d83b7cbc",
+      "attempts": 1,
+      "batch_id": "20261129T145114313537Z",
+      "target_index": 518,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-67",
+          "source_code": "TN3A2-67",
+          "site_name_raw": "MacMillan Study Skills",
+          "site_url_raw": "https://www.macmillanihe.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 76418,
+      "response_sha256": "8024b7aea09c3019e8504067205dc555675489f37682ca4c79a7cad0d83b7cbc",
+      "secret_redactions": [],
+      "archive_byte_count": 76418,
+      "archive_sha256": "8024b7aea09c3019e8504067205dc555675489f37682ca4c79a7cad0d83b7cbc",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145114313537Z/responses/www.macmillanlearning.com/e63f4b9c2cfba186.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.martel-innovate.com/",
+      "final_url": "https://martel-innovate.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": "Sun, 29 Nov 2026 14:52:03 GMT",
+      "etag": null,
+      "byte_count": 387004,
+      "sha256": "69dea10c19e38f2d213af270a66ca6b492b01d7f6da839db9f5bc86ea1f67121",
+      "attempts": 1,
+      "batch_id": "20261129T145114313537Z",
+      "target_index": 519,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-89",
+          "source_code": "TN3C-89",
+          "site_name_raw": "Martel Innovate",
+          "site_url_raw": "https://www.martel-innovate.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 387004,
+      "response_sha256": "69dea10c19e38f2d213af270a66ca6b492b01d7f6da839db9f5bc86ea1f67121",
+      "secret_redactions": [],
+      "archive_byte_count": 387004,
+      "archive_sha256": "69dea10c19e38f2d213af270a66ca6b492b01d7f6da839db9f5bc86ea1f67121",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145114313537Z/responses/martel-innovate.com/4f600b6105ea530b.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    }
+  ]
+}
