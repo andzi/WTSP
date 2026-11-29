@@ -1,0 +1,399 @@
+{
+  "batch_id": "20261129T145439885119Z",
+  "created_utc": "2026-11-29T14:54:51.931747+00:00",
+  "cursor_start": 590,
+  "cursor_end": 600,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.riss.kr/index.do",
+      "final_url": "https://www.riss.kr/index.do",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 390762,
+      "sha256": "8b09b842576d821ee473434b6d37005eba3fc52f78a4bd65c48d3bc23b23c63d",
+      "attempts": 1,
+      "batch_id": "20261129T145439885119Z",
+      "target_index": 590,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-07",
+          "source_code": "KR-07",
+          "site_name_raw": "Research Information Service System (Search TRIZ or 트리즈)",
+          "site_url_raw": "https://www.riss.kr/index.do",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html"
+        }
+      ],
+      "response_byte_count": 390762,
+      "response_sha256": "8b09b842576d821ee473434b6d37005eba3fc52f78a4bd65c48d3bc23b23c63d",
+      "secret_redactions": [],
+      "archive_byte_count": 390762,
+      "archive_sha256": "8b09b842576d821ee473434b6d37005eba3fc52f78a4bd65c48d3bc23b23c63d",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145439885119Z/responses/www.riss.kr/868055555b599217.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.rndtoday.co.uk/",
+      "final_url": "https://www.rndtoday.co.uk/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 360285,
+      "sha256": "8f541676e699c0ea2d4eedac9ae02fce2892768caed34ed17b4df9d366a94559",
+      "attempts": 1,
+      "batch_id": "20261129T145439885119Z",
+      "target_index": 591,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-21",
+          "source_code": "UK-21",
+          "site_name_raw": "R&D Today",
+          "site_url_raw": "https://www.rndtoday.co.uk/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html"
+        }
+      ],
+      "response_byte_count": 360285,
+      "response_sha256": "8f541676e699c0ea2d4eedac9ae02fce2892768caed34ed17b4df9d366a94559",
+      "secret_redactions": [],
+      "archive_byte_count": 360285,
+      "archive_sha256": "8f541676e699c0ea2d4eedac9ae02fce2892768caed34ed17b4df9d366a94559",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145439885119Z/responses/www.rndtoday.co.uk/da24fb59683de4c3.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.rohrbeckheger.com/",
+      "final_url": "https://www.rohrbeckheger.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 80809,
+      "sha256": "746a3d963c931475bde524a4c5ae8f7bce2822947f63be340be9aa2d589da972",
+      "attempts": 1,
+      "batch_id": "20261129T145439885119Z",
+      "target_index": 592,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-27",
+          "source_code": "DE-27",
+          "site_name_raw": "Rohrbeck Heger",
+          "site_url_raw": "https://www.rohrbeckheger.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        }
+      ],
+      "response_byte_count": 80809,
+      "response_sha256": "746a3d963c931475bde524a4c5ae8f7bce2822947f63be340be9aa2d589da972",
+      "secret_redactions": [],
+      "archive_byte_count": 80809,
+      "archive_sha256": "746a3d963c931475bde524a4c5ae8f7bce2822947f63be340be9aa2d589da972",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145439885119Z/responses/www.rohrbeckheger.com/1e5caeb5b8e31a02.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.roi-international.com/",
+      "final_url": "https://www.roi-international.com/management-consulting/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 179083,
+      "sha256": "ce2389ac7fcbf854f95609d810ead31fa39425ed8c38c65dd06d98fa90ef16f2",
+      "attempts": 1,
+      "batch_id": "20261129T145439885119Z",
+      "target_index": 593,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-85",
+          "source_code": "TN3D-85",
+          "site_name_raw": "ROI-EFESO (ROI Management Consulting)",
+          "site_url_raw": "https://www.roi-international.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 179083,
+      "response_sha256": "ce2389ac7fcbf854f95609d810ead31fa39425ed8c38c65dd06d98fa90ef16f2",
+      "secret_redactions": [],
+      "archive_byte_count": 179083,
+      "archive_sha256": "ce2389ac7fcbf854f95609d810ead31fa39425ed8c38c65dd06d98fa90ef16f2",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145439885119Z/responses/www.roi-international.com/7d528f5e4eb0ac1e.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.rotmanithink.ca/",
+      "status": "network_error",
+      "error": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1147)>",
+      "attempts": 2,
+      "batch_id": "20261129T145439885119Z",
+      "target_index": 594,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-45",
+          "source_code": "TN3A2-45",
+          "site_name_raw": "Rotman School of Management, University of Toronto : I-Think （The I-Think initiative)",
+          "site_url_raw": "https://www.rotmanithink.ca/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.routledge.com/",
+      "final_url": "https://www.routledge.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 134443,
+      "sha256": "464327f0ab45f128dc6011c2188a7634a8b7272f8144bad4309b9c098e63c2eb",
+      "attempts": 1,
+      "batch_id": "20261129T145439885119Z",
+      "target_index": 595,
+      "source_occurrence_count": 7,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-11",
+          "source_code": "TN2F-11",
+          "site_name_raw": "GoodReads",
+          "site_url_raw": "https://www.routledge.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-28",
+          "source_code": "TN2F-28",
+          "site_name_raw": "Routledge",
+          "site_url_raw": "https://www.routledge.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:11",
+          "source_code": "",
+          "site_name_raw": "GoodReads",
+          "site_url_raw": "https://www.routledge.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:28",
+          "source_code": "",
+          "site_name_raw": "Routledge",
+          "site_url_raw": "https://www.routledge.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:11",
+          "source_code": "",
+          "site_name_raw": "GoodReads",
+          "site_url_raw": "https://www.routledge.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:28",
+          "source_code": "",
+          "site_name_raw": "Routledge",
+          "site_url_raw": "https://www.routledge.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-97",
+          "source_code": "TN3C-97",
+          "site_name_raw": "Taylor & Francis Group : Routledge",
+          "site_url_raw": "https://www.routledge.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 134443,
+      "response_sha256": "464327f0ab45f128dc6011c2188a7634a8b7272f8144bad4309b9c098e63c2eb",
+      "secret_redactions": [],
+      "archive_byte_count": 134443,
+      "archive_sha256": "464327f0ab45f128dc6011c2188a7634a8b7272f8144bad4309b9c098e63c2eb",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145439885119Z/responses/www.routledge.com/cbe62e66174ab7b5.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.rsm.nl/",
+      "final_url": "https://www.rsm.nl/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 264317,
+      "sha256": "dac6628733d6e8a5520ca53bba7a37e219ef8c5ca30e3c92666f5f711a0bec82",
+      "attempts": 1,
+      "batch_id": "20261129T145439885119Z",
+      "target_index": 596,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-86",
+          "source_code": "TN3C-86",
+          "site_name_raw": "Erasmus University : RSM (Rotterdam School of Management,)",
+          "site_url_raw": "https://www.rsm.nl/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ],
+      "response_byte_count": 264317,
+      "response_sha256": "dac6628733d6e8a5520ca53bba7a37e219ef8c5ca30e3c92666f5f711a0bec82",
+      "secret_redactions": [],
+      "archive_byte_count": 264317,
+      "archive_sha256": "dac6628733d6e8a5520ca53bba7a37e219ef8c5ca30e3c92666f5f711a0bec82",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145439885119Z/responses/www.rsm.nl/2132db0d32a859ef.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.sae.org/",
+      "final_url": "https://www.sae.org/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Fri, 27 Nov 2026 12:46:52 GMT",
+      "etag": "\"613dd4f595dd39805835f83318334e93\"",
+      "byte_count": 15948,
+      "sha256": "8daf0f363744c62a9acfa774c59169718a625aea23bd07840bc4cfede6e9ac75",
+      "attempts": 1,
+      "batch_id": "20261129T145439885119Z",
+      "target_index": 597,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-25",
+          "source_code": "TN2F-25",
+          "site_name_raw": "SAE International",
+          "site_url_raw": "https://www.sae.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:25",
+          "source_code": "",
+          "site_name_raw": "SAE International",
+          "site_url_raw": "https://www.sae.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:25",
+          "source_code": "",
+          "site_name_raw": "SAE International",
+          "site_url_raw": "https://www.sae.org/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 15948,
+      "response_sha256": "8daf0f363744c62a9acfa774c59169718a625aea23bd07840bc4cfede6e9ac75",
+      "secret_redactions": [],
+      "archive_byte_count": 15948,
+      "archive_sha256": "8daf0f363744c62a9acfa774c59169718a625aea23bd07840bc4cfede6e9ac75",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145439885119Z/responses/www.sae.org/2c32b78b80adef57.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.sap.com/",
+      "final_url": "https://www.sap.com/index.html",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 375,
+      "error_body_sha256": "52906adaa6e8acd58604d9cef065c1436c0fbe2ff6dd68199dd22d759bbbe796",
+      "attempts": 1,
+      "batch_id": "20261129T145439885119Z",
+      "target_index": 598,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-53",
+          "source_code": "TN3C-53",
+          "site_name_raw": "SAP",
+          "site_url_raw": "https://www.sap.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.scbuk.com/",
+      "final_url": "https://www.scbuk.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Mon, 07 Jul 2025 08:53:36 GMT",
+      "etag": "\"3f4771a01cefdb1:0\"",
+      "byte_count": 5931,
+      "sha256": "9eb70e72573a4df04b0757e96852f7281c09dc3f2b03841fed889857bb8abf6d",
+      "attempts": 1,
+      "batch_id": "20261129T145439885119Z",
+      "target_index": 599,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-15",
+          "source_code": "UK-15",
+          "site_name_raw": "SCB Associates",
+          "site_url_raw": "https://www.scbuk.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html"
+        }
+      ],
+      "response_byte_count": 5931,
+      "response_sha256": "9eb70e72573a4df04b0757e96852f7281c09dc3f2b03841fed889857bb8abf6d",
+      "secret_redactions": [],
+      "archive_byte_count": 5931,
+      "archive_sha256": "9eb70e72573a4df04b0757e96852f7281c09dc3f2b03841fed889857bb8abf6d",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145439885119Z/responses/www.scbuk.com/2edd066824694aac.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}

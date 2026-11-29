@@ -1,0 +1,132 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SCB Associates</title>
+<meta name="description" content="SCB Associates offer training and consultancy in continuous improvement methodologies such as Six Sigma, DFSS and specialist tools such as TRIZ Inventive Problem Solving, Customer Focus using QFD, Robust Design using Taguchi Methods, Failure Mode and Effects Analysis, FMEA" />
+<meta name="keywords" content="SCB Associates Simon Barnard ASI BSI TRIZ QFD Taguchi Robust Six Sigma Lean Manufacturing DFSS FMEA SPC Customer Innovation Quality Continuous Improvement" />
+<link rel="shortcut icon" href="favicon.ico" />
+<link href="scb12.css" rel="stylesheet" type="text/css" />
+<style>._css3m{display:none}</style>
+<script src="jquery-1.8.0.min.js"></script>
+<script src="scb12.js" type="text/javascript"></script>
+<script>
+$(document).ready(function() { 
+
+ // Load top navigation menu from scb12.js
+ menu();
+ 
+//Allow for right column by adding right margin if browser wide enough
+		var browserWidth = $(window).width();
+		if (browserWidth >= 1024) {	 
+			/* Add margin for right column  */
+			$('#pagecontent').css('margin-right','200px');
+			/* Load contents */
+			$('#rightcolumn').html('<div class="newsbox">' + 
+					'<a href="https://www.water-trak.com">' +
+					'<h2>TRIZ helps solve "leaves on the line" problem</h2>' +
+					'Working with partners CoCatalyst, we used TRIZ methods to develop a simple and elegant solution for the rail industry, Water-Trak'+
+					'<p align="center">' +
+					'<img border ="1" height= "87" src="images/Close up of water jet.png" alt="Water-trak" title="Water-trak"/>' +
+					'</p>' +
+					'</a>' +
+					'</div>' +	
+
+					'<div class="newsbox">' +					
+					'<a href="https://www.ondo.app">' +
+					'<h2>TRIZ "Ideal" system</h2>' +
+					'How can an iPhone measure air temperature without adding any new components and at no extra cost? The answer is Ondo - a clever temperature measuring app.... ' +
+					'<p align="center">' +
+					'<img border ="1" height="80" src="images/Ondo.png" alt="Ondo acoustic thermometer" title="Ondo acoustic thermometer"/>' +
+					'</p>' +
+					'</a>' +
+					'</div>');
+			/* Adjust content height as required (NB any graphics height must be specified) */					
+			var rightcolHeight = $('#rightcolumn').height() + 30;
+			$('#maincontent').css('min-height', rightcolHeight);
+		};
+ 
+ 
+// Dynamic header images   
+ var counter = 3;
+ var imageNames = ['images/pwbbanner.png' ,'images/composites_banner.png','images/turbinesbanner.png', 'images/drives_banner.png' , 'images/meddevices_banner.png'];
+ var headerId = '#headimgrt'
+ var fadeRate = 3000;
+ setInterval(function(){counter = dynamicHeader(counter, imageNames, headerId, fadeRate)},15000); 
+
+}); 
+ </script>
+</head>
+
+<body>
+	<div id="container">
+
+		<div id="header">
+			<div id="headimgrt">
+				<img src="images/turbinesbanner.png" alt="Simple and elegant solutions" title="Simple and elegant solutions" />
+			</div>			
+			<img src="images/scb_logo.jpg" alt="SCB Associates" />
+
+			<h1>SCB Associates -  Simple and elegant solutions to complex problems
+			</h1>
+			<!-- Start horizontal navigation bar -->
+			<div id="menubar">
+
+			</div><!-- End navigation bar -->
+		
+		</div> <!-- end #header -->
+
+  
+		<div id="maincontent">
+		
+			<div id="sidebar">
+				<ul id="css3menu2" class="sidemenu">
+					<li class="sidemenu"><a href="consult.html" >Consulting Services</a></li>
+					<li class="sidemenu"><a href="kick.html" >Kickstart workshop</a></li>
+					<li class="sidemenu"><a href="train.html" >Training Resources</a></li>
+					<li class="sidemenu"><a href="about.html" >About Us</a></li>
+					<li class="sidemenu"><a href="contact.html" >Contact Us</a></li>
+				</ul>	
+			</div><!-- end #sidebar -->
+			
+			<div id="rightcolumn">
+			</div>	<!-- end #rightcolumn -->	
+			
+			<div id="pagecontent">
+				<h2>Simple and elegant solutions</h2>
+				We love solving problems and finding smart, simple solutions that really work. 
+				With years of experience in TRIZ, Six Sigma, and Robust Design, 
+				we bring fresh thinking and practical ideas to even the trickiest technical challenges. 
+				If you're facing a tough problem, we’d love to help you solve it.
+				<h2>Proven track record</h2>
+				Some of our recent case studies include: <br>
+				<ul>
+				<li><b>Rail Innovation:</b> Developed a patented solution to the “leaves on the line” problem, 
+				which causes poor braking and traction due to leaf contamination. In Autumn 2024, 
+				Northern Trains deployed this Water-Trak system across 16 trains on their most challenging
+				autumn routes, Leeds–York and Hull–Scarborough.</li><br>
+				<li><b>App Development:</b> Designed and launched Ondo, an iPhone app that measures temperature 
+				using acoustic thermometry.</li><br>
+				<li><b>Horizon Scanning:</b> <br>- Explored technologies to tackle low adhesion in rail <br>
+				- Investigated step-free access, leading to a study on a “kneeling train” with Loughborough University <br>
+				- Researched new ticketing solutions and suspension systems<br></li>
+				</ul>
+
+				<h2>No time like the present</h2>
+				We have just completed a major project and are looking for our next challenge.Why not contact us today?
+				
+ 
+			</div><!-- end pagecontent -->
+
+			
+		</div><!-- end #maincontent -->
+  
+ 
+		<div id="footer">
+			<a href="contact.html"><img src="images/footer.png" alt="SCB Associates Ltd" title="Contact us"  /></a>
+		</div><!-- end #footer -->
+  
+	</div><!-- end #container -->
+</body><!-- end #body -->
+</html><!-- InstanceEnd -->
