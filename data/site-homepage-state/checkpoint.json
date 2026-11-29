@@ -699,7 +699,7 @@
     "https://yawlfoundation.org/",
     "https://zh.wikipedia.org/"
   ],
-  "cursor": 80,
+  "cursor": 90,
   "occurrences_by_url": {
     "https://etria.eu/portal/": [
       {
@@ -17451,9 +17451,9 @@
     "source_url_occurrences": 992,
     "valid_unique_targets": 695,
     "rejected_occurrences": 62,
-    "captured_html_candidates": 49,
+    "captured_html_candidates": 55,
     "non_html_responses": 0,
-    "failures": 31
+    "failures": 35
   },
   "results": [
     {
@@ -19447,9 +19447,265 @@
       "archive_path": "data/site-homepage-captures/batches/20261129T142231684871Z/responses/www.jaist.ac.jp/2d14c48245bd8581.html",
       "homepage_root_path": true,
       "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.japancreativity.jp/english/",
+      "final_url": "http://www.japancreativity.jp/english/",
+      "http_status": 400,
+      "content_type": "text/html; charset=iso-8859-1",
+      "status": "http_error",
+      "error": "HTTP Error 400: Bad Request",
+      "error_body_byte_count": 362,
+      "error_body_sha256": "315b5579f75a8f732a18222b87bc50a81b03ce28aee9d7518ecb9288f38a9fdd",
+      "attempts": 1,
+      "batch_id": "20261129T142248619663Z",
+      "target_index": 80,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-42",
+          "source_code": "JP-42",
+          "site_name_raw": "JCS (Japan Creativity Society)",
+          "site_url_raw": "http://www.japancreativity.jp/english/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.jiii.or.jp/english/",
+      "final_url": "https://koueki.jiii.or.jp/english/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": "Wed, 06 Aug 2014 06:44:00 GMT",
+      "etag": null,
+      "byte_count": 8105,
+      "sha256": "7124bac09e8d5e68e474eb6db127816e4f76465a40fddfcfc9763dc9537f6322",
+      "attempts": 1,
+      "batch_id": "20261129T142248619663Z",
+      "target_index": 81,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-48",
+          "source_code": "JP-48",
+          "site_name_raw": "JIII (Japan Instititue of Invention and Innovation)",
+          "site_url_raw": "http://www.jiii.or.jp/english/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142248619663Z/responses/koueki.jiii.or.jp/88111f9522381a58.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "http://www.jsqc.org/en/",
+      "final_url": "http://www.jsqc.org/en/",
+      "http_status": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 261,
+      "error_body_sha256": "e4d4d30b9daa6bd67be4c388edc1879c99f605f189d76a14ba39cc3822241f30",
+      "attempts": 1,
+      "batch_id": "20261129T142248619663Z",
+      "target_index": 82,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-44",
+          "source_code": "JP-44",
+          "site_name_raw": "JSQC (Japanese Society for Quality Control)",
+          "site_url_raw": "http://www.jsqc.org/en/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.jst.go.jp/EN/",
+      "status": "network_error",
+      "error": "<urlopen error timed out>",
+      "attempts": 2,
+      "batch_id": "20261129T142248619663Z",
+      "target_index": 83,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-39",
+          "source_code": "JP-39",
+          "site_name_raw": "JST (Japan Science and Technology Agency)",
+          "site_url_raw": "http://www.jst.go.jp/EN/"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.juse.or.jp/english/",
+      "final_url": "https://www.juse.or.jp/english/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 15574,
+      "sha256": "ba2277ce153066371928c8654ca4097bf52e77bf972bfeecdda6b946d9cdec6c",
+      "attempts": 1,
+      "batch_id": "20261129T142248619663Z",
+      "target_index": 84,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-43",
+          "source_code": "JP-43",
+          "site_name_raw": "JUSE (Union of Japanese Scientists and Engineers)",
+          "site_url_raw": "http://www.juse.or.jp/english/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142248619663Z/responses/www.juse.or.jp/f7ae309a821f7c7e.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.kipa.org/",
+      "final_url": "https://www.kipa.org/kipa/index.jsp",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 156931,
+      "sha256": "40422525bb8247bad8046a7ac0e8ef42d4ab6d843ccfd73994e98486fff4d483",
+      "attempts": 1,
+      "batch_id": "20261129T142248619663Z",
+      "target_index": 85,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-04",
+          "source_code": "KR-04",
+          "site_name_raw": "Korea Invention Promotion Association (KIPA)",
+          "site_url_raw": "http://www.kipa.org"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142248619663Z/responses/www.kipa.org/018a703ec6a52994.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.kosca.net/",
+      "final_url": "http://www.kosca.net/",
+      "http_status": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 199,
+      "error_body_sha256": "5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10",
+      "attempts": 1,
+      "batch_id": "20261129T142248619663Z",
+      "target_index": 86,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-02",
+          "source_code": "KR-02",
+          "site_name_raw": "Korea Society for Creativity and Application (KOSCA)",
+          "site_url_raw": "http://www.kosca.net"
+        }
+      ]
+    },
+    {
+      "requested_url": "http://www.ksa.or.kr/",
+      "final_url": "http://www.ksa.or.kr/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 327,
+      "sha256": "95f1763338cbb848c950c9f6f5a0f82c39ff2493e02db72ec88cf7c27499db45",
+      "attempts": 1,
+      "batch_id": "20261129T142248619663Z",
+      "target_index": 87,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-23",
+          "source_code": "KR-23",
+          "site_name_raw": "Korea Standards Association (KSA)",
+          "site_url_raw": "http://www.ksa.or.kr"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142248619663Z/responses/www.ksa.or.kr/9f5fad98a0cc36e7.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.liberatingstructures.com/",
+      "final_url": "https://www.liberatingstructures.com/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"23d7cf3d228fcb28c80a1c39ddb456f3\"",
+      "byte_count": 1388342,
+      "sha256": "3a54baf74b872d14f77e3c1377727467c2679c14043e1f8e06abc744a4a29b98",
+      "attempts": 1,
+      "batch_id": "20261129T142248619663Z",
+      "target_index": 88,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:032",
+          "source_code": "",
+          "site_name_raw": "Liberating Structures",
+          "site_url_raw": "http://www.liberatingstructures.com/"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-32",
+          "source_code": "TN2A-32",
+          "site_name_raw": "Liberating Structures",
+          "site_url_raw": "http://www.liberatingstructures.com/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142248619663Z/responses/www.liberatingstructures.com/9258932ed10952bb.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "http://www.memodas.jp/",
+      "final_url": "http://www.memodas.jp/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 5908,
+      "sha256": "edd3e756f9840dd6edeb2ace4751c690ea26fcdfb03418b6304cff85c0bd9247",
+      "attempts": 1,
+      "batch_id": "20261129T142248619663Z",
+      "target_index": 89,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/jp/index-jp.jsonl",
+          "historical_record_id": "src-jp-index-html-2021:row:JP-29",
+          "source_code": "JP-29",
+          "site_name_raw": "MEMODAS (Kimihiko Hasegawa)",
+          "site_url_raw": "http://www.memodas.jp/"
+        }
+      ],
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T142248619663Z/responses/www.memodas.jp/f205baf5061abcfd.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
     }
   ],
-  "updated_utc": "2026-11-29T14:22:45.942406+00:00",
-  "last_batch_id": "20261129T142231684871Z",
+  "updated_utc": "2026-11-29T14:23:39.941359+00:00",
+  "last_batch_id": "20261129T142248619663Z",
   "complete": false
 }
