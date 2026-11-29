@@ -78,3 +78,12 @@ A separate [preliminary-to-final comparison report](tn2a-preliminary-final-compa
 2. Compare the 49 visible preliminary 2A rows against the final TN2A index using source-preserving identity matching; document grade/name/URL changes without destructive deduplication.
 3. Inspect the remaining 43 Sites-TN2A entries and confirm which have no individual narrative text versus content omitted by HTML extraction.
 4. Continue with TN2F or TN3B after the TN2A source pair is validated.
+
+
+## 8. Count-gap re-investigation checkpoint — 2026-11-29
+
+The original rendered Index-TN2A page was reopened and checked against the captured dataset. The page visibly contains 49 coded/uncoded rows: 6 ◎, 15 ○, 23 □, 3 neglected rows (2 △ and one － with the incomplete code TN2A-), and two later-inserted ◎ records. Its section heading declares 24 □, so one □ entry remains unaccounted for in the rendered table. No missing code or site identity can be inferred from the sequence.
+
+The arithmetic link to the preliminary survey remains plausible but unproven: 28 visible preliminary □ entries minus five visible later reclassifications equals 23 final visible □ entries; the declared totals 29 minus five equals the final heading's 24. This does not identify the missing record or establish that the same site is missing in both artifacts.
+
+The preliminary DOCX companion link is verified, but retrieval attempts through the original HTTPS URL and the available alternate host/browser retrieval did not produce the binary. No checksum or DOCX-derived row has been created. The missing final □ record therefore remains unresolved pending access to the original source document or another authoritative source copy.
