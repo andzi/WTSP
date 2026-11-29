@@ -68,7 +68,11 @@ Other records preserve their source metadata, notes and cross-references; where 
 - Narrative text is transcribed from the rendered HTML and marked `transcribed_unverified`; no original binary spreadsheet/document comparison was possible.
 - Current website status is not inferred from 2019–2023 records.
 
-## 6. Next steps
+## 6. Preliminary-to-final comparison
+
+A separate [preliminary-to-final comparison report](tn2a-preliminary-final-comparison-2026-11-29.md) matches 47 final records to visible preliminary rows by hostname, identifies 15 preliminary-only △ records, and confirms two later-inserted final records (TN2A-47 and TN2A-48). This is a research comparison only; historical records remain separate.
+
+## 7. Next steps
 
 1. Investigate the one missing □ row implied by the source's declared count of 24.
 2. Compare the 49 visible preliminary 2A rows against the final TN2A index using source-preserving identity matching; document grade/name/URL changes without destructive deduplication.
