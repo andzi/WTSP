@@ -37,6 +37,8 @@ None of the historical row counts below is a unique-site count. Repeated sites a
 | TN3E — patents/IP | C | 63 structured records; 62 visible in current Index rendering | 63 | TN3E-20 Sites-only in current Index; preliminary list has 13 △ + 1 △－ visible, 17 － not individually listed; 95/96/92 count discrepancy | Full 63-row Index/Sites datasets retained; source-visible extraction and comparison document 15 field differences |
 | TW — Taiwan | A | 33 (11 World + 22 △) | 11 forms | TW-48 anchor/form mismatch (form body prints TW-15); alternate source versions differ | All 11 source-present forms captured with raw HTML |
 | UK — United Kingdom | A | Local Index 29 | Sites 29 | 50 external-code occurrences; 49 resolved to 48 unique historical records; TN3A-04 unresolved | Local pair code-aligned; external cross-references separately retained |
+| X1BZ — Business-oriented SIG | C (project mapping) | Source 2; Index 2 | Sites 2 | Carol Augustin contribution; Index says evaluations tentative; unusual raw anchor IDs retained | All three original pages archived; source/Index/Sites datasets imported |
+| X2TL — Tools SIG | A + C (row-level source category) | Source 14; Index 7 | Sites 7 | Five source cross-references to existing codes; two ∆－ entries; Index says seven new sites not yet in World Catalogs (May 2020) | All three original pages archived; source/Index/Sites datasets imported |
 | RUL — Russian region | A / country contribution | No complete Index/Sites pair established in current matrix | Owner intro for RUL-01 | Owner introduction by Larisa Komarcheva; country source pair remains to be verified | Owner-introduction source is registered; do not infer a complete RUL catalog |
 
 **Important:** this table reports source-case coverage, not website-homepage capture coverage. The detailed row-level source records remain in their case-specific JSONL datasets under [data/historical-records](../data/historical-records/).
@@ -57,7 +59,7 @@ These are repository bookkeeping measures, not counts of websites. A registered 
 
 The current evidence identifies at least these unresolved issues:
 
-1. **Catalog-wide source completeness:** the source-document register includes additional country/SIG/manuscript material beyond the currently tabulated case pairs. CN, RUL, X1BZ and X2TL need explicit source-by-source status rather than being silently treated as absent or complete.
+1. **Catalog-wide source completeness:** the source-document register includes additional country/SIG/manuscript material beyond the currently tabulated case pairs. CN and the RUL country/team Index/Sites pair still need source-by-source reconciliation. X1BZ and X2TL have now been captured and transcribed as SIG source pairs; see the [SIG import report](../docs/research-reports/sig-x1bz-x2tl-import-quality-2026-11-29.md).
 2. **TN2A:** 62 visible preliminary HTML rows vs 81 declared top-ranked sites; final Index has 49 visible rows while its section declarations imply 50; one □ identity remains unresolved.
 3. **TN2F:** final paired tables contain 44 rows, while the separate preliminary survey versions each contain 68; the 24 △ candidates are not rows in the final paired tables.
 4. **TN3A:** preliminary DOCX contains 68 candidate headings; no final TN3A Index/Sites pair has been established; TN3A-04 remains an unresolved cross-reference.
@@ -91,7 +93,7 @@ A site occurrence is counted as homepage-captured only after the actual response
 
 ## 7. Immediate work queue
 
-1. Complete the source-document register reconciliation for CN, RUL, X1BZ, X2TL and all other named source artifacts.
+1. Complete the source-document register reconciliation for CN, the RUL country/team pair and all other still-unresolved named source artifacts; X1BZ and X2TL SIG pages are now captured.
 2. Generate a source-occurrence URL queue from every historical Index and preliminary dataset, preserving duplicates and provenance.
 3. Separate homepage URLs from deep links, malformed URLs, blank URLs and non-website entries; do not silently repair raw values.
 4. Capture website homepages in small, checkpointed batches; archive original response bytes and record failures without treating HTTP 200 error pages as success.
