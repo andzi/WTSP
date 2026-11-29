@@ -18,6 +18,10 @@ Preserve the original WTSP methodology and source provenance; document the catal
 
 This repository is an independent working project informed by the original WTSP. It must not imply that it is the official WTSP website, that Toru Nakagawa endorses it, or that historical WTSP evaluations are current evaluations.
 
+## Repository structure and preservation
+
+- [Verified repository inventory, preservation rules, original-site mirror and research-finding map (2026-11-30)](docs/repository-preservation-and-reorganization-2026-11-30.md)
+
 ## Documentation
 
 - [Project working protocol](docs/project-working-protocol.md)
