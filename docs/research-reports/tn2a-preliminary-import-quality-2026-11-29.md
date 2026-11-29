@@ -72,3 +72,10 @@ Following the explicit page link resolved the exact URL above. The web retrieval
 3. Locate and separately capture the later final TN2A Index-TN2A.html and Sites-TN2A.html artifacts through explicit verified links.
 4. Compare the preliminary survey rows against final TN2A records without overwriting either source.
 5. Keep all current website verification and current editorial evaluation separate from this 2019 survey.
+
+
+## 7. Count-gap re-investigation checkpoint — 2026-11-29
+
+The original preliminary HTML page was reopened. Its editor note states 106 search results, with 81 top-ranked sites intended to be listed (6 ◎, 13 ○, 29 □, 33 △) and 25 － sites omitted. The rendered HTML table exposes 62 rows: 6 ◎, 13 ○, 28 □ and 15 △. Thus 19 top-ranked rows are not exposed in the HTML (one □ and 18 △). The source's stated 81-row total and the visible-table count are both preserved.
+
+The exact companion DOCX link remains verified. A fresh retrieval attempt again failed because the document endpoint was not available through the current retrieval route; the binary and checksum remain unavailable. No missing records are fabricated. See also the final-pair report for the separate one-□ discrepancy.
