@@ -146,7 +146,7 @@ def map_index_fields(case, rows):
             if url_anchor:
                 url_href = url_anchor.get("href")
         roles_text = cell(7)
-        roles = [x.strip() for x in re.split(r",\\s*(?=\\([a-z]\\d+\\))", roles_text) if x.strip()]
+        roles = [x.strip() for x in re.split(r",\s*(?=\([a-z]\d+\))", roles_text) if x.strip()]
         mapped.append({
             "record_id": row["record_id"],
             "case_code": case,
@@ -212,3 +212,5 @@ if __name__ == "__main__":
 # Additive named-field mapping; raw row HTML and cell arrays remain preserved.
 
 # Re-extraction trigger for named Index field mappings.
+
+# Correct role-list separator regex to split only between coded roles.
