@@ -133,3 +133,19 @@ Consequences:
 - Historical-source schema permits a null original site code.
 - Each no-code record must still have a stable historical record ID and source locator.
 - Any later TN2A code assignment belongs to a separately documented relationship or later source record.
+
+
+### D-013 — Preserve composite historical evaluation notation exactly
+
+**Status:** Accepted (2026-11-29T02:00:45+02:00).
+
+**Decision:** Historical evaluation fields containing composite strings, arrows, suffixes or multiple catalog grades (for example `◎? ←◎`, `○L←○`, `◎○L←○`, `○←□`) must be preserved verbatim in the historical layer. Do not reduce them to one normalized grade or interpret their semantics without documented evidence. Any current editorial evaluation is a separate record.
+
+**Context:** Index-TN2A includes later evaluation changes, cross-catalog distinctions and notes that cannot be represented faithfully by a single grade symbol.
+
+**Rationale:** Flattening composite marks would erase editorial history and can create false equivalence with current evaluation.
+
+**Consequences:**
+- Keep raw composite evaluation notation as source strings.
+- Record interpretations separately with evidence and date.
+- Preserve the original WTSP symbol meanings and distinguish them from current editorial judgments.
