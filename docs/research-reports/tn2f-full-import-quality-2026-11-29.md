@@ -80,9 +80,11 @@ This comparison is based on the rendered source text captured in this session. A
 
 ## 6. Description coverage and fidelity
 
-The Sites page editor's note (3 August 2019) explicitly says that site descriptions were not documented well because the survey prioritized covering more sites. Seven entries do contain prose or later forms: TN2F-04, TN2F-06, TN2F-07, TN2F-11, TN2F-12, TN2F-15 and TN2F-29. All seven now have editorial, non-verbatim summaries in `data/research-notes/tn2f-site-description-summaries.jsonl`. The summaries preserve the source writer/date; TN2F-06, TN2F-07 and TN2F-29 also retain related form writer/date attribution.
+The Sites page editor's note (3 August 2019) explicitly says descriptions were not documented well because the survey prioritized covering more sites. The rendered page contains narrative/form material for seven entries: TN2F-04, TN2F-06, TN2F-07, TN2F-11, TN2F-12, TN2F-15 and TN2F-29.
 
-The 44 Sites records preserve source metadata; verbatim prose/form transcription remains partial. The seven summaries are separate editorial records and are not presented as original WTSP wording. Further capture should proceed by site anchor and preserve author/date attribution.
+On 29 November 2026 at 03:57 +02:00, the seven description-bearing entries were transcribed into the corresponding historical Sites records' `raw_description` fields. The transcription preserves the source's wording, attribution/date strings and notable typographical or name/URL inconsistencies; it is marked `transcribed_unverified` because the original HTML binary and companion DOCX have not been acquired and compared. The seven earlier non-verbatim summaries remain separate editorial records in `data/research-notes/tn2f-site-description-summaries.jsonl`, in accordance with D-017; they are not substituted for historical prose.
+
+Coverage is now 7/44 Sites records with narrative/form text captured and 37/44 with no individual prose exposed in the rendered page capture. This does not imply the remaining 37 sites have no descriptions elsewhere; the page editor explicitly anticipated later collaborative descriptions. The TN2F-06 and TN2F-07 standard forms and linked close introductions still require separate source-artifact capture. TN2F-29's detailed form is represented in its raw description field, including its writer/date and historical evaluation correction note.
 
 ## 7. Validation
 
