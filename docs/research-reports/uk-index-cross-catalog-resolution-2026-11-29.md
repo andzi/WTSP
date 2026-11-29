@@ -33,3 +33,7 @@ Resolved codes: TN2A-04, TN2A-47, TN2A-09, TN2A-33, TN2A-08, TN2A-17, TN2A-35, T
 Machine-readable results are in `data/relationships/uk-index-cross-catalog-resolution-2022.jsonl`, validated by `schemas/cross-catalog-resolution.schema.json`.
 
 **Update:** TN3A2-14 (Skills You Need) was captured from the TN3A2 index and now resolves to `src-tn3a2-index-html-2022:TN3A2-14`. The targeted capture is not a full TN3A2 import.
+
+## 4. MindTools identity candidate (not merged)
+
+A strong same-site candidate cluster links TN3A-04, TN3A2-22, TN3B-34 and TN3D-43. The source rows use the MindTools name and mindtools.com domain, and their notes explicitly cross-reference one another. TN3A2-22 is captured; TN3A-04, TN3B-34 and TN3D-43 remain unresolved because their target case records are not imported. This is recorded as an editorial identity hypothesis only; no canonical site ID or merge is assigned. See [MindTools identity candidate report](mindtools-cross-catalog-identity-candidate-2026-11-29.md).
