@@ -12,6 +12,17 @@ Source folder structure and filenames are preserved under eWTSP-html/. Existing 
 | Russia Region (RUL) | 3 | 0 | 0 | 0 | YES |
 | United Kingdom (UK) | 3 | 0 | 0 | 0 | YES |
 
+## Country-team phase summary
+
+All six country teams listed in Toru Nakagawa's World Source Documents page have been mirrored in the HTML-only country workflow: JP, CN, MY, RUL, UK, and DE.
+
+- Total captured: **19 HTML pages**
+- Country folders complete: **6 of 6**
+- Capture failures: **0**
+- Unresolved same-country HTML links: **0**
+
+The next entries on the official Source Documents page (TN2A, TN2F, TN3A, TN3A2, TN3B, TN3C, TN3D, TN3E, X1BZ, and X2TL) are survey cases or SIG contributions, not country teams. They are outside this country-only workflow and must be inventoried and mapped separately before mirroring. Do not treat them as missing country folders.
+
 ## Current batch
 
 - Country: Germany (DE)
