@@ -41,7 +41,7 @@ jobs:
           python-version: "3.x"
       - name: Mirror one country's HTML pages in small durable batches
         env:
-          EWTSP_COUNTRY: ${{ inputs.country }}
+          EWTSP_COUNTRY: ${{ inputs.country || 'JP' }}
           EWTSP_HTML_BATCH_SIZE: ${{ inputs.batch_size || '5' }}
         shell: bash
         run: |
