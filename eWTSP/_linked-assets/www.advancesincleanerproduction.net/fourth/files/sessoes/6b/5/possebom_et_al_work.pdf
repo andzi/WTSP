@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+    <!-- ========================================
+         GOOGLE ANALYTICS E TAG MANAGER
+         ======================================== -->
+    
+    <!-- Google tag (gtag.js) - Rastreamento de visitantes -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EV27RRJLJN"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-EV27RRJLJN', { 'debug_mode':true });
+    </script>
+
+    <!-- Google Tag Manager - Gerenciamento de tags -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-N96B6887');</script>
+    <!-- End Google Tag Manager -->
+
+    <!-- ========================================
+         META TAGS E CONFIGURAÇÕES BÁSICAS
+         ======================================== -->
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    
+    <!-- Link para o arquivo CSS externo - TODOS os estilos estão aqui -->
+    <link rel="stylesheet" href="Portal/style_index_portal.css">
+    
+    <title>Advances in Cleaner Production</title>    
+    
+    <!-- ========================================
+         FAVICONS - Ícones do site em diferentes tamanhos
+         Aparecem na aba do navegador
+         ======================================== -->
+    
+    <link rel="icon" href="https://www.advancesincleanerproduction.net/9th/jpegs/favicon-16.png" sizes="16x16">
+    <link rel="icon" href="https://www.advancesincleanerproduction.net/9th/jpegs/favicon-32.png" sizes="32x32">
+    <link rel="icon" href="https://www.advancesincleanerproduction.net/9th/jpegs/favicon-48.png" sizes="48x48">
+    <link rel="icon" href="https://www.advancesincleanerproduction.net/9th/jpegs/favicon-64.png" sizes="64x64">
+    <link rel="icon" href="https://www.advancesincleanerproduction.net/9th/jpegs/favicon-128.png" sizes="128x128">
+
+</head>
+<body>
+
+    <!-- ========================================
+         CABEÇALHO 1: LOGO DA REDE
+         ======================================== -->
+    
+    <header class="header">
+        <div class="header-item"> 
+            <p>
+                <a href="https://www.advancesincleanerproduction.net/network/index.html" target="_blank">
+                    <img src="Portal/logo_novo_750.png" alt="Advances in Cleaner Production Network">
+                </a>
+            </p>
+        </div>
+    </header>
+
+    <!-- ========================================
+         CABEÇALHO 3: 16th IWACP
+         ======================================== -->
+    
+    <header class="header">
+        <div class="header-item"> <a href="https://www.advancesincleanerproduction.net/16th/site/index.html" target="_blank"><img src="https://www.advancesincleanerproduction.net/16th/jpegs/banner_16th.png" alt="16th IWACP"></a>
+        </div>
+    </header>
+    
+    <!-- ========================================
+         CABEÇALHO 3: LIVRO 13th
+         ======================================== -->
+    
+    <header class="header">
+        <div class="header-item"> 
+            <a href="https://link.springer.com/book/10.1007/978-3-032-23289-2" target="_blank">
+                <img src="Portal/BANNER_BOOK_13TH.png" alt="Call for Papers 14th IWACP">
+            </a>
+        </div>
+    </header>
+    
+        <!-- ========================================
+         CABEÇALHO 3: BANNER CALL FOR PAPERS
+         ======================================== -->
+    
+    <header class="header">
+        <div class="header-item"> 
+            <a href="https://www.advancesincleanerproduction.net/15th/site/index.html#cfp" target="_blank">
+                <img src="Portal/banner_call_14th.png" alt="Call for Papers 14th IWACP">
+            </a>
+        </div>
+    </header>
+
+    <!-- ========================================
+         CABEÇALHO 4: Call for Papers and Academic Purpose of the IWACP
+         ======================================== -->
+    
+    <header class="header">
+        <div class="header-font">
+            <p>
+                <a href="https://www.advancesincleanerproduction.net/14th/site/purpose.html" target="_blank">
+                    Call for Papers and Academic Purpose of the IWACP
+                </a>
+            </p>        
+        </div>
+    </header>
+
+    <!-- ========================================
+         SEÇÕES PRINCIPAIS (4 COLUNAS)
+         
+         ESTRUTURA:
+         - Grid de 4 colunas (sections-container)
+         - Cada seção tem cor própria (verde, vermelho, laranja, azul)
+         - Subseções (section5) dentro de cada seção principal
+         
+         PARA ADICIONAR NOVO LINK:
+         1. Copie uma linha <p><a href="...">texto</a></p>
+         2. Cole abaixo e altere o href e o texto
+         
+         PARA ADICIONAR NOVA SUBSEÇÃO:
+         1. Copie todo o bloco <div class="section5">...</div>
+         2. Cole antes do fechamento da section principal
+         ======================================== -->
+
+    <div class="sections-container">
+        
+        <!-- ========================================
+             SEÇÃO 1: NETWORK + AMICUS + TECHNICAL REPORTS
+             COR: VERDE (#28a745)
+             ======================================== -->
+        
+        <div class="section" id="section1">
+            
+            <!-- Título da seção -->
+            <div class="section-title"><strong>Advances in Cleaner Production Network</strong></div>
+            
+            <!-- Conteúdo principal -->
+            <div class="content">
+                <p><a href="https://www.advancesincleanerproduction.net/network/" target="_blank">Partner Network</a></p>
+            </div>
+
+            <!-- SUBSEÇÃO: AmICUS -->
+            <div class="section5">
+                <div class="section-title"><strong>AmICUS</strong></div>
+                <div class="content">
+                    <p><a href="https://www.advancesincleanerproduction.net/15th/site/index.html#amicus" target="_blank">Arequipa (2026)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/13th/site/index.html#p15" target="_blank">Curitiba (2024)</a></p>
+                    <p><a href="http://www.advancesincleanerproduction.net/amicus/bertioga/" target="_blank">Bertioga (2021)</a></p>
+                    <p><a href="http://www.advancesincleanerproduction.net/10th/site/phd_symposium.html" target="_blank">Ferrara (2021)</a></p>
+                    <p><a href="http://www.advancesincleanerproduction.net/amicus/sonora/index.html" target="_blank">Sonora (2019)</a></p>
+                </div>
+            </div>
+            
+            <!-- SUBSEÇÃO: Technical Reports IWACP -->
+            <div class="section5">
+                <div class="section-title"><strong>Technical Reports IWACP</strong></div>
+                <div class="content">
+                    <p><a href="https://www.advancesincleanerproduction.net/15th/files/report_15th.pdf" target="_blank">15th IWACP (2026)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/14th/files/report_14th.pdf" target="_blank">14th IWACP (2025)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/13th/files/report_13th.pdf" target="_blank">13th IWACP (2024)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/12th/files/report_12th.pdf" target="_blank">12th IWACP (2023)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/11th/files/report_11th.pdf" target="_blank">11th IWACP (2022)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/10th/files/report_10th.pdf" target="_blank">10th IWACP (2021)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/9th/files/tech_report_9th.pdf" target="_blank">9th IWACP (2020)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/8th/files/report_8thiwacp.pdf" target="_blank">8th IWACP (2019)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/7th/files/report_7thiwacp.pdf" target="_blank">7th IWACP (2018)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/sixth/files/report_6thiwacp.pdf" target="_blank">6th IWACP (2017)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/fifth/files/report_5thiwacp.pdf" target="_blank">5th IWACP (2015)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/fourth/files/report_4thiwacp.pdf" target="_blank">4th IWACP (2013)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/third/files/technical report - 3rd.pdf" target="_blank">3rd IWACP (2011)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/second/files/technical%20report%20-%202nd.pdf" target="_blank">2nd IWACP (2009)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/first/textos e arquivos/Technical Report - 1st International Workshop.pdf" target="_blank">1st IWACP (2007)</a></p>
+                </div>
+            </div>
+            
+        </div>
+
+        <!-- ========================================
+             SEÇÃO 2: CALL FOR PAPERS + PROCEEDINGS
+             COR: VERMELHO (#dc3545)
+             ======================================== -->
+        
+        <div class="section" id="section2">
+            
+            <!-- Título da seção -->
+            <div class="section-title"><strong>Call for Papers</strong></div>
+            
+            <!-- Conteúdo principal -->
+            <div class="content">
+                <p><strong>SPECIAL ISSUE - ENVIRONMENTAL NEXUS AND SUSTAINABILITY</strong></p>
+                <p>1st STEP: Call for Papers -<strong> ONGOING</strong></p>
+            </div>
+            
+            <!-- SUBSEÇÃO: Proceedings IWACP -->
+            <div class="section5">
+                <div class="section-title"><strong>Proceedings IWACP</strong></div>
+                <div class="content">
+                    <p><a href="https://www.advancesincleanerproduction.net/15th/files/proceedings_15th.pdf" target="_blank">15th IWACP (2026)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/14th/files/proceedings_14th.pdf" target="_blank">14th IWACP (2025)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/13th/files/proceedings_13th.pdf" target="_blank">13th IWACP (2024)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/12th/files/proceedings_12th.pdf" target="_blank">12th IWACP (2023)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/11th/files/proceedings_11th.pdf" target="_blank">11th IWACP (2022)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/10th/files/proceedings_10th.pdf" target="_blank">10th IWACP (2021)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/9th/files/proceedings_9th.pdf" target="_blank">9th IWACP (2020)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/8th/files/proceedings_8th.pdf" target="_blank">8th IWACP (2019)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/7th/files/proceedings_7th.pdf" target="_blank">7th IWACP (2018)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/sixth/files/proceedings_6th.pdf" target="_blank">6th IWACP (2017)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/fifth/files/proceedings_5th.pdf" target="_blank">5th IWACP (2015)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/fourth/files/proceedings_4thiwacp.pdf" target="_blank">4th IWACP (2013)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/third/files/livro de resumos - 3rd.pdf" target="_blank">3rd IWACP (2011)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/second/files/livro de resumos - 2nd.pdf" target="_blank">2nd IWACP (2009)</a></p>
+                    <p><a href="https://www.advancesincleanerproduction.net/first/textos%20e%20arquivos/livro%20de%20resumos.pdf" target="_blank">1st IWACP (2007)</a></p>
+                </div>
+            </div>
+            
+        </div>
+
+        <!-- ========================================
+             SEÇÃO 3: PUBLICATIONS
+             COR: LARANJA (#ff7f00)
+             ======================================== -->
+        
+        <div class="section" id="section3">
+            
+            <!-- Título da seção -->
+            <div class="section-title"><strong>Publications</strong></div>
+            
+            <!-- Conteúdo principal -->
+            <div class="content">
+                <p><a href="https://link.springer.com/book/10.1007/978-3-032-23289-2" target="_blank"><strong>BOOK -  Cleaner Production, Circular Economy, and ESG Strategies to Foster Sustainability - Selected Works from 13th IWACP</strong></a></p>
+                <p><strong>BOOK - Advances in Cleaner Production</strong></p>
+                <p><a href="https://www.amazon.com.br/Cleaner-Production-Towards-Sustainable-Transition-ebook/dp/B09HW572QD/ref=sr_1_1?__mk_pt_BR=%C5M%C5%8E%D5%D1&dchild=1&keywords=cleaner+production&qid=1633696285&s=digital-text&sr=1-1" target="_blank">Volume 03 (2021)</a></p>
+                <p><a href="https://novapublishers.com/shop/advances-in-cleaner-production-volume-2/" target="_blank">Volume 02 (2015)</a></p>
+                <p><a href="https://www.amazon.com.br/Advances-Cleaner-Productionvolume-Biagio-Gianetti/dp/1612099327" target="_blank">Volume 01 (2011)</a></p>
+                <p><strong>SPECIAL ISSUE - Journal of Cleaner Production</strong></p>
+                <p><a href="https://www.sciencedirect.com/special-issue/10S86H3X62P" target="_blank">Volume 11 (2025)</a></p>
+                <p><a href="https://www.sciencedirect.com/journal/journal-of-cleaner-production/special-issue/10Q093NNSCG" target="_blank">Volume 10 (2022)</a></p>
+                <p><a href="https://www.sciencedirect.com/journal/journal-of-cleaner-production/special-issue/10KC1XMD6SZ" target="_blank">Volumes 09 and 08 (2021)</a></p>
+                <p><a href="https://www.sciencedirect.com/journal/journal-of-cleaner-production/special-issue/10ZK7079CJM" target="_blank">Volume 07 (2020)</a></p>
+                <p><a href="https://doi.org/10.1016/j.jclepro.2019.03.292" target="_blank">Volume 06 (2019)</a></p>
+                <p><a href="https://www.sciencedirect.com/journal/journal-of-cleaner-production/vol/142/part/P1" target="_blank">Volume 05 (2017)</a></p>
+                <p><a href="http://www.sciencedirect.com/science/journal/09596526/96" target="_blank">Volume 04 (2015)</a></p>
+                <p><a href="http://www.sciencedirect.com/science/article/pii/S0959652613001443">Volume 03 (2013)</a></p>
+                <p><a href="http://www.sciencedirect.com/science/article/pii/S0959652612006579" target="_blank">Volume 02 (2013)</a></p>
+                <p><a href="http://dx.doi.org/10.1016/j.jclepro.2009.09.001" target="_blank">Volume 01 (2010)</a></p>
+                
+                <p><strong>SPECIAL ISSUE - Frontiers in Sustainable Cities</strong></p>
+                <p><a href="https://www.frontiersin.org/research-topics/57689/cleaner-production-and-circular-economy-as-boosters-for-sustainable-cities/articles" target="_blank">Volume 01 (2024)</a></p>
+                
+                <p><strong>SPECIAL ISSUE - Journal of Environmental Accounting and Management</strong></p>
+                <p><a href="https://www.lhscientificpublishing.com/journals/JEAM-Download.aspx" target="_blank">Volume 01</a></p>
+            </div>
+            
+        </div>
+
+        <!-- ========================================
+             SEÇÃO 4: EMERGY + WORKSHOPS + WEBINARS + BROTHER EVENTS
+             COR: AZUL (#007BFF)
+             ======================================== -->
+        
+        <div class="section" id="section4">
+            
+            <!-- Título da seção -->
+            <div class="section-title"><strong>Emergy Ternary Diagram</strong></div>
+            
+            <!-- Conteúdo principal -->
+            <div class="content">
+                <p><a href="https://www.advancesincleanerproduction.net/ETD_NON.XLSM" target="_blank">Emergy Ternary Diagram: The 17-Year Update</a></p>
+                <p><a href="https://www.advancesincleanerproduction.net/ETD_REN.XLSM" target="_blank">Emergy Ternary Diagram: Including Partial Renewabilities</a></p>
+            </div>       
+
+            <!-- SUBSEÇÃO: Special Workshops -->
+            <div class="section5">
+                <div class="section-title"><strong>Special Workshops</strong></div>
+                <div class="content">
+                    <p><a href="http://www.advancesincleanerproduction.net/workshops/portal_workshops/" target="_blank">Workshops' Homepage</a></p>
+                </div>
+            </div>
+            
+            <!-- SUBSEÇÃO: Webinars -->
+            <div class="section5">
+                <div class="section-title"><strong>Webinars</strong></div>
+                <div class="content">
+                    <p><a href="https://www.advancesincleanerproduction.net/network/webinars/" target="_blank">Série Sustentabilidade</a></p>
+                </div>
+            </div>
+            
+            <!-- SUBSEÇÃO: Brother Events -->
+            <div class="section5">
+                <div class="section-title"><strong>Brother Events</strong></div>
+                <div class="content">
+                    <p><a href="https://www.advancesincleanerproduction.net/circulareconomy/" target="_blank">1st IBACEC (2019)</a></p>
+                </div>
+            </div>
+        
+        </div>
+        
+    </div>
+
+    <!-- ========================================
+         SEÇÃO FINAL: GALERIA DE EDIÇÕES ANTERIORES
+         
+         ESTRUTURA:
+         - Título com classe .final-section-font
+         - Galeria organizada em 3 linhas (rows)
+         - Cada imagem é um link clicável
+         
+         PARA ADICIONAR NOVA EDIÇÃO:
+         1. Adicione dentro de um <div class="row">
+         2. Use: <a href="URL"><img src="IMAGEM" alt="TEXTO"></a>
+         ======================================== -->
+
+    <section class="final-section">
+        
+        <!-- Título da seção -->
+        <p class="final-section-font">Previous Editions of IWACP</p>
+        
+        <div class="gallery">
+            
+            <!-- LINHA 1: Edições mais recentes -->
+            <div class="row"> 
+                <a href="https://www.advancesincleanerproduction.net/15th/site/index.html" target="_blank">
+                    <img src="https://www.advancesincleanerproduction.net/16th/jpegs/spot_15th.png" alt="15th IWACP - 2026">
+                </a>
+                <a href="https://www.advancesincleanerproduction.net/14th/site/index.html" target="_blank">
+                    <img src="https://www.advancesincleanerproduction.net/15th/jpegs/spot_14th.png" alt="14th IWACP - 2025">
+                </a>
+                <a href="https://www.advancesincleanerproduction.net/13th/site/index.html" target="_blank">
+                    <img src="https://www.advancesincleanerproduction.net/14th/jpegs/spot_13th.png" alt="13th IWACP - 2024">
+                </a>
+                <a href="https://www.advancesincleanerproduction.net/12th/site/index.html" target="_blank">
+                    <img src="https://www.advancesincleanerproduction.net/13th/jpegs/12th_iwacp.png" alt="12th IWACP - 2023">
+                </a>
+                <a href="https://www.advancesincleanerproduction.net/11th/site/index.html" target="_blank">
+                    <img src="https://www.advancesincleanerproduction.net/12th/jpegs/11th_iwacp.png" alt="11th IWACP - 2022">
+                </a>
+            </div>
+            
+            <!-- LINHA 2: Edições intermediárias -->
+            <div class="row"> 
+                <a href="https://www.advancesincleanerproduction.net/10th/site/index.html" target="_blank">
+                    <img src="https://www.advancesincleanerproduction.net/11th/jpegs/10th_iwacp.png" alt="10th IWACP - 2021">
+                </a>
+                <a href="https://www.advancesincleanerproduction.net/9th/site/index.html" target="_blank">
+                    <img src="https://www.advancesincleanerproduction.net/9th/jpegs/9th_iwacp.png" alt="9th IWACP - 2020">
+                </a>
+                <a href="https://www.advancesincleanerproduction.net/8th/english/site/home.html" target="_blank">
+                    <img src="https://www.advancesincleanerproduction.net/9th/jpegs/8th_iwacp.png" alt="8th IWACP - 2019">
+                </a>
+                <a href="https://www.advancesincleanerproduction.net/7th/english/site/home.html" target="_blank">
+                    <img src="https://www.advancesincleanerproduction.net/9th/jpegs/7th_iwacp.png" alt="7th IWACP - 2018">
+                </a>
+                <a href="https://www.advancesincleanerproduction.net/sixth/english/site/home.html" target="_blank">
+                    <img src="https://www.advancesincleanerproduction.net/9th/jpegs/6th_iwacp.png" alt="6th IWACP - 2017">
+                </a>
+            </div>
+            
+            <!-- LINHA 3: Primeiras edições -->
+            <div class="row"> 
+                <a href="https://www.advancesincleanerproduction.net/fifth/english/site/home.html" target="_blank">
+                    <img src="https://www.advancesincleanerproduction.net/9th/jpegs/5th_iwacp.png" alt="5th IWACP - 2015">
+                </a>
+                <a href="https://www.advancesincleanerproduction.net/fourth/english/site/home.html" target="_blank">
+                    <img src="https://www.advancesincleanerproduction.net/9th/jpegs/4th_iwacp.png" alt="4th IWACP - 2013">
+                </a>
+                <a href="https://www.advancesincleanerproduction.net/third/english/site/home.asp" target="_blank">
+                    <img src="https://www.advancesincleanerproduction.net/9th/jpegs/3rd_iwacp.png" alt="3rd IWACP - 2011">
+                </a>
+                <a href="https://www.advancesincleanerproduction.net/second/english/site/home.htm" target="_blank">
+                    <img src="https://www.advancesincleanerproduction.net/9th/jpegs/2nd_iwacp.png" alt="2nd IWACP - 2009">
+                </a>
+                <a href="https://www.advancesincleanerproduction.net/first/english/site/home.htm" target="_blank">
+                    <img src="https://www.advancesincleanerproduction.net/9th/jpegs/1st_iwacp.png" alt="1st IWACP - 2007">
+                </a>
+            </div>
+            
+        </div>
+    </section>
+    
+    <!-- ========================================
+         RODAPÉ
+         ======================================== -->
+    
+    <footer>
+        <p align="center">&copy; 2025 Advances in Cleaner Production Network</p>
+    </footer>
+
+</body>
+</html>

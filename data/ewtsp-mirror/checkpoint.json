@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "http://www.singep.org.br/4singep/resultado/684.pdf",
-    "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
-    "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
-    "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
-    "http://www.set-science.com/manage/uploads/ISASWINTER-2019(ENS)_0084/SETSCI_ISASWINTER-2019(ENS)_0084_0018.pdf",
-    "http://openaccess.ogu.edu.tr:8080/xmlui/bitstream/handle/11684/481/10065344.pdf?sequence=1&isAllowed=y",
-    "https://polen.itu.edu.tr/bitstream/11527/3174/1/3946.pdf",
-    "https://turkiyepatenthareketi.org/wp-content/dosyalar/patentle-kazan-ktabi.pdf",
-    "http://acikerisim.uludag.edu.tr/bitstream/11452/1522/1/497209.pdf",
-    "http://earsiv.cankaya.edu.tr:8080/xmlui/bitstream/handle/20.500.12416/4741/%C3%87elebi%20Yaz%C4%B1c%C4%B1o%C4%9Flu%2C%20N.%20Mine.pdf?sequence=1&isAllowed=y",
     "http://www.isassymposium.org/isas2019_winter/ENS_proceedings_isaswinter2019.pdf",
     "http://www.alicavusoglu.av.tr/wp-content/uploads/2015/04/patentlekazan.pdf",
     "http://iats17.firat.edu.tr/images/Proceedings2/Chapter-8.pdf",
@@ -1686,12 +1676,14 @@
   ],
   "done": [
     "http://acacia.org.mx/busqueda/pdf/01-081_Edgardo_C__rdova_L__pez.pdf",
+    "http://acikerisim.uludag.edu.tr/bitstream/11452/1522/1/497209.pdf",
     "http://biotriz.be/data/documents/BioTRIZ_Biomimetic-Design.pdf",
     "http://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
     "http://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.baztech-2d77869d-c08b-4bd8-a744-cf36afd6080a/c/Karendal_theory_org_zarz_1-2018.pdf",
     "http://chap.sch.ir/sites/default/files/lbooks/96-97/148/167-186-C210654.pdf",
     "http://contents.kocw.or.kr/document/wcu/2012/JunNam/LeeBongKee_04/02_6_TRIZ.pdf",
     "http://dl.ifip.org/db/conf/ifip5-4/cai2008/RegazzoniN08.pdf",
+    "http://earsiv.cankaya.edu.tr:8080/xmlui/bitstream/handle/20.500.12416/4741/%C3%87elebi%20Yaz%C4%B1c%C4%B1o%C4%9Flu%2C%20N.%20Mine.pdf?sequence=1&isAllowed=y",
     "http://elearning.kocw.net/document/wcu/2012/JunNam/LeeBongKee_04/02_5_TRIZ.pdf",
     "http://eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene%20Dathe_final%20print.pdf",
     "http://gebrc.nccu.edu.tw/proceedings/APDSI/2004/pdf/119.pdf",
@@ -1710,6 +1702,7 @@
     "http://lipas.uwasa.fi/~tepa/Soderlin.pdf",
     "http://max-meijer.com/wp-content/uploads/2017/01/CV-Max-Meijer-.pdf",
     "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
+    "http://openaccess.ogu.edu.tr:8080/xmlui/bitstream/handle/11684/481/10065344.pdf?sequence=1&isAllowed=y",
     "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf",
     "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
     "http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
@@ -1720,6 +1713,7 @@
     "http://somim.org.mx/memorias/memorias2009/pdfs/A1/A1_19.pdf",
     "http://sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf",
     "http://www.abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf",
+    "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
     "http://www.bosd.ir/book-summary/TRIZ.pdf",
     "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
     "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
@@ -1738,7 +1732,9 @@
     "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html",
     "http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
     "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
+    "http://www.set-science.com/manage/uploads/ISASWINTER-2019(ENS)_0084/SETSCI_ISASWINTER-2019(ENS)_0084_0018.pdf",
     "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
+    "http://www.singep.org.br/4singep/resultado/684.pdf",
     "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
     "https://50years.acs.org.au/content/dam/acs/50-years/journals/jrpit/JRPIT46.4.287.pdf",
     "https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
@@ -1749,6 +1745,7 @@
     "https://download.atlantis-press.com/article/10767.pdf",
     "https://downloads.hindawi.com/journals/specialissues/523905.pdf",
     "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y",
+    "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
     "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
     "https://europark.arp.pl/aktualnosci/innowacje-za-pomoca-triz-wprowadzenie/program_triz_5.06_v2-3.pdf",
     "https://fhi.nl/app/uploads/sites/64/2018/11/Using-TRIZ-for-Systematic-Reliability-Engineering-Erik-Veninga-V2i.pdf",
@@ -1764,9 +1761,11 @@
     "https://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
     "https://pdfs.semanticscholar.org/b826/758092ae24fd2edff3cfd56077280d8c8af5.pdf",
     "https://pnt.opole.pl/images/Ogloszenia/konkurs/TRIZ/triz-art-1.pdf",
+    "https://polen.itu.edu.tr/bitstream/11527/3174/1/3946.pdf",
     "https://prism.ucalgary.ca/bitstream/handle/1880/107674/Maris%20Stoletove%20-%20Inventive%20Problem%20Solving%20OERs%20-%20from%20Students%20to%20Students.pdf?sequence=1&isAllowed=y",
     "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC122016/jrc122016_c4lll_annex_ii.pdf",
     "https://publications.tno.nl/publication/34616147/nZhUls/heemels-2007-boderc.pdf",
+    "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
     "https://repositorio.unesp.br/bitstream/handle/11449/139271/000865344.pdf?sequence=1&isAllowed=y",
     "https://repub.eur.nl/pub/78752/Proefschrift-Reitsma-final-version.pdf",
     "https://research.tue.nl/files/93355511/633595.pdf",
@@ -1776,6 +1775,7 @@
     "https://trepo.tuni.fi/bitstream/handle/123456789/21341/Ryoppy.pdf?sequence=3",
     "https://triz-akademie.de/wp-content/uploads/2018/07/TRIZ-Future-2015_Gronauer-Naehler-TRIZ-as-an-amplifier-for-corporate-creativity-and-corporate-innovation-ability.pdf",
     "https://tspace.library.utoronto.ca/bitstream/1807/25586/16/Fung_Keith_KK_201011_MASc_thesis.pdf",
+    "https://turkiyepatenthareketi.org/wp-content/dosyalar/patentle-kazan-ktabi.pdf",
     "https://w4ra.org/wp-content/uploads/2020/03/WebSci20-ACM-DigDivDigHum-20_Proceedings-final-07July2020.pdf",
     "https://web.i-sim.org/conference/icsi2016/2016_ICSI_Proceedings.pdf",
     "https://www.aedb.br/seget/arquivos/artigos14/2720384.pdf",
@@ -11156,6 +11156,78 @@
       "last_modified": "Thu, 10 Sep 2009 17:46:11 GMT",
       "etag": "\"4aa93b63-2f24e\"",
       "kind": "asset"
+    },
+    "http://www.singep.org.br/4singep/resultado/684.pdf": {
+      "url": "http://www.singep.org.br/4singep/resultado/684.pdf",
+      "final_url": "https://www.singep.org.br/4singep/resultado/684.pdf",
+      "path": "eWTSP/_linked-assets/www.singep.org.br/4singep/resultado/684.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1219340,
+      "sha256": "a0716b905b9f2c4c0642b916d3133bdfe6b40b7ca192fc953e4d2a29364baf80",
+      "last_modified": "Thu, 22 Mar 2018 15:22:24 GMT",
+      "etag": "\"129b0c-56801dfe2ec00\"",
+      "kind": "asset"
+    },
+    "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf": {
+      "url": "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
+      "final_url": "https://advancesincleanerproduction.net/",
+      "path": "eWTSP/_linked-assets/www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 23976,
+      "sha256": "9bea00a7caebe796e0ccaef03c053c1cb28cf339e79a64b18634ce8c0ade3502",
+      "last_modified": "Thu, 08 Oct 2026 19:14:24 GMT",
+      "etag": "\"f9231e3b5957dd1:0\"",
+      "kind": "asset"
+    },
+    "http://www.set-science.com/manage/uploads/ISASWINTER-2019(ENS)_0084/SETSCI_ISASWINTER-2019(ENS)_0084_0018.pdf": {
+      "url": "http://www.set-science.com/manage/uploads/ISASWINTER-2019(ENS)_0084/SETSCI_ISASWINTER-2019(ENS)_0084_0018.pdf",
+      "final_url": "http://www.set-science.com/manage/uploads/ISASWINTER-2019(ENS)_0084/SETSCI_ISASWINTER-2019(ENS)_0084_0018.pdf",
+      "path": "eWTSP/_linked-assets/www.set-science.com/manage/uploads/ISASWINTER-2019(ENS)_0084/SETSCI_ISASWINTER-2019(ENS)_0084_0018.pdf",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 12235,
+      "sha256": "3e420ee5893c90d96055f9e4b36970c6cee5d5db54c72562f128c0adf75824ab",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
+    },
+    "https://polen.itu.edu.tr/bitstream/11527/3174/1/3946.pdf": {
+      "url": "https://polen.itu.edu.tr/bitstream/11527/3174/1/3946.pdf",
+      "final_url": "https://polen.itu.edu.tr/server/api/core/bitstreams/d265bf04-e45b-4de0-bcf8-7783ba8a348d/content",
+      "path": "eWTSP/_linked-assets/polen.itu.edu.tr/bitstream/11527/3174/1/3946.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "bytes": 2182204,
+      "sha256": "ca600055e31ee6e3d88e5c9a6887257fe47516e3453b05d328f8d8d8a9cbe53f",
+      "last_modified": "Thu, 08 Jan 2026 14:58:29 GMT",
+      "etag": "\"c578e3afea505354b7d0d07888714e2a\"",
+      "kind": "asset"
+    },
+    "https://turkiyepatenthareketi.org/wp-content/dosyalar/patentle-kazan-ktabi.pdf": {
+      "url": "https://turkiyepatenthareketi.org/wp-content/dosyalar/patentle-kazan-ktabi.pdf",
+      "final_url": "https://turkiyepatenthareketi.org/wp-content/dosyalar/patentle-kazan-ktabi.pdf",
+      "path": "eWTSP/_linked-assets/turkiyepatenthareketi.org/wp-content/dosyalar/patentle-kazan-ktabi.pdf",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 12649,
+      "sha256": "2987f8e1721ac0e80ff04d7e7700ddf1f72e24b915f7f82c4d2b183c2b3102c4",
+      "last_modified": null,
+      "etag": null,
+      "kind": "asset"
+    },
+    "http://acikerisim.uludag.edu.tr/bitstream/11452/1522/1/497209.pdf": {
+      "url": "http://acikerisim.uludag.edu.tr/bitstream/11452/1522/1/497209.pdf",
+      "final_url": "https://acikerisim.uludag.edu.tr/server/api/core/bitstreams/ba63962c-a55a-4938-bfc3-fabbd3f93d60/content",
+      "path": "eWTSP/_linked-assets/acikerisim.uludag.edu.tr/bitstream/11452/1522/1/497209.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "bytes": 4974360,
+      "sha256": "1ce68511f6fa6c5490a536e71c017b9a67a2d38dc98fe64e962e96157524256f",
+      "last_modified": "Thu, 23 Nov 2023 19:10:52 GMT",
+      "etag": "\"1a41facabb1e5895569f35e3c8a9ce5f\"",
+      "kind": "asset"
     }
   },
   "failures": [
@@ -11506,15 +11578,31 @@
     {
       "url": "https://repositorio.unesp.br/bitstream/handle/11449/139271/000865344.pdf?sequence=1&isAllowed=y",
       "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
+      "error": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+    },
+    {
+      "url": "http://openaccess.ogu.edu.tr:8080/xmlui/bitstream/handle/11684/481/10065344.pdf?sequence=1&isAllowed=y",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "http://earsiv.cankaya.edu.tr:8080/xmlui/bitstream/handle/20.500.12416/4741/%C3%87elebi%20Yaz%C4%B1c%C4%B1o%C4%9Flu%2C%20N.%20Mine.pdf?sequence=1&isAllowed=y",
+      "error": "URLError: <urlopen error timed out>"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-11-29T16:03:29.905321+00:00",
+  "updated_utc": "2026-11-29T16:06:02.442204+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 443,
-    "captures": 723,
-    "failures": 87
+    "remaining": 433,
+    "captures": 729,
+    "failures": 91
   },
   "failure_retry_passes": 0
 }
