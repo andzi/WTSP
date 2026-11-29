@@ -34,8 +34,8 @@ def extract_index(html,url):
         vals += [""]*max(0,11-len(vals))
         if any(x["original_site_code"]==code for x in out): dup.append(code)
         out.append({
-          "historical_record_id":"src-tn3c-index-html-2022:"+code,
-          "source_artifact_id":"src-tn3c-index-html-2022","catalog_family":"C",
+          "historical_record_id":"src-tn3c-index-primary-html-2022:"+code,
+          "source_artifact_id":"src-tn3c-index-primary-html-2022","catalog_family":"C",
           "catalog_component":"TN3C Innovation Management — complete historical Index row",
           "source_version_date":"2022-05-31","source_url":url,"source_locator":"index-row:"+code,
           "original_site_code":code,"source_row_order":len(out)+1,
@@ -98,8 +98,8 @@ def extract_sites(html,url):
         desc_html=[str(b) for b in desc]
         desc_text="\n\n".join(clean(b.get_text(" ",strip=True)) for b in desc if clean(b.get_text(" ",strip=True)))
         out.append({
-          "historical_record_id":"src-tn3c-sites-html-2022:"+code,
-          "source_artifact_id":"src-tn3c-sites-html-2022","catalog_family":"C",
+          "historical_record_id":"src-tn3c-sites-primary-html-2022:"+code,
+          "source_artifact_id":"src-tn3c-sites-primary-html-2022","catalog_family":"C",
           "catalog_component":"TN3C Innovation Management — complete historical Sites description block",
           "source_version_date":"2022-04-27","source_url":url,"source_locator":"sites-anchor:"+code,
           "original_site_code":code,"source_row_order":len(out)+1,
@@ -120,7 +120,7 @@ sts,stsdup=extract_sites(read(ROOT/"Sites-TN3C.html"),sites_url)
 write_jsonl(OUT/"index-tn3c.jsonl",idx); write_jsonl(OUT/"sites-tn3c.jsonl",sts)
 ic={x["original_site_code"] for x in idx}; sc={x["original_site_code"] for x in sts}
 manifest={"team_case_code":"TN3C","capture_timestamp_utc":NOW,
- "source_artifacts":["src-tn3c-index-html-2022","src-tn3c-sites-html-2022"],
+ "source_artifacts":["src-tn3c-index-primary-html-2022","src-tn3c-sites-primary-html-2022"],
  "index_visible_rows":len(idx),"sites_visible_anchors":len(sts),
  "index_duplicate_codes":idxdup,"sites_duplicate_codes":stsdup,
  "codes_only_in_index":sorted(ic-sc),"codes_only_in_sites":sorted(sc-ic),
