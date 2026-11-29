@@ -1,0 +1,386 @@
+{
+  "batch_id": "20261129T144745830029Z",
+  "created_utc": "2026-11-29T14:47:51.691442+00:00",
+  "cursor_start": 400,
+  "cursor_end": 410,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.emeraldgrouppublishing.com/",
+      "final_url": "https://www.emerald.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5544,
+      "error_body_sha256": "6618a8411be8bfecf24202cf317a21a68ec34fb82344df87bf9a568e59d353a0",
+      "attempts": 1,
+      "batch_id": "20261129T144745830029Z",
+      "target_index": 400,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-21",
+          "source_code": "TN3C-21",
+          "site_name_raw": "Emerald Publishing : Emerald Insight",
+          "site_url_raw": "https://www.emeraldgrouppublishing.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.emeraldinsight.com/",
+      "final_url": "https://www.emerald.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5544,
+      "error_body_sha256": "491a7681922537e3af2ec841a75364db3ac445882a4b897c8f35eb58c11f7964",
+      "attempts": 1,
+      "batch_id": "20261129T144745830029Z",
+      "target_index": 401,
+      "source_occurrence_count": 7,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:035",
+          "source_code": "",
+          "site_name_raw": "Emeraldinsight",
+          "site_url_raw": "https://www.emeraldinsight.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-35",
+          "source_code": "TN2A-35",
+          "site_name_raw": "Emerald Publising : Emerald Insight",
+          "site_url_raw": "https://www.emeraldinsight.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/index-tn2f.jsonl",
+          "historical_record_id": "src-tn2f-index-html-2022:row:TN2F-37",
+          "source_code": "TN2F-37",
+          "site_name_raw": "Emerald Insight",
+          "site_url_raw": "https://www.emeraldinsight.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:37",
+          "source_code": "",
+          "site_name_raw": "Emerald Insight",
+          "site_url_raw": "https://www.emeraldinsight.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:37",
+          "source_code": "",
+          "site_name_raw": "Emerald Insight",
+          "site_url_raw": "https://www.emeraldinsight.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-25",
+          "source_code": "TN3A2-25",
+          "site_name_raw": "Emerald Publishing : Emerald Insight",
+          "site_url_raw": "https://www.emeraldinsight.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-41",
+          "source_code": "TN3D-41",
+          "site_name_raw": "Emerald Publishing : Emerald Insight",
+          "site_url_raw": "https://www.emeraldinsight.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.engusa.com/",
+      "final_url": "https://www.indx.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Fri, 27 Nov 2026 14:57:12 GMT",
+      "etag": null,
+      "byte_count": 320909,
+      "sha256": "6a5e2573a6f6212a42c07f3dc8b093c2b7ea4dad39d7f0f285ddfc49c70ee1c2",
+      "attempts": 1,
+      "batch_id": "20261129T144745830029Z",
+      "target_index": 402,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-133",
+          "source_code": "TN3D-133",
+          "site_name_raw": "Engineering USA",
+          "site_url_raw": "https://www.engusa.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 320909,
+      "response_sha256": "6a5e2573a6f6212a42c07f3dc8b093c2b7ea4dad39d7f0f285ddfc49c70ee1c2",
+      "secret_redactions": [],
+      "archive_byte_count": 320909,
+      "archive_sha256": "6a5e2573a6f6212a42c07f3dc8b093c2b7ea4dad39d7f0f285ddfc49c70ee1c2",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144745830029Z/responses/www.indx.com/8fed005da71c33b4.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.enterprise-ireland.com/",
+      "final_url": "https://www.enterprise-ireland.com/en/",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 135690,
+      "sha256": "d240488d232f7a5acb00f2876f75b873238d1824eabe8ee46a8985e64b9479b0",
+      "attempts": 1,
+      "batch_id": "20261129T144745830029Z",
+      "target_index": 403,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3e/preliminary-country-worthy-candidates-2019.jsonl",
+          "historical_record_id": "src-tn3e-preliminary-html-2019:row:04",
+          "source_code": "",
+          "site_name_raw": "Enterprise Ireland",
+          "site_url_raw": "https://www.enterprise-ireland.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre3E-Patent-190919.html"
+        }
+      ],
+      "response_byte_count": 135690,
+      "response_sha256": "d240488d232f7a5acb00f2876f75b873238d1824eabe8ee46a8985e64b9479b0",
+      "secret_redactions": [],
+      "archive_byte_count": 135690,
+      "archive_sha256": "d240488d232f7a5acb00f2876f75b873238d1824eabe8ee46a8985e64b9479b0",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144745830029Z/responses/www.enterprise-ireland.com/a99f57d589ad0191.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.entrepreneur.com/",
+      "final_url": "https://www.entrepreneur.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 309666,
+      "sha256": "1c818e4bfcd208fae5ec0fda98cae2ca18ac62b0215c7baeb439ea9ed98b7712",
+      "attempts": 1,
+      "batch_id": "20261129T144745830029Z",
+      "target_index": 404,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-82",
+          "source_code": "TN3A2-82",
+          "site_name_raw": "Entrepreneur (Magazine)",
+          "site_url_raw": "https://www.entrepreneur.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3e/index-tn3e.jsonl",
+          "historical_record_id": "src-tn3e-index-html-2022:row:TN3E-55",
+          "source_code": "TN3E-55",
+          "site_name_raw": "Entrepreneur (Magazine)",
+          "site_url_raw": "https://www.entrepreneur.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html"
+        }
+      ],
+      "response_byte_count": 309666,
+      "response_sha256": "1c818e4bfcd208fae5ec0fda98cae2ca18ac62b0215c7baeb439ea9ed98b7712",
+      "secret_redactions": [],
+      "archive_byte_count": 309666,
+      "archive_sha256": "1c818e4bfcd208fae5ec0fda98cae2ca18ac62b0215c7baeb439ea9ed98b7712",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144745830029Z/responses/www.entrepreneur.com/efb95b0203f87a48.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.entrepreneur.com/us",
+      "final_url": "https://www.entrepreneur.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 309666,
+      "sha256": "1c818e4bfcd208fae5ec0fda98cae2ca18ac62b0215c7baeb439ea9ed98b7712",
+      "attempts": 1,
+      "batch_id": "20261129T144745830029Z",
+      "target_index": 405,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-82",
+          "source_code": "TN3A2-82",
+          "site_name_raw": "Entrepreneur (Magazine)",
+          "site_url_raw": "https://www.entrepreneur.com/us",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 309666,
+      "response_sha256": "1c818e4bfcd208fae5ec0fda98cae2ca18ac62b0215c7baeb439ea9ed98b7712",
+      "secret_redactions": [],
+      "archive_byte_count": 309666,
+      "archive_sha256": "1c818e4bfcd208fae5ec0fda98cae2ca18ac62b0215c7baeb439ea9ed98b7712",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144745830029Z/responses/www.entrepreneur.com/2c1c3af9289101d0.html",
+      "homepage_root_path": false,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.entsog.eu/",
+      "final_url": "https://www.entsog.eu/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 55016,
+      "sha256": "fe0cb944a3c6f0799dbc3ee824ce5abdbcb86683681d2098fd2facaa4fbf1dc5",
+      "attempts": 1,
+      "batch_id": "20261129T144745830029Z",
+      "target_index": 406,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-140",
+          "source_code": "TN3D-140",
+          "site_name_raw": "ENTSOG (the European Network of Transmission System Operators for Gas)",
+          "site_url_raw": "https://www.entsog.eu/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 55016,
+      "response_sha256": "fe0cb944a3c6f0799dbc3ee824ce5abdbcb86683681d2098fd2facaa4fbf1dc5",
+      "secret_redactions": [],
+      "archive_byte_count": 55016,
+      "archive_sha256": "fe0cb944a3c6f0799dbc3ee824ce5abdbcb86683681d2098fd2facaa4fbf1dc5",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144745830029Z/responses/www.entsog.eu/65bb34e0dfffc242.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.etq.com/",
+      "final_url": "https://www.octave.com/products/asset-performance-management/reliance",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Sun, 29 Nov 2026 11:51:46 GMT",
+      "etag": null,
+      "byte_count": 952191,
+      "sha256": "b3b3cd08e889de2768dd6be7db2282ea92ecb4ac3f3e7698b5d3f0bd7c923e7c",
+      "attempts": 1,
+      "batch_id": "20261129T144745830029Z",
+      "target_index": 407,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-112",
+          "source_code": "TN3D-112",
+          "site_name_raw": "Hexagon : ETQ",
+          "site_url_raw": "https://www.etq.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ],
+      "response_byte_count": 952191,
+      "response_sha256": "b3b3cd08e889de2768dd6be7db2282ea92ecb4ac3f3e7698b5d3f0bd7c923e7c",
+      "secret_redactions": [],
+      "archive_byte_count": 952191,
+      "archive_sha256": "b3b3cd08e889de2768dd6be7db2282ea92ecb4ac3f3e7698b5d3f0bd7c923e7c",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144745830029Z/responses/www.octave.com/24acdbe555f3ad21.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.etriz.com/",
+      "final_url": "https://etriz.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 107241,
+      "sha256": "0beafec0c7fd8caf62bc042e38d1b01888391874e02b0bfd9cede0117417b89e",
+      "attempts": 1,
+      "batch_id": "20261129T144745830029Z",
+      "target_index": 408,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-24",
+          "source_code": "KR-24",
+          "site_name_raw": "eTRIZ",
+          "site_url_raw": "https://www.etriz.com",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html"
+        }
+      ],
+      "response_byte_count": 107241,
+      "response_sha256": "0beafec0c7fd8caf62bc042e38d1b01888391874e02b0bfd9cede0117417b89e",
+      "secret_redactions": [],
+      "archive_byte_count": 107241,
+      "archive_sha256": "0beafec0c7fd8caf62bc042e38d1b01888391874e02b0bfd9cede0117417b89e",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T144745830029Z/responses/etriz.com/70498314d05e692d.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.eurekamagazine.co.uk/",
+      "final_url": "https://www.eurekamagazine.co.uk/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5574,
+      "error_body_sha256": "5d817ee83c95d38b5b06a0cc92163d1841a9aa2e72d673cc5f23f4d62f5e923f",
+      "attempts": 1,
+      "batch_id": "20261129T144745830029Z",
+      "target_index": 409,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/uk/index-uk-local-2022.jsonl",
+          "historical_record_id": "src-uk-index-html-2022:local:UK-07",
+          "source_code": "UK-07",
+          "site_name_raw": "Eureka!",
+          "site_url_raw": "https://www.eurekamagazine.co.uk/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html"
+        }
+      ]
+    }
+  ]
+}
