@@ -14,31 +14,32 @@
 | MY | Index 18 (1 ◎, 4 □, 13 △) | Sites 5 (MY-01, -02, -05, -06, -07) | Complete source-faithful extraction of all five visible forms | 4 | All five anchors match; raw source block/paragraph HTML and text preserved; MY-01 form table has 14 rows; page footer excluded from MY-07; 13 △ entries remain Index-only; source note still claims six but five render |
 | TN2A | Final Index 49 | Sites 49 | Preliminary HTML 62 | 5 | Final pair code-aligned; preliminary HTML exposes 62 vs 81 declared; linked DOCX remains unavailable |
 | TN2F | Final Index 44 | Sites 44 | Preliminary 2019: 68; 2020 copy: 68 | Cross-reference Index 6; description subset 6 | Final pair captured; preliminary versions kept separate; 24 △ records remain preliminary-only |
-| TN3A | Preliminary HTML: 1 visible candidate | DOCX: 68 visible candidate headings | Complete preliminary DOCX candidate extraction (no final catalog codes) | 2 | Original DOCX preserved and extracted: 577 paragraphs, no tables, one embedded image; 68 preliminary candidates; source states 117 listed, 68 evaluated and 40 omitted (9-count gap); no final TN3A Index/Sites pair identified; TN3A-04 relationship remains unverified |
+| TN3A | Final Index: 20 rows; preliminary DOCX: 68 evaluated candidate headings | Final Sites: 20 anchors | Final Index/Sites pair 20/20 code match; preliminary DOCX remains a separate source version | 4 | Final Index/Sites HTML recovered and transcribed; 117 stated preliminary results vs 68 evaluated + 40 quick-evaluated not shown = 108, 9-count gap; TN3A-04 MindTools confirmed and links TN3D-43 |
 | TN3A2 | 95 visible Index rows | 96 Sites anchors | Complete visible Index/Sites extraction | 4 | Original Index + Sites HTML and linked DOCX preserved; 95/96 codes match; Sites-only TN3A2-07; Index declares 194 search results but evaluation subtotals sum to 170 |
 | TN3B | 97 visible Index rows | 99 Sites anchors | Complete visible Index/Sites extraction | 4 | Original Index + Sites HTML and linked DOCX preserved; 97/99 codes match; Sites-only TN3B-09 and TN3B-15; declared 194 search results vs 189 evaluation subtotal |
 | TN3C | 99 visible Index rows | 99 Sites anchors | Complete visible Index/Sites extraction | 4 | Original Index + Sites HTML and linked DOCX preserved; 99/99 codes match; declared 194 search results vs 206 evaluation subtotal (12 excess) |
 | TN3D | 139 visible Index rows | 140 Sites anchors | Complete visible Index/Sites extraction | 4 | Primary-host Index + Sites HTML and linked DOCX preserved; 139/140 codes match; TN3D-132 is Sites-only; 223 search results vs 217 evaluation subtotal |
 | TN3E | 62 visible Index rows (63 pre-existing records; TN3E-20 not visible) | 63 Sites anchors | Source-visible raw HTML extraction + existing 63/63 structured pair | 5 | Primary-host Index/Sites and linked DOCX preserved; 62/63 visible codes match; TN3E-20 is Sites-only in current HTML; existing 63-record Index/Sites datasets retained with 48/63 field matches and 15 differences; 186 search results, top 96 used, 92 evaluation subtotal |
 | TW | Index 33 (11 World + 22 △) | Forms 11 | All 11 source-present forms transcribed with raw HTML | 4 | 11/11 forms enriched with original narrative and raw HTML; 22 △ entries remain Index-only by source design; TW-48 anchor/form mismatch (body prints TW-15) preserved; other source versions claim 12+22 and 11+19 |
-| UK | Local Index 29 | Sites 29 | External-code occurrences 50; 49 resolved | 3 | Local pair code-aligned; 49/50 external occurrences resolve to 48 unique historical records |
+| UK | Local Index 29 | Sites 29 | External-code occurrences 50; 50 resolved | 3 | Local pair code-aligned; 50/50 external occurrences resolve to 49 unique historical records after TN3A-04 final Index recovery |
 
-## 2. Aggregate repository snapshot
+## 2. Current repository inventory
 
-- 15 case folders under `data/historical-records`.
-- 31 historical-record JSONL files.
-- 64 source-artifact manifest records (64 unique IDs); 58 records have primary raw-archive pointers, with 61 archive file references including copies and six failed mirror aliases.
-- 63 source-register entries.
-- UK external-code relationship set: 50 occurrences, 49 unique codes; 49 occurrences resolve to 48 unique captured records; TN3A-04 remains unresolved as an exact coded record.
-- UK Sites editorial summaries are separate from historical raw records: 26 summaries, 164 words total, stored in `data/research-notes/uk-site-description-summaries.jsonl`.
+- 19 case folders under `data/historical-records/`.
+- 59 historical-record JSONL files.
+- 81 source-artifact manifest records, 75 with a `raw_archive.path`.
+- 95 source-register entries (S01–S95).
+- UK external-code relationship set: 50 occurrences; all 50 now resolve to 49 unique historical records after TN3A-04 recovery.
+- UK Sites editorial summaries remain separate from historical raw records: 26 summaries, 164 words total, stored in `data/research-notes/uk-site-description-summaries.jsonl`.
 
+The earlier pre-import baseline (15 folders, 31 JSONL files, 64 source artifacts and 63 source-register entries) is historical only.
 ## 3. Interpretation and limits
 
 1. Equal Index/Sites row counts do not by themselves prove field-level completeness. JP and KR still need source-to-record audits.
 2. MY and TW Sites counts are subsets of their Indexes, not automatically missing captures: MY's five forms cover its 1 ◎ + 4 □ rows; TW's 11 forms cover its 11 World Catalog rows. Preserve the remaining editor/version discrepancies and TW-48/TW-15 form-code mismatch.
 3. DE has an Index and neglected-sites file plus a verified Sites-DE page covering DE-01–36 and DEx-01–16; the 52 Sites description records have not yet been transcribed into JSONL.
-4. TN3A2, TN3B, TN3C and TN3D now have complete visible Index/Sites source-pair transcriptions with raw row/block HTML preserved. TN3E has a separate source-visible raw extraction (62 Index rows / 63 Sites anchors) alongside its earlier 63/63 structured datasets. TN3A and other country cases still require assessment for complete source-pair extraction.
-5. TN3A has only a preliminary no-code MindTools record; TN3A-04 remains a candidate linkage, not an exact-code resolution.
+4. TN3A, TN3A2, TN3B, TN3C and TN3D now have visible Index/Sites source-pair transcriptions with raw row/block HTML preserved. TN3A has a 20/20 code match; TN3E has a separate source-visible raw extraction (62 Index rows / 63 Sites anchors) alongside its earlier 63/63 structured datasets.
+5. TN3A-04 MindTools is now confirmed in the recovered final Index/Sites pair; the preliminary no-code record remains separate, and the 117/68/40/9 source count discrepancy is unresolved.
 6. TN2A and TN3A preliminary source count discrepancies and inaccessible DOCX links remain documented in their case reports.
 7. Historical evaluations, source locations and naming differences remain source-specific. No canonical identity merge is implied by exact code matching.
 
@@ -47,7 +48,7 @@
 1. **DE Sites description fidelity:** if needed, add separately attributed concise summaries for selected records; do not treat the 52-row anchor map as a full prose transcription.
 2. **TN3E source recovery, then full TN3B/C/D Index imports:** TN3E's accessible rendering is incomplete against its own section counts; recover the companion DOCX or a complete authoritative rendering before importing. Then replace targeted-only TN3B/C/D coverage with complete, source-verified imports while preserving existing targeted files and provenance.
 3. **TN3A2 extraction:** completed 95 visible Index rows and 96 Sites description anchors; 95 codes match, with TN3A2-07 present only in Sites. The 194 search-result total versus 170 evaluation subtotal remains an unresolved source-level count discrepancy.
-4. **TN3A original coded Index recovery:** inspect the registered DOCX if it becomes accessible; the preliminary no-code MindTools candidate is captured, but TN3A-04 remains unresolved.
+4. **TN3A preliminary count reconciliation:** compare the 117 stated search results, 68 evaluated headings, 40 quick-evaluated entries not shown, and the unresolved nine-record gap; preserve the recovered final 20-row pair.
 5. **JP/KR source-to-record audits:** verify row-by-row alignment, source dates, and field completeness.
 6. **TN2A preliminary DOCX recovery:** revisit the 19-row gap if the source file becomes accessible.
 7. **MY/TW discrepancy follow-up:** resolve MY's six-versus-five editor note and compare TW's 11+22, 12+22 and 11+19 source claims; inspect TW-48/TW-15 without reassigning codes.
