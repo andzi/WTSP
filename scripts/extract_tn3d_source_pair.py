@@ -5,12 +5,12 @@ from datetime import datetime, timezone
 from pathlib import Path
 from bs4 import BeautifulSoup
 
-ROOT=Path("data/source-captures/tn3-remaining/20261129T035559Z/TN3D")
+ROOT=Path("data/source-captures/tn3d/20261129T030225Z")
 OUT=Path("data/historical-records/tn3d"); OUT.mkdir(parents=True,exist_ok=True)
-CODE_RE=re.compile(r"^TN3D-\d{2}[a-z]?$")
-CODE_IN_TEXT=re.compile(r"TN3D-\d{2}[a-z]?")
+CODE_RE=re.compile(r"^TN3D-\d{2,3}[a-z]?$")
+CODE_IN_TEXT=re.compile(r"TN3D-\d{2,3}[a-z]?")
 URL_RE=re.compile(r"(?:https?://|www\.)[^\s<>]+",re.I)
-RELATED_RE=re.compile(r"TN\d[A-Z0-9]*-\d{2}")
+RELATED_RE=re.compile(r"TN\d[A-Z0-9]*-\d{2,3}")
 NOW=datetime.now(timezone.utc).isoformat()
 
 def clean(s): return re.sub(r"\s+"," ",s or "").strip()
@@ -20,7 +20,7 @@ def write_jsonl(p,items): p.write_text("".join(json.dumps(x,ensure_ascii=False)+
 def extract_index(html,url):
     soup=BeautifulSoup(html,"html.parser"); out=[]; seen=set(); dup=[]
     for a in soup.find_all("a",href=True):
-        m=re.search(r"#(TN3D-\d{2})$",a["href"])
+        m=re.search(r"#(TN3D-\d{2,3}[a-z]?)$",a["href"])
         if not m or "Sites-TN3D.html" not in a["href"]: continue
         link_target_code=m.group(1); visible_code=clean(a.get_text(" ",strip=True));
         if not CODE_RE.match(visible_code): continue
