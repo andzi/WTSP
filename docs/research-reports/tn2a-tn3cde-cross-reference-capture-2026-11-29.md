@@ -1,0 +1,48 @@
+# TN2A ↔ TN3C/TN3D/TN3E cross-reference capture
+
+**Capture timestamp:** 2026-11-29T02:05:12+02:00  
+**Scope:** Eight explicit cross-references from final TN2A source records into the TN3C, TN3D and TN3E Around-TRIZ survey cases.
+
+## 1. Captured records
+
+| TN2A source | Referenced record | Case | Website | Captured description status |
+|---|---|---|---|---|
+| TN2A-15 | TN3C-03 | TN3C | LinkedIn | Narrative transcribed from Sites-TN3C |
+| TN2A-16 | TN3C-23 | TN3C | Research Gate | No narrative text captured; raw description null |
+| TN2A-12 | TN3D-08 | TN3D | Wikipedia | Editor note preserved separately; raw description null |
+| TN2A-13 | TN3D-10 | TN3D | YouTube | Narrative transcribed from Sites-TN3D |
+| TN2A-19 | TN3D-11 | TN3D | Amazon | Partial excerpt only |
+| TN2A-17 | TN3D-16 | TN3D | ScienceDirect | Partial excerpt only |
+| TN2A-42 | TN3D-45 | TN3D | ToolsHero | Narrative transcribed from Sites-TN3D |
+| TN2A-24 | TN3E-20 | TN3E | NCBI | Partial excerpt only |
+
+Eight Index records, eight Sites records and eight explicit cross-reference relationship records are stored separately. This is a targeted subset, not a complete import of TN3C, TN3D or TN3E.
+
+## 2. Source dates
+
+| Case | Index page last updated | Sites page last updated |
+|---|---|---|
+| TN3C | 31 May 2022 | 27 April 2022 |
+| TN3D | 31 May 2022 | 9 May 2022 |
+| TN3E | 31 May 2022 | 18 May 2022 |
+
+Original posting dates are preserved in the source artifact manifest: TN3C Index 29 July 2019 / Sites 4 August 2019; TN3D Index and Sites 22 September 2019; TN3E Index and Sites 19 September 2019.
+
+## 3. Capture limitations
+
+The full TN3C/TN3D/TN3E pages timed out when opened directly during this session. The source URLs were independently surfaced by targeted searches and the record excerpts were transcribed from accessible search-result page content. Consequently:
+- Three site descriptions are transcribed from accessible page text (TN3C-03, TN3D-10, TN3D-45).
+- Three descriptions are partial excerpts (TN3D-11, TN3D-16, TN3E-20).
+- TN3C-23 and TN3D-08 have null raw descriptions in this capture; the Wikipedia editor note is stored as a note, not a description.
+- All eight source records retain exact source codes, grades, URLs, roles, cross-references and search-count strings as visible in the source extracts.
+- No current site status is asserted.
+
+## 4. Relationship semantics
+
+The eight links are stored as cross_reference_in_historical_source relationships. They preserve the original surveyor's connections between TRIZ and Around-TRIZ cases. They do not prove duplicate identity and do not authorize merging or deletion of historical observations.
+
+## 5. Next steps
+
+1. Reopen the TN3C/TN3D/TN3E pages when available and complete full-page transcription for the partial records.
+2. Compare the source values in the Index and Sites artifacts and record any differences.
+3. Follow remaining TN2A references into other survey cases only when explicit source evidence is available.
