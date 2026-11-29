@@ -1,0 +1,377 @@
+{
+  "batch_id": "20261129T145604813992Z",
+  "created_utc": "2026-11-29T14:56:10.388385+00:00",
+  "cursor_start": 630,
+  "cursor_end": 640,
+  "batch_size": 10,
+  "processed": 10,
+  "events": [
+    {
+      "requested_url": "https://www.tandfonline.com/",
+      "final_url": "https://www.tandfonline.com/",
+      "http_status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 5591,
+      "error_body_sha256": "bf26e5146afb6d8d40519af5b7b4864d6fdf75db5fcc27c92de34bed57c00bdf",
+      "attempts": 1,
+      "batch_id": "20261129T145604813992Z",
+      "target_index": 630,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-30",
+          "source_code": "TN3C-30",
+          "site_name_raw": "Taylor & Francis Online",
+          "site_url_raw": "https://www.tandfonline.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3d/index-tn3d.jsonl",
+          "historical_record_id": "src-tn3d-index-primary-html-2022:TN3D-44",
+          "source_code": "TN3D-44",
+          "site_name_raw": "Taylor & Francis Online",
+          "site_url_raw": "https://www.tandfonline.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.tarc.edu.my/",
+      "final_url": "https://www.tarc.edu.my/",
+      "http_status": 200,
+      "content_type": "text/html;charset=ISO-8859-1",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 58005,
+      "sha256": "b42b7371ddd05aa8c8da536f8c4d9250c47eda09c8db380c77712eb5d3fa1a1b",
+      "attempts": 1,
+      "batch_id": "20261129T145604813992Z",
+      "target_index": 631,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/my/index-my.jsonl",
+          "historical_record_id": "src-my-index-html-2023:index:MY-11",
+          "source_code": "MY-11",
+          "site_name_raw": "TARC (Tunku Abdul Rahman University）",
+          "site_url_raw": "https://www.tarc.edu.my/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY.html"
+        }
+      ],
+      "response_byte_count": 58005,
+      "response_sha256": "b42b7371ddd05aa8c8da536f8c4d9250c47eda09c8db380c77712eb5d3fa1a1b",
+      "secret_redactions": [],
+      "archive_byte_count": 58005,
+      "archive_sha256": "b42b7371ddd05aa8c8da536f8c4d9250c47eda09c8db380c77712eb5d3fa1a1b",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145604813992Z/responses/www.tarc.edu.my/2ba62259abb87f17.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.targetprocess.com/",
+      "final_url": "https://www.apptio.com/products/targetprocess/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 674512,
+      "sha256": "170184187eb322e68553e64af022bb172599a2fea4dad219c4da1a13ae4f64b3",
+      "attempts": 1,
+      "batch_id": "20261129T145604813992Z",
+      "target_index": 632,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2019.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-html-2019:row:50",
+          "source_code": "",
+          "site_name_raw": "TargetProcess",
+          "site_url_raw": "https://www.targetprocess.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2f/preliminary-2f-2020-copy.jsonl",
+          "historical_record_id": "src-tn2f-preliminary-copy-html-2020:row:50",
+          "source_code": "",
+          "site_name_raw": "TargetProcess",
+          "site_url_raw": "https://www.targetprocess.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html"
+        }
+      ],
+      "response_byte_count": 674512,
+      "response_sha256": "170184187eb322e68553e64af022bb172599a2fea4dad219c4da1a13ae4f64b3",
+      "secret_redactions": [],
+      "archive_byte_count": 674512,
+      "archive_sha256": "170184187eb322e68553e64af022bb172599a2fea4dad219c4da1a13ae4f64b3",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145604813992Z/responses/www.apptio.com/6f8232be2ec48a57.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": false
+    },
+    {
+      "requested_url": "https://www.teachingenglish.org.uk/",
+      "final_url": "https://www.teachingenglish.org.uk/",
+      "http_status": 403,
+      "content_type": "text/html",
+      "status": "http_error",
+      "error": "HTTP Error 403: Forbidden",
+      "error_body_byte_count": 384,
+      "error_body_sha256": "831d96ca1d32b7741186d6e4678e19ba111376efe0c0fc115171477a8e73d2ee",
+      "attempts": 1,
+      "batch_id": "20261129T145604813992Z",
+      "target_index": 633,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-54",
+          "source_code": "TN3A2-54",
+          "site_name_raw": "Teaching English (British Council)",
+          "site_url_raw": "https://www.teachingenglish.org.uk/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://www.teachthought.com/",
+      "final_url": "https://www.teachthought.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 207283,
+      "sha256": "b7159053cde876fe3a9a239571a0c2a53d2c3a80b463fd7452439e5732e88ba6",
+      "attempts": 1,
+      "batch_id": "20261129T145604813992Z",
+      "target_index": 634,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-50",
+          "source_code": "TN3A2-50",
+          "site_name_raw": "TeachThought: We Grow Teachers",
+          "site_url_raw": "https://www.teachthought.com",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 207283,
+      "response_sha256": "b7159053cde876fe3a9a239571a0c2a53d2c3a80b463fd7452439e5732e88ba6",
+      "secret_redactions": [],
+      "archive_byte_count": 207283,
+      "archive_sha256": "b7159053cde876fe3a9a239571a0c2a53d2c3a80b463fd7452439e5732e88ba6",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145604813992Z/responses/www.teachthought.com/a2c0284357bdd146.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.technologyreview.com/",
+      "final_url": "https://www.technologyreview.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "W/\"ccd5d-rOOOGMtL9VFTU5athrTrPQIecng\"",
+      "byte_count": 839005,
+      "sha256": "12949a6bb0437ca7ce964816a3746ed5e860c4915f7b29077db9aa99d4569634",
+      "attempts": 1,
+      "batch_id": "20261129T145604813992Z",
+      "target_index": 635,
+      "source_occurrence_count": 2,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3c/index-tn3c.jsonl",
+          "historical_record_id": "src-tn3c-index-primary-html-2022:TN3C-25",
+          "source_code": "TN3C-25",
+          "site_name_raw": "MIT Technology Review",
+          "site_url_raw": "https://www.technologyreview.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn3a/index-tn3a.jsonl",
+          "historical_record_id": "src-tn3a-index-html-2019:row:TN3A-11",
+          "source_code": "TN3A-11",
+          "site_name_raw": "MIT Technology Review",
+          "site_url_raw": "https://www.technologyreview.com/",
+          "capture_url_candidate": "https://www.technologyreview.com/",
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html"
+        }
+      ],
+      "response_byte_count": 839005,
+      "response_sha256": "12949a6bb0437ca7ce964816a3746ed5e860c4915f7b29077db9aa99d4569634",
+      "secret_redactions": [],
+      "archive_byte_count": 839005,
+      "archive_sha256": "12949a6bb0437ca7ce964816a3746ed5e860c4915f7b29077db9aa99d4569634",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145604813992Z/responses/www.technologyreview.com/21a4a585cdbf7dd3.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.techstars.com/",
+      "final_url": "https://www.techstars.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "etag": "\"6j1l9u63ag9eu8\"",
+      "byte_count": 439150,
+      "sha256": "09d54204bd99efe72192e0f73b724d55e1ab83cbc7dc1bc00bbbffca05e9cae0",
+      "attempts": 1,
+      "batch_id": "20261129T145604813992Z",
+      "target_index": 636,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-48",
+          "source_code": "TN3A2-48",
+          "site_name_raw": "Techstars",
+          "site_url_raw": "https://www.techstars.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 439150,
+      "response_sha256": "09d54204bd99efe72192e0f73b724d55e1ab83cbc7dc1bc00bbbffca05e9cae0",
+      "secret_redactions": [],
+      "archive_byte_count": 439150,
+      "archive_sha256": "09d54204bd99efe72192e0f73b724d55e1ab83cbc7dc1bc00bbbffca05e9cae0",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145604813992Z/responses/www.techstars.com/a7cf382c3e15b3b1.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.tfc2015.com/",
+      "final_url": "https://www.tfc2015.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 80090,
+      "sha256": "5698692498e9861bb10d026e434b6353c05a9ffd1f0433bb0b32b694b5b157c3",
+      "attempts": 1,
+      "batch_id": "20261129T145604813992Z",
+      "target_index": 637,
+      "source_occurrence_count": 3,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/de/index-de-2022.jsonl",
+          "historical_record_id": "src-de-stage4b-manuscript-2022:index:DE-11",
+          "source_code": "DE-11",
+          "site_name_raw": "TFC2015 (TRIZ Future Conference 2015)",
+          "site_url_raw": "https://www.tfc2015.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a-preliminary/index-2a-english-world.jsonl",
+          "historical_record_id": "src-tn2a-pre2a-html-2019:row:021",
+          "source_code": "",
+          "site_name_raw": "TRIZ Future Conference 2015 Berlin (ETRIA TFC2015)",
+          "site_url_raw": "https://www.tfc2015.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html"
+        },
+        {
+          "source_dataset": "data/historical-records/tn2a/index-tn2a.jsonl",
+          "historical_record_id": "src-tn2a-index-html-2019:row:TN2A-21",
+          "source_code": "TN2A-21",
+          "site_name_raw": "TFC (TRIZ Future Conference) (International conference held by ETRIA) (TFC2015 at Berlin)",
+          "site_url_raw": "https://www.tfc2015.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html"
+        }
+      ],
+      "response_byte_count": 80090,
+      "response_sha256": "5698692498e9861bb10d026e434b6353c05a9ffd1f0433bb0b32b694b5b157c3",
+      "secret_redactions": [],
+      "archive_byte_count": 80090,
+      "archive_sha256": "5698692498e9861bb10d026e434b6353c05a9ffd1f0433bb0b32b694b5b157c3",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145604813992Z/responses/www.tfc2015.com/94ef661eb9488019.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.thegeniusworks.com/",
+      "final_url": "https://www.thegeniusworks.com/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 114,
+      "sha256": "6dc9c7fc93bb488bb0520a6c780a8d3c0fb5486a4711aca49b4c53fac7393023",
+      "attempts": 1,
+      "batch_id": "20261129T145604813992Z",
+      "target_index": 638,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/tn3a2/index-tn3a2.jsonl",
+          "historical_record_id": "src-tn3a2-index-html-2022:TN3A2-20a",
+          "source_code": "TN3A2-20a",
+          "site_name_raw": "Game Changers (by Peter Fisk)",
+          "site_url_raw": "https://www.thegeniusworks.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html"
+        }
+      ],
+      "response_byte_count": 114,
+      "response_sha256": "6dc9c7fc93bb488bb0520a6c780a8d3c0fb5486a4711aca49b4c53fac7393023",
+      "secret_redactions": [],
+      "archive_byte_count": 114,
+      "archive_sha256": "6dc9c7fc93bb488bb0520a6c780a8d3c0fb5486a4711aca49b4c53fac7393023",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145604813992Z/responses/www.thegeniusworks.com/bb83a7607a588a51.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    },
+    {
+      "requested_url": "https://www.thehandot.com/",
+      "final_url": "https://www.thehandot.com/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": "W/\"2975c4c751825f8b38e8735db426e176\"",
+      "byte_count": 463274,
+      "sha256": "ca373b45ec34c50b8bb08a88b04df1193fb8c4a61f0665631b9b3ecfc3197cf3",
+      "attempts": 1,
+      "batch_id": "20261129T145604813992Z",
+      "target_index": 639,
+      "source_occurrence_count": 1,
+      "source_occurrence_refs": [
+        {
+          "source_dataset": "data/historical-records/kr/index-kr.jsonl",
+          "historical_record_id": "src-kr-stage3a-html-2024:index:KR-15",
+          "source_code": "KR-15",
+          "site_name_raw": "Han D.O.T. Co., Ltd.",
+          "site_url_raw": "https://www.thehandot.com/",
+          "capture_url_candidate": null,
+          "source_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html"
+        }
+      ],
+      "response_byte_count": 463274,
+      "response_sha256": "ca373b45ec34c50b8bb08a88b04df1193fb8c4a61f0665631b9b3ecfc3197cf3",
+      "secret_redactions": [],
+      "archive_byte_count": 463274,
+      "archive_sha256": "ca373b45ec34c50b8bb08a88b04df1193fb8c4a61f0665631b9b3ecfc3197cf3",
+      "status": "http_ok_html_candidate",
+      "archive_path": "data/site-homepage-captures/batches/20261129T145604813992Z/responses/www.thehandot.com/9bd9d9a0a3a1f147.html",
+      "homepage_root_path": true,
+      "final_host_matches_requested": true
+    }
+  ]
+}
