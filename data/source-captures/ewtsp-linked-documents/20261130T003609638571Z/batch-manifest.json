@@ -1,0 +1,347 @@
+{
+  "batch_id": "20261130T003609638571Z",
+  "started_utc": "2026-11-30T00:36:09.638662+00:00",
+  "cursor_start": 140,
+  "cursor_end": 150,
+  "files": [
+    {
+      "index": 140,
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Spanish-180922.doc",
+      "primary_country_code": "S4-A-SPAIN",
+      "source_groups": [
+        "S4-A-SPAIN",
+        "S4-G-BOLIVIA",
+        "S4-G-BRAZIL",
+        "S4-G-CHILE",
+        "S4-G-COLOMBIA",
+        "S4-G-COSTARICA",
+        "S4-G-NICARAGUA",
+        "S4-G-PERU",
+        "S4-G-URUGUAY",
+        "S4-L-PORTUGUESELANGUAGE",
+        "S4-L-SPANISHLANGUAGE"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SPAIN",
+          "country": "Spain (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Spanish-180922.doc"
+        },
+        {
+          "country_code": "S4-G-BOLIVIA",
+          "country": "Bolivia (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Bolivia-211103.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Bolivia-211103.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Spanish-180922.doc"
+        },
+        {
+          "country_code": "S4-G-BRAZIL",
+          "country": "Brazil (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Spanish-180922.doc"
+        },
+        {
+          "country_code": "S4-G-CHILE",
+          "country": "Chile (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Chile-211103.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Chile-211103.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Spanish-180922.doc"
+        },
+        {
+          "country_code": "S4-G-COLOMBIA",
+          "country": "Colombia (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Colombia-211107.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Colombia-211107.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Spanish-180922.doc"
+        },
+        {
+          "country_code": "S4-G-COSTARICA",
+          "country": "Costa Rica (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-CostaRica-211108.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-CostaRica-211108.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Spanish-180922.doc"
+        },
+        {
+          "country_code": "S4-G-NICARAGUA",
+          "country": "Nicaragua (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Nicaragua-211109.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Nicaragua-211109.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Spanish-180922.doc"
+        },
+        {
+          "country_code": "S4-G-PERU",
+          "country": "Peru (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Peru-211102.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Peru-211102.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Spanish-180922.doc"
+        },
+        {
+          "country_code": "S4-G-URUGUAY",
+          "country": "Uruguay (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Uruguay-211105.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Uruguay-211105.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Spanish-180922.doc"
+        },
+        {
+          "country_code": "S4-L-PORTUGUESELANGUAGE",
+          "country": "Portuguese Language (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Spanish-180922.doc"
+        },
+        {
+          "country_code": "S4-L-SPANISHLANGUAGE",
+          "country": "Spanish Language (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-SpanishLanguage-210709.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-SpanishLanguage-210709.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Spanish-180922.doc"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Spanish-180922.doc",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Spanish-180922.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "last_modified": "Tue, 25 Sep 2018 13:16:38 GMT",
+      "etag": "\"67c00-576b1ea6f3980\"",
+      "byte_count": 424960,
+      "sha256": "da0b234750b07a7c210bfd9016b390140a2bea6841d267e2fb28f9b336360859",
+      "attempts": 1,
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Spanish-180922.doc"
+    },
+    {
+      "index": 141,
+      "url": "https://www.tdx.cat/bitstream/handle/10803/10384/chulvi.pdf?sequence=1&isAllowed=y",
+      "primary_country_code": "S4-A-SPAIN",
+      "source_groups": [
+        "S4-A-SPAIN"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SPAIN",
+          "country": "Spain (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "original_link": "https://www.tdx.cat/bitstream/handle/10803/10384/chulvi.pdf?sequence=1&isAllowed=y"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.tdx.cat/bitstream/handle/10803/10384/chulvi.pdf?sequence=1&isAllowed=y",
+      "final_url": "https://www.tdx.cat/bitstream/handle/10803/10384/chulvi.pdf?sequence=1&isAllowed=y",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=ISO-8859-1",
+      "last_modified": "Sat, 10 Jun 2023 10:11:01 GMT",
+      "etag": null,
+      "byte_count": 8430308,
+      "sha256": "007ba291f394ec6403f8c3785ce724e06c55fdc2e5c35a1d6676d47fe00f3d8a",
+      "attempts": 1,
+      "path": "eWTSP-files/external/www.tdx.cat/bitstream/handle/10803/10384/chulvi.pdf"
+    },
+    {
+      "index": 142,
+      "url": "https://innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf",
+      "primary_country_code": "S4-A-SWEDEN",
+      "source_groups": [
+        "S4-A-SWEDEN"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SWEDEN",
+          "country": "Sweden (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Sweden-210609.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Sweden-210609.html",
+          "original_link": "https://innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf",
+      "final_url": "https://innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Sat, 12 Nov 2022 10:16:16 GMT",
+      "etag": "\"7d8bf-636f7270-8bd261ffdd9c6f88;;;\"",
+      "byte_count": 514239,
+      "sha256": "9054456e42c1c8d8e6c6ab5f1156ff2564be432a79e1a2ac974815b07efb01c2",
+      "attempts": 1,
+      "path": "eWTSP-files/external/innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf"
+    },
+    {
+      "index": 144,
+      "url": "https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf",
+      "primary_country_code": "S4-A-SWEDEN",
+      "source_groups": [
+        "S4-A-SWEDEN"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SWEDEN",
+          "country": "Sweden (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Sweden-210609.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Sweden-210609.html",
+          "original_link": "https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf",
+      "final_url": "https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 05 Aug 2010 18:01:16 GMT",
+      "etag": "\"a1250-48d175626f300\"",
+      "byte_count": 660048,
+      "sha256": "1cfe0962c0165fee1be4f180b23f8db7d5dffcc3f75fa2b084fdbb25fd042e23",
+      "attempts": 1,
+      "path": "eWTSP-files/external/www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf"
+    },
+    {
+      "index": 146,
+      "url": "http://www.ask-force.org/web/Delft-Hygroscop/Vincent-Systematic-Technology-2002.pdf",
+      "primary_country_code": "S4-A-SWITZERLAND",
+      "source_groups": [
+        "S4-A-SWITZERLAND"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SWITZERLAND",
+          "country": "Switzerland (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Switzerland-210728.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Switzerland-210728.html",
+          "original_link": "http://www.ask-force.org/web/Delft-Hygroscop/Vincent-Systematic-Technology-2002.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "http://www.ask-force.org/web/Delft-Hygroscop/Vincent-Systematic-Technology-2002.pdf",
+      "final_url": "http://www.ask-force.org/web/Delft-Hygroscop/Vincent-Systematic-Technology-2002.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 30 Aug 2010 11:49:01 GMT",
+      "etag": "\"86ca8-48f090cea4540\"",
+      "byte_count": 552104,
+      "sha256": "9df4cecd8e17d93fedd254bdf63e4e38f04f7b9d9cc7b7cfd608d3b85f746f08",
+      "attempts": 1,
+      "path": "eWTSP-files/external/www.ask-force.org/web/Delft-Hygroscop/Vincent-Systematic-Technology-2002.pdf"
+    },
+    {
+      "index": 149,
+      "url": "https://cm-consulting.ch/pdf/InsightARIZ100106.pdf",
+      "primary_country_code": "S4-A-SWITZERLAND",
+      "source_groups": [
+        "S4-A-SWITZERLAND"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SWITZERLAND",
+          "country": "Switzerland (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Switzerland-210728.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Switzerland-210728.html",
+          "original_link": "https://cm-consulting.ch/pdf/InsightARIZ100106.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://cm-consulting.ch/pdf/InsightARIZ100106.pdf",
+      "final_url": "https://cm-consulting.ch/pdf/InsightARIZ100106.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 10 Dec 2012 08:30:43 GMT",
+      "etag": "\"50c59db3-e36b\"",
+      "byte_count": 58219,
+      "sha256": "d41b706e2afd0700c98575a24b52eedc9040a03c39683d180d70c2df7b116707",
+      "attempts": 1,
+      "path": "eWTSP-files/external/cm-consulting.ch/pdf/InsightARIZ100106.pdf"
+    }
+  ],
+  "failures": [
+    {
+      "index": 143,
+      "url": "https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
+      "primary_country_code": "S4-A-SWEDEN",
+      "source_groups": [
+        "S4-A-SWEDEN"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SWEDEN",
+          "country": "Sweden (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Sweden-210609.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Sweden-210609.html",
+          "original_link": "https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf"
+        }
+      ],
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "final_url": "https://www.aluflex.com/",
+      "content_type": "text/html; charset=UTF-8",
+      "attempts": 1
+    },
+    {
+      "index": 145,
+      "url": "https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
+      "primary_country_code": "S4-A-SWEDEN",
+      "source_groups": [
+        "S4-A-SWEDEN"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SWEDEN",
+          "country": "Sweden (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Sweden-210609.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Sweden-210609.html",
+          "original_link": "https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: "
+    },
+    {
+      "index": 147,
+      "url": "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
+      "primary_country_code": "S4-A-SWITZERLAND",
+      "source_groups": [
+        "S4-A-SWITZERLAND"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SWITZERLAND",
+          "country": "Switzerland (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Switzerland-210728.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Switzerland-210728.html",
+          "original_link": "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "index": 148,
+      "url": "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+      "primary_country_code": "S4-A-SWITZERLAND",
+      "source_groups": [
+        "S4-A-SWITZERLAND"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SWITZERLAND",
+          "country": "Switzerland (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Switzerland-210728.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Switzerland-210728.html",
+          "original_link": "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf"
+        }
+      ],
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "final_url": "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+      "content_type": "text/html; charset=utf-8",
+      "attempts": 1
+    }
+  ],
+  "completed_utc": "2026-11-30T00:36:34.037945+00:00",
+  "remaining": 180
+}
