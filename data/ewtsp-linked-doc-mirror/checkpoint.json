@@ -17945,6 +17945,35 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://www.ithub.edu.pk/technologyManagement/Chapter1-TechnologyManagement.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://ithub.edu.pk/technologyManagement/Chapter1-TechnologyManagement.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://www.ithub.edu.pk/technologyManagement/Chapter1-TechnologyManagement.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://ithub.edu.pk/technologyManagement/Chapter1-TechnologyManagement.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -17978,6 +18007,35 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error timed out>"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://203.250.217.22/article/JAKO202009252092270.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "url": "http://www.203.250.217.22/article/JAKO202009252092270.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://203.250.217.22/article/JAKO202009252092270.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://www.203.250.217.22/article/JAKO202009252092270.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -17999,7 +18057,7 @@
       "source_groups": [
         "S4-D-PHILIPPINES"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -18013,6 +18071,49 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "path": "eWTSP-files/recovered/www.nast.ph/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/www.nast.ph/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf",
+        "capture_url": "https://web.archive.org/web/20220706005142id_/https://www.nast.ph/images/pdf%20files/Publications/NAST%20Transactions/NAST%202007%20Transactions%20Volume%2029%20Issue%20No.%202/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf",
+        "method": "wayback:20220706005142",
+        "byte_count": 1048576,
+        "sha256": "c3d8ddad3ea7abfff3f6d056f9a61f2c8392d15167dcd273c1bdb19fbed3a2b2",
+        "attempts": [
+          {
+            "url": "https://www.nast.ph/images/pdf%20files/Publications/NAST%20Transactions/NAST%202007%20Transactions%20Volume%2029%20Issue%20No.%202/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://nast.ph/images/pdf%20files/Publications/NAST%20Transactions/NAST%202007%20Transactions%20Volume%2029%20Issue%20No.%202/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.nast.ph/images/pdf%20files/Publications/NAST%20Transactions/NAST%202007%20Transactions%20Volume%2029%20Issue%20No.%202/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://nast.ph/images/pdf%20files/Publications/NAST%20Transactions/NAST%202007%20Transactions%20Volume%2029%20Issue%20No.%202/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://web.archive.org/web/20220706005142id_/https://www.nast.ph/images/pdf%20files/Publications/NAST%20Transactions/NAST%202007%20Transactions%20Volume%2029%20Issue%20No.%202/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf",
+            "method": "wayback:20220706005142",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20220706005142id_/https://www.nast.ph/images/pdf%20files/Publications/NAST%20Transactions/NAST%202007%20Transactions%20Volume%2029%20Issue%20No.%202/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf",
+            "byte_count": 1048576
+          }
+        ]
       }
     },
     {
@@ -18034,7 +18135,7 @@
       "source_groups": [
         "S4-D-SINGAPORE"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -18048,6 +18149,49 @@
         "error_type": "HTTPError",
         "http_status": 405,
         "error": "HTTP Error 405: Not Allowed"
+      },
+      "path": "eWTSP-files/recovered/dr.ntu.edu.sg/user_requirementdriven_approach_incorporating_triz_and_qfd_for_designing_a_smart_vessel_alarm_system_to_reduce_alarm_fatigue.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/dr.ntu.edu.sg/user_requirementdriven_approach_incorporating_triz_and_qfd_for_designing_a_smart_vessel_alarm_system_to_reduce_alarm_fatigue.pdf",
+        "capture_url": "https://web.archive.org/web/20231117143414id_/https://dr.ntu.edu.sg/bitstream/10356/136715/2/user_requirementdriven_approach_incorporating_triz_and_qfd_for_designing_a_smart_vessel_alarm_system_to_reduce_alarm_fatigue.pdf",
+        "method": "wayback:20231117143414",
+        "byte_count": 2293558,
+        "sha256": "1b057a198e48ea1792c7de9603270dc769a4cbd34a1b59822815181429811948",
+        "attempts": [
+          {
+            "url": "https://dr.ntu.edu.sg/bitstream/10356/136715/2/user_requirementdriven_approach_incorporating_triz_and_qfd_for_designing_a_smart_vessel_alarm_system_to_reduce_alarm_fatigue.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 405: Not Allowed"
+          },
+          {
+            "url": "https://www.dr.ntu.edu.sg/bitstream/10356/136715/2/user_requirementdriven_approach_incorporating_triz_and_qfd_for_designing_a_smart_vessel_alarm_system_to_reduce_alarm_fatigue.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://dr.ntu.edu.sg/bitstream/10356/136715/2/user_requirementdriven_approach_incorporating_triz_and_qfd_for_designing_a_smart_vessel_alarm_system_to_reduce_alarm_fatigue.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 405: Not Allowed"
+          },
+          {
+            "url": "http://www.dr.ntu.edu.sg/bitstream/10356/136715/2/user_requirementdriven_approach_incorporating_triz_and_qfd_for_designing_a_smart_vessel_alarm_system_to_reduce_alarm_fatigue.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://web.archive.org/web/20231117143414id_/https://dr.ntu.edu.sg/bitstream/10356/136715/2/user_requirementdriven_approach_incorporating_triz_and_qfd_for_designing_a_smart_vessel_alarm_system_to_reduce_alarm_fatigue.pdf",
+            "method": "wayback:20231117143414",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20231117143414id_/https://dr.ntu.edu.sg/bitstream/10356/136715/2/user_requirementdriven_approach_incorporating_triz_and_qfd_for_designing_a_smart_vessel_alarm_system_to_reduce_alarm_fatigue.pdf",
+            "byte_count": 2293558
+          }
+        ]
       }
     },
     {
@@ -18081,6 +18225,35 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://idc.sutd.edu.sg/wp-content/uploads/sites/10/2015/08/2015-The-Potential-of-Design-by-Analogy-Methods-to-Support-Product-Service-and-Product-Service-Systems-Idea-Generation.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://www.idc.sutd.edu.sg/wp-content/uploads/sites/10/2015/08/2015-The-Potential-of-Design-by-Analogy-Methods-to-Support-Product-Service-and-Product-Service-Systems-Idea-Generation.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://idc.sutd.edu.sg/wp-content/uploads/sites/10/2015/08/2015-The-Potential-of-Design-by-Analogy-Methods-to-Support-Product-Service-and-Product-Service-Systems-Idea-Generation.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://www.idc.sutd.edu.sg/wp-content/uploads/sites/10/2015/08/2015-The-Potential-of-Design-by-Analogy-Methods-to-Support-Product-Service-and-Product-Service-Systems-Idea-Generation.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -21082,7 +21255,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T18:07:07.796957+00:00",
+  "updated_utc": "2026-11-30T18:10:53.147099+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
