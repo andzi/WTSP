@@ -20377,7 +20377,7 @@
       "source_groups": [
         "S4-G-COLOMBIA"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -20391,6 +20391,73 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not found"
+      },
+      "path": "eWTSP-files/recovered/bibliotecadigital.univalle.edu.co/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/bibliotecadigital.univalle.edu.co/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf",
+        "capture_url": "https://web.archive.org/web/20210414004621id_/https://bibliotecadigital.univalle.edu.co/bitstream/handle/10893/5499/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf?sequence=1&isAllowed=y",
+        "method": "wayback:20210414004621",
+        "byte_count": 1048576,
+        "sha256": "5ee7e6c13dc426cf5019b956a6e689ca5a648366f154836fb9cbc23e73379648",
+        "attempts": [
+          {
+            "url": "https://bibliotecadigital.univalle.edu.co/bitstream/handle/10893/5499/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf?sequence=1&isAllowed=y",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not found"
+          },
+          {
+            "url": "https://www.bibliotecadigital.univalle.edu.co/bitstream/handle/10893/5499/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf?sequence=1&isAllowed=y",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://bibliotecadigital.univalle.edu.co/bitstream/handle/10893/5499/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf?sequence=1&isAllowed=y",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not found"
+          },
+          {
+            "url": "http://www.bibliotecadigital.univalle.edu.co/bitstream/handle/10893/5499/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf?sequence=1&isAllowed=y",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://bibliotecadigital.univalle.edu.co/bitstream/handle/10893/5499/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf",
+            "method": "query_removed",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not found"
+          },
+          {
+            "url": "https://www.bibliotecadigital.univalle.edu.co/bitstream/handle/10893/5499/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf",
+            "method": "query_removed",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://bibliotecadigital.univalle.edu.co/bitstream/handle/10893/5499/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf",
+            "method": "query_removed",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not found"
+          },
+          {
+            "url": "http://www.bibliotecadigital.univalle.edu.co/bitstream/handle/10893/5499/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf",
+            "method": "query_removed",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://web.archive.org/web/20210414004621id_/https://bibliotecadigital.univalle.edu.co/bitstream/handle/10893/5499/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf?sequence=1&isAllowed=y",
+            "method": "wayback:20210414004621",
+            "http_status": 200,
+            "content_type": "application/pdf;charset=ISO-8859-1",
+            "final_url": "https://web.archive.org/web/20210414004621id_/https://bibliotecadigital.univalle.edu.co/bitstream/handle/10893/5499/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf?sequence=1&isAllowed=y",
+            "byte_count": 1048576
+          }
+        ]
       }
     },
     {
@@ -20426,6 +20493,67 @@
         "content_type": "text/html",
         "final_url": "https://repositorio.uniandes.edu.co/challenge?next=%2Fbitstream%2Fhandle%2F1992%2F22141%2Fu260798.pdf",
         "attempts": 1
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798.pdf?sequence=1",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html",
+            "final_url": "https://repositorio.uniandes.edu.co/challenge?next=%2Fbitstream%2Fhandle%2F1992%2F22141%2Fu260798.pdf",
+            "byte_count": 19137
+          },
+          {
+            "url": "https://www.repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798.pdf?sequence=1",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798.pdf?sequence=1",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html",
+            "final_url": "https://repositorio.uniandes.edu.co/challenge?next=%2Fbitstream%2Fhandle%2F1992%2F22141%2Fu260798.pdf",
+            "byte_count": 19137
+          },
+          {
+            "url": "http://www.repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798.pdf?sequence=1",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798.pdf",
+            "method": "query_removed",
+            "http_status": 200,
+            "content_type": "text/html",
+            "final_url": "https://repositorio.uniandes.edu.co/challenge?next=%2Fbitstream%2Fhandle%2F1992%2F22141%2Fu260798.pdf",
+            "byte_count": 19137
+          },
+          {
+            "url": "https://www.repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798.pdf",
+            "method": "query_removed",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798.pdf",
+            "method": "query_removed",
+            "http_status": 200,
+            "content_type": "text/html",
+            "final_url": "https://repositorio.uniandes.edu.co/challenge?next=%2Fbitstream%2Fhandle%2F1992%2F22141%2Fu260798.pdf",
+            "byte_count": 19137
+          },
+          {
+            "url": "http://www.repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798.pdf",
+            "method": "query_removed",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -20461,6 +20589,35 @@
         "error_type": "HTTPError",
         "http_status": 522,
         "error": "HTTP Error 522: <none>"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://orton.catie.ac.cr/repdoc/A5203e/A5203e.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 522: <none>"
+          },
+          {
+            "url": "http://www.orton.catie.ac.cr/repdoc/A5203e/A5203e.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://orton.catie.ac.cr/repdoc/A5203e/A5203e.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 522: <none>"
+          },
+          {
+            "url": "https://www.orton.catie.ac.cr/repdoc/A5203e/A5203e.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -20496,6 +20653,35 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://repositorio.so.ucr.ac.cr/programas_ciencias_naturales/Ingenieria%20Industrial/2014/I%20CICLO%202014/II-0803%20Dise%C3%B1o%20e%20Ingenier%C3%ADa%20de%20Productos.docx",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://www.repositorio.so.ucr.ac.cr/programas_ciencias_naturales/Ingenieria%20Industrial/2014/I%20CICLO%202014/II-0803%20Dise%C3%B1o%20e%20Ingenier%C3%ADa%20de%20Productos.docx",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://repositorio.so.ucr.ac.cr/programas_ciencias_naturales/Ingenieria%20Industrial/2014/I%20CICLO%202014/II-0803%20Dise%C3%B1o%20e%20Ingenier%C3%ADa%20de%20Productos.docx",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.repositorio.so.ucr.ac.cr/programas_ciencias_naturales/Ingenieria%20Industrial/2014/I%20CICLO%202014/II-0803%20Dise%C3%B1o%20e%20Ingenier%C3%ADa%20de%20Productos.docx",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          }
+        ]
       }
     },
     {
@@ -20529,6 +20715,35 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error timed out>"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://servicios.cfia.or.cr/CFIAMAIL/Archivos/Taller%20CIEMI%202_IBXUwMO1ak.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://www.servicios.cfia.or.cr/CFIAMAIL/Archivos/Taller%20CIEMI%202_IBXUwMO1ak.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://servicios.cfia.or.cr/CFIAMAIL/Archivos/Taller%20CIEMI%202_IBXUwMO1ak.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "http://www.servicios.cfia.or.cr/CFIAMAIL/Archivos/Taller%20CIEMI%202_IBXUwMO1ak.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -21860,7 +22075,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T18:35:20.647111+00:00",
+  "updated_utc": "2026-11-30T18:40:48.955211+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
