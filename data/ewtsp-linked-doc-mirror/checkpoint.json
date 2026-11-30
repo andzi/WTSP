@@ -22737,7 +22737,7 @@
       "source_groups": [
         "S4-L-SPANISHLANGUAGE"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -22751,6 +22751,49 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "path": "eWTSP-files/recovered/www.calidadasistencial.es/199.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/www.calidadasistencial.es/199.pdf",
+        "capture_url": "https://web.archive.org/web/20180619121147id_/http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
+        "method": "wayback:20180619121147",
+        "byte_count": 4325889,
+        "sha256": "f98476bb92c837229d4f22b1094e35b0c2317c302a849de15f4251603aeeee4d",
+        "attempts": [
+          {
+            "url": "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://web.archive.org/web/20180619121147id_/http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
+            "method": "wayback:20180619121147",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20180619121147id_/http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
+            "byte_count": 4325889
+          }
+        ]
       }
     },
     {
@@ -22847,7 +22890,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T18:56:56.709552+00:00",
+  "updated_utc": "2026-11-30T18:57:11.421813+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
