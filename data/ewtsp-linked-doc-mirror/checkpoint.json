@@ -21,7 +21,7 @@
     ".zip"
   ],
   "created_utc": "2026-11-30T00:02:45.926038+00:00",
-  "cursor": 110,
+  "cursor": 120,
   "documents": [
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
@@ -8467,7 +8467,14 @@
       "source_groups": [
         "S4-A-PORTUGAL"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://bibliotecadigital.ipb.pt/bitstream/10198/12827/1/PO11.pdf",
@@ -8488,7 +8495,14 @@
       "source_groups": [
         "S4-A-PORTUGAL"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
     },
     {
       "url": "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
@@ -8527,7 +8541,14 @@
         "S4-G-BRAZIL",
         "S4-L-PORTUGUESELANGUAGE"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 302,
+        "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+      }
     },
     {
       "url": "https://publicacoes.riqual.org/ficheiros/TROIA_VII/TROIA_VII.pdf",
@@ -8548,7 +8569,17 @@
       "source_groups": [
         "S4-A-PORTUGAL"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/publicacoes.riqual.org/ficheiros/TROIA_VII/TROIA_VII.pdf",
+      "requested_url": "https://publicacoes.riqual.org/ficheiros/TROIA_VII/TROIA_VII.pdf",
+      "final_url": "https://publicacoes.riqual.org/ficheiros/TROIA_VII/TROIA_VII.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 25 Jul 2019 14:04:45 GMT",
+      "etag": null,
+      "byte_count": 6233628,
+      "sha256": "ecc671a469d25896ccd4914a4f1e3c0eba5a31c3bb4a57cffe9c3fd70e2e8b9f",
+      "attempts": 1
     },
     {
       "url": "https://repositorio.ipl.pt/bitstream/10400.21/11172/1/Design_AAbreu.pdf",
@@ -8569,7 +8600,14 @@
       "source_groups": [
         "S4-A-PORTUGAL"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
     },
     {
       "url": "https://repositorio.iscte-iul.pt/bitstream/10071/19758/1/PhD_Hugo_Mesquita_Fernandes.pdf",
@@ -8590,7 +8628,17 @@
       "source_groups": [
         "S4-A-PORTUGAL"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/repositorio.iscte-iul.pt/bitstream/10071/19758/1/PhD_Hugo_Mesquita_Fernandes.pdf",
+      "requested_url": "https://repositorio.iscte-iul.pt/bitstream/10071/19758/1/PhD_Hugo_Mesquita_Fernandes.pdf",
+      "final_url": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/fb467fda-eb6b-48fd-8c38-8179c9e7ce85/content",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "last_modified": "Mon, 03 Feb 2020 10:36:43 GMT",
+      "etag": "\"aebfbe3ec6e378ec573833f871030a35\"",
+      "byte_count": 4172588,
+      "sha256": "9545c8500e0ee5b0623a2dafb8ecc8b90cb3fc2600db6d159034111867e59ae8",
+      "attempts": 1
     },
     {
       "url": "https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
@@ -8611,7 +8659,14 @@
       "source_groups": [
         "S4-A-PORTUGAL"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
     },
     {
       "url": "https://socius.rc.iseg.ulisboa.pt/cv_membros/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
@@ -8632,7 +8687,13 @@
       "source_groups": [
         "S4-A-PORTUGAL"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1147)>"
+      }
     },
     {
       "url": "https://ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
@@ -8653,7 +8714,14 @@
       "source_groups": [
         "S4-A-PORTUGAL"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
     },
     {
       "url": "https://www.isel.pt/media/uploads/tinymce/SIGQ_2016_Relatorio_Internacionalizacao_aprovado_CG_04_12_2017.pdf",
@@ -8674,7 +8742,14 @@
       "source_groups": [
         "S4-A-PORTUGAL"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Portugese-180922.doc",
@@ -13402,12 +13477,12 @@
       "status": "pending"
     }
   ],
-  "updated_utc": "2026-11-30T00:29:49.189400+00:00",
+  "updated_utc": "2026-11-30T00:30:10.441428+00:00",
   "last_batch": {
-    "batch_id": "20261130T002451215328Z",
+    "batch_id": "20261130T002951508429Z",
     "processed": 10,
-    "archived": 3,
-    "failed": 7,
-    "remaining": 220
+    "archived": 2,
+    "failed": 8,
+    "remaining": 210
   }
 }
