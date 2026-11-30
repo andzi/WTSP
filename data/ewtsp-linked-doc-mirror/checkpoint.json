@@ -15255,6 +15255,35 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://www.cce.iisc.ernet.in/ihb-ad-2020.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://cce.iisc.ernet.in/ihb-ad-2020.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -5] No address associated with hostname>"
+          },
+          {
+            "url": "https://www.cce.iisc.ernet.in/ihb-ad-2020.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://cce.iisc.ernet.in/ihb-ad-2020.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -5] No address associated with hostname>"
+          }
+        ]
       }
     },
     {
@@ -15321,6 +15350,59 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf",
+            "method": "query_removed",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf",
+            "method": "query_removed",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf",
+            "method": "query_removed",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf",
+            "method": "query_removed",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          }
+        ]
       }
     },
     {
@@ -15342,7 +15424,7 @@
       "source_groups": [
         "S4-D-INDIA"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -15356,6 +15438,49 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "path": "eWTSP-files/recovered/www.nits.ac.in/Course_MTech_CAD_CAM_and_Automation.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/www.nits.ac.in/Course_MTech_CAD_CAM_and_Automation.pdf",
+        "capture_url": "https://web.archive.org/web/20160928210336id_/http://www.nits.ac.in/departments/mech/syllabus/Course_MTech_CAD_CAM_and_Automation.pdf",
+        "method": "wayback:20160928210336",
+        "byte_count": 89086,
+        "sha256": "cb17b30c8f186b64b12ecfc09249941f9492d5e67cfac89efb4d9527b2c55d01",
+        "attempts": [
+          {
+            "url": "http://www.nits.ac.in/departments/mech/syllabus/Course_MTech_CAD_CAM_and_Automation.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://nits.ac.in/departments/mech/syllabus/Course_MTech_CAD_CAM_and_Automation.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -5] No address associated with hostname>"
+          },
+          {
+            "url": "https://www.nits.ac.in/departments/mech/syllabus/Course_MTech_CAD_CAM_and_Automation.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://nits.ac.in/departments/mech/syllabus/Course_MTech_CAD_CAM_and_Automation.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -5] No address associated with hostname>"
+          },
+          {
+            "url": "https://web.archive.org/web/20160928210336id_/http://www.nits.ac.in/departments/mech/syllabus/Course_MTech_CAD_CAM_and_Automation.pdf",
+            "method": "wayback:20160928210336",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20160928210336id_/http://www.nits.ac.in/departments/mech/syllabus/Course_MTech_CAD_CAM_and_Automation.pdf",
+            "byte_count": 89086
+          }
+        ]
       }
     },
     {
@@ -15391,6 +15516,37 @@
         "content_type": "text/html; charset=UTF-8",
         "final_url": "https://dm.iisc.ac.in/dm/",
         "attempts": 1
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://cpdm.iisc.ac.in/cpdm/ideaslab/paper_scans/UID_38.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html; charset=UTF-8",
+            "final_url": "https://dm.iisc.ac.in/dm/",
+            "byte_count": 553651
+          },
+          {
+            "url": "https://www.cpdm.iisc.ac.in/cpdm/ideaslab/paper_scans/UID_38.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://cpdm.iisc.ac.in/cpdm/ideaslab/paper_scans/UID_38.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "http://www.cpdm.iisc.ac.in/cpdm/ideaslab/paper_scans/UID_38.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -15457,6 +15613,43 @@
         "content_type": "text/html; charset=UTF-8",
         "final_url": "https://gateway.edu.in/",
         "attempts": 1
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://gateway.edu.in/gsb/pdf/MOI.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html; charset=UTF-8",
+            "final_url": "https://gateway.edu.in/",
+            "byte_count": 249011
+          },
+          {
+            "url": "https://www.gateway.edu.in/gsb/pdf/MOI.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html; charset=UTF-8",
+            "final_url": "https://gateway.edu.in/",
+            "byte_count": 249011
+          },
+          {
+            "url": "http://gateway.edu.in/gsb/pdf/MOI.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html; charset=UTF-8",
+            "final_url": "https://gateway.edu.in/",
+            "byte_count": 249011
+          },
+          {
+            "url": "http://www.gateway.edu.in/gsb/pdf/MOI.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html; charset=UTF-8",
+            "final_url": "https://gateway.edu.in/",
+            "byte_count": 249011
+          }
+        ]
       }
     },
     {
@@ -19926,7 +20119,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T17:38:11.120093+00:00",
+  "updated_utc": "2026-11-30T17:41:40.195678+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
