@@ -21,7 +21,7 @@
     ".zip"
   ],
   "created_utc": "2026-11-30T00:02:45.926038+00:00",
-  "cursor": 50,
+  "cursor": 60,
   "documents": [
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
@@ -6708,7 +6708,14 @@
       "source_groups": [
         "S4-A-FINLAND"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1",
@@ -6729,7 +6736,14 @@
       "source_groups": [
         "S4-A-FINLAND"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://trepo.tuni.fi/bitstream/handle/123456789/21341/Ryoppy.pdf?sequence=3",
@@ -6750,7 +6764,17 @@
       "source_groups": [
         "S4-A-FINLAND"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/trepo.tuni.fi/bitstream/handle/123456789/21341/Ryoppy.pdf",
+      "requested_url": "https://trepo.tuni.fi/bitstream/handle/123456789/21341/Ryoppy.pdf?sequence=3",
+      "final_url": "https://trepo.tuni.fi/bitstream/handle/123456789/21341/Ryoppy.pdf?sequence=3",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "last_modified": "Tue, 11 Jun 2019 07:23:02 GMT",
+      "etag": null,
+      "byte_count": 10899829,
+      "sha256": "2c0f8cbdbda9c98fb029ecde10b86cd8b8c941be92b53bc2b0f41c8a406c0da6",
+      "attempts": 1
     },
     {
       "url": "http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
@@ -6771,7 +6795,13 @@
       "source_groups": [
         "S4-A-FRANCE"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      }
     },
     {
       "url": "http://sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf",
@@ -6792,7 +6822,17 @@
       "source_groups": [
         "S4-A-FRANCE"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf",
+      "requested_url": "http://sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf",
+      "final_url": "http://sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 30 Sep 2016 13:56:13 GMT",
+      "etag": "\"b2cd3-53db9f5134223\"",
+      "byte_count": 732371,
+      "sha256": "f59a28cf3c53d02507410cc0f853438465f5fbdf4d2fe09b422f588087010fa1",
+      "attempts": 1
     },
     {
       "url": "https://cnll.fr/media/2019_CNLL-Syntec-Systematic-Open-Source-Study.pdf",
@@ -6813,7 +6853,17 @@
       "source_groups": [
         "S4-A-FRANCE"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/cnll.fr/media/2019_CNLL-Syntec-Systematic-Open-Source-Study.pdf",
+      "requested_url": "https://cnll.fr/media/2019_CNLL-Syntec-Systematic-Open-Source-Study.pdf",
+      "final_url": "https://cnll.fr/media/2019_CNLL-Syntec-Systematic-Open-Source-Study.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 04 Jun 2021 07:36:24 GMT",
+      "etag": "\"60b9d7f8-28a460\"",
+      "byte_count": 2663520,
+      "sha256": "9e3497be274340764afd630092f44287d81dd99f8772b9a80a7978ec9f5306b5",
+      "attempts": 1
     },
     {
       "url": "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
@@ -6834,7 +6884,14 @@
       "source_groups": [
         "S4-A-FRANCE"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "unexpected_html_response",
+        "http_status": 200,
+        "final_url": "https://innovation.cc/document/2012-17-1-4-powering-collaborative-policy-innovation-can-innovation-labs-help/",
+        "content_type": "text/html; charset=UTF-8",
+        "attempts": 1
+      }
     },
     {
       "url": "https://www.seecore.org/d/20071106p.pdf",
@@ -6855,7 +6912,17 @@
       "source_groups": [
         "S4-A-FRANCE"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.seecore.org/d/20071106p.pdf",
+      "requested_url": "https://www.seecore.org/d/20071106p.pdf",
+      "final_url": "https://www.seecore.org/d/20071106p.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Tue, 09 Oct 2012 07:17:29 GMT",
+      "etag": null,
+      "byte_count": 9687741,
+      "sha256": "e422f48f77caf9cfffab46f65576cce3a6ffbb639bbdae47609c8b2ac354b8e2",
+      "attempts": 1
     },
     {
       "url": "http://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf",
@@ -6876,7 +6943,14 @@
       "source_groups": [
         "S4-A-GERMANY"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
@@ -6897,7 +6971,17 @@
       "source_groups": [
         "S4-A-GERMANY"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
+      "requested_url": "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
+      "final_url": "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Sun, 22 May 2016 08:45:36 GMT",
+      "etag": "\"8877e-5336a5908abd9\"",
+      "byte_count": 558974,
+      "sha256": "8afe4944b6ae7918ff92edb640bc9939cd34c73116f838d289330162c7bedaf4",
+      "attempts": 1
     },
     {
       "url": "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
@@ -12903,12 +12987,12 @@
       "status": "pending"
     }
   ],
-  "updated_utc": "2026-11-30T00:09:21.225642+00:00",
+  "updated_utc": "2026-11-30T00:09:50.194100+00:00",
   "last_batch": {
-    "batch_id": "20261130T000900199018Z",
+    "batch_id": "20261130T000923478117Z",
     "processed": 10,
     "archived": 5,
     "failed": 5,
-    "remaining": 280
+    "remaining": 270
   }
 }
