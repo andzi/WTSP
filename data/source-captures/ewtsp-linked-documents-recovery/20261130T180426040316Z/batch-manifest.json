@@ -1,0 +1,278 @@
+{
+  "batch_id": "20261130T180426040316Z",
+  "started_utc": "2026-11-30T18:04:26.040343+00:00",
+  "cursor_start": 120,
+  "cursor_end": 125,
+  "results": [
+    {
+      "index": 224,
+      "original_url": "https://repository.telkomuniversity.ac.id/pustaka/files/147837/dp/perancangan-desain-alat-bantu-jongkok-pada-toilet-duduk-menggunakan-metode-integrasi-design-around-dan-theory-of-inventive-problem-solving-triz-.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-D-INDONESIA",
+          "country": "Indonesia (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Indonesia-211005.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Indonesia-211005.html",
+          "original_link": "https://repository.telkomuniversity.ac.id/pustaka/files/147837/dp/perancangan-desain-alat-bantu-jongkok-pada-toilet-duduk-menggunakan-metode-integrasi-design-around-dan-theory-of-inventive-problem-solving-triz-.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T18:04:29.042419+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "https://repository.telkomuniversity.ac.id/pustaka/files/147837/dp/perancangan-desain-alat-bantu-jongkok-pada-toilet-duduk-menggunakan-metode-integrasi-design-around-dan-theory-of-inventive-problem-solving-triz-.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "final_url": "https://repository.telkomuniversity.ac.id/open/index.php/download/flippingbook/eyJkb3dubG9hZCI6IjEiLCJkd24iOnsia25vd2xlZGdlX2l0ZW1faWQiOiIxNDc4MzciLCJtZW1iZXJfaWQiOiIiLCJuYW1lIjoiMTkuMDQuNDcwX2RwLnBkZiJ9LCJyZWFkb25seSI6IjEiLCJyZWFkIjp7Imtub3dsZWRnZV9pdGVtX2lkIjoiMTQ3ODM3IiwibWVtYmVyX2lkIjoiIiwibmFtZSI6IjE5LjA0LjQ3MF9kcC5wZGYifSwibmFtZSI6IjE5LjA0LjQ3MF9kcC5wZGYiLCJsaW5rIjoiXC9kYXRhXC9iYXRpa1wvc3ltZm9ueV9wcm9qZWN0c1wvYm9va1wvMTkuMDQuNDcwXC8xOS4wNC40NzBfZHAucGRmIn0=",
+          "byte_count": 35905
+        },
+        {
+          "url": "https://www.repository.telkomuniversity.ac.id/pustaka/files/147837/dp/perancangan-desain-alat-bantu-jongkok-pada-toilet-duduk-menggunakan-metode-integrasi-design-around-dan-theory-of-inventive-problem-solving-triz-.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -5] No address associated with hostname>"
+        },
+        {
+          "url": "http://repository.telkomuniversity.ac.id/pustaka/files/147837/dp/perancangan-desain-alat-bantu-jongkok-pada-toilet-duduk-menggunakan-metode-integrasi-design-around-dan-theory-of-inventive-problem-solving-triz-.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "final_url": "https://repository.telkomuniversity.ac.id/open/index.php/download/flippingbook/eyJkb3dubG9hZCI6IjEiLCJkd24iOnsia25vd2xlZGdlX2l0ZW1faWQiOiIxNDc4MzciLCJtZW1iZXJfaWQiOiIiLCJuYW1lIjoiMTkuMDQuNDcwX2RwLnBkZiJ9LCJyZWFkb25seSI6IjEiLCJyZWFkIjp7Imtub3dsZWRnZV9pdGVtX2lkIjoiMTQ3ODM3IiwibWVtYmVyX2lkIjoiIiwibmFtZSI6IjE5LjA0LjQ3MF9kcC5wZGYifSwibmFtZSI6IjE5LjA0LjQ3MF9kcC5wZGYiLCJsaW5rIjoiXC9kYXRhXC9iYXRpa1wvc3ltZm9ueV9wcm9qZWN0c1wvYm9va1wvMTkuMDQuNDcwXC8xOS4wNC40NzBfZHAucGRmIn0=",
+          "byte_count": 35905
+        },
+        {
+          "url": "http://www.repository.telkomuniversity.ac.id/pustaka/files/147837/dp/perancangan-desain-alat-bantu-jongkok-pada-toilet-duduk-menggunakan-metode-integrasi-design-around-dan-theory-of-inventive-problem-solving-triz-.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -5] No address associated with hostname>"
+        }
+      ]
+    },
+    {
+      "index": 226,
+      "original_url": "https://repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih%20Sudharma%20Tjandra_Perancangan%20prototipe%20versi%20beta-p.pdf?sequence=1&isAllowed=y",
+      "source_references": [
+        {
+          "country_code": "S4-D-INDONESIA",
+          "country": "Indonesia (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Indonesia-211005.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Indonesia-211005.html",
+          "original_link": "https://repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih%20Sudharma%20Tjandra_Perancangan%20prototipe%20versi%20beta-p.pdf?sequence=1&isAllowed=y"
+        }
+      ],
+      "recovery_utc": "2026-11-30T18:04:38.414966+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "https://repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih%20Sudharma%20Tjandra_Perancangan%20prototipe%20versi%20beta-p.pdf?sequence=1&isAllowed=y",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/download",
+          "byte_count": 342137
+        },
+        {
+          "url": "https://www.repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih%20Sudharma%20Tjandra_Perancangan%20prototipe%20versi%20beta-p.pdf?sequence=1&isAllowed=y",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "http://repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih%20Sudharma%20Tjandra_Perancangan%20prototipe%20versi%20beta-p.pdf?sequence=1&isAllowed=y",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/download",
+          "byte_count": 342137
+        },
+        {
+          "url": "http://www.repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih%20Sudharma%20Tjandra_Perancangan%20prototipe%20versi%20beta-p.pdf?sequence=1&isAllowed=y",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih%20Sudharma%20Tjandra_Perancangan%20prototipe%20versi%20beta-p.pdf",
+          "method": "query_removed",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/download",
+          "byte_count": 342137
+        },
+        {
+          "url": "https://www.repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih%20Sudharma%20Tjandra_Perancangan%20prototipe%20versi%20beta-p.pdf",
+          "method": "query_removed",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "http://repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih%20Sudharma%20Tjandra_Perancangan%20prototipe%20versi%20beta-p.pdf",
+          "method": "query_removed",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/download",
+          "byte_count": 342137
+        },
+        {
+          "url": "http://www.repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih%20Sudharma%20Tjandra_Perancangan%20prototipe%20versi%20beta-p.pdf",
+          "method": "query_removed",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        }
+      ]
+    },
+    {
+      "index": 230,
+      "original_url": "http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-D-KOREA",
+          "country": "Korea (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "original_link": "http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T18:05:37.800371+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+        },
+        {
+          "url": "http://www.gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+        },
+        {
+          "url": "https://www.gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://web.archive.org/web/20190713104314id_/http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf",
+          "method": "wayback:20190713104314",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        }
+      ]
+    },
+    {
+      "index": 233,
+      "original_url": "http://jksqm.jatsxml.org/upload/pdf/jksqm-46-2-259.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-D-KOREA",
+          "country": "Korea (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "original_link": "http://jksqm.jatsxml.org/upload/pdf/jksqm-46-2-259.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T18:06:24.143785+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "http://jksqm.jatsxml.org/upload/pdf/jksqm-46-2-259.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "http://www.jksqm.jatsxml.org/upload/pdf/jksqm-46-2-259.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://jksqm.jatsxml.org/upload/pdf/jksqm-46-2-259.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://www.jksqm.jatsxml.org/upload/pdf/jksqm-46-2-259.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        }
+      ]
+    },
+    {
+      "index": 238,
+      "original_url": "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-D-KOREA",
+          "country": "Korea (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "original_link": "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T18:07:07.796171+00:00",
+      "status": "archived",
+      "path": "eWTSP-files/recovered/www.posri.re.kr/63_3628_file_pdf_Report10-89.pdf",
+      "capture_url": "https://web.archive.org/web/20220704142229id_/https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+      "method": "wayback:20220704142229",
+      "byte_count": 723552,
+      "sha256": "e056001623134b005ee2b4c0798d720858995d687d15dcd67c0f2a11979bedae",
+      "attempts": [
+        {
+          "url": "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html;charset=utf-8",
+          "final_url": "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+          "byte_count": 1055
+        },
+        {
+          "url": "https://posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html;charset=utf-8",
+          "final_url": "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+          "byte_count": 1055
+        },
+        {
+          "url": "http://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html;charset=utf-8",
+          "final_url": "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+          "byte_count": 1055
+        },
+        {
+          "url": "http://posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html;charset=utf-8",
+          "final_url": "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+          "byte_count": 1055
+        },
+        {
+          "url": "https://web.archive.org/web/20220704142229id_/https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+          "method": "wayback:20220704142229",
+          "http_status": 200,
+          "content_type": "application/pdf",
+          "final_url": "https://web.archive.org/web/20220704142229id_/https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+          "byte_count": 723552
+        }
+      ]
+    }
+  ],
+  "completed_utc": "2026-11-30T18:07:07.796320+00:00",
+  "remaining": 46
+}
