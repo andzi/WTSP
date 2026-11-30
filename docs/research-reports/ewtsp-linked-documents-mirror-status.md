@@ -5,10 +5,10 @@
 - HTML files scanned: 83
 - Document-link occurrences: 1837
 - Globally unique document URLs: 330
-- Archived: 79
-- Failed: 71
-- Pending: 180
-- Last updated (UTC): 2026-11-30T00:36:34.040397+00:00
+- Archived: 83
+- Failed: 77
+- Pending: 170
+- Last updated (UTC): 2026-11-30T00:41:25.187504+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
@@ -36,8 +36,8 @@
 | Romania (4th-round survey) | 2 | 1 | 1 | 0 |
 | Spain (4th-round survey) | 19 | 7 | 12 | 0 |
 | Sweden (4th-round survey) | 4 | 2 | 2 | 0 |
-| Switzerland (4th-round survey) | 6 | 2 | 2 | 2 |
-| United Kingdom (4th-round survey) | 8 | 0 | 0 | 8 |
+| Switzerland (4th-round survey) | 6 | 3 | 3 | 0 |
+| United Kingdom (4th-round survey) | 8 | 3 | 5 | 0 |
 | Iran (4th-round survey) | 3 | 0 | 0 | 3 |
 | Israel (4th-round survey) | 4 | 0 | 0 | 4 |
 | Turkey (4th-round survey) | 12 | 0 | 0 | 12 |

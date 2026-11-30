@@ -21,7 +21,7 @@
     ".zip"
   ],
   "created_utc": "2026-11-30T00:02:45.926038+00:00",
-  "cursor": 150,
+  "cursor": 160,
   "documents": [
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
@@ -9763,7 +9763,14 @@
       "source_groups": [
         "S4-A-SWITZERLAND"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-ch-Switzerland-180926.doc",
@@ -9784,7 +9791,17 @@
       "source_groups": [
         "S4-A-SWITZERLAND"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-ch-Switzerland-180926.doc",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-ch-Switzerland-180926.doc",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-ch-Switzerland-180926.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "last_modified": "Fri, 28 Sep 2018 09:11:13 GMT",
+      "etag": "\"57400-576ead647ae40\"",
+      "byte_count": 357376,
+      "sha256": "321a6dd8648bf6d0a246ffd265f62b4c90535a83143924c2c8edbc2ad59b347a",
+      "attempts": 1
     },
     {
       "url": "http://eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene%20Dathe_final%20print.pdf",
@@ -9805,7 +9822,17 @@
       "source_groups": [
         "S4-A-UK"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene-Dathe_final-print.pdf",
+      "requested_url": "http://eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene%20Dathe_final%20print.pdf",
+      "final_url": "https://eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene%20Dathe_final%20print.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Tue, 03 Oct 2017 14:11:34 GMT",
+      "etag": "d280a1cbeca6c397ef31e73d66fc9129",
+      "byte_count": 5378804,
+      "sha256": "964eb0021773d9db89eceb087c6693ea5fbafb68466e434073658f77761c9d8d",
+      "attempts": 1
     },
     {
       "url": "http://irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
@@ -9826,7 +9853,14 @@
       "source_groups": [
         "S4-A-UK"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
     },
     {
       "url": "https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
@@ -9847,7 +9881,13 @@
       "source_groups": [
         "S4-A-UK"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
+      }
     },
     {
       "url": "https://core.ac.uk/download/pdf/55624909.pdf",
@@ -9868,7 +9908,14 @@
       "source_groups": [
         "S4-A-UK"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
     },
     {
       "url": "https://core.ac.uk/download/pdf/82496832.pdf",
@@ -9889,7 +9936,14 @@
       "source_groups": [
         "S4-A-UK"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
     },
     {
       "url": "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y",
@@ -9910,7 +9964,17 @@
       "source_groups": [
         "S4-A-UK"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf",
+      "requested_url": "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y",
+      "final_url": "https://dspace.lib.cranfield.ac.uk/server/api/core/bitstreams/e06469c8-4f13-45cd-9a63-55e5d9963898/content",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "last_modified": "Thu, 01 Oct 2009 13:47:53 GMT",
+      "etag": "\"f73524daff332b9748f014abe326f5bc\"",
+      "byte_count": 158314,
+      "sha256": "a93ac0a1cb1f5e1558bad4e1db3dad3f4b486bf35caf73fa8da1b97c053daf3e",
+      "attempts": 1
     },
     {
       "url": "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
@@ -9931,7 +9995,17 @@
       "source_groups": [
         "S4-A-UK"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/etheses.whiterose.ac.uk/18511/1/KHAIRUL-MANAMI-KAMARUDIN-PhD-Thesis.pdf",
+      "requested_url": "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
+      "final_url": "https://etheses.whiterose.ac.uk/id/eprint/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 25 Oct 2017 16:29:06 GMT",
+      "etag": "7806e978641ff8491590c40365688ecd",
+      "byte_count": 9920183,
+      "sha256": "0b3b1c5d11fb02a4bc67de373985acc1c7d0d116997c7e810645df28f1d7bcdb",
+      "attempts": 1
     },
     {
       "url": "https://www.thersa.org/globalassets/triz-rsa.pptx.pdf",
@@ -9952,7 +10026,14 @@
       "source_groups": [
         "S4-A-UK"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "http://chap.sch.ir/sites/default/files/lbooks/96-97/148/167-186-C210654.pdf",
@@ -13723,12 +13804,12 @@
       "status": "pending"
     }
   ],
-  "updated_utc": "2026-11-30T00:36:34.037929+00:00",
+  "updated_utc": "2026-11-30T00:41:25.184491+00:00",
   "last_batch": {
-    "batch_id": "20261130T003609638571Z",
+    "batch_id": "20261130T003636773898Z",
     "processed": 10,
-    "archived": 6,
-    "failed": 4,
-    "remaining": 180
+    "archived": 4,
+    "failed": 6,
+    "remaining": 170
   }
 }
