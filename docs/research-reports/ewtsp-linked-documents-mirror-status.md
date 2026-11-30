@@ -5,20 +5,20 @@
 - HTML files scanned: 83
 - Document-link occurrences: 1837
 - Globally unique document URLs: 330
-- Archived: 8
-- Failed: 2
-- Pending: 320
-- Last updated (UTC): 2026-11-30T00:03:24.717572+00:00
+- Archived: 17
+- Failed: 3
+- Pending: 310
+- Last updated (UTC): 2026-11-30T00:03:43.512375+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
 | Austria | 2 | 2 | 0 | 0 |
 | Germany | 1 | 1 | 0 | 0 |
-| Japan | 8 | 5 | 2 | 1 |
-| South Korea | 1 | 0 | 0 | 1 |
-| Malaysia | 2 | 0 | 0 | 2 |
-| Russia Region | 5 | 0 | 0 | 5 |
-| Austria (4th-round survey) | 20 | 0 | 0 | 20 |
+| Japan | 8 | 6 | 2 | 0 |
+| South Korea | 1 | 1 | 0 | 0 |
+| Malaysia | 2 | 1 | 1 | 0 |
+| Russia Region | 5 | 5 | 0 | 0 |
+| Austria (4th-round survey) | 20 | 1 | 0 | 19 |
 | Belgium (4th-round survey) | 4 | 0 | 0 | 4 |
 | Czech Republic (4th-round survey) | 2 | 0 | 0 | 2 |
 | Denmark (4th-round survey) | 5 | 0 | 0 | 5 |

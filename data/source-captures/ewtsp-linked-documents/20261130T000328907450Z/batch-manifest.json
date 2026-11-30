@@ -1,0 +1,329 @@
+{
+  "batch_id": "20261130T000328907450Z",
+  "started_utc": "2026-11-30T00:03:28.907539+00:00",
+  "cursor_start": 10,
+  "cursor_end": 20,
+  "files": [
+    {
+      "index": 10,
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jlinksref/JapanTRIZ-CB/3rdTRIZSymp07/Keynotes07/I02jSDewulfNew-TN070822A.pdf",
+      "primary_country_code": "JP",
+      "source_groups": [
+        "JP"
+      ],
+      "source_references": [
+        {
+          "country_code": "JP",
+          "country": "Japan",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/SiteIntro-JP-01-THPJ.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/SiteIntro-JP-01-THPJ.html",
+          "original_link": "../../../../jlinksref/JapanTRIZ-CB/3rdTRIZSymp07/Keynotes07/I02jSDewulfNew-TN070822A.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jlinksref/JapanTRIZ-CB/3rdTRIZSymp07/Keynotes07/I02jSDewulfNew-TN070822A.pdf",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jlinksref/JapanTRIZ-CB/3rdTRIZSymp07/Keynotes07/I02jSDewulfNew-TN070822A.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 08 Oct 2007 07:07:07 GMT",
+      "etag": "\"27039e-43bf5e67fbcc0\"",
+      "byte_count": 2556830,
+      "sha256": "06953c67033fe3db975c25ba4102d6ee4d9735e6bd7779fbf6c71771145b46c1",
+      "attempts": 1,
+      "path": "eWTSP-files/external/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jlinksref/JapanTRIZ-CB/3rdTRIZSymp07/Keynotes07/I02jSDewulfNew-TN070822A.pdf"
+    },
+    {
+      "index": 11,
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-kr-Korea-180919.doc",
+      "primary_country_code": "KR",
+      "source_groups": [
+        "KR",
+        "S4-D-KOREA"
+      ],
+      "source_references": [
+        {
+          "country_code": "KR",
+          "country": "South Korea",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-kr-Korea-180919.doc"
+        },
+        {
+          "country_code": "S4-D-KOREA",
+          "country": "Korea (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-kr-Korea-180919.doc"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-kr-Korea-180919.doc",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-kr-Korea-180919.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "last_modified": "Fri, 21 Sep 2018 16:50:32 GMT",
+      "etag": "\"64600-5766470090600\"",
+      "byte_count": 411136,
+      "sha256": "72013aadf0600575b696740b851b36f31a68457452d47f5785ebc7f2418bcc45",
+      "attempts": 1,
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-kr-Korea-180919.doc"
+    },
+    {
+      "index": 12,
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/SiteIntroFolder-MY01-MyTRIZ/SiteIntro-MY01-MyTRIZ-2PDF.pdf",
+      "primary_country_code": "MY",
+      "source_groups": [
+        "MY"
+      ],
+      "source_references": [
+        {
+          "country_code": "MY",
+          "country": "Malaysia",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/SiteIntro-MY-01-MyTRIZ.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/SiteIntro-MY-01-MyTRIZ.html",
+          "original_link": "SiteIntroFolder-MY01-MyTRIZ/SiteIntro-MY01-MyTRIZ-2PDF.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/SiteIntroFolder-MY01-MyTRIZ/SiteIntro-MY01-MyTRIZ-2PDF.pdf",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/SiteIntroFolder-MY01-MyTRIZ/SiteIntro-MY01-MyTRIZ-2PDF.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 27 Apr 2023 13:41:27 GMT",
+      "etag": "\"191d40-5fa518360afc0\"",
+      "byte_count": 1645888,
+      "sha256": "982dec72ffcdb0fef89e68df4bdf46cb262bb0f2e2171d0eb32694fa0c635152",
+      "attempts": 1,
+      "path": "eWTSP-files/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/SiteIntroFolder-MY01-MyTRIZ/SiteIntro-MY01-MyTRIZ-2PDF.pdf"
+    },
+    {
+      "index": 14,
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Russia-Refined-OrloffMichael-v02-190316.docx",
+      "primary_country_code": "RUL",
+      "source_groups": [
+        "RUL"
+      ],
+      "source_references": [
+        {
+          "country_code": "RUL",
+          "country": "Russia Region",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Russia-Refined-OrloffMichael-v02-190316.docx"
+        },
+        {
+          "country_code": "RUL",
+          "country": "Russia Region",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Russia-Refined-OrloffMichael-v02-190316.docx"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Russia-Refined-OrloffMichael-v02-190316.docx",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Russia-Refined-OrloffMichael-v02-190316.docx",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "last_modified": "Tue, 09 Apr 2019 09:52:48 GMT",
+      "etag": "\"6b62-58615ea5dbc00\"",
+      "byte_count": 27490,
+      "sha256": "e6f3dc9457edae33cbd2f120a26922bf1036881b947aa29fab8b3a53afd6599c",
+      "attempts": 1,
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Russia-Refined-OrloffMichael-v02-190316.docx"
+    },
+    {
+      "index": 15,
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inRussian-190330A.docx",
+      "primary_country_code": "RUL",
+      "source_groups": [
+        "RUL"
+      ],
+      "source_references": [
+        {
+          "country_code": "RUL",
+          "country": "Russia Region",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inRussian-190330A.docx"
+        },
+        {
+          "country_code": "RUL",
+          "country": "Russia Region",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inRussian-190330A.docx"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inRussian-190330A.docx",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inRussian-190330A.docx",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "last_modified": "Tue, 09 Apr 2019 14:53:19 GMT",
+      "etag": "\"29367-5861a1d18f5c0\"",
+      "byte_count": 168807,
+      "sha256": "2c6933200357873ca87aed791eacc27619674cbcee6bf5614c03edb6fb955a44",
+      "attempts": 1,
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inRussian-190330A.docx"
+    },
+    {
+      "index": 16,
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inRussian-TN-NS-TN190612-A.docx",
+      "primary_country_code": "RUL",
+      "source_groups": [
+        "RUL"
+      ],
+      "source_references": [
+        {
+          "country_code": "RUL",
+          "country": "Russia Region",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inRussian-TN-NS-TN190612-A.docx"
+        },
+        {
+          "country_code": "RUL",
+          "country": "Russia Region",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inRussian-TN-NS-TN190612-A.docx"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inRussian-TN-NS-TN190612-A.docx",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inRussian-TN-NS-TN190612-A.docx",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "last_modified": "Sun, 23 Jun 2019 15:18:10 GMT",
+      "etag": "\"34b51-58bff3410f080\"",
+      "byte_count": 215889,
+      "sha256": "e4fecd9d152f930a633262eb1e7813e2b558b6d0ef9e0a31cbded4cf4531de81",
+      "attempts": 1,
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inRussian-TN-NS-TN190612-A.docx"
+    },
+    {
+      "index": 17,
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-B-ru-Russia-180918.doc",
+      "primary_country_code": "RUL",
+      "source_groups": [
+        "RUL"
+      ],
+      "source_references": [
+        {
+          "country_code": "RUL",
+          "country": "Russia Region",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-B-ru-Russia-180918.doc"
+        },
+        {
+          "country_code": "RUL",
+          "country": "Russia Region",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-B-ru-Russia-180918.doc"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-B-ru-Russia-180918.doc",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-B-ru-Russia-180918.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "last_modified": "Fri, 21 Sep 2018 16:50:28 GMT",
+      "etag": "\"78800-576646fcbfd00\"",
+      "byte_count": 493568,
+      "sha256": "66cf9bc6a2258af1c8377c885e73729355bde4e04c87bf7165cd7a0d49966b2b",
+      "attempts": 1,
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-B-ru-Russia-180918.doc"
+    },
+    {
+      "index": 18,
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-B-ru-Russia-Engl-180918.doc",
+      "primary_country_code": "RUL",
+      "source_groups": [
+        "RUL"
+      ],
+      "source_references": [
+        {
+          "country_code": "RUL",
+          "country": "Russia Region",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-B-ru-Russia-Engl-180918.doc"
+        },
+        {
+          "country_code": "RUL",
+          "country": "Russia Region",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html",
+          "original_link": "../../eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-B-ru-Russia-Engl-180918.doc"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-B-ru-Russia-Engl-180918.doc",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-B-ru-Russia-Engl-180918.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "last_modified": "Fri, 21 Sep 2018 16:50:30 GMT",
+      "etag": "\"4bc00-576646fea8180\"",
+      "byte_count": 310272,
+      "sha256": "a95a9f3403cb4984794784891397dd3d8b6aed90e0d1bd06478d1d33f9111622",
+      "attempts": 1,
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-B-ru-Russia-Engl-180918.doc"
+    },
+    {
+      "index": 19,
+      "url": "http://www.ifip.org/WG54/OTSMNetworkOfProblemsForRepresentingAndAnalyzingProblem.pdf",
+      "primary_country_code": "S4-A-AUSTRIA",
+      "source_groups": [
+        "S4-A-AUSTRIA"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-AUSTRIA",
+          "country": "Austria (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Austria-210727.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Austria-210727.html",
+          "original_link": "http://www.ifip.org/WG54/OTSMNetworkOfProblemsForRepresentingAndAnalyzingProblem.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "http://www.ifip.org/WG54/OTSMNetworkOfProblemsForRepresentingAndAnalyzingProblem.pdf",
+      "final_url": "https://www.ifip.org/WG54/OTSMNetworkOfProblemsForRepresentingAndAnalyzingProblem.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 22 Oct 2007 09:59:57 GMT",
+      "etag": "\"9bb61-43d11f260a140\"",
+      "byte_count": 637793,
+      "sha256": "ffb39b6814cc6e7ede1411f9346c1d410e54eab1f41b9a45d895d51d7990ac55",
+      "attempts": 1,
+      "path": "eWTSP-files/external/www.ifip.org/WG54/OTSMNetworkOfProblemsForRepresentingAndAnalyzingProblem.pdf"
+    }
+  ],
+  "failures": [
+    {
+      "index": 13,
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/World-TRIZTop-A0P-Catalog-PDF.pdf",
+      "primary_country_code": "MY",
+      "source_groups": [
+        "MY"
+      ],
+      "source_references": [
+        {
+          "country_code": "MY",
+          "country": "Malaysia",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/SiteIntro-MY-01-MyTRIZ.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/SiteIntro-MY-01-MyTRIZ.html",
+          "original_link": "World-TRIZTop-A0P-Catalog-PDF.pdf"
+        }
+      ],
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "final_url": "https://www.ogu.ac.jp/404.html",
+      "content_type": "text/html; charset=UTF-8",
+      "attempts": 1
+    }
+  ],
+  "completed_utc": "2026-11-30T00:03:43.510135+00:00",
+  "remaining": 310
+}
