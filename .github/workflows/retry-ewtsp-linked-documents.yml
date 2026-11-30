@@ -1,0 +1,85 @@
+name: Retry failed WTSP linked document downloads
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: Failed URLs per durable checkpoint (1–20)
+        required: false
+        default: "10"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/retry_ewtsp_linked_documents.py"
+      - ".github/workflows/retry-ewtsp-linked-documents.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ewtsp-linked-document-retry
+  cancel-in-progress: false
+
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Retry failed URLs in small durable batches
+        env:
+          EWTSP_RETRY_BATCH_SIZE: ${{ inputs.batch_size || '10' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -c "from pathlib import Path; p=Path('scripts/retry_ewtsp_linked_documents.py'); compile(p.read_text(encoding='utf-8'), str(p), 'exec')"
+          batch=0
+          while true; do
+            batch=$((batch + 1))
+            set +e
+            python scripts/retry_ewtsp_linked_documents.py
+            code=$?
+            set -e
+            git add eWTSP-files/ data/ewtsp-linked-doc-mirror/ data/source-captures/ewtsp-linked-documents-retry/ docs/research-reports/ewtsp-linked-documents-mirror-status.md
+            if ! git diff --cached --quiet; then
+              git commit -m "Retry WTSP linked document batch ${batch}"
+            fi
+            pushed=0
+            for attempt in 1 2 3; do
+              git pull --rebase origin main
+              if git push origin HEAD:main; then pushed=1; break; fi
+              sleep $((attempt * 10))
+            done
+            if [[ "$pushed" -ne 1 ]]; then
+              echo "Retry checkpoint push failed; stopping."
+              exit 1
+            fi
+            if [[ "$code" -eq 10 ]]; then
+              continue
+            elif [[ "$code" -eq 0 ]]; then
+              echo "Second-pass retry queue exhausted."
+              break
+            else
+              echo "Retry script failed with exit code $code."
+              exit "$code"
+            fi
+          done
+      - name: Upload retry recovery artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ewtsp-linked-document-retry-${{ github.run_id }}
+          path: |
+            eWTSP-files/
+            data/ewtsp-linked-doc-mirror/
+            data/source-captures/ewtsp-linked-documents-retry/
+          if-no-files-found: warn
+          retention-days: 30
