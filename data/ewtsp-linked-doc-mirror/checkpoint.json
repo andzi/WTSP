@@ -21,7 +21,7 @@
     ".zip"
   ],
   "created_utc": "2026-11-30T00:02:45.926038+00:00",
-  "cursor": 160,
+  "cursor": 170,
   "documents": [
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
@@ -10054,7 +10054,17 @@
       "source_groups": [
         "S4-C-IRAN"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/chap.sch.ir/sites/default/files/lbooks/96-97/148/167-186-C210654.pdf",
+      "requested_url": "http://chap.sch.ir/sites/default/files/lbooks/96-97/148/167-186-C210654.pdf",
+      "final_url": "http://chap.sch.ir/sites/default/files/lbooks/96-97/148/167-186-C210654.pdf",
+      "http_status": 200,
+      "content_type": "application/octet-stream",
+      "last_modified": "Tue, 05 Sep 2017 10:57:15 GMT",
+      "etag": "\"44034b-1e8adf-5586f170e98c0\"",
+      "byte_count": 2001631,
+      "sha256": "70feb0a9f9ffbd0fade4745306ed06bcdf403e36d75c4efdc3aab1faf1797c5a",
+      "attempts": 1
     },
     {
       "url": "http://journals.miau.ac.ir/article_2771_1be931d1d43a83f98cd921b71d1246a7.pdf",
@@ -10075,7 +10085,14 @@
       "source_groups": [
         "S4-C-IRAN"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
     },
     {
       "url": "http://www.bosd.ir/book-summary/TRIZ.pdf",
@@ -10096,7 +10113,14 @@
       "source_groups": [
         "S4-C-IRAN"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "http://innovation.technion.ac.il/upload/_dtdfr51r6v.pdf",
@@ -10117,7 +10141,14 @@
       "source_groups": [
         "S4-C-ISRAEL"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "http://www.hit.ac.il/web/upload/triz.doc",
@@ -10138,7 +10169,14 @@
       "source_groups": [
         "S4-C-ISRAEL"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://w3.braude.ac.il/wp-content/uploads/2020/02/5-Global-Entrepreneurship_Inventive-Thinking.pdf",
@@ -10159,7 +10197,17 @@
       "source_groups": [
         "S4-C-ISRAEL"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/w3.braude.ac.il/wp-content/uploads/2020/02/5-Global-Entrepreneurship_Inventive-Thinking.pdf",
+      "requested_url": "https://w3.braude.ac.il/wp-content/uploads/2020/02/5-Global-Entrepreneurship_Inventive-Thinking.pdf",
+      "final_url": "https://w3.braude.ac.il/wp-content/uploads/2020/02/5-Global-Entrepreneurship_Inventive-Thinking.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 20 Feb 2020 09:04:33 GMT",
+      "etag": null,
+      "byte_count": 909049,
+      "sha256": "679d85bbe3aafcdb8af27af9d4717468eb44174e6aeb19a52a0894cdc1b79906",
+      "attempts": 1
     },
     {
       "url": "https://www.iati.co.il/files/files/ITTN-Brochure-program-2020%20(002).pdf",
@@ -10180,7 +10228,14 @@
       "source_groups": [
         "S4-C-ISRAEL"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "http://acikerisim.uludag.edu.tr/bitstream/11452/1522/1/497209.pdf",
@@ -10201,7 +10256,17 @@
       "source_groups": [
         "S4-C-TURKEY"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/acikerisim.uludag.edu.tr/bitstream/11452/1522/1/497209.pdf",
+      "requested_url": "http://acikerisim.uludag.edu.tr/bitstream/11452/1522/1/497209.pdf",
+      "final_url": "https://acikerisim.uludag.edu.tr/server/api/core/bitstreams/ba63962c-a55a-4938-bfc3-fabbd3f93d60/content",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "last_modified": "Thu, 23 Nov 2023 19:10:52 GMT",
+      "etag": "\"1a41facabb1e5895569f35e3c8a9ce5f\"",
+      "byte_count": 4974360,
+      "sha256": "1ce68511f6fa6c5490a536e71c017b9a67a2d38dc98fe64e962e96157524256f",
+      "attempts": 1
     },
     {
       "url": "http://earsiv.cankaya.edu.tr:8080/xmlui/bitstream/handle/20.500.12416/4741/%C3%87elebi%20Yaz%C4%B1c%C4%B1o%C4%9Flu%2C%20N.%20Mine.pdf?sequence=1&isAllowed=y",
@@ -10222,7 +10287,13 @@
       "source_groups": [
         "S4-C-TURKEY"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
+      }
     },
     {
       "url": "http://iats17.firat.edu.tr/images/Proceedings2/Chapter-8.pdf",
@@ -10243,7 +10314,13 @@
       "source_groups": [
         "S4-C-TURKEY"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
+      }
     },
     {
       "url": "http://openaccess.ogu.edu.tr:8080/xmlui/bitstream/handle/11684/481/10065344.pdf?sequence=1&isAllowed=y",
@@ -13804,12 +13881,12 @@
       "status": "pending"
     }
   ],
-  "updated_utc": "2026-11-30T00:41:25.184491+00:00",
+  "updated_utc": "2026-11-30T00:51:05.191636+00:00",
   "last_batch": {
-    "batch_id": "20261130T003636773898Z",
+    "batch_id": "20261130T004128184244Z",
     "processed": 10,
-    "archived": 4,
-    "failed": 6,
-    "remaining": 170
+    "archived": 3,
+    "failed": 7,
+    "remaining": 160
   }
 }
