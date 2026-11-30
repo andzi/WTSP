@@ -12708,6 +12708,13 @@
         "final_url": "https://repository.telkomuniversity.ac.id/open/index.php/download/flippingbook/eyJkb3dubG9hZCI6IjEiLCJkd24iOnsia25vd2xlZGdlX2l0ZW1faWQiOiIxNDc4MzciLCJtZW1iZXJfaWQiOiIiLCJuYW1lIjoiMTkuMDQuNDcwX2RwLnBkZiJ9LCJyZWFkb25seSI6IjEiLCJyZWFkIjp7Imtub3dsZWRnZV9pdGVtX2lkIjoiMTQ3ODM3IiwibWVtYmVyX2lkIjoiIiwibmFtZSI6IjE5LjA0LjQ3MF9kcC5wZGYifSwibmFtZSI6IjE5LjA0LjQ3MF9kcC5wZGYiLCJsaW5rIjoiXC9kYXRhXC9iYXRpa1wvc3ltZm9ueV9wcm9qZWN0c1wvYm9va1wvMTkuMDQuNDcwXC8xOS4wNC40NzBfZHAucGRmIn0=",
         "content_type": "text/html; charset=UTF-8",
         "attempts": 1
+      },
+      "retry_failure": {
+        "status": "unexpected_html_response",
+        "http_status": 200,
+        "content_type": "text/html; charset=UTF-8",
+        "final_url": "https://repository.telkomuniversity.ac.id/open/index.php/download/flippingbook/eyJkb3dubG9hZCI6IjEiLCJkd24iOnsia25vd2xlZGdlX2l0ZW1faWQiOiIxNDc4MzciLCJtZW1iZXJfaWQiOiIiLCJuYW1lIjoiMTkuMDQuNDcwX2RwLnBkZiJ9LCJyZWFkb25seSI6IjEiLCJyZWFkIjp7Imtub3dsZWRnZV9pdGVtX2lkIjoiMTQ3ODM3IiwibWVtYmVyX2lkIjoiIiwibmFtZSI6IjE5LjA0LjQ3MF9kcC5wZGYifSwibmFtZSI6IjE5LjA0LjQ3MF9kcC5wZGYiLCJsaW5rIjoiXC9kYXRhXC9iYXRpa1wvc3ltZm9ueV9wcm9qZWN0c1wvYm9va1wvMTkuMDQuNDcwXC8xOS4wNC40NzBfZHAucGRmIn0=",
+        "attempts": 1
       }
     },
     {
@@ -12766,6 +12773,13 @@
         "http_status": 200,
         "final_url": "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/download",
         "content_type": "text/html; charset=utf-8",
+        "attempts": 1
+      },
+      "retry_failure": {
+        "status": "unexpected_html_response",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "final_url": "https://repository.unpar.ac.id/bitstreams/f5ae826a-f372-41ae-b3eb-4251babd3f92/download",
         "attempts": 1
       }
     },
@@ -12887,6 +12901,12 @@
         "attempts": 3,
         "error_type": "URLError",
         "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
       }
     },
     {
@@ -12976,6 +12996,12 @@
         "attempts": 3,
         "error_type": "URLError",
         "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno -2] Name or service not known>"
       }
     },
     {
@@ -13028,12 +13054,24 @@
       "source_groups": [
         "S4-D-KOREA"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
         "error_type": "URLError",
         "error": "<urlopen error timed out>"
+      },
+      "path": "eWTSP-files/external/www.bioin.or.kr/InnoDS/data/upload/policy_rep/1271828055946.pdf",
+      "retry_result": {
+        "status": "archived",
+        "http_status": 200,
+        "content_type": "application/pdf;charset=UTF-8",
+        "final_url": "https://www.bioin.or.kr/InnoDS/data/upload/policy_rep/1271828055946.pdf",
+        "last_modified": "Fri, 20 May 2022 11:52:24 GMT",
+        "etag": "W/\"8764504-1653047544000\"",
+        "byte_count": 8764504,
+        "sha256": "070b4168e7049e9c1fc01afd79b3b12194c301b3bc9c3a6f5eccd0101a7d2010",
+        "attempts": 1
       }
     },
     {
@@ -13124,6 +13162,13 @@
         "final_url": "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
         "content_type": "text/html;charset=utf-8",
         "attempts": 1
+      },
+      "retry_failure": {
+        "status": "unexpected_html_response",
+        "http_status": 200,
+        "content_type": "text/html;charset=utf-8",
+        "final_url": "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+        "attempts": 1
       }
     },
     {
@@ -13151,6 +13196,12 @@
         "attempts": 3,
         "error_type": "URLError",
         "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno -2] Name or service not known>"
       }
     },
     {
@@ -13176,6 +13227,12 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error timed out>"
       }
@@ -13206,6 +13263,13 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
       }
     },
     {
@@ -13231,6 +13295,13 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 405,
+        "error": "HTTP Error 405: Not Allowed"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "HTTPError",
         "http_status": 405,
         "error": "HTTP Error 405: Not Allowed"
@@ -15990,7 +16061,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T06:56:18.844663+00:00",
+  "updated_utc": "2026-11-30T06:58:22.247770+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,

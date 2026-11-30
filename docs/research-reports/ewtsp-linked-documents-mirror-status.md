@@ -5,11 +5,11 @@
 - HTML files scanned: 83
 - Document-link occurrences: 1837
 - Globally unique document URLs: 330
-- Archived: 158
-- Still unsuccessful: 172
+- Archived: 159
+- Still unsuccessful: 171
 - Pending first-pass downloads: 0
-- Second-pass retry queue: 172; processed: 120; remaining: 52
-- Last updated (UTC): 2026-11-30T06:56:18.848499+00:00
+- Second-pass retry queue: 172; processed: 130; remaining: 42
+- Last updated (UTC): 2026-11-30T06:58:22.251256+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
@@ -46,7 +46,7 @@
 | Hong Kong (4th-round survey) | 7 | 4 | 3 | 0 |
 | India (4th-round survey) | 19 | 6 | 13 | 0 |
 | Indonesia (4th-round survey) | 21 | 4 | 17 | 0 |
-| Korea (4th-round survey) | 11 | 7 | 4 | 0 |
+| Korea (4th-round survey) | 11 | 8 | 3 | 0 |
 | Pakistan (4th-round survey) | 1 | 0 | 1 | 0 |
 | Philippines (4th-round survey) | 2 | 0 | 2 | 0 |
 | Singapore (4th-round survey) | 4 | 1 | 3 | 0 |
