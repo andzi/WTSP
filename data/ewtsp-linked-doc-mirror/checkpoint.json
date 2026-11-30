@@ -21,7 +21,7 @@
     ".zip"
   ],
   "created_utc": "2026-11-30T00:02:45.926038+00:00",
-  "cursor": 20,
+  "cursor": 30,
   "documents": [
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
@@ -1454,7 +1454,14 @@
       "source_groups": [
         "S4-A-AUSTRIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
@@ -1475,7 +1482,13 @@
       "source_groups": [
         "S4-A-AUSTRIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno -2] Name or service not known>"
+      }
     },
     {
       "url": "https://publik.tuwien.ac.at/files/PubDat_219534.pdf",
@@ -1496,7 +1509,13 @@
       "source_groups": [
         "S4-A-AUSTRIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
+      }
     },
     {
       "url": "https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
@@ -1517,7 +1536,14 @@
       "source_groups": [
         "S4-A-AUSTRIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
     },
     {
       "url": "https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
@@ -1538,7 +1564,14 @@
       "source_groups": [
         "S4-A-AUSTRIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
     },
     {
       "url": "https://www.incite.at/upload/pdf/cvs/Dell_Michael_CV.pdf",
@@ -1559,7 +1592,14 @@
       "source_groups": [
         "S4-A-AUSTRIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-at-Austria-180926.doc",
@@ -1616,7 +1656,17 @@
         "S4-A-NORWAY",
         "S4-A-SWITZERLAND"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-at-Austria-180926.doc",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-at-Austria-180926.doc",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-at-Austria-180926.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "last_modified": "Fri, 28 Sep 2018 09:11:17 GMT",
+      "etag": "\"5a000-576ead684b740\"",
+      "byte_count": 368640,
+      "sha256": "9530797017a62592a8c8a09451e13b9ff0c538a3d8a0c667186b3ef07d3197ab",
+      "attempts": 1
     },
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-de-Germany-180917.doc",
@@ -2096,7 +2146,17 @@
         "S4-L-PORTUGUESELANGUAGE",
         "S4-L-SPANISHLANGUAGE"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-de-Germany-180917.doc",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-de-Germany-180917.doc",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-de-Germany-180917.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "last_modified": "Fri, 21 Sep 2018 16:50:21 GMT",
+      "etag": "\"66000-576646f612d40\"",
+      "byte_count": 417792,
+      "sha256": "f47816108dd70bf08a4368bc92b7521d9624b97806f966a61f21bd2466a4a69f",
+      "attempts": 1
     },
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-fi-Finland-180927.doc",
@@ -2531,7 +2591,17 @@
         "S4-L-PORTUGUESELANGUAGE",
         "S4-L-SPANISHLANGUAGE"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-fi-Finland-180927.doc",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-fi-Finland-180927.doc",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-fi-Finland-180927.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "last_modified": "Fri, 28 Sep 2018 09:11:02 GMT",
+      "etag": "\"52600-576ead59fd580\"",
+      "byte_count": 337408,
+      "sha256": "90237f41201fe70e5e81e651def9bace52fa268875b07ae23a135728db541f07",
+      "attempts": 1
     },
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-fr-France-180917.doc",
@@ -3002,7 +3072,17 @@
         "S4-L-PORTUGUESELANGUAGE",
         "S4-L-SPANISHLANGUAGE"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-fr-France-180917.doc",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-fr-France-180917.doc",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-fr-France-180917.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "last_modified": "Fri, 21 Sep 2018 16:50:22 GMT",
+      "etag": "\"58a00-576646f706f80\"",
+      "byte_count": 363008,
+      "sha256": "0576bb23a733d59208dc23d334487f7d3049a2a628755c714488c88f447950bc",
+      "attempts": 1
     },
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-it-Italy-180917.doc",
@@ -12644,12 +12724,12 @@
       "status": "pending"
     }
   ],
-  "updated_utc": "2026-11-30T00:03:43.510113+00:00",
+  "updated_utc": "2026-11-30T00:08:37.123995+00:00",
   "last_batch": {
-    "batch_id": "20261130T000328907450Z",
+    "batch_id": "20261130T000345904829Z",
     "processed": 10,
-    "archived": 9,
-    "failed": 1,
-    "remaining": 310
+    "archived": 4,
+    "failed": 6,
+    "remaining": 300
   }
 }
