@@ -5,10 +5,10 @@
 - HTML files scanned: 83
 - Document-link occurrences: 1837
 - Globally unique document URLs: 330
-- Archived: 123
-- Failed: 137
-- Pending: 70
-- Last updated (UTC): 2026-11-30T01:37:50.401923+00:00
+- Archived: 129
+- Failed: 141
+- Pending: 60
+- Last updated (UTC): 2026-11-30T01:38:12.967959+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
@@ -53,10 +53,10 @@
 | Taiwan (4th-round survey) | 3 | 2 | 1 | 0 |
 | Thailand (4th-round survey) | 4 | 2 | 2 | 0 |
 | Vietnam (4th-round survey) | 2 | 2 | 0 | 0 |
-| Australia (4th-round survey) | 4 | 0 | 2 | 2 |
-| New Zealand (4th-round survey) | 1 | 0 | 0 | 1 |
-| Canada (4th-round survey) | 6 | 0 | 0 | 6 |
-| Argentina (4th-round survey) | 2 | 0 | 0 | 2 |
+| Australia (4th-round survey) | 4 | 1 | 3 | 0 |
+| New Zealand (4th-round survey) | 1 | 0 | 1 | 0 |
+| Canada (4th-round survey) | 6 | 4 | 2 | 0 |
+| Argentina (4th-round survey) | 2 | 1 | 0 | 1 |
 | Bolivia (4th-round survey) | 2 | 0 | 0 | 2 |
 | Brazil (4th-round survey) | 12 | 0 | 0 | 12 |
 | Colombia (4th-round survey) | 2 | 0 | 0 | 2 |

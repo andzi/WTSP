@@ -21,7 +21,7 @@
     ".zip"
   ],
   "created_utc": "2026-11-30T00:02:45.926038+00:00",
-  "cursor": 260,
+  "cursor": 270,
   "documents": [
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
@@ -12960,7 +12960,14 @@
       "source_groups": [
         "S4-E-AUSTRALIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-E-au-Australia-180918.doc",
@@ -12981,7 +12988,17 @@
       "source_groups": [
         "S4-E-AUSTRALIA"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-E-au-Australia-180918.doc",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-E-au-Australia-180918.doc",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-E-au-Australia-180918.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "last_modified": "Fri, 21 Sep 2018 16:50:36 GMT",
+      "etag": "\"4b600-5766470460f00\"",
+      "byte_count": 308736,
+      "sha256": "f22cf5a3ec9bca86f252e85b5099ac279aa5192f3ae94a1ab0f93dbac403c8b6",
+      "attempts": 1
     },
     {
       "url": "https://www.hqsc.govt.nz/assets/Primary-Care/PR/TRIZ-RNZCGP2019.pdf",
@@ -13002,7 +13019,14 @@
       "source_groups": [
         "S4-E-NEWZEELAND"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "http://ijergs.org/files/documents/INNOVATION32.pdf",
@@ -13023,7 +13047,14 @@
       "source_groups": [
         "S4-F-CANADA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "http://www.eng.uwaterloo.ca/~jzelek/teaching/syde361/TRIZ40.pdf",
@@ -13044,7 +13075,17 @@
       "source_groups": [
         "S4-F-CANADA"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.eng.uwaterloo.ca/jzelek/teaching/syde361/TRIZ40.pdf",
+      "requested_url": "http://www.eng.uwaterloo.ca/~jzelek/teaching/syde361/TRIZ40.pdf",
+      "final_url": "http://www.eng.uwaterloo.ca/~jzelek/teaching/syde361/TRIZ40.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Tue, 13 Sep 2011 16:24:07 GMT",
+      "etag": "\"35e6f-4acd512aa0f15\"",
+      "byte_count": 220783,
+      "sha256": "08a1f8da039a42aa8b6d6d2041fb0a48485fa85823938df8a67b1a48c493ed24",
+      "attempts": 1
     },
     {
       "url": "http://www.ijitee.org/wp-content/uploads/papers/v9i7/G5701059720.pdf",
@@ -13065,7 +13106,17 @@
       "source_groups": [
         "S4-F-CANADA"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.ijitee.org/wp-content/uploads/papers/v9i7/G5701059720.pdf",
+      "requested_url": "http://www.ijitee.org/wp-content/uploads/papers/v9i7/G5701059720.pdf",
+      "final_url": "https://www.ijitee.org/wp-content/uploads/papers/v9i7/G5701059720.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 18 Apr 2022 03:44:35 GMT",
+      "etag": null,
+      "byte_count": 662581,
+      "sha256": "e889da5c750128a7d428ef101db83e41a8d85a937c4e9817e7817f57fcdb5b0c",
+      "attempts": 1
     },
     {
       "url": "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
@@ -13086,7 +13137,13 @@
       "source_groups": [
         "S4-F-CANADA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno -2] Name or service not known>"
+      }
     },
     {
       "url": "https://prism.ucalgary.ca/bitstream/handle/1880/107674/Maris%20Stoletove%20-%20Inventive%20Problem%20Solving%20OERs%20-%20from%20Students%20to%20Students.pdf?sequence=1&isAllowed=y",
@@ -13107,7 +13164,17 @@
       "source_groups": [
         "S4-F-CANADA"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/prism.ucalgary.ca/bitstream/handle/1880/107674/Maris-Stoletove---Inventive-Problem-Solving-OERs---from-Students-to-Students.pdf",
+      "requested_url": "https://prism.ucalgary.ca/bitstream/handle/1880/107674/Maris%20Stoletove%20-%20Inventive%20Problem%20Solving%20OERs%20-%20from%20Students%20to%20Students.pdf?sequence=1&isAllowed=y",
+      "final_url": "https://ucalgary.scholaris.ca/server/api/core/bitstreams/0403d113-12cf-4842-9bf0-879ce97fbeb2/content",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "last_modified": "Mon, 06 Feb 2023 23:40:16 GMT",
+      "etag": "\"33823d9700b53f2ba08bfc6017dedd4f\"",
+      "byte_count": 1023844,
+      "sha256": "93525cb0f4acc770d5a6e8e0ebab99bd30de95a0b7f2817d4b8f4bbcf2a71d81",
+      "attempts": 1
     },
     {
       "url": "https://tspace.library.utoronto.ca/bitstream/1807/25586/16/Fung_Keith_KK_201011_MASc_thesis.pdf",
@@ -13128,7 +13195,17 @@
       "source_groups": [
         "S4-F-CANADA"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/tspace.library.utoronto.ca/bitstream/1807/25586/16/Fung_Keith_KK_201011_MASc_thesis.pdf",
+      "requested_url": "https://tspace.library.utoronto.ca/bitstream/1807/25586/16/Fung_Keith_KK_201011_MASc_thesis.pdf",
+      "final_url": "https://utoronto.scholaris.ca/server/api/core/bitstreams/fc7b948f-008d-4782-87df-afc43d2ecb7e/content",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "last_modified": "Tue, 19 Oct 2010 22:01:42 GMT",
+      "etag": "\"e041e43e46ecd9671954784fbc0c6e3b\"",
+      "byte_count": 5356401,
+      "sha256": "feffddbc338abe1dc41acd4ff4acf0936e60f2f33f55da54ae720314efd103ff",
+      "attempts": 1
     },
     {
       "url": "https://www.fie.undef.edu.ar/ceptm/wp-content/uploads/2021/08/manualTrizLicRequena.pdf",
@@ -13149,7 +13226,17 @@
       "source_groups": [
         "S4-G-ARGENTINA"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.fie.undef.edu.ar/ceptm/wp-content/uploads/2021/08/manualTrizLicRequena.pdf",
+      "requested_url": "https://www.fie.undef.edu.ar/ceptm/wp-content/uploads/2021/08/manualTrizLicRequena.pdf",
+      "final_url": "https://www.fie.undef.edu.ar/ceptm/wp-content/uploads/2021/08/manualTrizLicRequena.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 27 Aug 2021 13:41:09 GMT",
+      "etag": "\"441810-5ca8aa2d69f38\"",
+      "byte_count": 4462608,
+      "sha256": "dd722adb3999efbfcb0ba6323a4999e08fe47cea51a85203d143a3f69c39711c",
+      "attempts": 1
     },
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-G-ar-Argentina-180927.doc",
@@ -14601,12 +14688,12 @@
       "status": "pending"
     }
   ],
-  "updated_utc": "2026-11-30T01:37:50.399141+00:00",
+  "updated_utc": "2026-11-30T01:38:12.964790+00:00",
   "last_batch": {
-    "batch_id": "20261130T012323819414Z",
+    "batch_id": "20261130T013753043725Z",
     "processed": 10,
     "archived": 6,
     "failed": 4,
-    "remaining": 70
+    "remaining": 60
   }
 }
