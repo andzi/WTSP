@@ -5,10 +5,10 @@
 - HTML files scanned: 83
 - Document-link occurrences: 1837
 - Globally unique document URLs: 330
-- Archived: 56
-- Failed: 34
-- Pending: 240
-- Last updated (UTC): 2026-11-30T00:24:32.168057+00:00
+- Archived: 61
+- Failed: 39
+- Pending: 230
+- Last updated (UTC): 2026-11-30T00:24:48.094403+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
@@ -29,7 +29,7 @@
 | Hungary (4th-round survey) | 5 | 3 | 2 | 0 |
 | Ireland (4th-round survey) | 5 | 5 | 0 | 0 |
 | Italy (4th-round survey) | 5 | 1 | 4 | 0 |
-| Netherlands (4th-round survey) | 16 | 2 | 4 | 10 |
+| Netherlands (4th-round survey) | 16 | 7 | 9 | 0 |
 | Norway (4th-round survey) | 1 | 0 | 0 | 1 |
 | Poland (4th-round survey) | 9 | 0 | 0 | 9 |
 | Portugal (4th-round survey) | 11 | 0 | 0 | 11 |
