@@ -10776,7 +10776,7 @@
       "source_groups": [
         "S4-A-PORTUGAL"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -10790,6 +10790,53 @@
         "content_type": "text/html; charset=utf-8",
         "final_url": "https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
         "attempts": 1
+      },
+      "path": "eWTSP-files/recovered/run.unl.pt/Dutra_2016.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/run.unl.pt/Dutra_2016.pdf",
+        "capture_url": "https://web.archive.org/web/20240623183536id_/https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
+        "method": "wayback:20240623183536",
+        "byte_count": 3817395,
+        "sha256": "2bc90de7fd758d3bfb27dd2d2a5bedf96572cf088553b18ca213d01f212edd86",
+        "attempts": [
+          {
+            "url": "https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "final_url": "https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
+            "byte_count": 7506
+          },
+          {
+            "url": "https://www.run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "final_url": "https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
+            "byte_count": 7506
+          },
+          {
+            "url": "http://www.run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://web.archive.org/web/20240623183536id_/https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
+            "method": "wayback:20240623183536",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20240623183536id_/https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
+            "byte_count": 3817395
+          }
+        ]
       }
     },
     {
@@ -10811,7 +10858,7 @@
       "source_groups": [
         "S4-A-PORTUGAL"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -10823,6 +10870,49 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1147)>"
+      },
+      "path": "eWTSP-files/recovered/socius.rc.iseg.ulisboa.pt/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/socius.rc.iseg.ulisboa.pt/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
+        "capture_url": "https://web.archive.org/web/20240430123734id_/https://socius.rc.iseg.ulisboa.pt/cv_membros/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
+        "method": "wayback:20240430123734",
+        "byte_count": 414028,
+        "sha256": "332c950cd4a6f00256998dbe93b568d970962b461dc3d1ef9700b189ff3e27f9",
+        "attempts": [
+          {
+            "url": "https://socius.rc.iseg.ulisboa.pt/cv_membros/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1147)>"
+          },
+          {
+            "url": "https://www.socius.rc.iseg.ulisboa.pt/cv_membros/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://socius.rc.iseg.ulisboa.pt/cv_membros/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1147)>"
+          },
+          {
+            "url": "http://www.socius.rc.iseg.ulisboa.pt/cv_membros/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://web.archive.org/web/20240430123734id_/https://socius.rc.iseg.ulisboa.pt/cv_membros/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
+            "method": "wayback:20240430123734",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20240430123734id_/https://socius.rc.iseg.ulisboa.pt/cv_membros/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
+            "byte_count": 414028
+          }
+        ]
       }
     },
     {
@@ -10844,7 +10934,7 @@
       "source_groups": [
         "S4-A-PORTUGAL"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -10858,6 +10948,65 @@
         "content_type": "text/html; charset=utf-8",
         "final_url": "https://ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
         "attempts": 1
+      },
+      "path": "eWTSP-files/recovered/ubibliorum.ubi.pt/Tese_Doutoramento_Ana_Dias.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/ubibliorum.ubi.pt/Tese_Doutoramento_Ana_Dias.pdf",
+        "capture_url": "https://web.archive.org/web/20160610053031id_/https://ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
+        "method": "wayback:20160610053031",
+        "byte_count": 7615315,
+        "sha256": "9b8e135633bc7fbf276dc42d9b60bafb68fa7fd474ffe46b1e036c8c8ed6cb18",
+        "attempts": [
+          {
+            "url": "https://ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "final_url": "https://ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
+            "byte_count": 7506
+          },
+          {
+            "url": "https://www.ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "final_url": "https://ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
+            "byte_count": 7505
+          },
+          {
+            "url": "http://www.ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://web.archive.org/web/20240626165813id_/https://ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
+            "method": "wayback:20240626165813",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://web.archive.org/web/20210813134548id_/https://ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
+            "method": "wayback:20210813134548",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://web.archive.org/web/20160610053031id_/https://ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
+            "method": "wayback:20160610053031",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20160610053031id_/https://ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
+            "byte_count": 7615315
+          }
+        ]
       }
     },
     {
@@ -10879,7 +11028,7 @@
       "source_groups": [
         "S4-A-PORTUGAL"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -10893,6 +11042,49 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "path": "eWTSP-files/recovered/www.isel.pt/SIGQ_2016_Relatorio_Internacionalizacao_aprovado_CG_04_12_2017.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/www.isel.pt/SIGQ_2016_Relatorio_Internacionalizacao_aprovado_CG_04_12_2017.pdf",
+        "capture_url": "https://web.archive.org/web/20180508005618id_/https://www.isel.pt/media/uploads/tinymce/SIGQ_2016_Relatorio_Internacionalizacao_aprovado_CG_04_12_2017.pdf",
+        "method": "wayback:20180508005618",
+        "byte_count": 1051111,
+        "sha256": "03a01702e57696ac3708468641d204a47826265126a83c248acd75342363e896",
+        "attempts": [
+          {
+            "url": "https://www.isel.pt/media/uploads/tinymce/SIGQ_2016_Relatorio_Internacionalizacao_aprovado_CG_04_12_2017.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://isel.pt/media/uploads/tinymce/SIGQ_2016_Relatorio_Internacionalizacao_aprovado_CG_04_12_2017.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.isel.pt/media/uploads/tinymce/SIGQ_2016_Relatorio_Internacionalizacao_aprovado_CG_04_12_2017.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://isel.pt/media/uploads/tinymce/SIGQ_2016_Relatorio_Internacionalizacao_aprovado_CG_04_12_2017.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://web.archive.org/web/20180508005618id_/https://www.isel.pt/media/uploads/tinymce/SIGQ_2016_Relatorio_Internacionalizacao_aprovado_CG_04_12_2017.pdf",
+            "method": "wayback:20180508005618",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20180508005618id_/https://www.isel.pt/media/uploads/tinymce/SIGQ_2016_Relatorio_Internacionalizacao_aprovado_CG_04_12_2017.pdf",
+            "byte_count": 1051111
+          }
+        ]
       }
     },
     {
@@ -10994,7 +11186,7 @@
       "source_groups": [
         "S4-A-ROMANIA"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -11008,6 +11200,49 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "path": "eWTSP-files/recovered/www.srac.ro/QAS_Vol.22_No.180_Feb.2021.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/www.srac.ro/QAS_Vol.22_No.180_Feb.2021.pdf",
+        "capture_url": "https://web.archive.org/web/20220307233900id_/https://www.srac.ro/calitatea/en/arhiva/2021/QAS_Vol.22_No.180_Feb.2021.pdf",
+        "method": "wayback:20220307233900",
+        "byte_count": 8964940,
+        "sha256": "32cdfd50acad7caaf23e5a55f8b07cbfebbc071ee16657aa075a188002ff0117",
+        "attempts": [
+          {
+            "url": "https://www.srac.ro/calitatea/en/arhiva/2021/QAS_Vol.22_No.180_Feb.2021.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://srac.ro/calitatea/en/arhiva/2021/QAS_Vol.22_No.180_Feb.2021.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.srac.ro/calitatea/en/arhiva/2021/QAS_Vol.22_No.180_Feb.2021.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://srac.ro/calitatea/en/arhiva/2021/QAS_Vol.22_No.180_Feb.2021.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://web.archive.org/web/20220307233900id_/https://www.srac.ro/calitatea/en/arhiva/2021/QAS_Vol.22_No.180_Feb.2021.pdf",
+            "method": "wayback:20220307233900",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20220307233900id_/https://www.srac.ro/calitatea/en/arhiva/2021/QAS_Vol.22_No.180_Feb.2021.pdf",
+            "byte_count": 8964940
+          }
+        ]
       }
     },
     {
@@ -18123,7 +18358,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T16:52:25.101654+00:00",
+  "updated_utc": "2026-11-30T16:55:29.341479+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
