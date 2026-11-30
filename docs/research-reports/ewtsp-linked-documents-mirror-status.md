@@ -5,10 +5,10 @@
 - HTML files scanned: 83
 - Document-link occurrences: 1837
 - Globally unique document URLs: 330
-- Archived: 129
-- Failed: 141
-- Pending: 60
-- Last updated (UTC): 2026-11-30T01:38:12.967959+00:00
+- Archived: 134
+- Failed: 146
+- Pending: 50
+- Last updated (UTC): 2026-11-30T01:47:43.219063+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
@@ -56,9 +56,9 @@
 | Australia (4th-round survey) | 4 | 1 | 3 | 0 |
 | New Zealand (4th-round survey) | 1 | 0 | 1 | 0 |
 | Canada (4th-round survey) | 6 | 4 | 2 | 0 |
-| Argentina (4th-round survey) | 2 | 1 | 0 | 1 |
-| Bolivia (4th-round survey) | 2 | 0 | 0 | 2 |
-| Brazil (4th-round survey) | 12 | 0 | 0 | 12 |
+| Argentina (4th-round survey) | 2 | 2 | 0 | 0 |
+| Bolivia (4th-round survey) | 2 | 1 | 1 | 0 |
+| Brazil (4th-round survey) | 12 | 3 | 4 | 5 |
 | Colombia (4th-round survey) | 2 | 0 | 0 | 2 |
 | Costa Rica (4th-round survey) | 4 | 0 | 0 | 4 |
 | Mexico (4th-round survey) | 20 | 0 | 0 | 20 |

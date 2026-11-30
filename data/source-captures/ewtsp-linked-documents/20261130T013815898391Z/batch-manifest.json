@@ -1,0 +1,372 @@
+{
+  "batch_id": "20261130T013815898391Z",
+  "started_utc": "2026-11-30T01:38:15.898493+00:00",
+  "cursor_start": 270,
+  "cursor_end": 280,
+  "files": [
+    {
+      "index": 270,
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-G-ar-Argentina-180927.doc",
+      "primary_country_code": "S4-G-ARGENTINA",
+      "source_groups": [
+        "S4-G-ARGENTINA",
+        "S4-G-BOLIVIA",
+        "S4-G-CHILE",
+        "S4-G-COLOMBIA",
+        "S4-G-COSTARICA",
+        "S4-G-NICARAGUA",
+        "S4-G-PERU",
+        "S4-G-URUGUAY"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-G-ARGENTINA",
+          "country": "Argentina (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Argentina-211031.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Argentina-211031.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-G-ar-Argentina-180927.doc"
+        },
+        {
+          "country_code": "S4-G-BOLIVIA",
+          "country": "Bolivia (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Bolivia-211103.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Bolivia-211103.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-G-ar-Argentina-180927.doc"
+        },
+        {
+          "country_code": "S4-G-CHILE",
+          "country": "Chile (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Chile-211103.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Chile-211103.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-G-ar-Argentina-180927.doc"
+        },
+        {
+          "country_code": "S4-G-COLOMBIA",
+          "country": "Colombia (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Colombia-211107.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Colombia-211107.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-G-ar-Argentina-180927.doc"
+        },
+        {
+          "country_code": "S4-G-COSTARICA",
+          "country": "Costa Rica (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-CostaRica-211108.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-CostaRica-211108.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-G-ar-Argentina-180927.doc"
+        },
+        {
+          "country_code": "S4-G-NICARAGUA",
+          "country": "Nicaragua (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Nicaragua-211109.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Nicaragua-211109.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-G-ar-Argentina-180927.doc"
+        },
+        {
+          "country_code": "S4-G-PERU",
+          "country": "Peru (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Peru-211102.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Peru-211102.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-G-ar-Argentina-180927.doc"
+        },
+        {
+          "country_code": "S4-G-URUGUAY",
+          "country": "Uruguay (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Uruguay-211105.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Uruguay-211105.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-G-ar-Argentina-180927.doc"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-G-ar-Argentina-180927.doc",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-G-ar-Argentina-180927.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "last_modified": "Fri, 28 Sep 2018 09:10:54 GMT",
+      "etag": "\"66a00-576ead525c380\"",
+      "byte_count": 420352,
+      "sha256": "18f7aebcd369afe56f32e535d6a9fc0e9966489a8b92ab02df501c5cbcf71fef",
+      "attempts": 1,
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-G-ar-Argentina-180927.doc"
+    },
+    {
+      "index": 271,
+      "url": "http://www.utepsa.edu/v2/docs/CONVENIOS%20INTERNACIONALES.pdf",
+      "primary_country_code": "S4-G-BOLIVIA",
+      "source_groups": [
+        "S4-G-BOLIVIA"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-G-BOLIVIA",
+          "country": "Bolivia (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Bolivia-211103.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Bolivia-211103.html",
+          "original_link": "http://www.utepsa.edu/v2/docs/CONVENIOS%20INTERNACIONALES.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "http://www.utepsa.edu/v2/docs/CONVENIOS%20INTERNACIONALES.pdf",
+      "final_url": "http://www.utepsa.edu/v2/docs/CONVENIOS%20INTERNACIONALES.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 01 Jul 2013 21:53:52 GMT",
+      "etag": "\"0587979a576ce1:0\"",
+      "byte_count": 20543439,
+      "sha256": "6519ccf3c118fe3e45c6d12b31780484f1bf54302a4f1673cfc550d3515cca7b",
+      "attempts": 1,
+      "path": "eWTSP-files/external/www.utepsa.edu/v2/docs/CONVENIOS-INTERNACIONALES.pdf"
+    },
+    {
+      "index": 273,
+      "url": "http://www.abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf",
+      "primary_country_code": "S4-G-BRAZIL",
+      "source_groups": [
+        "S4-G-BRAZIL",
+        "S4-L-PORTUGUESELANGUAGE"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-G-BRAZIL",
+          "country": "Brazil (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "original_link": "http://www.abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf"
+        },
+        {
+          "country_code": "S4-L-PORTUGUESELANGUAGE",
+          "country": "Portuguese Language (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "original_link": "http://www.abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "http://www.abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf",
+      "final_url": "https://abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 11 Aug 2016 12:19:43 GMT",
+      "etag": "\"704818a4caf3d11:0\"",
+      "byte_count": 650554,
+      "sha256": "8134022ad80dcef7a6432a465c2b2ec28b6cabb766bd0b6499f12829daaa8c9b",
+      "attempts": 1,
+      "path": "eWTSP-files/external/www.abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf"
+    },
+    {
+      "index": 275,
+      "url": "http://www.singep.org.br/4singep/resultado/684.pdf",
+      "primary_country_code": "S4-G-BRAZIL",
+      "source_groups": [
+        "S4-G-BRAZIL",
+        "S4-L-PORTUGUESELANGUAGE"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-G-BRAZIL",
+          "country": "Brazil (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "original_link": "http://www.singep.org.br/4singep/resultado/684.pdf"
+        },
+        {
+          "country_code": "S4-L-PORTUGUESELANGUAGE",
+          "country": "Portuguese Language (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "original_link": "http://www.singep.org.br/4singep/resultado/684.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "http://www.singep.org.br/4singep/resultado/684.pdf",
+      "final_url": "https://www.singep.org.br/4singep/resultado/684.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 22 Mar 2018 15:22:24 GMT",
+      "etag": "\"129b0c-56801dfe2ec00\"",
+      "byte_count": 1219340,
+      "sha256": "a0716b905b9f2c4c0642b916d3133bdfe6b40b7ca192fc953e4d2a29364baf80",
+      "attempts": 1,
+      "path": "eWTSP-files/external/www.singep.org.br/4singep/resultado/684.pdf"
+    },
+    {
+      "index": 278,
+      "url": "https://pdfs.semanticscholar.org/b826/758092ae24fd2edff3cfd56077280d8c8af5.pdf",
+      "primary_country_code": "S4-G-BRAZIL",
+      "source_groups": [
+        "S4-G-BRAZIL",
+        "S4-L-PORTUGUESELANGUAGE"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-G-BRAZIL",
+          "country": "Brazil (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "original_link": "https://pdfs.semanticscholar.org/b826/758092ae24fd2edff3cfd56077280d8c8af5.pdf"
+        },
+        {
+          "country_code": "S4-L-PORTUGUESELANGUAGE",
+          "country": "Portuguese Language (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "original_link": "https://pdfs.semanticscholar.org/b826/758092ae24fd2edff3cfd56077280d8c8af5.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://pdfs.semanticscholar.org/b826/758092ae24fd2edff3cfd56077280d8c8af5.pdf",
+      "final_url": "https://pdfs.semanticscholar.org/b826/758092ae24fd2edff3cfd56077280d8c8af5.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 17 Aug 2020 12:37:41 GMT",
+      "etag": "\"2e3e32bd0fba704119a3779fd0b9b61d\"",
+      "byte_count": 1248477,
+      "sha256": "a3b460977ef6e94b1e8606b71c41c8344c9358d507852ed82b436f702a9b20b2",
+      "attempts": 1,
+      "path": "eWTSP-files/external/pdfs.semanticscholar.org/b826/758092ae24fd2edff3cfd56077280d8c8af5.pdf"
+    }
+  ],
+  "failures": [
+    {
+      "index": 272,
+      "url": "https://repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf?sequence=1&isAllowed=y",
+      "primary_country_code": "S4-G-BOLIVIA",
+      "source_groups": [
+        "S4-G-BOLIVIA"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-G-BOLIVIA",
+          "country": "Bolivia (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Bolivia-211103.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Bolivia-211103.html",
+          "original_link": "https://repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf?sequence=1&isAllowed=y"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "index": 274,
+      "url": "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
+      "primary_country_code": "S4-G-BRAZIL",
+      "source_groups": [
+        "S4-G-BRAZIL",
+        "S4-L-PORTUGUESELANGUAGE"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-G-BRAZIL",
+          "country": "Brazil (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "original_link": "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf"
+        },
+        {
+          "country_code": "S4-L-PORTUGUESELANGUAGE",
+          "country": "Portuguese Language (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "original_link": "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf"
+        }
+      ],
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "final_url": "https://advancesincleanerproduction.net/",
+      "content_type": "text/html",
+      "attempts": 1
+    },
+    {
+      "index": 276,
+      "url": "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+      "primary_country_code": "S4-G-BRAZIL",
+      "source_groups": [
+        "S4-G-BRAZIL",
+        "S4-L-PORTUGUESELANGUAGE"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-G-BRAZIL",
+          "country": "Brazil (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "original_link": "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf"
+        },
+        {
+          "country_code": "S4-L-PORTUGUESELANGUAGE",
+          "country": "Portuguese Language (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "original_link": "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf"
+        }
+      ],
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "final_url": "https://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+      "content_type": "text/html; charset=utf-8",
+      "attempts": 1
+    },
+    {
+      "index": 277,
+      "url": "https://core.ac.uk/download/pdf/157629615.pdf",
+      "primary_country_code": "S4-G-BRAZIL",
+      "source_groups": [
+        "S4-G-BRAZIL",
+        "S4-L-PORTUGUESELANGUAGE"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-G-BRAZIL",
+          "country": "Brazil (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "original_link": "https://core.ac.uk/download/pdf/157629615.pdf"
+        },
+        {
+          "country_code": "S4-L-PORTUGUESELANGUAGE",
+          "country": "Portuguese Language (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "original_link": "https://core.ac.uk/download/pdf/157629615.pdf"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "index": 279,
+      "url": "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
+      "primary_country_code": "S4-G-BRAZIL",
+      "source_groups": [
+        "S4-G-BRAZIL",
+        "S4-L-PORTUGUESELANGUAGE"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-G-BRAZIL",
+          "country": "Brazil (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "original_link": "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y"
+        },
+        {
+          "country_code": "S4-L-PORTUGUESELANGUAGE",
+          "country": "Portuguese Language (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "original_link": "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    }
+  ],
+  "completed_utc": "2026-11-30T01:47:43.216711+00:00",
+  "remaining": 50
+}
