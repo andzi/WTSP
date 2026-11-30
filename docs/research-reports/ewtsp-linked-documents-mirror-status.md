@@ -5,10 +5,10 @@
 - HTML files scanned: 83
 - Document-link occurrences: 1837
 - Globally unique document URLs: 330
-- Archived: 139
-- Failed: 151
-- Pending: 40
-- Last updated (UTC): 2026-11-30T01:59:38.191277+00:00
+- Archived: 142
+- Failed: 158
+- Pending: 30
+- Last updated (UTC): 2026-11-30T02:00:57.680307+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
@@ -60,8 +60,8 @@
 | Bolivia (4th-round survey) | 2 | 1 | 1 | 0 |
 | Brazil (4th-round survey) | 12 | 8 | 4 | 0 |
 | Colombia (4th-round survey) | 2 | 0 | 2 | 0 |
-| Costa Rica (4th-round survey) | 4 | 0 | 3 | 1 |
-| Mexico (4th-round survey) | 20 | 0 | 0 | 20 |
+| Costa Rica (4th-round survey) | 4 | 1 | 3 | 0 |
+| Mexico (4th-round survey) | 20 | 2 | 7 | 11 |
 | Nicaragua (4th-round survey) | 2 | 0 | 0 | 2 |
 | Uruguay (4th-round survey) | 2 | 0 | 0 | 2 |
 | Egypt (4th-round survey) | 2 | 0 | 0 | 2 |
