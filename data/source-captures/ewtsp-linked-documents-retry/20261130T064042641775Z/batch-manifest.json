@@ -1,0 +1,106 @@
+{
+  "batch_id": "20261130T064042641775Z",
+  "started_utc": "2026-11-30T06:40:42.641801+00:00",
+  "queue_cursor_start": 30,
+  "queue_cursor_end": 40,
+  "results": [
+    {
+      "index": 85,
+      "url": "http://max-meijer.com/wp-content/uploads/2017/01/CV-Max-Meijer-.pdf",
+      "retry_utc": "2026-11-30T06:40:45.732716+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "index": 87,
+      "url": "https://downloads.hindawi.com/journals/specialissues/523905.pdf",
+      "retry_utc": "2026-11-30T06:40:45.824420+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "index": 88,
+      "url": "https://fhi.nl/app/uploads/sites/64/2018/11/Using-TRIZ-for-Systematic-Reliability-Engineering-Erik-Veninga-V2i.pdf",
+      "retry_utc": "2026-11-30T06:40:46.744495+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 89,
+      "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC122016/jrc122016_c4lll_annex_ii.pdf",
+      "retry_utc": "2026-11-30T06:40:47.808714+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: "
+    },
+    {
+      "index": 92,
+      "url": "https://research.tue.nl/files/93355511/633595.pdf",
+      "retry_utc": "2026-11-30T06:40:48.019771+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "index": 93,
+      "url": "https://research.utwente.nl/files/5363133/full_immersion.pdf",
+      "retry_utc": "2026-11-30T06:40:48.197093+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "index": 96,
+      "url": "https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
+      "retry_utc": "2026-11-30T06:42:22.129689+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "index": 98,
+      "url": "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
+      "retry_utc": "2026-11-30T06:42:23.694033+00:00",
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "final_url": "https://kivi.nl/",
+      "attempts": 1
+    },
+    {
+      "index": 99,
+      "url": "https://www.wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf",
+      "retry_utc": "2026-11-30T06:42:27.605614+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "RemoteDisconnected",
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "index": 103,
+      "url": "http://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
+      "retry_utc": "2026-11-30T06:42:31.203302+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    }
+  ],
+  "completed_utc": "2026-11-30T06:42:31.203468+00:00",
+  "remaining": 132
+}
