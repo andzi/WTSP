@@ -14695,6 +14695,53 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://web.archive.org/web/20241105104628id_/http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+            "method": "wayback:20241105104628",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://web.archive.org/web/20240621110216id_/http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+            "method": "wayback:20240621110216",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://web.archive.org/web/20220625024100id_/http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+            "method": "wayback:20220625024100",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          }
+        ]
       }
     },
     {
@@ -14778,7 +14825,7 @@
       "source_groups": [
         "S4-D-HONGKONG"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -14792,6 +14839,55 @@
         "error_type": "HTTPError",
         "http_status": 500,
         "error": "HTTP Error 500: Internal Server Error"
+      },
+      "path": "eWTSP-files/recovered/hkie.org.hk/59ad212d65713.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/hkie.org.hk/59ad212d65713.pdf",
+        "capture_url": "https://web.archive.org/web/20241106050111id_/https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+        "method": "wayback:20241106050111",
+        "byte_count": 1048576,
+        "sha256": "f1968895f3712bf5e4533640169fdfe8b1963fbf561e622df6d105f9c0f57edf",
+        "attempts": [
+          {
+            "url": "https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 500: Internal Server Error"
+          },
+          {
+            "url": "https://www.hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 500: Internal Server Error"
+          },
+          {
+            "url": "http://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "http://www.hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://web.archive.org/web/20250810064146id_/https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+            "method": "wayback:20250810064146",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://web.archive.org/web/20241106050111id_/https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+            "method": "wayback:20241106050111",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20241106050111id_/https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+            "byte_count": 1048576
+          }
+        ]
       }
     },
     {
@@ -14937,7 +15033,7 @@
       "source_groups": [
         "S4-D-INDIA"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -14951,6 +15047,49 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "path": "eWTSP-files/recovered/nbqp.qci.org.in/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/nbqp.qci.org.in/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+        "capture_url": "https://web.archive.org/web/20171118041148id_/http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+        "method": "wayback:20171118041148",
+        "byte_count": 471593,
+        "sha256": "205ee2e05ab9ba9c883b9c14b5090127ab419f5042bd9937598512369d757494",
+        "attempts": [
+          {
+            "url": "http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://www.nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.nbqp.qci.org.in'. (_ssl.c:1147)>"
+          },
+          {
+            "url": "https://web.archive.org/web/20171118041148id_/http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+            "method": "wayback:20171118041148",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20171118041148id_/http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+            "byte_count": 471593
+          }
+        ]
       }
     },
     {
@@ -14984,6 +15123,41 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'nopr.niscair.res.in'. (_ssl.c:1147)>"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'nopr.niscair.res.in'. (_ssl.c:1147)>"
+          },
+          {
+            "url": "http://www.nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'nopr.niscair.res.in'. (_ssl.c:1147)>"
+          },
+          {
+            "url": "https://www.nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://web.archive.org/web/20220121065844id_/http://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
+            "method": "wayback:20220121065844",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          }
+        ]
       }
     },
     {
@@ -15019,6 +15193,35 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://www.sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          }
+        ]
       }
     },
     {
@@ -19723,7 +19926,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T17:31:16.568455+00:00",
+  "updated_utc": "2026-11-30T17:38:11.120093+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,

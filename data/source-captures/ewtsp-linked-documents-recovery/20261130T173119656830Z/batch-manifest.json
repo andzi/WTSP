@@ -1,0 +1,271 @@
+{
+  "batch_id": "20261130T173119656830Z",
+  "started_utc": "2026-11-30T17:31:19.656859+00:00",
+  "cursor_start": 90,
+  "cursor_end": 95,
+  "results": [
+    {
+      "index": 182,
+      "original_url": "http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-D-HONGKONG",
+          "country": "Hong Kong (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-HongKong-211003.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-HongKong-211003.html",
+          "original_link": "http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T17:33:43.101844+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "http://cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://web.archive.org/web/20241105104628id_/http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+          "method": "wayback:20241105104628",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://web.archive.org/web/20240621110216id_/http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+          "method": "wayback:20240621110216",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://web.archive.org/web/20220625024100id_/http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+          "method": "wayback:20220625024100",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        }
+      ]
+    },
+    {
+      "index": 185,
+      "original_url": "https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-D-HONGKONG",
+          "country": "Hong Kong (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-HongKong-211003.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-HongKong-211003.html",
+          "original_link": "https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T17:36:15.486788+00:00",
+      "status": "archived",
+      "path": "eWTSP-files/recovered/hkie.org.hk/59ad212d65713.pdf",
+      "capture_url": "https://web.archive.org/web/20241106050111id_/https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+      "method": "wayback:20241106050111",
+      "byte_count": 1048576,
+      "sha256": "f1968895f3712bf5e4533640169fdfe8b1963fbf561e622df6d105f9c0f57edf",
+      "attempts": [
+        {
+          "url": "https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 500: Internal Server Error"
+        },
+        {
+          "url": "https://www.hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 500: Internal Server Error"
+        },
+        {
+          "url": "http://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "http://www.hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://web.archive.org/web/20250810064146id_/https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+          "method": "wayback:20250810064146",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://web.archive.org/web/20241106050111id_/https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+          "method": "wayback:20241106050111",
+          "http_status": 200,
+          "content_type": "application/pdf",
+          "final_url": "https://web.archive.org/web/20241106050111id_/https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+          "byte_count": 1048576
+        }
+      ]
+    },
+    {
+      "index": 190,
+      "original_url": "http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-D-INDIA",
+          "country": "India (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-India-210826.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-India-210826.html",
+          "original_link": "http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T17:36:22.655174+00:00",
+      "status": "archived",
+      "path": "eWTSP-files/recovered/nbqp.qci.org.in/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+      "capture_url": "https://web.archive.org/web/20171118041148id_/http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+      "method": "wayback:20171118041148",
+      "byte_count": 471593,
+      "sha256": "205ee2e05ab9ba9c883b9c14b5090127ab419f5042bd9937598512369d757494",
+      "attempts": [
+        {
+          "url": "http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "http://www.nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.nbqp.qci.org.in'. (_ssl.c:1147)>"
+        },
+        {
+          "url": "https://web.archive.org/web/20171118041148id_/http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+          "method": "wayback:20171118041148",
+          "http_status": 200,
+          "content_type": "application/pdf",
+          "final_url": "https://web.archive.org/web/20171118041148id_/http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+          "byte_count": 471593
+        }
+      ]
+    },
+    {
+      "index": 191,
+      "original_url": "http://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-D-INDIA",
+          "country": "India (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-India-210826.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-India-210826.html",
+          "original_link": "http://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T17:37:23.569813+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "http://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'nopr.niscair.res.in'. (_ssl.c:1147)>"
+        },
+        {
+          "url": "http://www.nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'nopr.niscair.res.in'. (_ssl.c:1147)>"
+        },
+        {
+          "url": "https://www.nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://web.archive.org/web/20220121065844id_/http://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
+          "method": "wayback:20220121065844",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        }
+      ]
+    },
+    {
+      "index": 192,
+      "original_url": "http://sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-D-INDIA",
+          "country": "India (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-India-210826.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-India-210826.html",
+          "original_link": "http://sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T17:38:11.119239+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "http://sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "http://www.sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    }
+  ],
+  "completed_utc": "2026-11-30T17:38:11.119420+00:00",
+  "remaining": 76
+}
