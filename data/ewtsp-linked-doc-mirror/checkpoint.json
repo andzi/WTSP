@@ -21,7 +21,7 @@
     ".zip"
   ],
   "created_utc": "2026-11-30T00:02:45.926038+00:00",
-  "cursor": 280,
+  "cursor": 290,
   "documents": [
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
@@ -13685,7 +13685,17 @@
         "S4-G-BRAZIL",
         "S4-L-PORTUGUESELANGUAGE"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/repositorio.unesp.br/bitstream/handle/11449/139271/000865344.pdf",
+      "requested_url": "https://repositorio.unesp.br/bitstream/handle/11449/139271/000865344.pdf?sequence=1&isAllowed=y",
+      "final_url": "https://repositorio.unesp.br/server/api/core/bitstreams/50f018d3-72fd-450d-8f0f-28535e06e99c/content",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "last_modified": "Tue, 07 Jun 2016 17:16:18 GMT",
+      "etag": "\"b97b9ed20f54719cbbb396d42f0ff406\"",
+      "byte_count": 969738,
+      "sha256": "2f5e303d0289282a1ae5efc3595e874a7286ddddd876903df1f658f01fd1c48c",
+      "attempts": 2
     },
     {
       "url": "https://ri.ufs.br/bitstream/riufs/7682/2/MelhoriasQFDServicoPublicoTRIZ.pdf",
@@ -13715,7 +13725,17 @@
         "S4-G-BRAZIL",
         "S4-L-PORTUGUESELANGUAGE"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/ri.ufs.br/bitstream/riufs/7682/2/MelhoriasQFDServicoPublicoTRIZ.pdf",
+      "requested_url": "https://ri.ufs.br/bitstream/riufs/7682/2/MelhoriasQFDServicoPublicoTRIZ.pdf",
+      "final_url": "https://ri.ufs.br/bitstream/riufs/7682/2/MelhoriasQFDServicoPublicoTRIZ.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 09 Apr 2018 11:45:18 GMT",
+      "etag": null,
+      "byte_count": 563026,
+      "sha256": "1d9f5bd866a3035b6e996191f83724eb31339742b3b522cfb4fbd731ce3a5e82",
+      "attempts": 1
     },
     {
       "url": "https://www.aedb.br/seget/arquivos/artigos14/2720384.pdf",
@@ -13745,7 +13765,17 @@
         "S4-G-BRAZIL",
         "S4-L-PORTUGUESELANGUAGE"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.aedb.br/seget/arquivos/artigos14/2720384.pdf",
+      "requested_url": "https://www.aedb.br/seget/arquivos/artigos14/2720384.pdf",
+      "final_url": "https://www.aedb.br/seget/arquivos/artigos14/2720384.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 10 Apr 2025 18:51:02 GMT",
+      "etag": "\"e4e59-63271113bd891\"",
+      "byte_count": 937561,
+      "sha256": "f80f1fd170955342ced389f14ad4f354b3b41b047c4caa0d8f115054d399d324",
+      "attempts": 1
     },
     {
       "url": "https://www.inf.ufpr.br/andrey/publicacoes/trizartigo.pdf",
@@ -13775,7 +13805,17 @@
         "S4-G-BRAZIL",
         "S4-L-PORTUGUESELANGUAGE"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.inf.ufpr.br/andrey/publicacoes/trizartigo.pdf",
+      "requested_url": "https://www.inf.ufpr.br/andrey/publicacoes/trizartigo.pdf",
+      "final_url": "https://www.inf.ufpr.br/andrey/publicacoes/trizartigo.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 10 Sep 2009 17:46:11 GMT",
+      "etag": "\"4aa93b63-2f24e\"",
+      "byte_count": 193102,
+      "sha256": "dc973956ec03458abf850f4c416ad0a09fd209120b1d4dcb4f3934252ebb60ae",
+      "attempts": 1
     },
     {
       "url": "https://www.redalyc.org/pdf/810/81049426012.pdf",
@@ -13805,7 +13845,17 @@
         "S4-G-BRAZIL",
         "S4-L-PORTUGUESELANGUAGE"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.redalyc.org/pdf/810/81049426012.pdf",
+      "requested_url": "https://www.redalyc.org/pdf/810/81049426012.pdf",
+      "final_url": "https://www.redalyc.org/pdf/810/81049426012.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 24 Mar 2017 04:48:22 GMT",
+      "etag": null,
+      "byte_count": 959114,
+      "sha256": "465ca8e490b62ff3b2d558bf76b65cc9f4bb04774c4a25e5b83fdfb093fadc3c",
+      "attempts": 1
     },
     {
       "url": "https://bibliotecadigital.univalle.edu.co/bitstream/handle/10893/5499/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf?sequence=1&isAllowed=y",
@@ -13826,7 +13876,14 @@
       "source_groups": [
         "S4-G-COLOMBIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not found"
+      }
     },
     {
       "url": "https://repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798.pdf?sequence=1",
@@ -13847,7 +13904,14 @@
       "source_groups": [
         "S4-G-COLOMBIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "unexpected_html_response",
+        "http_status": 200,
+        "final_url": "https://repositorio.uniandes.edu.co/challenge?next=%2Fbitstream%2Fhandle%2F1992%2F22141%2Fu260798.pdf",
+        "content_type": "text/html",
+        "attempts": 1
+      }
     },
     {
       "url": "http://orton.catie.ac.cr/repdoc/A5203e/A5203e.pdf",
@@ -13868,7 +13932,14 @@
       "source_groups": [
         "S4-G-COSTARICA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 522,
+        "error": "HTTP Error 522: <none>"
+      }
     },
     {
       "url": "https://repositorio.so.ucr.ac.cr/programas_ciencias_naturales/Ingenieria%20Industrial/2014/I%20CICLO%202014/II-0803%20Dise%C3%B1o%20e%20Ingenier%C3%ADa%20de%20Productos.docx",
@@ -13889,7 +13960,14 @@
       "source_groups": [
         "S4-G-COSTARICA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://servicios.cfia.or.cr/CFIAMAIL/Archivos/Taller%20CIEMI%202_IBXUwMO1ak.pdf",
@@ -13910,7 +13988,13 @@
       "source_groups": [
         "S4-G-COSTARICA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
+      }
     },
     {
       "url": "https://www.colegiocienciaseconomicas.cr/boletin/20200629/Descriptor-Curso-Innovation-tool.pdf",
@@ -14771,12 +14855,12 @@
       "status": "pending"
     }
   ],
-  "updated_utc": "2026-11-30T01:47:43.216691+00:00",
+  "updated_utc": "2026-11-30T01:59:38.188299+00:00",
   "last_batch": {
-    "batch_id": "20261130T013815898391Z",
+    "batch_id": "20261130T014746371205Z",
     "processed": 10,
     "archived": 5,
     "failed": 5,
-    "remaining": 50
+    "remaining": 40
   }
 }
