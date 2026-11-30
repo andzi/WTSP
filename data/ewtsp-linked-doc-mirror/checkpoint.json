@@ -9527,6 +9527,13 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
       }
     },
     {
@@ -9552,6 +9559,13 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
@@ -9583,6 +9597,13 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "retry_failure": {
+        "status": "unexpected_html_response",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "final_url": "https://digitum.um.es/xmlui/bitstream/10201/46942/1/TESIS-Carlos%20Garc%C3%ADa%20Moreno.pdf",
+        "attempts": 1
       }
     },
     {
@@ -9610,6 +9631,12 @@
         "attempts": 3,
         "error_type": "URLError",
         "error": "<urlopen error timed out>"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
       }
     },
     {
@@ -9635,6 +9662,13 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
@@ -9728,6 +9762,13 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
       }
     },
     {
@@ -9753,6 +9794,13 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
@@ -9967,6 +10015,13 @@
         "final_url": "https://www.aluflex.com/",
         "content_type": "text/html; charset=UTF-8",
         "attempts": 1
+      },
+      "retry_failure": {
+        "status": "unexpected_html_response",
+        "http_status": 200,
+        "content_type": "text/html; charset=UTF-8",
+        "final_url": "https://www.aluflex.com/",
+        "attempts": 1
       }
     },
     {
@@ -10026,6 +10081,13 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: "
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: "
       }
     },
     {
@@ -10082,6 +10144,12 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
       }
@@ -15586,7 +15654,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T06:44:36.391787+00:00",
+  "updated_utc": "2026-11-30T06:46:27.719900+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,

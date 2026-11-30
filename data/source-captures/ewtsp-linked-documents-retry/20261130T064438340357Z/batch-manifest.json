@@ -1,0 +1,108 @@
+{
+  "batch_id": "20261130T064438340357Z",
+  "started_utc": "2026-11-30T06:44:38.340386+00:00",
+  "queue_cursor_start": 60,
+  "queue_cursor_end": 70,
+  "results": [
+    {
+      "index": 131,
+      "url": "https://addi.ehu.es/bitstream/10810/32540/1/ADDI_Article%20Ch%26%20A.pdf",
+      "retry_utc": "2026-11-30T06:44:38.607088+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 132,
+      "url": "https://addi.ehu.eus/bitstream/handle/10810/34610/TESIS_VELEZ_GARDOQUI_ALEXANDER.pdf?sequence=1&isAllowed=y",
+      "retry_utc": "2026-11-30T06:44:38.887191+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 133,
+      "url": "https://digitum.um.es/xmlui/bitstream/10201/46942/1/TESIS-Carlos%20Garc%C3%ADa%20Moreno.pdf",
+      "retry_utc": "2026-11-30T06:44:39.336032+00:00",
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://digitum.um.es/xmlui/bitstream/10201/46942/1/TESIS-Carlos%20Garc%C3%ADa%20Moreno.pdf",
+      "attempts": 1
+    },
+    {
+      "index": 134,
+      "url": "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y",
+      "retry_utc": "2026-11-30T06:46:12.799968+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "index": 135,
+      "url": "https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf",
+      "retry_utc": "2026-11-30T06:46:13.177460+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "index": 138,
+      "url": "https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
+      "retry_utc": "2026-11-30T06:46:13.775317+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "index": 139,
+      "url": "https://www.aeipro.com/files/selected_proceedings/2010/sp10_0233_0241.3018.pdf",
+      "retry_utc": "2026-11-30T06:46:15.296105+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 143,
+      "url": "https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
+      "retry_utc": "2026-11-30T06:46:16.672206+00:00",
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.aluflex.com/",
+      "attempts": 1
+    },
+    {
+      "index": 145,
+      "url": "https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
+      "retry_utc": "2026-11-30T06:46:17.136058+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: "
+    },
+    {
+      "index": 147,
+      "url": "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
+      "retry_utc": "2026-11-30T06:46:27.719042+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    }
+  ],
+  "completed_utc": "2026-11-30T06:46:27.719187+00:00",
+  "remaining": 102
+}
