@@ -21,7 +21,7 @@
     ".zip"
   ],
   "created_utc": "2026-11-30T00:02:45.926038+00:00",
-  "cursor": 60,
+  "cursor": 70,
   "documents": [
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
@@ -7002,7 +7002,17 @@
       "source_groups": [
         "S4-A-GERMANY"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
+      "requested_url": "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
+      "final_url": "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Sun, 18 Dec 2016 14:52:44 GMT",
+      "etag": "\"7a8cd-543eff4a693b6\"",
+      "byte_count": 501965,
+      "sha256": "5381180ee6e67776b8e79421517d7155da8c6a0dbd9f885553d6dbcf0988566c",
+      "attempts": 1
     },
     {
       "url": "http://www.irbnet.de/daten/iconda/CIB15607.pdf",
@@ -7023,7 +7033,17 @@
       "source_groups": [
         "S4-A-GERMANY"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.irbnet.de/daten/iconda/CIB15607.pdf",
+      "requested_url": "http://www.irbnet.de/daten/iconda/CIB15607.pdf",
+      "final_url": "https://www.irbnet.de/daten/iconda/CIB15607.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 16 Apr 2010 11:04:09 GMT",
+      "etag": "W/\"638105-1271415849000\"",
+      "byte_count": 638105,
+      "sha256": "b9c461c8259ba761ad3f644259a82c05cb841eb034405664735cd46f7b87ebb1",
+      "attempts": 1
     },
     {
       "url": "https://gianlluisribechini.com/docs/A3SIR.pdf",
@@ -7044,7 +7064,14 @@
       "source_groups": [
         "S4-A-GERMANY"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
@@ -7065,7 +7092,14 @@
       "source_groups": [
         "S4-A-GERMANY"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "unexpected_html_response",
+        "http_status": 200,
+        "final_url": "https://open.fau.de/handle/openfau/6619",
+        "content_type": "text/html; charset=utf-8",
+        "attempts": 1
+      }
     },
     {
       "url": "https://triz-akademie.de/wp-content/uploads/2018/07/TRIZ-Future-2015_Gronauer-Naehler-TRIZ-as-an-amplifier-for-corporate-creativity-and-corporate-innovation-ability.pdf",
@@ -7086,7 +7120,17 @@
       "source_groups": [
         "S4-A-GERMANY"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/triz-akademie.de/wp-content/uploads/2018/07/TRIZ-Future-2015_Gronauer-Naehler-TRIZ-as-an-amplifier-for-corporate-creativity-and-corporate-innovation-ability.pdf",
+      "requested_url": "https://triz-akademie.de/wp-content/uploads/2018/07/TRIZ-Future-2015_Gronauer-Naehler-TRIZ-as-an-amplifier-for-corporate-creativity-and-corporate-innovation-ability.pdf",
+      "final_url": "https://triz-akademie.de/wp-content/uploads/2018/07/TRIZ-Future-2015_Gronauer-Naehler-TRIZ-as-an-amplifier-for-corporate-creativity-and-corporate-innovation-ability.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 02 Mar 2023 12:11:48 GMT",
+      "etag": "\"61d19-5f5e9bbafe0b0\"",
+      "byte_count": 400665,
+      "sha256": "32418b7f22d9cb82d094b97feb9dad3a1f00f98d8e030b951c04d6c8ce10ce1b",
+      "attempts": 1
     },
     {
       "url": "https://www.atlantis-press.com/article/25854154.pdf",
@@ -7107,7 +7151,17 @@
       "source_groups": [
         "S4-A-GERMANY"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.atlantis-press.com/article/25854154.pdf",
+      "requested_url": "https://www.atlantis-press.com/article/25854154.pdf",
+      "final_url": "https://www.atlantis-press.com/article/25854154.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=utf-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 1574845,
+      "sha256": "eba7dd5456cd475c6e11a9480f5cdff98126f93e89665f56a3fb21481ff8b56e",
+      "attempts": 1
     },
     {
       "url": "http://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
@@ -7128,7 +7182,13 @@
       "source_groups": [
         "S4-A-GREECE"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno -2] Name or service not known>"
+      }
     },
     {
       "url": "https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
@@ -7149,7 +7209,13 @@
       "source_groups": [
         "S4-A-GREECE"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
+      }
     },
     {
       "url": "https://www.atiner.gr/presentations/MGT2017-0023.pdf",
@@ -7170,7 +7236,17 @@
       "source_groups": [
         "S4-A-GREECE"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.atiner.gr/presentations/MGT2017-0023.pdf",
+      "requested_url": "https://www.atiner.gr/presentations/MGT2017-0023.pdf",
+      "final_url": "https://www.atiner.gr/presentations/MGT2017-0023.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Tue, 29 Aug 2017 09:20:24 GMT",
+      "etag": "\"59a531d8-96cf7\"",
+      "byte_count": 617719,
+      "sha256": "144c11cb9d4bd18b6864ccbb50f9590c4d067ddc5f1267f87153ded433a173ed",
+      "attempts": 1
     },
     {
       "url": "http://oktatas.ch.bme.hu/oktatas/konyvek/fizkem/Biomimetikus/irodalom/Biomimetics%20-%20its%20practice%20and%20theory.pdf",
@@ -7191,7 +7267,17 @@
       "source_groups": [
         "S4-A-HUNGARY"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/oktatas.ch.bme.hu/oktatas/konyvek/fizkem/Biomimetikus/irodalom/Biomimetics---its-practice-and-theory.pdf",
+      "requested_url": "http://oktatas.ch.bme.hu/oktatas/konyvek/fizkem/Biomimetikus/irodalom/Biomimetics%20-%20its%20practice%20and%20theory.pdf",
+      "final_url": "http://oktatas.ch.bme.hu/oktatas/konyvek/fizkem/Biomimetikus/irodalom/Biomimetics%20-%20its%20practice%20and%20theory.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Sun, 20 Sep 2015 19:12:46 GMT",
+      "etag": "\"37b79-520328cc92780\"",
+      "byte_count": 228217,
+      "sha256": "6106fd87bda988c858bf738213bbce60ad4a51a845d4613237f934baa88306b6",
+      "attempts": 1
     },
     {
       "url": "http://publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
@@ -12987,12 +13073,12 @@
       "status": "pending"
     }
   ],
-  "updated_utc": "2026-11-30T00:09:50.194100+00:00",
+  "updated_utc": "2026-11-30T00:14:47.836092+00:00",
   "last_batch": {
-    "batch_id": "20261130T000923478117Z",
+    "batch_id": "20261130T000953103903Z",
     "processed": 10,
-    "archived": 5,
-    "failed": 5,
-    "remaining": 270
+    "archived": 6,
+    "failed": 4,
+    "remaining": 260
   }
 }
