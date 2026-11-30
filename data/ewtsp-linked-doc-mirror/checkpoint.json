@@ -6793,6 +6793,35 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://www.biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://www.biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -6859,6 +6888,35 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "http://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "http://provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ]
       }
     },
     {
@@ -6880,7 +6938,7 @@
       "source_groups": [
         "S4-A-CZECHREPUBLIC"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -6892,6 +6950,49 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [Errno 111] Connection refused>"
+      },
+      "path": "eWTSP-files/recovered/www.odbornecasopisy.cz/5-jirman-pro-web.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/www.odbornecasopisy.cz/5-jirman-pro-web.pdf",
+        "capture_url": "https://web.archive.org/web/20241110095115id_/http://www.odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
+        "method": "wayback:20241110095115",
+        "byte_count": 1048576,
+        "sha256": "eeef3538b45e24106fb2384a7703f33dade31c5ed943f77108075f23d65fdce9",
+        "attempts": [
+          {
+            "url": "http://www.odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "url": "http://odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "url": "https://www.odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "url": "https://odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "url": "https://web.archive.org/web/20241110095115id_/http://www.odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
+            "method": "wayback:20241110095115",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20241110095115id_/http://www.odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf",
+            "byte_count": 1048576
+          }
+        ]
       }
     },
     {
@@ -6962,7 +7063,7 @@
       "source_groups": [
         "S4-A-DENMARK"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -6976,6 +7077,49 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "path": "eWTSP-files/recovered/www.ijaiem.org/IJAIEM-2015-03-24-66.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/www.ijaiem.org/IJAIEM-2015-03-24-66.pdf",
+        "capture_url": "https://web.archive.org/web/20220307174941id_/http://www.ijaiem.org/Volume4Issue3/IJAIEM-2015-03-24-66.pdf",
+        "method": "wayback:20220307174941",
+        "byte_count": 1030130,
+        "sha256": "57cf92a9006977f9e431de389454440db7f9c0db582a6953d890d9b00b2d1960",
+        "attempts": [
+          {
+            "url": "http://www.ijaiem.org/Volume4Issue3/IJAIEM-2015-03-24-66.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "http://ijaiem.org/Volume4Issue3/IJAIEM-2015-03-24-66.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://www.ijaiem.org/Volume4Issue3/IJAIEM-2015-03-24-66.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://ijaiem.org/Volume4Issue3/IJAIEM-2015-03-24-66.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://web.archive.org/web/20220307174941id_/http://www.ijaiem.org/Volume4Issue3/IJAIEM-2015-03-24-66.pdf",
+            "method": "wayback:20220307174941",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20220307174941id_/http://www.ijaiem.org/Volume4Issue3/IJAIEM-2015-03-24-66.pdf",
+            "byte_count": 1030130
+          }
+        ]
       }
     },
     {
@@ -7011,6 +7155,35 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://findresearcher.sdu.dk:8443/ws/files/118932532/1_s2.0_S2212827116001955_main.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://www.findresearcher.sdu.dk:8443/ws/files/118932532/1_s2.0_S2212827116001955_main.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://findresearcher.sdu.dk:8443/ws/files/118932532/1_s2.0_S2212827116001955_main.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 400: Bad Request"
+          },
+          {
+            "url": "http://www.findresearcher.sdu.dk:8443/ws/files/118932532/1_s2.0_S2212827116001955_main.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -16667,7 +16840,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T16:16:57.930354+00:00",
+  "updated_utc": "2026-11-30T16:20:09.796021+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
