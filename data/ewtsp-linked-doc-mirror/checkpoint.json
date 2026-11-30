@@ -13218,7 +13218,7 @@
       "source_groups": [
         "S4-A-UK"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -13232,6 +13232,49 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "path": "eWTSP-files/recovered/core.ac.uk/82496832.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/core.ac.uk/82496832.pdf",
+        "capture_url": "https://web.archive.org/web/20190413040312id_/https://core.ac.uk/download/pdf/82496832.pdf",
+        "method": "wayback:20190413040312",
+        "byte_count": 353666,
+        "sha256": "eccf5ec858a54f5b5ab8cebc36f110e9290b4aa9560864256496b35f4023813b",
+        "attempts": [
+          {
+            "url": "https://core.ac.uk/download/pdf/82496832.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://www.core.ac.uk/download/pdf/82496832.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://core.ac.uk/download/pdf/82496832.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "http://www.core.ac.uk/download/pdf/82496832.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://web.archive.org/web/20190413040312id_/https://core.ac.uk/download/pdf/82496832.pdf",
+            "method": "wayback:20190413040312",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20190413040312id_/https://core.ac.uk/download/pdf/82496832.pdf",
+            "byte_count": 353666
+          }
+        ]
       }
     },
     {
@@ -13315,7 +13358,7 @@
       "source_groups": [
         "S4-A-UK"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -13329,6 +13372,49 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "path": "eWTSP-files/recovered/www.thersa.org/triz-rsa.pptx.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/www.thersa.org/triz-rsa.pptx.pdf",
+        "capture_url": "https://web.archive.org/web/20240627002715id_/https://www.thersa.org/globalassets/triz-rsa.pptx.pdf",
+        "method": "wayback:20240627002715",
+        "byte_count": 5879131,
+        "sha256": "faa40d8ed9d08bc69d9e0a5c4e93e3fd407b9bd18505e284bc57b6eb5f1b086a",
+        "attempts": [
+          {
+            "url": "https://www.thersa.org/globalassets/triz-rsa.pptx.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://thersa.org/globalassets/triz-rsa.pptx.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.thersa.org/globalassets/triz-rsa.pptx.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://thersa.org/globalassets/triz-rsa.pptx.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://web.archive.org/web/20240627002715id_/https://www.thersa.org/globalassets/triz-rsa.pptx.pdf",
+            "method": "wayback:20240627002715",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20240627002715id_/https://www.thersa.org/globalassets/triz-rsa.pptx.pdf",
+            "byte_count": 5879131
+          }
+        ]
       }
     },
     {
@@ -13395,6 +13481,35 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://journals.miau.ac.ir/article_2771_1be931d1d43a83f98cd921b71d1246a7.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "http://www.journals.miau.ac.ir/article_2771_1be931d1d43a83f98cd921b71d1246a7.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://journals.miau.ac.ir/article_2771_1be931d1d43a83f98cd921b71d1246a7.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1147)>"
+          },
+          {
+            "url": "https://www.journals.miau.ac.ir/article_2771_1be931d1d43a83f98cd921b71d1246a7.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -13430,6 +13545,35 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://www.bosd.ir/book-summary/TRIZ.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://bosd.ir/book-summary/TRIZ.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://www.bosd.ir/book-summary/TRIZ.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://bosd.ir/book-summary/TRIZ.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          }
+        ]
       }
     },
     {
@@ -13465,6 +13609,35 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://innovation.technion.ac.il/upload/_dtdfr51r6v.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.innovation.technion.ac.il/upload/_dtdfr51r6v.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://innovation.technion.ac.il/upload/_dtdfr51r6v.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://www.innovation.technion.ac.il/upload/_dtdfr51r6v.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -19118,7 +19291,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T17:12:30.414613+00:00",
+  "updated_utc": "2026-11-30T17:14:31.172478+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
