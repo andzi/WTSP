@@ -12797,6 +12797,39 @@
         "content_type": "text/html; charset=utf-8",
         "final_url": "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
         "attempts": 1
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "final_url": "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+            "byte_count": 7559
+          },
+          {
+            "url": "https://www.cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "final_url": "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+            "byte_count": 7559
+          },
+          {
+            "url": "http://www.cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -12863,6 +12896,35 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          }
+        ]
       }
     },
     {
@@ -12946,7 +13008,7 @@
       "source_groups": [
         "S4-A-UK"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -12960,6 +13022,49 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "path": "eWTSP-files/recovered/irep.ntu.ac.uk/187628_5265%20Stratton%20PostPrint.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/irep.ntu.ac.uk/187628_5265%20Stratton%20PostPrint.pdf",
+        "capture_url": "https://web.archive.org/web/20170923005556id_/http://irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
+        "method": "wayback:20170923005556",
+        "byte_count": 76061,
+        "sha256": "4159be8d3c82397c9ff4448be6b87d94536ba14c20d381059e6a8bba6f0407ab",
+        "attempts": [
+          {
+            "url": "http://irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "http://www.irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://www.irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://web.archive.org/web/20170923005556id_/http://irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
+            "method": "wayback:20170923005556",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20170923005556id_/http://irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
+            "byte_count": 76061
+          }
+        ]
       }
     },
     {
@@ -12993,6 +13098,41 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error timed out>"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://www.bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "http://www.bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://web.archive.org/web/20170808042552id_/https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
+            "method": "wayback:20170808042552",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          }
+        ]
       }
     },
     {
@@ -13028,6 +13168,35 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://core.ac.uk/download/pdf/55624909.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://www.core.ac.uk/download/pdf/55624909.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://core.ac.uk/download/pdf/55624909.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "http://www.core.ac.uk/download/pdf/55624909.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          }
+        ]
       }
     },
     {
@@ -18949,7 +19118,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T17:07:07.966443+00:00",
+  "updated_utc": "2026-11-30T17:12:30.414613+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,

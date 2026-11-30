@@ -5,11 +5,11 @@
 - HTML files scanned: 83
 - Document-link occurrences: 1837
 - Globally unique document URLs: 330
-- Archived: 182
-- Still unsuccessful: 148
+- Archived: 183
+- Still unsuccessful: 147
 - Pending first-pass downloads: 0
 - Second-pass retry queue: 172; processed: 172; remaining: 0
-- Last updated (UTC): 2026-11-30T17:07:07.970799+00:00
+- Last updated (UTC): 2026-11-30T17:12:30.419569+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
@@ -84,8 +84,8 @@
 Retry requests used a browser-style User-Agent and document-oriented Accept headers. TLS certificate verification remained enabled. HTTP errors, timeouts, DNS errors, and HTML landing pages are not treated as archived documents.
 ## Third-pass recovery (original URL variants and Internet Archive)
 
-- Recovery queue: 171; processed: 70; remaining: 101
-- Archived after recovery: 182; unresolved: 148
+- Recovery queue: 171; processed: 75; remaining: 96
+- Archived after recovery: 183; unresolved: 147
 - Candidate captures are accepted only when the downloaded bytes match the source extension's document signature. TLS verification remains enabled. Original source URLs and all attempted candidates are retained in the checkpoint and event log.
 - [Recovery checkpoint](../../data/ewtsp-linked-doc-mirror/recovery-checkpoint.json)
 - [Recovery events](../../data/ewtsp-linked-doc-mirror/recovery-events.jsonl)
