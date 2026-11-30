@@ -12172,7 +12172,7 @@
       "source_groups": [
         "S4-A-SPAIN"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -12186,6 +12186,49 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "path": "eWTSP-files/recovered/upcommons.upc.edu/master-thesis-final-polrifa.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/upcommons.upc.edu/master-thesis-final-polrifa.pdf",
+        "capture_url": "https://web.archive.org/web/20220705184649id_/https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
+        "method": "wayback:20220705184649",
+        "byte_count": 3612353,
+        "sha256": "ba39c9de35ddda50814f68c03c1f6c53ca525475253eb6fce11242f6c78e169d",
+        "attempts": [
+          {
+            "url": "https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://www.upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "http://www.upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://web.archive.org/web/20220705184649id_/https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
+            "method": "wayback:20220705184649",
+            "http_status": 200,
+            "content_type": "application/pdf;charset=ISO-8859-1",
+            "final_url": "https://web.archive.org/web/20220705184649id_/https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
+            "byte_count": 3612353
+          }
+        ]
       }
     },
     {
@@ -12221,6 +12264,41 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://www.aeipro.com/files/selected_proceedings/2010/sp10_0233_0241.3018.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://aeipro.com/files/selected_proceedings/2010/sp10_0233_0241.3018.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.aeipro.com/files/selected_proceedings/2010/sp10_0233_0241.3018.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://aeipro.com/files/selected_proceedings/2010/sp10_0233_0241.3018.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://web.archive.org/web/20170812034714id_/https://www.aeipro.com/files/selected_proceedings/2010/sp10_0233_0241.3018.pdf",
+            "method": "wayback:20170812034714",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          }
+        ]
       }
     },
     {
@@ -12439,6 +12517,43 @@
         "content_type": "text/html; charset=UTF-8",
         "final_url": "https://www.aluflex.com/",
         "attempts": 1
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html; charset=UTF-8",
+            "final_url": "https://www.aluflex.com/",
+            "byte_count": 134671
+          },
+          {
+            "url": "https://aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html; charset=UTF-8",
+            "final_url": "https://www.aluflex.com/",
+            "byte_count": 134671
+          },
+          {
+            "url": "http://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html; charset=UTF-8",
+            "final_url": "https://www.aluflex.com/",
+            "byte_count": 134671
+          },
+          {
+            "url": "http://aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html; charset=UTF-8",
+            "final_url": "https://www.aluflex.com/",
+            "byte_count": 134671
+          }
+        ]
       }
     },
     {
@@ -12491,7 +12606,7 @@
       "source_groups": [
         "S4-A-SWEDEN"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -12505,6 +12620,49 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: "
+      },
+      "path": "eWTSP-files/recovered/www.ltu.se/Triz.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/www.ltu.se/Triz.pdf",
+        "capture_url": "https://web.archive.org/web/20200930103614id_/https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
+        "method": "wayback:20200930103614",
+        "byte_count": 96843,
+        "sha256": "af3eebcc5113ed163c6a2120511d9750ddd25e731e7f01aa4b8a135bf52de196",
+        "attempts": [
+          {
+            "url": "https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: "
+          },
+          {
+            "url": "https://ltu.se/cms_fs/1.89503!/file/Triz.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: "
+          },
+          {
+            "url": "http://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: "
+          },
+          {
+            "url": "http://ltu.se/cms_fs/1.89503!/file/Triz.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: "
+          },
+          {
+            "url": "https://web.archive.org/web/20200930103614id_/https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
+            "method": "wayback:20200930103614",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20200930103614id_/https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
+            "byte_count": 96843
+          }
+        ]
       }
     },
     {
@@ -12569,6 +12727,41 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+          },
+          {
+            "url": "http://wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+          },
+          {
+            "url": "https://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+          },
+          {
+            "url": "https://wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+          },
+          {
+            "url": "https://web.archive.org/web/20160413182449id_/http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
+            "method": "wayback:20160413182449",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          }
+        ]
       }
     },
     {
@@ -18756,7 +18949,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T17:03:43.596449+00:00",
+  "updated_utc": "2026-11-30T17:07:07.966443+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
