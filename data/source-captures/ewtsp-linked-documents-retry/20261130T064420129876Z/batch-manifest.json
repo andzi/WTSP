@@ -1,0 +1,108 @@
+{
+  "batch_id": "20261130T064420129876Z",
+  "started_utc": "2026-11-30T06:44:20.129901+00:00",
+  "queue_cursor_start": 50,
+  "queue_cursor_end": 60,
+  "results": [
+    {
+      "index": 116,
+      "url": "https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
+      "retry_utc": "2026-11-30T06:44:20.738789+00:00",
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
+      "attempts": 1
+    },
+    {
+      "index": 117,
+      "url": "https://socius.rc.iseg.ulisboa.pt/cv_membros/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
+      "retry_utc": "2026-11-30T06:44:24.601326+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "URLError",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1147)>"
+    },
+    {
+      "index": 118,
+      "url": "https://ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
+      "retry_utc": "2026-11-30T06:44:25.703312+00:00",
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
+      "attempts": 1
+    },
+    {
+      "index": 119,
+      "url": "https://www.isel.pt/media/uploads/tinymce/SIGQ_2016_Relatorio_Internacionalizacao_aprovado_CG_04_12_2017.pdf",
+      "retry_utc": "2026-11-30T06:44:26.372620+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 122,
+      "url": "https://www.srac.ro/calitatea/en/arhiva/2021/QAS_Vol.22_No.180_Feb.2021.pdf",
+      "retry_utc": "2026-11-30T06:44:27.352335+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 123,
+      "url": "http://di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf",
+      "retry_utc": "2026-11-30T06:44:33.970912+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "URLError",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
+    },
+    {
+      "index": 126,
+      "url": "http://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
+      "retry_utc": "2026-11-30T06:44:34.958506+00:00",
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://oa.upm.es/.within.website/?redir=https%3A%2F%2Foa.upm.es%2F14973%2F1%2FJUAN_DAVID_CANO_MORENO.pdf",
+      "attempts": 1
+    },
+    {
+      "index": 127,
+      "url": "http://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
+      "retry_utc": "2026-11-30T06:44:35.471701+00:00",
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
+      "attempts": 1
+    },
+    {
+      "index": 128,
+      "url": "http://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
+      "retry_utc": "2026-11-30T06:44:35.985031+00:00",
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
+      "attempts": 1
+    },
+    {
+      "index": 129,
+      "url": "http://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1",
+      "retry_utc": "2026-11-30T06:44:36.390871+00:00",
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1",
+      "attempts": 1
+    }
+  ],
+  "completed_utc": "2026-11-30T06:44:36.391014+00:00",
+  "remaining": 112
+}
