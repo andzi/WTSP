@@ -1,0 +1,85 @@
+name: Archive documents linked from WTSP country HTML mirror
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: Unique document URLs per durable checkpoint (1–25)
+        required: false
+        default: "10"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/archive_ewtsp_linked_documents.py"
+      - ".github/workflows/archive-ewtsp-linked-documents.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ewtsp-linked-document-mirror
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Download small batches and commit every checkpoint
+        env:
+          EWTSP_DOC_BATCH_SIZE: ${{ inputs.batch_size || '10' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -c "from pathlib import Path; p=Path('scripts/archive_ewtsp_linked_documents.py'); compile(p.read_text(encoding='utf-8'), str(p), 'exec')"
+          batch=0
+          while true; do
+            batch=$((batch + 1))
+            set +e
+            python scripts/archive_ewtsp_linked_documents.py
+            code=$?
+            set -e
+            git add eWTSP-files/ data/ewtsp-linked-doc-mirror/ data/source-captures/ewtsp-linked-documents/ docs/research-reports/ewtsp-linked-documents-mirror-status.md
+            if ! git diff --cached --quiet; then
+              git commit -m "Archive WTSP linked documents checkpoint ${batch}"
+            fi
+            pushed=0
+            for attempt in 1 2 3; do
+              git pull --rebase origin main
+              if git push origin HEAD:main; then pushed=1; break; fi
+              sleep $((attempt * 10))
+            done
+            if [[ "$pushed" -ne 1 ]]; then
+              echo "Checkpoint push failed; stopping without discarding the runner artifact."
+              exit 1
+            fi
+            if [[ "$code" -eq 10 ]]; then
+              continue
+            elif [[ "$code" -eq 0 ]]; then
+              echo "All discovered linked documents captured; no failures remain."
+              break
+            else
+              echo "Capture finished with recorded failures. Do not mark complete."
+              exit "$code"
+            fi
+          done
+      - name: Upload recovery artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ewtsp-linked-document-recovery-${{ github.run_id }}
+          path: |
+            eWTSP-files/
+            data/ewtsp-linked-doc-mirror/
+            data/source-captures/ewtsp-linked-documents/
+          if-no-files-found: warn
+          retention-days: 30
