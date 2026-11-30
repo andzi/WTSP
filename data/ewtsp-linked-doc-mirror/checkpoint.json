@@ -14084,6 +14084,12 @@
         "attempts": 3,
         "error_type": "URLError",
         "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno -2] Name or service not known>"
       }
     },
     {
@@ -14329,6 +14335,12 @@
         "attempts": 3,
         "error_type": "URLError",
         "error": "<urlopen error timed out>"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
       }
     },
     {
@@ -14405,6 +14417,13 @@
         "http_status": 200,
         "final_url": "https://advancesincleanerproduction.net/",
         "content_type": "text/html",
+        "attempts": 1
+      },
+      "retry_failure": {
+        "status": "unexpected_html_response",
+        "http_status": 200,
+        "content_type": "text/html",
+        "final_url": "https://advancesincleanerproduction.net/",
         "attempts": 1
       }
     },
@@ -14483,6 +14502,13 @@
         "final_url": "https://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
         "content_type": "text/html; charset=utf-8",
         "attempts": 1
+      },
+      "retry_failure": {
+        "status": "unexpected_html_response",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "final_url": "https://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+        "attempts": 1
       }
     },
     {
@@ -14517,6 +14543,13 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
@@ -14594,6 +14627,12 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error timed out>"
       }
@@ -14824,6 +14863,13 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not found"
       }
     },
     {
@@ -14851,6 +14897,13 @@
         "http_status": 200,
         "final_url": "https://repositorio.uniandes.edu.co/challenge?next=%2Fbitstream%2Fhandle%2F1992%2F22141%2Fu260798.pdf",
         "content_type": "text/html",
+        "attempts": 1
+      },
+      "retry_failure": {
+        "status": "unexpected_html_response",
+        "http_status": 200,
+        "content_type": "text/html",
+        "final_url": "https://repositorio.uniandes.edu.co/challenge?next=%2Fbitstream%2Fhandle%2F1992%2F22141%2Fu260798.pdf",
         "attempts": 1
       }
     },
@@ -14880,6 +14933,13 @@
         "error_type": "HTTPError",
         "http_status": 522,
         "error": "HTTP Error 522: <none>"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "HTTPError",
+        "http_status": 522,
+        "error": "HTTP Error 522: <none>"
       }
     },
     {
@@ -14905,6 +14965,13 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
@@ -16126,7 +16193,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T07:04:52.628790+00:00",
+  "updated_utc": "2026-11-30T07:08:30.882691+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,

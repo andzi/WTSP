@@ -1,0 +1,107 @@
+{
+  "batch_id": "20261130T070454505526Z",
+  "started_utc": "2026-11-30T07:04:54.505584+00:00",
+  "queue_cursor_start": 140,
+  "queue_cursor_end": 150,
+  "results": [
+    {
+      "index": 266,
+      "url": "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
+      "retry_utc": "2026-11-30T07:04:57.591313+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "index": 272,
+      "url": "https://repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf?sequence=1&isAllowed=y",
+      "retry_utc": "2026-11-30T07:06:31.572316+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "index": 274,
+      "url": "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
+      "retry_utc": "2026-11-30T07:06:32.942270+00:00",
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "content_type": "text/html",
+      "final_url": "https://advancesincleanerproduction.net/",
+      "attempts": 1
+    },
+    {
+      "index": 276,
+      "url": "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+      "retry_utc": "2026-11-30T07:06:35.402242+00:00",
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+      "attempts": 1
+    },
+    {
+      "index": 277,
+      "url": "https://core.ac.uk/download/pdf/157629615.pdf",
+      "retry_utc": "2026-11-30T07:06:35.526981+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "index": 279,
+      "url": "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
+      "retry_utc": "2026-11-30T07:08:09.515129+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "index": 285,
+      "url": "https://bibliotecadigital.univalle.edu.co/bitstream/handle/10893/5499/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf?sequence=1&isAllowed=y",
+      "retry_utc": "2026-11-30T07:08:10.776863+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not found"
+    },
+    {
+      "index": 286,
+      "url": "https://repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798.pdf?sequence=1",
+      "retry_utc": "2026-11-30T07:08:11.058621+00:00",
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "content_type": "text/html",
+      "final_url": "https://repositorio.uniandes.edu.co/challenge?next=%2Fbitstream%2Fhandle%2F1992%2F22141%2Fu260798.pdf",
+      "attempts": 1
+    },
+    {
+      "index": 287,
+      "url": "http://orton.catie.ac.cr/repdoc/A5203e/A5203e.pdf",
+      "retry_utc": "2026-11-30T07:08:30.508240+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 522,
+      "error": "HTTP Error 522: <none>"
+    },
+    {
+      "index": 288,
+      "url": "https://repositorio.so.ucr.ac.cr/programas_ciencias_naturales/Ingenieria%20Industrial/2014/I%20CICLO%202014/II-0803%20Dise%C3%B1o%20e%20Ingenier%C3%ADa%20de%20Productos.docx",
+      "retry_utc": "2026-11-30T07:08:30.881841+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "completed_utc": "2026-11-30T07:08:30.881971+00:00",
+  "remaining": 22
+}
