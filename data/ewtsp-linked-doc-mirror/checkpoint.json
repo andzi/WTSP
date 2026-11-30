@@ -16105,6 +16105,35 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://digilib.its.ac.id/public/ITS-Undergraduate-12645-Paper.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://www.digilib.its.ac.id/public/ITS-Undergraduate-12645-Paper.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://digilib.its.ac.id/public/ITS-Undergraduate-12645-Paper.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://www.digilib.its.ac.id/public/ITS-Undergraduate-12645-Paper.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -16126,7 +16155,7 @@
       "source_groups": [
         "S4-D-INDONESIA"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -16140,6 +16169,37 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "path": "eWTSP-files/recovered/digilib.uin-suka.ac.id/BAB%20I%2C%20V%2C%20DAFTAR%20PUSTAKA.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/digilib.uin-suka.ac.id/BAB%20I%2C%20V%2C%20DAFTAR%20PUSTAKA.pdf",
+        "capture_url": "https://digilib.uin-suka.ac.id/8079/1/BAB%20I%2C%20V%2C%20DAFTAR%20PUSTAKA.pdf",
+        "method": "same_path_variant",
+        "byte_count": 19170819,
+        "sha256": "d70885835b5692f94448d5bc69cfbb537de4d6750f064e92e98929e5b149e55b",
+        "attempts": [
+          {
+            "url": "http://digilib.uin-suka.ac.id/8079/1/BAB%20I%2C%20V%2C%20DAFTAR%20PUSTAKA.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "http://www.digilib.uin-suka.ac.id/8079/1/BAB%20I%2C%20V%2C%20DAFTAR%20PUSTAKA.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://digilib.uin-suka.ac.id/8079/1/BAB%20I%2C%20V%2C%20DAFTAR%20PUSTAKA.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://digilib.uin-suka.ac.id/id/eprint/8079/1/BAB%20I,%20V,%20DAFTAR%20PUSTAKA.pdf",
+            "byte_count": 19170819
+          }
+        ]
       }
     },
     {
@@ -16173,6 +16233,35 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://dosen.univpancasila.ac.id/dosenfile/4295211009143381690509June2015.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://www.dosen.univpancasila.ac.id/dosenfile/4295211009143381690509June2015.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://dosen.univpancasila.ac.id/dosenfile/4295211009143381690509June2015.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://www.dosen.univpancasila.ac.id/dosenfile/4295211009143381690509June2015.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -16194,7 +16283,7 @@
       "source_groups": [
         "S4-D-INDONESIA"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -16208,6 +16297,49 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "path": "eWTSP-files/recovered/lib.unnes.ac.id/UPLOAD_HENDRAS.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/lib.unnes.ac.id/UPLOAD_HENDRAS.pdf",
+        "capture_url": "https://web.archive.org/web/20240222015205id_/http://lib.unnes.ac.id/35102/1/UPLOAD_HENDRAS.pdf",
+        "method": "wayback:20240222015205",
+        "byte_count": 1317240,
+        "sha256": "d7d6b9c89d8672a6d21a40d6912dbdaf66be0e7fb26cc7542e75e12b2e4c703c",
+        "attempts": [
+          {
+            "url": "http://lib.unnes.ac.id/35102/1/UPLOAD_HENDRAS.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "http://www.lib.unnes.ac.id/35102/1/UPLOAD_HENDRAS.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -5] No address associated with hostname>"
+          },
+          {
+            "url": "https://lib.unnes.ac.id/35102/1/UPLOAD_HENDRAS.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://www.lib.unnes.ac.id/35102/1/UPLOAD_HENDRAS.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -5] No address associated with hostname>"
+          },
+          {
+            "url": "https://web.archive.org/web/20240222015205id_/http://lib.unnes.ac.id/35102/1/UPLOAD_HENDRAS.pdf",
+            "method": "wayback:20240222015205",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20240222015205id_/http://lib.unnes.ac.id/35102/1/UPLOAD_HENDRAS.pdf",
+            "byte_count": 1317240
+          }
+        ]
       }
     },
     {
@@ -16243,6 +16375,43 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://repositorii.urindo.ac.id/repository2/files/original/921702a2970e18d361e9dd3cf0443d96e3664cc7.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "http://www.repositorii.urindo.ac.id/repository2/files/original/921702a2970e18d361e9dd3cf0443d96e3664cc7.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://repositorii.urindo.ac.id/repository2/files/original/921702a2970e18d361e9dd3cf0443d96e3664cc7.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://www.repositorii.urindo.ac.id/repository2/files/original/921702a2970e18d361e9dd3cf0443d96e3664cc7.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1147)>"
+          },
+          {
+            "url": "https://web.archive.org/web/20231203002226id_/http://repositorii.urindo.ac.id/repository2/files/original/921702a2970e18d361e9dd3cf0443d96e3664cc7.pdf",
+            "method": "wayback:20231203002226",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20231203002226id_/http://repositorii.urindo.ac.id/repository2/files/original/921702a2970e18d361e9dd3cf0443d96e3664cc7.pdf",
+            "byte_count": 1443
+          }
+        ]
       }
     },
     {
@@ -20306,7 +20475,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T17:45:43.018060+00:00",
+  "updated_utc": "2026-11-30T17:53:06.316802+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
