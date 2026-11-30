@@ -1,0 +1,258 @@
+{
+  "batch_id": "20261130T010817117103Z",
+  "started_utc": "2026-11-30T01:08:17.117202+00:00",
+  "cursor_start": 230,
+  "cursor_end": 240,
+  "files": [
+    {
+      "index": 231,
+      "url": "http://img.shinhan.com/cib/ko/data/FSB_0606_10.pdf",
+      "primary_country_code": "S4-D-KOREA",
+      "source_groups": [
+        "S4-D-KOREA"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-D-KOREA",
+          "country": "Korea (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "original_link": "http://img.shinhan.com/cib/ko/data/FSB_0606_10.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "http://img.shinhan.com/cib/ko/data/FSB_0606_10.pdf",
+      "final_url": "http://img.shinhan.com/cib/ko/data/FSB_0606_10.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Tue, 01 Apr 2008 02:08:42 GMT",
+      "etag": "\"4ba86-449c63f591e80\"",
+      "byte_count": 309894,
+      "sha256": "ed5f87a8dd15328ff8cb3e0773473ed0d65538cfbe07a4ac865b62d2cb10fd93",
+      "attempts": 1,
+      "path": "eWTSP-files/external/img.shinhan.com/cib/ko/data/FSB_0606_10.pdf"
+    },
+    {
+      "index": 232,
+      "url": "http://isdl.cau.ac.kr/education.data/creative.design/Lecture8.pdf",
+      "primary_country_code": "S4-D-KOREA",
+      "source_groups": [
+        "S4-D-KOREA"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-D-KOREA",
+          "country": "Korea (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "original_link": "http://isdl.cau.ac.kr/education.data/creative.design/Lecture8.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "http://isdl.cau.ac.kr/education.data/creative.design/Lecture8.pdf",
+      "final_url": "http://isdl.cau.ac.kr/education.data/creative.design/Lecture8.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 16 May 2011 10:44:38 GMT",
+      "etag": "W/\"2996736-1305542678000\"",
+      "byte_count": 2996736,
+      "sha256": "54992db8cd537b42a68698400493ec1b09ef64dbc93baec14974ec4fb7125960",
+      "attempts": 1,
+      "path": "eWTSP-files/external/isdl.cau.ac.kr/education.data/creative.design/Lecture8.pdf"
+    },
+    {
+      "index": 234,
+      "url": "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf",
+      "primary_country_code": "S4-D-KOREA",
+      "source_groups": [
+        "S4-D-KOREA"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-D-KOREA",
+          "country": "Korea (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "original_link": "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf",
+      "final_url": "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 13 May 2020 15:30:26 GMT",
+      "etag": "\"13ca8e-5a589426ab550\"",
+      "byte_count": 1297038,
+      "sha256": "81c6705d84b022ef47ff960174950ef697e4c183017a4b2477d197419b413fe3",
+      "attempts": 1,
+      "path": "eWTSP-files/external/oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf"
+    },
+    {
+      "index": 236,
+      "url": "https://www.koreascience.or.kr/article/JAKO201428764978393.pdf",
+      "primary_country_code": "S4-D-KOREA",
+      "source_groups": [
+        "S4-D-KOREA"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-D-KOREA",
+          "country": "Korea (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "original_link": "https://www.koreascience.or.kr/article/JAKO201428764978393.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.koreascience.or.kr/article/JAKO201428764978393.pdf",
+      "final_url": "https://www.koreascience.or.kr/article/JAKO201428764978393.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "byte_count": 814661,
+      "sha256": "51f960de976b7b55888ca91a21c7de23194651e2ef6ff8132158eb14f77b215f",
+      "attempts": 1,
+      "path": "eWTSP-files/external/www.koreascience.or.kr/article/JAKO201428764978393.pdf"
+    },
+    {
+      "index": 237,
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-kr-Korea-Engl-180919.doc",
+      "primary_country_code": "S4-D-KOREA",
+      "source_groups": [
+        "S4-D-KOREA"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-D-KOREA",
+          "country": "Korea (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "original_link": "../eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-kr-Korea-Engl-180919.doc"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-kr-Korea-Engl-180919.doc",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-kr-Korea-Engl-180919.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "last_modified": "Fri, 21 Sep 2018 16:50:34 GMT",
+      "etag": "\"5ba00-5766470278a80\"",
+      "byte_count": 375296,
+      "sha256": "8465bb2570bb45b4fec20341f5a70eac0a8d0810a8bcaf30901281de52568bb3",
+      "attempts": 1,
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-kr-Korea-Engl-180919.doc"
+    }
+  ],
+  "failures": [
+    {
+      "index": 230,
+      "url": "http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf",
+      "primary_country_code": "S4-D-KOREA",
+      "source_groups": [
+        "S4-D-KOREA"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-D-KOREA",
+          "country": "Korea (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "original_link": "http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "index": 233,
+      "url": "http://jksqm.jatsxml.org/upload/pdf/jksqm-46-2-259.pdf",
+      "primary_country_code": "S4-D-KOREA",
+      "source_groups": [
+        "S4-D-KOREA"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-D-KOREA",
+          "country": "Korea (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "original_link": "http://jksqm.jatsxml.org/upload/pdf/jksqm-46-2-259.pdf"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "index": 235,
+      "url": "https://www.bioin.or.kr/InnoDS/data/upload/policy_rep/1271828055946.pdf",
+      "primary_country_code": "S4-D-KOREA",
+      "source_groups": [
+        "S4-D-KOREA"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-D-KOREA",
+          "country": "Korea (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "original_link": "https://www.bioin.or.kr/InnoDS/data/upload/policy_rep/1271828055946.pdf"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "index": 238,
+      "url": "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+      "primary_country_code": "S4-D-KOREA",
+      "source_groups": [
+        "S4-D-KOREA"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-D-KOREA",
+          "country": "Korea (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "original_link": "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf"
+        }
+      ],
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "final_url": "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+      "content_type": "text/html;charset=utf-8",
+      "attempts": 1
+    },
+    {
+      "index": 239,
+      "url": "https://www.ithub.edu.pk/technologyManagement/Chapter1-TechnologyManagement.pdf",
+      "primary_country_code": "S4-D-PAKISTAN",
+      "source_groups": [
+        "S4-D-PAKISTAN"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-D-PAKISTAN",
+          "country": "Pakistan (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Pakistan-210917.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Pakistan-210917.html",
+          "original_link": "https://www.ithub.edu.pk/technologyManagement/Chapter1-TechnologyManagement.pdf"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    }
+  ],
+  "completed_utc": "2026-11-30T01:13:39.103912+00:00",
+  "remaining": 90
+}
