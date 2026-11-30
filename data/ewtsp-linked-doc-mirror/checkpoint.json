@@ -21,7 +21,7 @@
     ".zip"
   ],
   "created_utc": "2026-11-30T00:02:45.926038+00:00",
-  "cursor": 210,
+  "cursor": 220,
   "documents": [
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
@@ -11502,7 +11502,14 @@
       "source_groups": [
         "S4-D-INDONESIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
     },
     {
       "url": "http://repositorii.urindo.ac.id/repository2/files/original/921702a2970e18d361e9dd3cf0443d96e3664cc7.pdf",
@@ -11523,7 +11530,14 @@
       "source_groups": [
         "S4-D-INDONESIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
     },
     {
       "url": "http://repository.ubaya.ac.id/4315/13/Aplikasi%20Metode%20TRIZ%20dalam%20Upaya%20Perbaikan%20Kualitas%20Layanan_2013.pdf",
@@ -11544,7 +11558,17 @@
       "source_groups": [
         "S4-D-INDONESIA"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/repository.ubaya.ac.id/4315/13/Aplikasi-Metode-TRIZ-dalam-Upaya-Perbaikan-Kualitas-Layanan_2013.pdf",
+      "requested_url": "http://repository.ubaya.ac.id/4315/13/Aplikasi%20Metode%20TRIZ%20dalam%20Upaya%20Perbaikan%20Kualitas%20Layanan_2013.pdf",
+      "final_url": "https://repository.ubaya.ac.id//4315/13/Aplikasi%20Metode%20TRIZ%20dalam%20Upaya%20Perbaikan%20Kualitas%20Layanan_2013.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 25 Oct 2017 06:21:13 GMT",
+      "etag": "dce645803f4e105d7a91894122395e6f",
+      "byte_count": 1917440,
+      "sha256": "b9f3ee6b356d7f136a91640d741b4900a75345980b445a162bb3e619ce7f12a3",
+      "attempts": 1
     },
     {
       "url": "http://repository.unsada.ac.id/635/1/PENGEMBANGAN%20PRODUK%20GANTUNGAN%20KUNCI%20%20DENGAN%20METODE%20TRIZ%20UNTUK%20MENINGKATKAN%20PENJUALAN%20PRODUK.pdf",
@@ -11565,7 +11589,13 @@
       "source_groups": [
         "S4-D-INDONESIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
+      }
     },
     {
       "url": "http://repository.wima.ac.id/5261/7/BAB%206.pdf",
@@ -11586,7 +11616,13 @@
       "source_groups": [
         "S4-D-INDONESIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno -2] Name or service not known>"
+      }
     },
     {
       "url": "http://scholar.unand.ac.id/49015/32/04.%20Daftar%20Pustaka.pdf",
@@ -11607,7 +11643,17 @@
       "source_groups": [
         "S4-D-INDONESIA"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/scholar.unand.ac.id/49015/32/04.-Daftar-Pustaka.pdf",
+      "requested_url": "http://scholar.unand.ac.id/49015/32/04.%20Daftar%20Pustaka.pdf",
+      "final_url": "http://scholar.unand.ac.id/49015/32/04.%20Daftar%20Pustaka.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 29 Jul 2019 15:56:33 GMT",
+      "etag": "0c204982a8e65ba049e7893e370f6ce2",
+      "byte_count": 199304,
+      "sha256": "11cedf2a8c6eeb7a08abc597aca9ae0e477719014880ff8eb44213df1230a1ad",
+      "attempts": 1
     },
     {
       "url": "http://www.untag-smd.ac.id/files/Perpustakaan_Digital_2/PUBLIC%20POLICY%20Public%20administration%20and%20public%20policy%20102%20Strategic%20Management%20for%20Public%20and%20Non.pdf",
@@ -11628,7 +11674,14 @@
       "source_groups": [
         "S4-D-INDONESIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
     },
     {
       "url": "https://dspace.uii.ac.id/bitstream/handle/123456789/16579/06%20daftar%20pustaka.pdf?sequence=12&isAllowed=y",
@@ -11649,7 +11702,14 @@
       "source_groups": [
         "S4-D-INDONESIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
     },
     {
       "url": "https://e-library.toyota.co.id/e-lib/repository/Lean-Six-Sigma-Approaches-in-Manufacturing-Services-and-Production.pdf",
@@ -11670,7 +11730,13 @@
       "source_groups": [
         "S4-D-INDONESIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno -2] Name or service not known>"
+      }
     },
     {
       "url": "https://eprints.umm.ac.id/61839/1/pendahuluan.pdf",
@@ -11691,7 +11757,14 @@
       "source_groups": [
         "S4-D-INDONESIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://eprints.uns.ac.id/9139/1/80812207200909511.pdf",
@@ -14202,12 +14275,12 @@
       "status": "pending"
     }
   ],
-  "updated_utc": "2026-11-30T01:02:51.862763+00:00",
+  "updated_utc": "2026-11-30T01:07:52.554312+00:00",
   "last_batch": {
-    "batch_id": "20261130T010222301850Z",
+    "batch_id": "20261130T010253992810Z",
     "processed": 10,
     "archived": 2,
     "failed": 8,
-    "remaining": 120
+    "remaining": 110
   }
 }
