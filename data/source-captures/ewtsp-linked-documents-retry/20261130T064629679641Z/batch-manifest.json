@@ -1,0 +1,109 @@
+{
+  "batch_id": "20261130T064629679641Z",
+  "started_utc": "2026-11-30T06:46:29.679675+00:00",
+  "queue_cursor_start": 70,
+  "queue_cursor_end": 80,
+  "results": [
+    {
+      "index": 148,
+      "url": "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+      "retry_utc": "2026-11-30T06:46:35.539659+00:00",
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+      "attempts": 1
+    },
+    {
+      "index": 150,
+      "url": "https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
+      "retry_utc": "2026-11-30T06:46:36.214364+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 153,
+      "url": "http://irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
+      "retry_utc": "2026-11-30T06:46:36.648506+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "index": 154,
+      "url": "https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
+      "retry_utc": "2026-11-30T06:48:10.481729+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "index": 155,
+      "url": "https://core.ac.uk/download/pdf/55624909.pdf",
+      "retry_utc": "2026-11-30T06:48:10.604515+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "index": 156,
+      "url": "https://core.ac.uk/download/pdf/82496832.pdf",
+      "retry_utc": "2026-11-30T06:48:10.632215+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "index": 159,
+      "url": "https://www.thersa.org/globalassets/triz-rsa.pptx.pdf",
+      "retry_utc": "2026-11-30T06:48:12.736990+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 161,
+      "url": "http://journals.miau.ac.ir/article_2771_1be931d1d43a83f98cd921b71d1246a7.pdf",
+      "retry_utc": "2026-11-30T06:48:13.918211+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "index": 162,
+      "url": "http://www.bosd.ir/book-summary/TRIZ.pdf",
+      "retry_utc": "2026-11-30T06:48:15.117656+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 163,
+      "url": "http://innovation.technion.ac.il/upload/_dtdfr51r6v.pdf",
+      "retry_utc": "2026-11-30T06:48:18.397312+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "completed_utc": "2026-11-30T06:48:18.397446+00:00",
+  "remaining": 92
+}
