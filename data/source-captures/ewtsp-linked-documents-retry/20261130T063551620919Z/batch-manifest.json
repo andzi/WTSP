@@ -1,0 +1,106 @@
+{
+  "batch_id": "20261130T063551620919Z",
+  "started_utc": "2026-11-30T06:35:51.620950+00:00",
+  "queue_cursor_start": 20,
+  "queue_cursor_end": 30,
+  "results": [
+    {
+      "index": 62,
+      "url": "https://gianlluisribechini.com/docs/A3SIR.pdf",
+      "retry_utc": "2026-11-30T06:35:52.044064+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 63,
+      "url": "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+      "retry_utc": "2026-11-30T06:35:52.562074+00:00",
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+      "attempts": 1
+    },
+    {
+      "index": 66,
+      "url": "http://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
+      "retry_utc": "2026-11-30T06:35:56.694443+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "index": 67,
+      "url": "https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
+      "retry_utc": "2026-11-30T06:37:30.313493+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "index": 70,
+      "url": "http://publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
+      "retry_utc": "2026-11-30T06:37:32.031034+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 72,
+      "url": "https://dtk.tankonyvtar.hu/xmlui/bitstream/handle/123456789/7577/G3_02_fejlesztes_modszertani_ismeretek.pdf?sequence=1&isAllowed=y",
+      "retry_utc": "2026-11-30T06:39:06.224170+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "index": 79,
+      "url": "http://www.improve2011.it/Full_Paper/88.pdf",
+      "retry_utc": "2026-11-30T06:40:39.584077+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "index": 81,
+      "url": "https://www.agileforinnovation.com/wp-content/uploads/2015/03/Systematic-Innovation-@-Agile-for-Innovation_2015.pdf",
+      "retry_utc": "2026-11-30T06:40:39.691834+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "index": 82,
+      "url": "https://www.esc-engineering.com/documentazione/Applicazione%20metodo%20TRIZ%20alla%20progettazione%20-%20esempio.pdf",
+      "retry_utc": "2026-11-30T06:40:40.137255+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 83,
+      "url": "https://www.polimi.it/fileadmin/_migrated/content_uploads/CV_KUCHARAVY_Dzmitry_07.pdf",
+      "retry_utc": "2026-11-30T06:40:40.637673+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "completed_utc": "2026-11-30T06:40:40.637812+00:00",
+  "remaining": 142
+}
