@@ -5,10 +5,10 @@
 - HTML files scanned: 83
 - Document-link occurrences: 1837
 - Globally unique document URLs: 330
-- Archived: 151
-- Failed: 169
-- Pending: 10
-- Last updated (UTC): 2026-11-30T02:06:55.875028+00:00
+- Archived: 158
+- Failed: 172
+- Pending: 0
+- Last updated (UTC): 2026-11-30T02:07:25.869147+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
@@ -66,10 +66,10 @@
 | Uruguay (4th-round survey) | 2 | 1 | 1 | 0 |
 | Egypt (4th-round survey) | 2 | 2 | 0 | 0 |
 | Kenya (4th-round survey) | 2 | 0 | 2 | 0 |
-| Morocco (4th-round survey) | 2 | 0 | 1 | 1 |
-| South Africa (4th-round survey) | 1 | 0 | 0 | 1 |
-| Arabic Language (4th-round survey) | 3 | 0 | 0 | 3 |
-| Spanish Language (4th-round survey) | 5 | 0 | 0 | 5 |
+| Morocco (4th-round survey) | 2 | 0 | 2 | 0 |
+| South Africa (4th-round survey) | 1 | 1 | 0 | 0 |
+| Arabic Language (4th-round survey) | 3 | 2 | 1 | 0 |
+| Spanish Language (4th-round survey) | 5 | 4 | 1 | 0 |
 
 ## Capture records
 

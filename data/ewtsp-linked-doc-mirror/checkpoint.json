@@ -21,7 +21,7 @@
     ".zip"
   ],
   "created_utc": "2026-11-30T00:02:45.926038+00:00",
-  "cursor": 320,
+  "cursor": 330,
   "documents": [
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
@@ -14903,7 +14903,14 @@
       "source_groups": [
         "S4-H-MOROCCO"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://remotevoicetechnologies.com/publications/Publications_2011_to_2018/25_AER_2018_Criteria_for_HE_Jakovljevic.pdf",
@@ -14924,7 +14931,17 @@
       "source_groups": [
         "S4-H-SOUTHAFRICA"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/remotevoicetechnologies.com/publications/Publications_2011_to_2018/25_AER_2018_Criteria_for_HE_Jakovljevic.pdf",
+      "requested_url": "https://remotevoicetechnologies.com/publications/Publications_2011_to_2018/25_AER_2018_Criteria_for_HE_Jakovljevic.pdf",
+      "final_url": "https://remotevoicetechnologies.com/publications/Publications_2011_to_2018/25_AER_2018_Criteria_for_HE_Jakovljevic.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 21 Dec 2018 16:33:58 GMT",
+      "etag": null,
+      "byte_count": 388334,
+      "sha256": "d40d06ccfa4c85f9b4fc87e29439e6e9f29892cc9c53dc657e827d497924daab",
+      "attempts": 1
     },
     {
       "url": "http://search.shamaa.org/PDF/Articles/EGJfeau/JfeauVol32No4P2Y2016/jfeau_2016-v32-n4-p2_463-539.pdf",
@@ -14945,7 +14962,17 @@
       "source_groups": [
         "S4-L-ARABICLANGUAGE"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/search.shamaa.org/PDF/Articles/EGJfeau/JfeauVol32No4P2Y2016/jfeau_2016-v32-n4-p2_463-539.pdf",
+      "requested_url": "http://search.shamaa.org/PDF/Articles/EGJfeau/JfeauVol32No4P2Y2016/jfeau_2016-v32-n4-p2_463-539.pdf",
+      "final_url": "https://search.shamaa.org:443/PDF/Articles/EGJfeau/JfeauVol32No4P2Y2016/jfeau_2016-v32-n4-p2_463-539.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 25 Jan 2018 14:59:31 GMT",
+      "etag": "W/\"11389322-1516892371000\"",
+      "byte_count": 11389322,
+      "sha256": "088300fa56d9731891519480b3584cb7137de2f89aa5e6668c14f915024af8e9",
+      "attempts": 1
     },
     {
       "url": "https://www.ahu.edu.jo/AHUJournal/Admin_Site/Articles/Images/49760049-0571-4830-be02-5b893b92609e.pdf",
@@ -14966,7 +14993,13 @@
       "source_groups": [
         "S4-L-ARABICLANGUAGE"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      }
     },
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Arabic-180922.doc",
@@ -14987,7 +15020,17 @@
       "source_groups": [
         "S4-L-ARABICLANGUAGE"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Arabic-180922.doc",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Arabic-180922.doc",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Arabic-180922.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "last_modified": "Tue, 25 Sep 2018 13:16:33 GMT",
+      "etag": "\"5a800-576b1ea22ee40\"",
+      "byte_count": 370688,
+      "sha256": "5a8002f31a8d218887aff914d3e4997415940e18c5868f71ba0a8e5f4ffd8948",
+      "attempts": 1
     },
     {
       "url": "http://somim.org.mx/memorias/memorias2009/pdfs/A1/A1_19.pdf",
@@ -15008,7 +15051,17 @@
       "source_groups": [
         "S4-L-SPANISHLANGUAGE"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/somim.org.mx/memorias/memorias2009/pdfs/A1/A1_19.pdf",
+      "requested_url": "http://somim.org.mx/memorias/memorias2009/pdfs/A1/A1_19.pdf",
+      "final_url": "http://somim.org.mx/memorias/memorias2009/pdfs/A1/A1_19.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 02 Oct 2009 18:07:50 GMT",
+      "etag": "\"4ac64176-1bdaec\"",
+      "byte_count": 1825516,
+      "sha256": "63a85d7ebdac850a73fd64e0242167cf9e17addab51f017f37ca3c469d6952f5",
+      "attempts": 1
     },
     {
       "url": "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
@@ -15029,7 +15082,14 @@
       "source_groups": [
         "S4-L-SPANISHLANGUAGE"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "http://www.laccei.org/LACCEI2005-Cartagena/Presentations/Tutorial_LeonRovira.pdf",
@@ -15050,7 +15110,17 @@
       "source_groups": [
         "S4-L-SPANISHLANGUAGE"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.laccei.org/LACCEI2005-Cartagena/Presentations/Tutorial_LeonRovira.pdf",
+      "requested_url": "http://www.laccei.org/LACCEI2005-Cartagena/Presentations/Tutorial_LeonRovira.pdf",
+      "final_url": "https://www.laccei.org:443/LACCEI2005-Cartagena/Presentations/Tutorial_LeonRovira.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Sat, 18 Mar 2023 01:35:56 GMT",
+      "etag": "\"6b8ab3-5f722b71b2f20\"",
+      "byte_count": 7047859,
+      "sha256": "e0571517f0d7abd666ca504744f005f2925474793a611e0c8233cba5ff56c20f",
+      "attempts": 1
     },
     {
       "url": "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
@@ -15071,7 +15141,17 @@
       "source_groups": [
         "S4-L-SPANISHLANGUAGE"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
+      "requested_url": "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
+      "final_url": "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 27 Oct 2016 19:31:49 GMT",
+      "etag": "\"b407a8-84b65-53fddcaf61340\"",
+      "byte_count": 543589,
+      "sha256": "6bf8f07b623534f022e245b45970f4f66fd589843b7ddf1e66e3d52c8a7ba2e5",
+      "attempts": 1
     },
     {
       "url": "https://www.uv.mx/apps/afbgcursos/Antologia%20PC%202017/Documentos/Morales,%20M.%20(2016)%20TRIZ%20%20Resumen.pdf",
@@ -15092,15 +15172,25 @@
       "source_groups": [
         "S4-L-SPANISHLANGUAGE"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.uv.mx/apps/afbgcursos/Antologia-PC-2017/Documentos/Morales-M.-2016-TRIZ-Resumen.pdf",
+      "requested_url": "https://www.uv.mx/apps/afbgcursos/Antologia%20PC%202017/Documentos/Morales,%20M.%20(2016)%20TRIZ%20%20Resumen.pdf",
+      "final_url": "https://www.uv.mx/apps/afbgcursos/Antologia%20PC%202017/Documentos/Morales,%20M.%20(2016)%20TRIZ%20%20Resumen.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 12 Aug 2019 15:18:03 GMT",
+      "etag": "\"7ccac2222151d51:0\"",
+      "byte_count": 475365,
+      "sha256": "96486622edb754460e44aef2a5e5678d9e8b25b3c06c1d7b8b3964622e12d9aa",
+      "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T02:06:55.872494+00:00",
+  "updated_utc": "2026-11-30T02:07:25.866718+00:00",
   "last_batch": {
-    "batch_id": "20261130T020141888315Z",
+    "batch_id": "20261130T020658604312Z",
     "processed": 10,
-    "archived": 4,
-    "failed": 6,
-    "remaining": 10
+    "archived": 7,
+    "failed": 3,
+    "remaining": 0
   }
 }
