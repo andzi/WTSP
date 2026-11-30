@@ -5,10 +5,10 @@
 - HTML files scanned: 83
 - Document-link occurrences: 1837
 - Globally unique document URLs: 330
-- Archived: 100
-- Failed: 100
-- Pending: 130
-- Last updated (UTC): 2026-11-30T01:02:20.216764+00:00
+- Archived: 102
+- Failed: 108
+- Pending: 120
+- Last updated (UTC): 2026-11-30T01:02:51.866140+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
@@ -43,8 +43,8 @@
 | Turkey (4th-round survey) | 12 | 7 | 5 | 0 |
 | Bangladesh (4th-round survey) | 2 | 0 | 2 | 0 |
 | Hong Kong (4th-round survey) | 7 | 4 | 3 | 0 |
-| India (4th-round survey) | 19 | 4 | 8 | 7 |
-| Indonesia (4th-round survey) | 21 | 0 | 0 | 21 |
+| India (4th-round survey) | 19 | 6 | 13 | 0 |
+| Indonesia (4th-round survey) | 21 | 0 | 3 | 18 |
 | Korea (4th-round survey) | 11 | 0 | 0 | 11 |
 | Pakistan (4th-round survey) | 1 | 0 | 0 | 1 |
 | Philippines (4th-round survey) | 2 | 0 | 0 | 2 |
