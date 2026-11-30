@@ -21,7 +21,7 @@
     ".zip"
   ],
   "created_utc": "2026-11-30T00:02:45.926038+00:00",
-  "cursor": 70,
+  "cursor": 80,
   "documents": [
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
@@ -7298,7 +7298,14 @@
       "source_groups": [
         "S4-A-HUNGARY"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "http://real.mtak.hu/93337/1/Deutsch_Hoffer_konyv.pdf",
@@ -7319,7 +7326,17 @@
       "source_groups": [
         "S4-A-HUNGARY"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/real.mtak.hu/93337/1/Deutsch_Hoffer_konyv.pdf",
+      "requested_url": "http://real.mtak.hu/93337/1/Deutsch_Hoffer_konyv.pdf",
+      "final_url": "https://real.mtak.hu/93337/1/Deutsch_Hoffer_konyv.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf; charset=binary",
+      "last_modified": "Tue, 14 May 2019 22:43:36 GMT",
+      "etag": "a9db59df3238dd7d62a1c6501903b49c",
+      "byte_count": 6311591,
+      "sha256": "52d1bca04de704e879644adc15da13975fa25d7934b38d58519fce0a11da554b",
+      "attempts": 1
     },
     {
       "url": "https://dtk.tankonyvtar.hu/xmlui/bitstream/handle/123456789/7577/G3_02_fejlesztes_modszertani_ismeretek.pdf?sequence=1&isAllowed=y",
@@ -7340,7 +7357,13 @@
       "source_groups": [
         "S4-A-HUNGARY"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
+      }
     },
     {
       "url": "https://lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf",
@@ -7361,7 +7384,17 @@
       "source_groups": [
         "S4-A-HUNGARY"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf",
+      "requested_url": "https://lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf",
+      "final_url": "https://lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 28 Feb 2020 08:20:50 GMT",
+      "etag": null,
+      "byte_count": 675590,
+      "sha256": "d934ca8ba0228fdd944c2b4f33b3d3d67f9f3d09e237ba980ae07bcfc1b5c6d3",
+      "attempts": 1
     },
     {
       "url": "http://www.irdg.ie/wp-content/uploads/2014/11/Final-IRDG-Workshop-Materials-Darrell-Mann.pdf",
@@ -7382,7 +7415,17 @@
       "source_groups": [
         "S4-A-IRELAND"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.irdg.ie/wp-content/uploads/2014/11/Final-IRDG-Workshop-Materials-Darrell-Mann.pdf",
+      "requested_url": "http://www.irdg.ie/wp-content/uploads/2014/11/Final-IRDG-Workshop-Materials-Darrell-Mann.pdf",
+      "final_url": "https://www.irdg.ie/wp-content/uploads/2014/11/Final-IRDG-Workshop-Materials-Darrell-Mann.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 23 Jul 2021 17:12:18 GMT",
+      "etag": "\"60faf872-931490\"",
+      "byte_count": 9639056,
+      "sha256": "5497cd0a7608903807bef43c94b0345156b387dad2fd69b61c97bee23a31ce26",
+      "attempts": 1
     },
     {
       "url": "https://afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf",
@@ -7403,7 +7446,17 @@
       "source_groups": [
         "S4-A-IRELAND"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf",
+      "requested_url": "https://afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf",
+      "final_url": "https://afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 16 May 2024 08:08:53 GMT",
+      "etag": "\"6645bf15-6827c\"",
+      "byte_count": 426620,
+      "sha256": "c192e599a8a50d0feba4c8bdf8a77a8070acd17bbc5ed044a495d7ab8655c842",
+      "attempts": 1
     },
     {
       "url": "https://www.ijee.ie/articles/Vol22-1/IJEE1618.pdf",
@@ -7424,7 +7477,17 @@
       "source_groups": [
         "S4-A-IRELAND"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.ijee.ie/articles/Vol22-1/IJEE1618.pdf",
+      "requested_url": "https://www.ijee.ie/articles/Vol22-1/IJEE1618.pdf",
+      "final_url": "https://www.ijee.ie/articles/Vol22-1/IJEE1618.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 03 Apr 2017 13:38:22 GMT",
+      "etag": "\"20576-54c4345db316e\"",
+      "byte_count": 132470,
+      "sha256": "2c53b40bfbfba9ccecc4a442227f956930d5cce68505f1e8210171a298d38fc7",
+      "attempts": 1
     },
     {
       "url": "https://www.ijee.ie/articles/Vol22-3/17_ijee1773.pdf",
@@ -7445,7 +7508,17 @@
       "source_groups": [
         "S4-A-IRELAND"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.ijee.ie/articles/Vol22-3/17_ijee1773.pdf",
+      "requested_url": "https://www.ijee.ie/articles/Vol22-3/17_ijee1773.pdf",
+      "final_url": "https://www.ijee.ie/articles/Vol22-3/17_ijee1773.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 03 Apr 2017 13:38:25 GMT",
+      "etag": "\"35093-54c43460b0f56\"",
+      "byte_count": 217235,
+      "sha256": "b8617d6dad96c51996b9defb9f749e2902c31e61f7f48988ff17545e67860ad4",
+      "attempts": 1
     },
     {
       "url": "https://www.leanbusinessireland.ie/includes/documents/2013%20LEAN%20EDUCATE%2001%20July%20For%20Web.pdf",
@@ -7466,7 +7539,17 @@
       "source_groups": [
         "S4-A-IRELAND"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.leanbusinessireland.ie/includes/documents/2013-LEAN-EDUCATE-01-July-For-Web.pdf",
+      "requested_url": "https://www.leanbusinessireland.ie/includes/documents/2013%20LEAN%20EDUCATE%2001%20July%20For%20Web.pdf",
+      "final_url": "https://www.leanbusinessireland.ie/includes/documents/2013%20LEAN%20EDUCATE%2001%20July%20For%20Web.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 29 May 2017 18:28:30 GMT",
+      "etag": null,
+      "byte_count": 968888,
+      "sha256": "d54fafa5a03d0e5c8e10bcc27b1a7c4bde35f31ef29550ec896790193418af1e",
+      "attempts": 1
     },
     {
       "url": "http://www.improve2011.it/Full_Paper/88.pdf",
@@ -7487,7 +7570,13 @@
       "source_groups": [
         "S4-A-ITALY"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
+      }
     },
     {
       "url": "https://flore.unifi.it/retrieve/handle/2158/436257/15520/4.pdf",
@@ -13073,12 +13162,12 @@
       "status": "pending"
     }
   ],
-  "updated_utc": "2026-11-30T00:14:47.836092+00:00",
+  "updated_utc": "2026-11-30T00:24:15.338704+00:00",
   "last_batch": {
-    "batch_id": "20261130T000953103903Z",
+    "batch_id": "20261130T001450365219Z",
     "processed": 10,
-    "archived": 6,
-    "failed": 4,
-    "remaining": 260
+    "archived": 7,
+    "failed": 3,
+    "remaining": 250
   }
 }
