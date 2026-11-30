@@ -22237,6 +22237,59 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error timed out>"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://erepository.uoeld.ac.ke/bitstream/handle/123456789/991/Bosire%20Thomas.pdf?sequence=1&isAllowed=y",
+            "method": "same_path_variant",
+            "error_type": "TimeoutError",
+            "error": "timed out"
+          },
+          {
+            "url": "http://www.erepository.uoeld.ac.ke/bitstream/handle/123456789/991/Bosire%20Thomas.pdf?sequence=1&isAllowed=y",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://erepository.uoeld.ac.ke/bitstream/handle/123456789/991/Bosire%20Thomas.pdf?sequence=1&isAllowed=y",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "url": "https://www.erepository.uoeld.ac.ke/bitstream/handle/123456789/991/Bosire%20Thomas.pdf?sequence=1&isAllowed=y",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://erepository.uoeld.ac.ke/bitstream/handle/123456789/991/Bosire%20Thomas.pdf",
+            "method": "query_removed",
+            "error_type": "TimeoutError",
+            "error": "timed out"
+          },
+          {
+            "url": "http://www.erepository.uoeld.ac.ke/bitstream/handle/123456789/991/Bosire%20Thomas.pdf",
+            "method": "query_removed",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://erepository.uoeld.ac.ke/bitstream/handle/123456789/991/Bosire%20Thomas.pdf",
+            "method": "query_removed",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "url": "https://www.erepository.uoeld.ac.ke/bitstream/handle/123456789/991/Bosire%20Thomas.pdf",
+            "method": "query_removed",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -22258,7 +22311,7 @@
       "source_groups": [
         "S4-H-KENYA"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -22270,6 +22323,73 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
+      },
+      "path": "eWTSP-files/recovered/erepository.uonbi.ac.ke/Ogot_Systematic%20creativity%20methods%20in%20engineering%20education%20a%20learning%20styles%20perspective.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/erepository.uonbi.ac.ke/Ogot_Systematic%20creativity%20methods%20in%20engineering%20education%20a%20learning%20styles%20perspective.pdf",
+        "capture_url": "https://web.archive.org/web/20240619084437id_/http://erepository.uonbi.ac.ke/bitstream/handle/11295/86473/Ogot_Systematic%20creativity%20methods%20in%20engineering%20education%20a%20learning%20styles%20perspective.pdf?sequence=2",
+        "method": "wayback:20240619084437",
+        "byte_count": 257348,
+        "sha256": "ca2111123ed5ed57d9149e4b9d2dcd060e97c07fc176d2982b0cd2439b222b5b",
+        "attempts": [
+          {
+            "url": "http://erepository.uonbi.ac.ke/bitstream/handle/11295/86473/Ogot_Systematic%20creativity%20methods%20in%20engineering%20education%20a%20learning%20styles%20perspective.pdf?sequence=2",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
+          },
+          {
+            "url": "http://www.erepository.uonbi.ac.ke/bitstream/handle/11295/86473/Ogot_Systematic%20creativity%20methods%20in%20engineering%20education%20a%20learning%20styles%20perspective.pdf?sequence=2",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://erepository.uonbi.ac.ke/bitstream/handle/11295/86473/Ogot_Systematic%20creativity%20methods%20in%20engineering%20education%20a%20learning%20styles%20perspective.pdf?sequence=2",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
+          },
+          {
+            "url": "https://www.erepository.uonbi.ac.ke/bitstream/handle/11295/86473/Ogot_Systematic%20creativity%20methods%20in%20engineering%20education%20a%20learning%20styles%20perspective.pdf?sequence=2",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://erepository.uonbi.ac.ke/bitstream/handle/11295/86473/Ogot_Systematic%20creativity%20methods%20in%20engineering%20education%20a%20learning%20styles%20perspective.pdf",
+            "method": "query_removed",
+            "error_type": "URLError",
+            "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
+          },
+          {
+            "url": "http://www.erepository.uonbi.ac.ke/bitstream/handle/11295/86473/Ogot_Systematic%20creativity%20methods%20in%20engineering%20education%20a%20learning%20styles%20perspective.pdf",
+            "method": "query_removed",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://erepository.uonbi.ac.ke/bitstream/handle/11295/86473/Ogot_Systematic%20creativity%20methods%20in%20engineering%20education%20a%20learning%20styles%20perspective.pdf",
+            "method": "query_removed",
+            "error_type": "URLError",
+            "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
+          },
+          {
+            "url": "https://www.erepository.uonbi.ac.ke/bitstream/handle/11295/86473/Ogot_Systematic%20creativity%20methods%20in%20engineering%20education%20a%20learning%20styles%20perspective.pdf",
+            "method": "query_removed",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://web.archive.org/web/20240619084437id_/http://erepository.uonbi.ac.ke/bitstream/handle/11295/86473/Ogot_Systematic%20creativity%20methods%20in%20engineering%20education%20a%20learning%20styles%20perspective.pdf?sequence=2",
+            "method": "wayback:20240619084437",
+            "http_status": 200,
+            "content_type": "application/pdf;charset=ISO-8859-1",
+            "final_url": "https://web.archive.org/web/20240619084437id_/http://erepository.uonbi.ac.ke/bitstream/handle/11295/86473/Ogot_Systematic%20creativity%20methods%20in%20engineering%20education%20a%20learning%20styles%20perspective.pdf?sequence=2",
+            "byte_count": 257348
+          }
+        ]
       }
     },
     {
@@ -22305,6 +22425,47 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://ensa.uit.ac.ma/icoa2019/Technical_Program.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://www.ensa.uit.ac.ma/icoa2019/Technical_Program.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://ensa.uit.ac.ma/icoa2019/Technical_Program.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.ensa.uit.ac.ma/icoa2019/Technical_Program.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://web.archive.org/web/20220630044856id_/https://ensa.uit.ac.ma/icoa2019/Technical_Program.pdf",
+            "method": "wayback:20220630044856",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://web.archive.org/web/20190711010155id_/https://ensa.uit.ac.ma/icoa2019/Technical_Program.pdf",
+            "method": "wayback:20190711010155",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          }
+        ]
       }
     },
     {
@@ -22340,6 +22501,35 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://www.fst-usmba.ac.ma/framework/uploads/2019/04/Avis-de-soutenance-NABDI.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://fst-usmba.ac.ma/framework/uploads/2019/04/Avis-de-soutenance-NABDI.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.fst-usmba.ac.ma/framework/uploads/2019/04/Avis-de-soutenance-NABDI.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://fst-usmba.ac.ma/framework/uploads/2019/04/Avis-de-soutenance-NABDI.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          }
+        ]
       }
     },
     {
@@ -22435,6 +22625,35 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://www.ahu.edu.jo/AHUJournal/Admin_Site/Articles/Images/49760049-0571-4830-be02-5b893b92609e.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "url": "https://ahu.edu.jo/AHUJournal/Admin_Site/Articles/Images/49760049-0571-4830-be02-5b893b92609e.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "url": "http://www.ahu.edu.jo/AHUJournal/Admin_Site/Articles/Images/49760049-0571-4830-be02-5b893b92609e.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "http://ahu.edu.jo/AHUJournal/Admin_Site/Articles/Images/49760049-0571-4830-be02-5b893b92609e.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          }
+        ]
       }
     },
     {
@@ -22628,7 +22847,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T18:49:32.959326+00:00",
+  "updated_utc": "2026-11-30T18:56:56.709552+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
