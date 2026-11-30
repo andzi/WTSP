@@ -7884,7 +7884,7 @@
       "source_groups": [
         "S4-A-GERMANY"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -7898,6 +7898,49 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "path": "eWTSP-files/recovered/gianlluisribechini.com/A3SIR.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/gianlluisribechini.com/A3SIR.pdf",
+        "capture_url": "https://web.archive.org/web/20260419211643id_/https://gianlluisribechini.com/docs/A3SIR.pdf",
+        "method": "wayback:20260419211643",
+        "byte_count": 2742857,
+        "sha256": "3cb56977f1e76bcd7d0fc9df749b8be86455c49d38173a8b096547d17d680ed3",
+        "attempts": [
+          {
+            "url": "https://gianlluisribechini.com/docs/A3SIR.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://www.gianlluisribechini.com/docs/A3SIR.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://gianlluisribechini.com/docs/A3SIR.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.gianlluisribechini.com/docs/A3SIR.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://web.archive.org/web/20260419211643id_/https://gianlluisribechini.com/docs/A3SIR.pdf",
+            "method": "wayback:20260419211643",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20260419211643id_/https://gianlluisribechini.com/docs/A3SIR.pdf",
+            "byte_count": 2742857
+          }
+        ]
       }
     },
     {
@@ -7933,6 +7976,39 @@
         "content_type": "text/html; charset=utf-8",
         "final_url": "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
         "attempts": 1
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "final_url": "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+            "byte_count": 7414
+          },
+          {
+            "url": "https://www.opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.opus4.kobv.de'. (_ssl.c:1147)>"
+          },
+          {
+            "url": "http://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "final_url": "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+            "byte_count": 7415
+          },
+          {
+            "url": "http://www.opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          }
+        ]
       }
     },
     {
@@ -8016,7 +8092,7 @@
       "source_groups": [
         "S4-A-GREECE"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -8028,6 +8104,37 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      "path": "eWTSP-files/recovered/mbatqm.unipi.gr/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/mbatqm.unipi.gr/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
+        "capture_url": "https://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
+        "method": "same_path_variant",
+        "byte_count": 464517,
+        "sha256": "a400aa60e2825195e3702cbfd5084ce5172b4d35b065ac0cf1ebb6bbae0121cc",
+        "attempts": [
+          {
+            "url": "http://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://www.mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
+            "byte_count": 464517
+          }
+        ]
       }
     },
     {
@@ -8061,6 +8168,41 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error timed out>"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://www.ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "http://www.ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://web.archive.org/web/20240623124338id_/https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
+            "method": "wayback:20240623124338",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          }
+        ]
       }
     },
     {
@@ -8158,6 +8300,35 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'publikaciotar.repozitorium.uni-bge.hu'. (_ssl.c:1147)>"
+          },
+          {
+            "url": "https://www.publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -17027,7 +17198,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T16:23:43.787178+00:00",
+  "updated_utc": "2026-11-30T16:29:34.259853+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,

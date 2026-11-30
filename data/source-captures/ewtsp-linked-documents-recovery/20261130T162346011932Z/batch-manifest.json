@@ -1,0 +1,239 @@
+{
+  "batch_id": "20261130T162346011932Z",
+  "started_utc": "2026-11-30T16:23:46.011959+00:00",
+  "cursor_start": 20,
+  "cursor_end": 25,
+  "results": [
+    {
+      "index": 62,
+      "original_url": "https://gianlluisribechini.com/docs/A3SIR.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-A-GERMANY",
+          "country": "Germany (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Germany-210512.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Germany-210512.html",
+          "original_link": "https://gianlluisribechini.com/docs/A3SIR.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:24:03.603199+00:00",
+      "status": "archived",
+      "path": "eWTSP-files/recovered/gianlluisribechini.com/A3SIR.pdf",
+      "capture_url": "https://web.archive.org/web/20260419211643id_/https://gianlluisribechini.com/docs/A3SIR.pdf",
+      "method": "wayback:20260419211643",
+      "byte_count": 2742857,
+      "sha256": "3cb56977f1e76bcd7d0fc9df749b8be86455c49d38173a8b096547d17d680ed3",
+      "attempts": [
+        {
+          "url": "https://gianlluisribechini.com/docs/A3SIR.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.gianlluisribechini.com/docs/A3SIR.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "http://gianlluisribechini.com/docs/A3SIR.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "http://www.gianlluisribechini.com/docs/A3SIR.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://web.archive.org/web/20260419211643id_/https://gianlluisribechini.com/docs/A3SIR.pdf",
+          "method": "wayback:20260419211643",
+          "http_status": 200,
+          "content_type": "application/pdf",
+          "final_url": "https://web.archive.org/web/20260419211643id_/https://gianlluisribechini.com/docs/A3SIR.pdf",
+          "byte_count": 2742857
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "original_url": "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-A-GERMANY",
+          "country": "Germany (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Germany-210512.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Germany-210512.html",
+          "original_link": "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:24:17.585591+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+          "byte_count": 7414
+        },
+        {
+          "url": "https://www.opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.opus4.kobv.de'. (_ssl.c:1147)>"
+        },
+        {
+          "url": "http://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+          "byte_count": 7415
+        },
+        {
+          "url": "http://www.opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "original_url": "http://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-A-GREECE",
+          "country": "Greece (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Greece-210908.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Greece-210908.html",
+          "original_link": "http://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:25:50.654096+00:00",
+      "status": "archived",
+      "path": "eWTSP-files/recovered/mbatqm.unipi.gr/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
+      "capture_url": "https://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
+      "method": "same_path_variant",
+      "byte_count": 464517,
+      "sha256": "a400aa60e2825195e3702cbfd5084ce5172b4d35b065ac0cf1ebb6bbae0121cc",
+      "attempts": [
+        {
+          "url": "http://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "http://www.mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "application/pdf",
+          "final_url": "https://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
+          "byte_count": 464517
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "original_url": "https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-A-GREECE",
+          "country": "Greece (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Greece-210908.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Greece-210908.html",
+          "original_link": "https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:28:42.327851+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://www.ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "http://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "http://www.ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://web.archive.org/web/20240623124338id_/https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
+          "method": "wayback:20240623124338",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "original_url": "http://publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-A-HUNGARY",
+          "country": "Hungary (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Hungary-210911.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Hungary-210911.html",
+          "original_link": "http://publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:29:34.258850+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "http://publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "http://www.publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'publikaciotar.repozitorium.uni-bge.hu'. (_ssl.c:1147)>"
+        },
+        {
+          "url": "https://www.publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        }
+      ]
+    }
+  ],
+  "completed_utc": "2026-11-30T16:29:34.259037+00:00",
+  "remaining": 146
+}
