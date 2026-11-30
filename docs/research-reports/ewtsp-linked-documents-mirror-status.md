@@ -5,10 +5,10 @@
 - HTML files scanned: 83
 - Document-link occurrences: 1837
 - Globally unique document URLs: 330
-- Archived: 147
-- Failed: 163
-- Pending: 20
-- Last updated (UTC): 2026-11-30T02:01:39.335028+00:00
+- Archived: 151
+- Failed: 169
+- Pending: 10
+- Last updated (UTC): 2026-11-30T02:06:55.875028+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
@@ -61,12 +61,12 @@
 | Brazil (4th-round survey) | 12 | 8 | 4 | 0 |
 | Colombia (4th-round survey) | 2 | 0 | 2 | 0 |
 | Costa Rica (4th-round survey) | 4 | 1 | 3 | 0 |
-| Mexico (4th-round survey) | 20 | 7 | 12 | 1 |
-| Nicaragua (4th-round survey) | 2 | 0 | 0 | 2 |
-| Uruguay (4th-round survey) | 2 | 0 | 0 | 2 |
-| Egypt (4th-round survey) | 2 | 0 | 0 | 2 |
-| Kenya (4th-round survey) | 2 | 0 | 0 | 2 |
-| Morocco (4th-round survey) | 2 | 0 | 0 | 2 |
+| Mexico (4th-round survey) | 20 | 8 | 12 | 0 |
+| Nicaragua (4th-round survey) | 2 | 0 | 2 | 0 |
+| Uruguay (4th-round survey) | 2 | 1 | 1 | 0 |
+| Egypt (4th-round survey) | 2 | 2 | 0 | 0 |
+| Kenya (4th-round survey) | 2 | 0 | 2 | 0 |
+| Morocco (4th-round survey) | 2 | 0 | 1 | 1 |
 | South Africa (4th-round survey) | 1 | 0 | 0 | 1 |
 | Arabic Language (4th-round survey) | 3 | 0 | 0 | 3 |
 | Spanish Language (4th-round survey) | 5 | 0 | 0 | 5 |

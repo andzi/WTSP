@@ -1,0 +1,253 @@
+{
+  "batch_id": "20261130T020141888315Z",
+  "started_utc": "2026-11-30T02:01:41.888407+00:00",
+  "cursor_start": 310,
+  "cursor_end": 320,
+  "files": [
+    {
+      "index": 310,
+      "url": "https://www.uaeh.edu.mx/investigacion/icbi/LI_SisIntDist/Virgilio_Lopez/Revista_Unam.pdf",
+      "primary_country_code": "S4-G-MEXICO",
+      "source_groups": [
+        "S4-G-MEXICO"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-G-MEXICO",
+          "country": "Mexico (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Mexico-210829.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Mexico-210829.html",
+          "original_link": "https://www.uaeh.edu.mx/investigacion/icbi/LI_SisIntDist/Virgilio_Lopez/Revista_Unam.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.uaeh.edu.mx/investigacion/icbi/LI_SisIntDist/Virgilio_Lopez/Revista_Unam.pdf",
+      "final_url": "https://www.uaeh.edu.mx/investigacion/icbi/LI_SisIntDist/Virgilio_Lopez/Revista_Unam.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 21 Dec 2022 06:35:55 GMT",
+      "etag": null,
+      "byte_count": 6865535,
+      "sha256": "6e102110b8258ade39320e1d48bb597cbac7a5e9103adb6fdc1db2e27877f9b1",
+      "attempts": 1,
+      "path": "eWTSP-files/external/www.uaeh.edu.mx/investigacion/icbi/LI_SisIntDist/Virgilio_Lopez/Revista_Unam.pdf"
+    },
+    {
+      "index": 314,
+      "url": "http://www.emprenur.edu.uy/sites/default/files/publicaciones/small_plan_de_negocios_para_emprendedores_cc_by-sa_3.0.pdf",
+      "primary_country_code": "S4-G-URUGUAY",
+      "source_groups": [
+        "S4-G-URUGUAY"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-G-URUGUAY",
+          "country": "Uruguay (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Uruguay-211105.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Uruguay-211105.html",
+          "original_link": "http://www.emprenur.edu.uy/sites/default/files/publicaciones/small_plan_de_negocios_para_emprendedores_cc_by-sa_3.0.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "http://www.emprenur.edu.uy/sites/default/files/publicaciones/small_plan_de_negocios_para_emprendedores_cc_by-sa_3.0.pdf",
+      "final_url": "http://www.emprenur.edu.uy/sites/default/files/publicaciones/small_plan_de_negocios_para_emprendedores_cc_by-sa_3.0.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 09 May 2014 16:51:43 GMT",
+      "etag": "\"153b62-4f8fa6989e5c0\"",
+      "byte_count": 1391458,
+      "sha256": "4ff5ee3765d507939e948a9276f3b2f8d456325175f8a38711147bf658649a31",
+      "attempts": 1,
+      "path": "eWTSP-files/external/www.emprenur.edu.uy/sites/default/files/publicaciones/small_plan_de_negocios_para_emprendedores_cc_by-sa_3.0.pdf"
+    },
+    {
+      "index": 315,
+      "url": "https://bu.edu.eg/portal/uploads/Education/Methodology/2204/publications/Al-Azab%20Mohammad%20Al-Azab%20Zahran_dr%20(4).docx",
+      "primary_country_code": "S4-H-EGYPT",
+      "source_groups": [
+        "S4-H-EGYPT"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-H-EGYPT",
+          "country": "Egypt (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Egypt-211112.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Egypt-211112.html",
+          "original_link": "https://bu.edu.eg/portal/uploads/Education/Methodology/2204/publications/Al-Azab%20Mohammad%20Al-Azab%20Zahran_dr%20(4).docx"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://bu.edu.eg/portal/uploads/Education/Methodology/2204/publications/Al-Azab%20Mohammad%20Al-Azab%20Zahran_dr%20(4).docx",
+      "final_url": "https://bu.edu.eg/portal/uploads/Education/Methodology/2204/publications/Al-Azab%20Mohammad%20Al-Azab%20Zahran_dr%20(4).docx",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "last_modified": "Thu, 11 Jun 2015 20:48:51 GMT",
+      "etag": null,
+      "byte_count": 2496062,
+      "sha256": "8b819d0f1af651b21a8fcb4f45d4838fb4ba4d073654b82c65475e1737f3d290",
+      "attempts": 1,
+      "path": "eWTSP-files/external/bu.edu.eg/portal/uploads/Education/Methodology/2204/publications/Al-Azab-Mohammad-Al-Azab-Zahran_dr-4-.docx"
+    },
+    {
+      "index": 316,
+      "url": "https://kenanaonline.com/files/0021/21678/%D8%AD%D9%84%20%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%A8%D8%AF%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%AA%D8%B1%D9%8A%D8%B2.doc",
+      "primary_country_code": "S4-H-EGYPT",
+      "source_groups": [
+        "S4-H-EGYPT"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-H-EGYPT",
+          "country": "Egypt (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Egypt-211112.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Egypt-211112.html",
+          "original_link": "https://kenanaonline.com/files/0021/21678/%D8%AD%D9%84%20%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%A8%D8%AF%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%AA%D8%B1%D9%8A%D8%B2.doc"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://kenanaonline.com/files/0021/21678/%D8%AD%D9%84%20%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%A8%D8%AF%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%AA%D8%B1%D9%8A%D8%B2.doc",
+      "final_url": "https://kenanaonline.com/files/0021/21678/%D8%AD%D9%84%20%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%A8%D8%AF%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%AA%D8%B1%D9%8A%D8%B2.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "last_modified": "Thu, 06 Jan 2011 13:56:28 GMT",
+      "etag": null,
+      "byte_count": 249939,
+      "sha256": "ebac808df1b5f59a219cca7829a69ea13d8a0453eb747e57b5250e9f163f36db",
+      "attempts": 1,
+      "path": "eWTSP-files/external/kenanaonline.com/files/0021/21678/doc.bin"
+    }
+  ],
+  "failures": [
+    {
+      "index": 311,
+      "url": "http://funica.org.ni/index/images/pdf/Convocatoria%20Premio%202017%20mayo.pdf",
+      "primary_country_code": "S4-G-NICARAGUA",
+      "source_groups": [
+        "S4-G-NICARAGUA"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-G-NICARAGUA",
+          "country": "Nicaragua (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Nicaragua-211109.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Nicaragua-211109.html",
+          "original_link": "http://funica.org.ni/index/images/pdf/Convocatoria%20Premio%202017%20mayo.pdf"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "index": 312,
+      "url": "https://www.ucn.edu.ni/wp-content/uploads/2021/04/Evgeny-Zolotarev-dissertation-2020-11-07.pdf",
+      "primary_country_code": "S4-G-NICARAGUA",
+      "source_groups": [
+        "S4-G-NICARAGUA"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-G-NICARAGUA",
+          "country": "Nicaragua (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Nicaragua-211109.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Nicaragua-211109.html",
+          "original_link": "https://www.ucn.edu.ni/wp-content/uploads/2021/04/Evgeny-Zolotarev-dissertation-2020-11-07.pdf"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 313,
+      "url": "http://revistaderecho.um.edu.uy/wp-content/uploads/2012/12/Rodr%C3%83%C2%ADguez-Arana-Etica-politica-y-urbanismo.pdf",
+      "primary_country_code": "S4-G-URUGUAY",
+      "source_groups": [
+        "S4-G-URUGUAY"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-G-URUGUAY",
+          "country": "Uruguay (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Uruguay-211105.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Uruguay-211105.html",
+          "original_link": "http://revistaderecho.um.edu.uy/wp-content/uploads/2012/12/Rodr%C3%83%C2%ADguez-Arana-Etica-politica-y-urbanismo.pdf"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 317,
+      "url": "http://erepository.uoeld.ac.ke/bitstream/handle/123456789/991/Bosire%20Thomas.pdf?sequence=1&isAllowed=y",
+      "primary_country_code": "S4-H-KENYA",
+      "source_groups": [
+        "S4-H-KENYA"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-H-KENYA",
+          "country": "Kenya (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Kenya-211114.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Kenya-211114.html",
+          "original_link": "http://erepository.uoeld.ac.ke/bitstream/handle/123456789/991/Bosire%20Thomas.pdf?sequence=1&isAllowed=y"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "TimeoutError",
+      "error": "timed out"
+    },
+    {
+      "index": 318,
+      "url": "http://erepository.uonbi.ac.ke/bitstream/handle/11295/86473/Ogot_Systematic%20creativity%20methods%20in%20engineering%20education%20a%20learning%20styles%20perspective.pdf?sequence=2",
+      "primary_country_code": "S4-H-KENYA",
+      "source_groups": [
+        "S4-H-KENYA"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-H-KENYA",
+          "country": "Kenya (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Kenya-211114.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Kenya-211114.html",
+          "original_link": "http://erepository.uonbi.ac.ke/bitstream/handle/11295/86473/Ogot_Systematic%20creativity%20methods%20in%20engineering%20education%20a%20learning%20styles%20perspective.pdf?sequence=2"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
+    },
+    {
+      "index": 319,
+      "url": "https://ensa.uit.ac.ma/icoa2019/Technical_Program.pdf",
+      "primary_country_code": "S4-H-MOROCCO",
+      "source_groups": [
+        "S4-H-MOROCCO"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-H-MOROCCO",
+          "country": "Morocco (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Morocco-211111.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Morocco-211111.html",
+          "original_link": "https://ensa.uit.ac.ma/icoa2019/Technical_Program.pdf"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "completed_utc": "2026-11-30T02:06:55.872513+00:00",
+  "remaining": 10
+}
