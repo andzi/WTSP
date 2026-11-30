@@ -1,0 +1,323 @@
+{
+  "batch_id": "20261130T182631518439Z",
+  "started_utc": "2026-11-30T18:26:31.518465+00:00",
+  "cursor_start": 140,
+  "cursor_end": 145,
+  "results": [
+    {
+      "index": 272,
+      "original_url": "https://repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf?sequence=1&isAllowed=y",
+      "source_references": [
+        {
+          "country_code": "S4-G-BOLIVIA",
+          "country": "Bolivia (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Bolivia-211103.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Bolivia-211103.html",
+          "original_link": "https://repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf?sequence=1&isAllowed=y"
+        }
+      ],
+      "recovery_utc": "2026-11-30T18:29:38.612640+00:00",
+      "status": "archived",
+      "path": "eWTSP-files/recovered/repositorio.umsa.bo/C149.pdf",
+      "capture_url": "https://web.archive.org/web/20240623220236id_/https://repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf?sequence=1&isAllowed=y",
+      "method": "wayback:20240623220236",
+      "byte_count": 1568693,
+      "sha256": "4e3a7ae0722c2d30ac78917ec1cf4b3766ebd28bee4de96c933c2b6d48f3d2a7",
+      "attempts": [
+        {
+          "url": "https://repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf?sequence=1&isAllowed=y",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://www.repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf?sequence=1&isAllowed=y",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "http://repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf?sequence=1&isAllowed=y",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "http://www.repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf?sequence=1&isAllowed=y",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf",
+          "method": "query_removed",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://www.repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf",
+          "method": "query_removed",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "http://repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf",
+          "method": "query_removed",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "http://www.repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf",
+          "method": "query_removed",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://web.archive.org/web/20240623220236id_/https://repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf?sequence=1&isAllowed=y",
+          "method": "wayback:20240623220236",
+          "http_status": 200,
+          "content_type": "application/pdf;charset=ISO-8859-1",
+          "final_url": "https://web.archive.org/web/20240623220236id_/https://repositorio.umsa.bo/bitstream/handle/123456789/2527/C149.pdf?sequence=1&isAllowed=y",
+          "byte_count": 1568693
+        }
+      ]
+    },
+    {
+      "index": 274,
+      "original_url": "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-G-BRAZIL",
+          "country": "Brazil (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "original_link": "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf"
+        },
+        {
+          "country_code": "S4-L-PORTUGUESELANGUAGE",
+          "country": "Portuguese Language (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "original_link": "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T18:29:46.531460+00:00",
+      "status": "archived",
+      "path": "eWTSP-files/recovered/www.advancesincleanerproduction.net/possebom_et_al_work.pdf",
+      "capture_url": "https://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
+      "method": "same_path_variant",
+      "byte_count": 593694,
+      "sha256": "ba3aa91627c865573b854de02acb01397c58acd39ff1075b435577fcfbff434e",
+      "attempts": [
+        {
+          "url": "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html",
+          "final_url": "https://advancesincleanerproduction.net/",
+          "byte_count": 23976
+        },
+        {
+          "url": "http://advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html",
+          "final_url": "https://advancesincleanerproduction.net/",
+          "byte_count": 23976
+        },
+        {
+          "url": "https://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "application/pdf",
+          "final_url": "https://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
+          "byte_count": 593694
+        }
+      ]
+    },
+    {
+      "index": 276,
+      "original_url": "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-G-BRAZIL",
+          "country": "Brazil (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "original_link": "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf"
+        },
+        {
+          "country_code": "S4-L-PORTUGUESELANGUAGE",
+          "country": "Portuguese Language (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "original_link": "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T18:30:46.119310+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+          "byte_count": 203991
+        },
+        {
+          "url": "http://utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+          "byte_count": 203991
+        },
+        {
+          "url": "https://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+          "byte_count": 203991
+        },
+        {
+          "url": "https://utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+          "byte_count": 203991
+        },
+        {
+          "url": "https://web.archive.org/web/20220523203925id_/http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+          "method": "wayback:20220523203925",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        }
+      ]
+    },
+    {
+      "index": 277,
+      "original_url": "https://core.ac.uk/download/pdf/157629615.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-G-BRAZIL",
+          "country": "Brazil (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "original_link": "https://core.ac.uk/download/pdf/157629615.pdf"
+        },
+        {
+          "country_code": "S4-L-PORTUGUESELANGUAGE",
+          "country": "Portuguese Language (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "original_link": "https://core.ac.uk/download/pdf/157629615.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T18:31:32.159602+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "https://core.ac.uk/download/pdf/157629615.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.core.ac.uk/download/pdf/157629615.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "http://core.ac.uk/download/pdf/157629615.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "http://www.core.ac.uk/download/pdf/157629615.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "index": 279,
+      "original_url": "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
+      "source_references": [
+        {
+          "country_code": "S4-G-BRAZIL",
+          "country": "Brazil (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "original_link": "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y"
+        },
+        {
+          "country_code": "S4-L-PORTUGUESELANGUAGE",
+          "country": "Portuguese Language (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "original_link": "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y"
+        }
+      ],
+      "recovery_utc": "2026-11-30T18:35:20.646180+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://www.repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "http://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "http://www.repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf",
+          "method": "query_removed",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://www.repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf",
+          "method": "query_removed",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "http://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf",
+          "method": "query_removed",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "http://www.repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf",
+          "method": "query_removed",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        }
+      ]
+    }
+  ],
+  "completed_utc": "2026-11-30T18:35:20.646361+00:00",
+  "remaining": 26
+}
