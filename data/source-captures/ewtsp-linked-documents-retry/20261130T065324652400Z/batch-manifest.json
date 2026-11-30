@@ -1,0 +1,108 @@
+{
+  "batch_id": "20261130T065324652400Z",
+  "started_utc": "2026-11-30T06:53:24.652425+00:00",
+  "queue_cursor_start": 90,
+  "queue_cursor_end": 100,
+  "results": [
+    {
+      "index": 182,
+      "url": "http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
+      "retry_utc": "2026-11-30T06:53:25.339635+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 185,
+      "url": "https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
+      "retry_utc": "2026-11-30T06:53:33.730770+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 500,
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "index": 190,
+      "url": "http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
+      "retry_utc": "2026-11-30T06:53:35.538472+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 191,
+      "url": "http://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
+      "retry_utc": "2026-11-30T06:53:43.568792+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "URLError",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'nopr.niscair.res.in'. (_ssl.c:1147)>"
+    },
+    {
+      "index": 192,
+      "url": "http://sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf",
+      "retry_utc": "2026-11-30T06:53:44.295706+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 193,
+      "url": "http://www.cce.iisc.ernet.in/ihb-ad-2020.pdf",
+      "retry_utc": "2026-11-30T06:53:48.971344+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "index": 195,
+      "url": "http://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015",
+      "retry_utc": "2026-11-30T06:53:49.634847+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 196,
+      "url": "http://www.nits.ac.in/departments/mech/syllabus/Course_MTech_CAD_CAM_and_Automation.pdf",
+      "retry_utc": "2026-11-30T06:53:51.873871+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 197,
+      "url": "https://cpdm.iisc.ac.in/cpdm/ideaslab/paper_scans/UID_38.pdf",
+      "retry_utc": "2026-11-30T06:53:56.880455+00:00",
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://dm.iisc.ac.in/dm/",
+      "attempts": 1
+    },
+    {
+      "index": 199,
+      "url": "https://gateway.edu.in/gsb/pdf/MOI.pdf",
+      "retry_utc": "2026-11-30T06:53:57.125858+00:00",
+      "status": "unexpected_html_response",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://gateway.edu.in/",
+      "attempts": 1
+    }
+  ],
+  "completed_utc": "2026-11-30T06:53:57.126002+00:00",
+  "remaining": 72
+}
