@@ -21,7 +21,7 @@
     ".zip"
   ],
   "created_utc": "2026-11-30T00:02:45.926038+00:00",
-  "cursor": 180,
+  "cursor": 190,
   "documents": [
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
@@ -10638,7 +10638,14 @@
       "source_groups": [
         "S4-D-BANGLADESH"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "http://hkqaa.org/cmsimg/Training/M513_08(1).pdf",
@@ -10659,7 +10666,13 @@
       "source_groups": [
         "S4-D-HONGKONG"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno -5] No address associated with hostname>"
+      }
     },
     {
       "url": "http://www.cintec.cuhk.edu.hk/2007-08_Career%20Talks/HKPC_Recruitment_Talk.pdf",
@@ -10680,7 +10693,14 @@
       "source_groups": [
         "S4-D-HONGKONG"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "http://www.hkqaa.org/cmsimg/Training/TRIZ_v2.pdf",
@@ -10701,7 +10721,17 @@
       "source_groups": [
         "S4-D-HONGKONG"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.hkqaa.org/cmsimg/Training/TRIZ_v2.pdf",
+      "requested_url": "http://www.hkqaa.org/cmsimg/Training/TRIZ_v2.pdf",
+      "final_url": "https://www.hkqaa.org/cmsimg/Training/TRIZ_v2.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 03 Oct 2024 04:13:56 GMT",
+      "etag": "\"2a9a1980af9b5b68c9e9e7c5a9db1a9c\"",
+      "byte_count": 500135,
+      "sha256": "8b1a12a79b13602283f4612899d70011827b116ca7051daf51cb22380420b745",
+      "attempts": 1
     },
     {
       "url": "http://www.hksq.org/01-Nov-2013-HKSQ-Talk-on-TRIZ.pdf",
@@ -10722,7 +10752,17 @@
       "source_groups": [
         "S4-D-HONGKONG"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.hksq.org/01-Nov-2013-HKSQ-Talk-on-TRIZ.pdf",
+      "requested_url": "http://www.hksq.org/01-Nov-2013-HKSQ-Talk-on-TRIZ.pdf",
+      "final_url": "https://www.hksq.org/01-Nov-2013-HKSQ-Talk-on-TRIZ.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 09 Oct 2020 19:34:44 GMT",
+      "etag": null,
+      "byte_count": 2733345,
+      "sha256": "3cf13bce8cb86b9ae5533c570e24b335efb3b841a1ad144de52dc6b0e4e0c81e",
+      "attempts": 1
     },
     {
       "url": "https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
@@ -10743,7 +10783,14 @@
       "source_groups": [
         "S4-D-HONGKONG"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 500,
+        "error": "HTTP Error 500: Internal Server Error"
+      }
     },
     {
       "url": "https://theses.lib.polyu.edu.hk/bitstream/200/9681/1/991022168758603411.pdf",
@@ -10764,7 +10811,17 @@
       "source_groups": [
         "S4-D-HONGKONG"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/theses.lib.polyu.edu.hk/bitstream/200/9681/1/991022168758603411.pdf",
+      "requested_url": "https://theses.lib.polyu.edu.hk/bitstream/200/9681/1/991022168758603411.pdf",
+      "final_url": "https://theses.lib.polyu.edu.hk/bitstream/200/9681/1/991022168758603411.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 09 Aug 2021 05:52:12 GMT",
+      "etag": null,
+      "byte_count": 3727565,
+      "sha256": "46275cc8c2c79969f13b5f1e1114e64ca597091de4b9a74d002b74fd5538d57a",
+      "attempts": 1
     },
     {
       "url": "https://www.hkpc.org/images/stories/reports/AR0304.pdf",
@@ -10785,7 +10842,17 @@
       "source_groups": [
         "S4-D-HONGKONG"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.hkpc.org/images/stories/reports/AR0304.pdf",
+      "requested_url": "https://www.hkpc.org/images/stories/reports/AR0304.pdf",
+      "final_url": "https://www.hkpc.org/images/stories/reports/AR0304.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 26 Sep 2024 08:00:51 GMT",
+      "etag": "\"114875c-623012321924a\"",
+      "byte_count": 18122588,
+      "sha256": "2c7c98d5ecaebb160b84fffa5f571285b7a21bcca0d7ca39f4e2b685d32cf16b",
+      "attempts": 1
     },
     {
       "url": "http://aissmscoe.com/wp-content/uploads/2017/04/SHW-new-Faculty-Profiles-for-college-Website-1.pdf",
@@ -10806,7 +10873,17 @@
       "source_groups": [
         "S4-D-INDIA"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/aissmscoe.com/wp-content/uploads/2017/04/SHW-new-Faculty-Profiles-for-college-Website-1.pdf",
+      "requested_url": "http://aissmscoe.com/wp-content/uploads/2017/04/SHW-new-Faculty-Profiles-for-college-Website-1.pdf",
+      "final_url": "https://aissmscoe.com/wp-content/uploads/2017/04/SHW-new-Faculty-Profiles-for-college-Website-1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 20 Feb 2019 10:08:27 GMT",
+      "etag": "\"23af4-5c6d271b-44d223edc37a23b;;;\"",
+      "byte_count": 146164,
+      "sha256": "a3c54b274caff9e0054f501419e3894814f436861157a273d19734139c6b67ce",
+      "attempts": 1
     },
     {
       "url": "http://ijiset.com/vol2/v2s1/IJISET_V2_I1_75.pdf",
@@ -10827,7 +10904,17 @@
       "source_groups": [
         "S4-D-INDIA"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/ijiset.com/vol2/v2s1/IJISET_V2_I1_75.pdf",
+      "requested_url": "http://ijiset.com/vol2/v2s1/IJISET_V2_I1_75.pdf",
+      "final_url": "https://ijiset.com/vol2/v2s1/IJISET_V2_I1_75.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Sun, 01 Feb 2015 01:56:07 GMT",
+      "etag": null,
+      "byte_count": 106707,
+      "sha256": "803f2d7c0a95124ca44502e93134048919f0a12304920ab0b341623b4db73be0",
+      "attempts": 1
     },
     {
       "url": "http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
@@ -13968,12 +14055,12 @@
       "status": "pending"
     }
   ],
-  "updated_utc": "2026-11-30T01:01:00.644487+00:00",
+  "updated_utc": "2026-11-30T01:01:44.132411+00:00",
   "last_batch": {
-    "batch_id": "20261130T005107975709Z",
+    "batch_id": "20261130T010107503115Z",
     "processed": 10,
     "archived": 6,
     "failed": 4,
-    "remaining": 150
+    "remaining": 140
   }
 }
