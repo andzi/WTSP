@@ -1,0 +1,278 @@
+{
+  "batch_id": "20261130T172747336738Z",
+  "started_utc": "2026-11-30T17:27:47.336767+00:00",
+  "cursor_start": 85,
+  "cursor_end": 90,
+  "results": [
+    {
+      "index": 175,
+      "original_url": "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
+      "source_references": [
+        {
+          "country_code": "S4-C-TURKEY",
+          "country": "Turkey (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-C-Turkey-210723.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-C-Turkey-210723.html",
+          "original_link": "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y"
+        }
+      ],
+      "recovery_utc": "2026-11-30T17:27:55.831434+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -5] No address associated with hostname>"
+        },
+        {
+          "url": "http://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "http://www.openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -5] No address associated with hostname>"
+        },
+        {
+          "url": "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf",
+          "method": "query_removed",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf",
+          "method": "query_removed",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -5] No address associated with hostname>"
+        },
+        {
+          "url": "http://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf",
+          "method": "query_removed",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "http://www.openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf",
+          "method": "query_removed",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -5] No address associated with hostname>"
+        }
+      ]
+    },
+    {
+      "index": 178,
+      "original_url": "https://www.roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-C-TURKEY",
+          "country": "Turkey (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-C-Turkey-210723.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-C-Turkey-210723.html",
+          "original_link": "https://www.roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T17:28:02.302463+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "https://www.roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "http://www.roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "http://roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "index": 179,
+      "original_url": "http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-D-BANGLADESH",
+          "country": "Bangladesh (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Bangladesh-210918.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Bangladesh-210918.html",
+          "original_link": "http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T17:31:01.371108+00:00",
+      "status": "archived",
+      "path": "eWTSP-files/recovered/aibasylhet.edu.bd/AIBA%20Journal-2020.pdf",
+      "capture_url": "https://web.archive.org/web/20210604231926id_/http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+      "method": "wayback:20210604231926",
+      "byte_count": 3281023,
+      "sha256": "bf2d83cd01d38633160549def4c34b30317e7b1c66df1f26672d107b874e2ae2",
+      "attempts": [
+        {
+          "url": "http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "http://www.aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://web.archive.org/web/20230529180610id_/http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+          "method": "wayback:20230529180610",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://web.archive.org/web/20230423203246id_/http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+          "method": "wayback:20230423203246",
+          "error_type": "URLError",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://web.archive.org/web/20221203014714id_/http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+          "method": "wayback:20221203014714",
+          "error_type": "URLError",
+          "error": "<urlopen error _ssl.c:1129: The handshake operation timed out>"
+        },
+        {
+          "url": "https://web.archive.org/web/20210604231926id_/http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+          "method": "wayback:20210604231926",
+          "http_status": 200,
+          "content_type": "application/pdf",
+          "final_url": "https://web.archive.org/web/20210604231926id_/http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+          "byte_count": 3281023
+        }
+      ]
+    },
+    {
+      "index": 180,
+      "original_url": "https://www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-D-BANGLADESH",
+          "country": "Bangladesh (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Bangladesh-210918.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Bangladesh-210918.html",
+          "original_link": "https://www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T17:31:13.753395+00:00",
+      "status": "archived",
+      "path": "eWTSP-files/recovered/www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+      "capture_url": "https://web.archive.org/web/20231201231839id_/https://www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+      "method": "wayback:20231201231839",
+      "byte_count": 508385,
+      "sha256": "28c4fedfc4d96d11517c1172f9435d59d00f956c3dc296167033497b75edaaa8",
+      "attempts": [
+        {
+          "url": "https://www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "http://www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "http://greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://web.archive.org/web/20231201231839id_/https://www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+          "method": "wayback:20231201231839",
+          "http_status": 200,
+          "content_type": "application/pdf",
+          "final_url": "https://web.archive.org/web/20231201231839id_/https://www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+          "byte_count": 508385
+        }
+      ]
+    },
+    {
+      "index": 181,
+      "original_url": "http://hkqaa.org/cmsimg/Training/M513_08(1).pdf",
+      "source_references": [
+        {
+          "country_code": "S4-D-HONGKONG",
+          "country": "Hong Kong (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-HongKong-211003.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-HongKong-211003.html",
+          "original_link": "http://hkqaa.org/cmsimg/Training/M513_08(1).pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T17:31:16.567636+00:00",
+      "status": "archived",
+      "path": "eWTSP-files/recovered/hkqaa.org/M513_08(1).pdf",
+      "capture_url": "http://www.hkqaa.org/cmsimg/Training/M513_08(1).pdf",
+      "method": "same_path_variant",
+      "byte_count": 1077639,
+      "sha256": "9403fc5a133b37d633be11f4c89d446cacf44fc9664c9c87c0a456ffe5892dbc",
+      "attempts": [
+        {
+          "url": "http://hkqaa.org/cmsimg/Training/M513_08(1).pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -5] No address associated with hostname>"
+        },
+        {
+          "url": "http://www.hkqaa.org/cmsimg/Training/M513_08(1).pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "application/pdf",
+          "final_url": "https://www.hkqaa.org/cmsimg/Training/M513_08(1).pdf",
+          "byte_count": 1077639
+        }
+      ]
+    }
+  ],
+  "completed_utc": "2026-11-30T17:31:16.567768+00:00",
+  "remaining": 81
+}

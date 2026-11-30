@@ -14249,6 +14249,59 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://www.openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -5] No address associated with hostname>"
+          },
+          {
+            "url": "http://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "http://www.openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -5] No address associated with hostname>"
+          },
+          {
+            "url": "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf",
+            "method": "query_removed",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://www.openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf",
+            "method": "query_removed",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -5] No address associated with hostname>"
+          },
+          {
+            "url": "http://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf",
+            "method": "query_removed",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "http://www.openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf",
+            "method": "query_removed",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -5] No address associated with hostname>"
+          }
+        ]
       }
     },
     {
@@ -14346,6 +14399,35 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://www.roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          }
+        ]
       }
     },
     {
@@ -14367,7 +14449,7 @@
       "source_groups": [
         "S4-D-BANGLADESH"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -14381,6 +14463,67 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "path": "eWTSP-files/recovered/aibasylhet.edu.bd/AIBA%20Journal-2020.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/aibasylhet.edu.bd/AIBA%20Journal-2020.pdf",
+        "capture_url": "https://web.archive.org/web/20210604231926id_/http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+        "method": "wayback:20210604231926",
+        "byte_count": 3281023,
+        "sha256": "bf2d83cd01d38633160549def4c34b30317e7b1c66df1f26672d107b874e2ae2",
+        "attempts": [
+          {
+            "url": "http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://www.aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://web.archive.org/web/20230529180610id_/http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+            "method": "wayback:20230529180610",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://web.archive.org/web/20230423203246id_/http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+            "method": "wayback:20230423203246",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://web.archive.org/web/20221203014714id_/http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+            "method": "wayback:20221203014714",
+            "error_type": "URLError",
+            "error": "<urlopen error _ssl.c:1129: The handshake operation timed out>"
+          },
+          {
+            "url": "https://web.archive.org/web/20210604231926id_/http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+            "method": "wayback:20210604231926",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20210604231926id_/http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+            "byte_count": 3281023
+          }
+        ]
       }
     },
     {
@@ -14402,7 +14545,7 @@
       "source_groups": [
         "S4-D-BANGLADESH"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -14416,6 +14559,49 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "path": "eWTSP-files/recovered/www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+        "capture_url": "https://web.archive.org/web/20231201231839id_/https://www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+        "method": "wayback:20231201231839",
+        "byte_count": 508385,
+        "sha256": "28c4fedfc4d96d11517c1172f9435d59d00f956c3dc296167033497b75edaaa8",
+        "attempts": [
+          {
+            "url": "https://www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://web.archive.org/web/20231201231839id_/https://www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+            "method": "wayback:20231201231839",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20231201231839id_/https://www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
+            "byte_count": 508385
+          }
+        ]
       }
     },
     {
@@ -14437,7 +14623,7 @@
       "source_groups": [
         "S4-D-HONGKONG"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -14449,6 +14635,31 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [Errno -5] No address associated with hostname>"
+      },
+      "path": "eWTSP-files/recovered/hkqaa.org/M513_08(1).pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/hkqaa.org/M513_08(1).pdf",
+        "capture_url": "http://www.hkqaa.org/cmsimg/Training/M513_08(1).pdf",
+        "method": "same_path_variant",
+        "byte_count": 1077639,
+        "sha256": "9403fc5a133b37d633be11f4c89d446cacf44fc9664c9c87c0a456ffe5892dbc",
+        "attempts": [
+          {
+            "url": "http://hkqaa.org/cmsimg/Training/M513_08(1).pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -5] No address associated with hostname>"
+          },
+          {
+            "url": "http://www.hkqaa.org/cmsimg/Training/M513_08(1).pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://www.hkqaa.org/cmsimg/Training/M513_08(1).pdf",
+            "byte_count": 1077639
+          }
+        ]
       }
     },
     {
@@ -19512,7 +19723,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T17:27:42.566476+00:00",
+  "updated_utc": "2026-11-30T17:31:16.568455+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
