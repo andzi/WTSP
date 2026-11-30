@@ -1,0 +1,219 @@
+{
+  "batch_id": "20261130T161148426893Z",
+  "started_utc": "2026-11-30T16:11:48.426926+00:00",
+  "cursor_start": 0,
+  "cursor_end": 5,
+  "results": [
+    {
+      "index": 5,
+      "original_url": "https://www.melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase1.pdf",
+      "source_references": [
+        {
+          "country_code": "JP",
+          "country": "Japan",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/eWTSP-World-D-jp-Japan.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/eWTSP-World-D-jp-Japan.html",
+          "original_link": "https://www.melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase1.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:11:51.288349+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "https://www.melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase1.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.melb.co.jp'. (_ssl.c:1147)>"
+        },
+        {
+          "url": "https://melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase1.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -5] No address associated with hostname>"
+        },
+        {
+          "url": "http://www.melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase1.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.melb.co.jp'. (_ssl.c:1147)>"
+        },
+        {
+          "url": "http://melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase1.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -5] No address associated with hostname>"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "original_url": "https://www.melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase2.pdf",
+      "source_references": [
+        {
+          "country_code": "JP",
+          "country": "Japan",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/eWTSP-World-D-jp-Japan.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/eWTSP-World-D-jp-Japan.html",
+          "original_link": "https://www.melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase2.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:11:53.695114+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "https://www.melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase2.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.melb.co.jp'. (_ssl.c:1147)>"
+        },
+        {
+          "url": "https://melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase2.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -5] No address associated with hostname>"
+        },
+        {
+          "url": "http://www.melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase2.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.melb.co.jp'. (_ssl.c:1147)>"
+        },
+        {
+          "url": "http://melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase2.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -5] No address associated with hostname>"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "original_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/World-TRIZTop-A0P-Catalog-PDF.pdf",
+      "source_references": [
+        {
+          "country_code": "MY",
+          "country": "Malaysia",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/SiteIntro-MY-01-MyTRIZ.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/SiteIntro-MY-01-MyTRIZ.html",
+          "original_link": "World-TRIZTop-A0P-Catalog-PDF.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:12:07.029456+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/World-TRIZTop-A0P-Catalog-PDF.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "final_url": "https://www.ogu.ac.jp/404.html",
+          "byte_count": 88271
+        },
+        {
+          "url": "https://osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/World-TRIZTop-A0P-Catalog-PDF.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -5] No address associated with hostname>"
+        },
+        {
+          "url": "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/World-TRIZTop-A0P-Catalog-PDF.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "final_url": "https://www.ogu.ac.jp/404.html",
+          "byte_count": 88271
+        },
+        {
+          "url": "http://osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/World-TRIZTop-A0P-Catalog-PDF.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -5] No address associated with hostname>"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "original_url": "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-A-AUSTRIA",
+          "country": "Austria (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Austria-210727.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Austria-210727.html",
+          "original_link": "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:12:56.054208+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "http://triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "original_url": "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-A-AUSTRIA",
+          "country": "Austria (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Austria-210727.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Austria-210727.html",
+          "original_link": "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:13:42.016632+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://www.homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "http://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "http://www.homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        }
+      ]
+    }
+  ],
+  "completed_utc": "2026-11-30T16:13:42.016806+00:00",
+  "remaining": 166
+}
