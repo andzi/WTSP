@@ -1,0 +1,249 @@
+{
+  "batch_id": "20261130T003047235586Z",
+  "started_utc": "2026-11-30T00:30:47.235675+00:00",
+  "cursor_start": 130,
+  "cursor_end": 140,
+  "files": [
+    {
+      "index": 130,
+      "url": "https://4.interreg-sudoe.eu/contenido-dinamico/libreria-ficheros/6677BB7E-997C-4300-68A1-CF2542F1A3A7.pdf",
+      "primary_country_code": "S4-A-SPAIN",
+      "source_groups": [
+        "S4-A-SPAIN"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SPAIN",
+          "country": "Spain (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "original_link": "https://4.interreg-sudoe.eu/contenido-dinamico/libreria-ficheros/6677BB7E-997C-4300-68A1-CF2542F1A3A7.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://4.interreg-sudoe.eu/contenido-dinamico/libreria-ficheros/6677BB7E-997C-4300-68A1-CF2542F1A3A7.pdf",
+      "final_url": "https://4.interreg-sudoe.eu/contenido-dinamico/libreria-ficheros/6677BB7E-997C-4300-68A1-CF2542F1A3A7.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 17 Sep 2014 09:27:25 GMT",
+      "etag": null,
+      "byte_count": 1035062,
+      "sha256": "2e80f59c57ceb4ba61f1cf3b469a8f6d487cbc8c954d7a0161eda06505c350c6",
+      "attempts": 1,
+      "path": "eWTSP-files/external/4.interreg-sudoe.eu/contenido-dinamico/libreria-ficheros/6677BB7E-997C-4300-68A1-CF2542F1A3A7.pdf"
+    },
+    {
+      "index": 136,
+      "url": "https://riunet.upv.es/bitstream/handle/10251/7202/tesisUPV3154.pdf",
+      "primary_country_code": "S4-A-SPAIN",
+      "source_groups": [
+        "S4-A-SPAIN"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SPAIN",
+          "country": "Spain (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "original_link": "https://riunet.upv.es/bitstream/handle/10251/7202/tesisUPV3154.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://riunet.upv.es/bitstream/handle/10251/7202/tesisUPV3154.pdf",
+      "final_url": "https://riunet.upv.es/server/api/core/bitstreams/a9300a29-61f3-4853-9557-2fbff72eb412/content",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "last_modified": "Fri, 19 Feb 2010 08:08:55 GMT",
+      "etag": "\"654f1412b5dcf9ea21ff7431d7840037\"",
+      "byte_count": 4298927,
+      "sha256": "27ef60ec6a635fb86523c371945144446c4d327be6396d4f3a9b49935803c4ce",
+      "attempts": 1,
+      "path": "eWTSP-files/external/riunet.upv.es/bitstream/handle/10251/7202/tesisUPV3154.pdf"
+    },
+    {
+      "index": 137,
+      "url": "https://riunet.upv.es/bitstream/handle/10251/96142/IJC2017_Book_of_Proceedings.pdf?sequence=4",
+      "primary_country_code": "S4-A-SPAIN",
+      "source_groups": [
+        "S4-A-SPAIN"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SPAIN",
+          "country": "Spain (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "original_link": "https://riunet.upv.es/bitstream/handle/10251/96142/IJC2017_Book_of_Proceedings.pdf?sequence=4"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://riunet.upv.es/bitstream/handle/10251/96142/IJC2017_Book_of_Proceedings.pdf?sequence=4",
+      "final_url": "https://riunet.upv.es/server/api/core/bitstreams/1e9c1bd5-3133-4dca-8bb5-a1160078a39f/content",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "last_modified": "Fri, 24 Jan 2020 11:18:22 GMT",
+      "etag": "\"b1495d489ca62202adf178d1ad124fa5\"",
+      "byte_count": 6250685,
+      "sha256": "e7d29d632aeecb1513dc79d2914dbd960cf86ca8e2bb00ff22588e8915d6ed3e",
+      "attempts": 1,
+      "path": "eWTSP-files/external/riunet.upv.es/bitstream/handle/10251/96142/IJC2017_Book_of_Proceedings.pdf"
+    }
+  ],
+  "failures": [
+    {
+      "index": 131,
+      "url": "https://addi.ehu.es/bitstream/10810/32540/1/ADDI_Article%20Ch%26%20A.pdf",
+      "primary_country_code": "S4-A-SPAIN",
+      "source_groups": [
+        "S4-A-SPAIN"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SPAIN",
+          "country": "Spain (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "original_link": "https://addi.ehu.es/bitstream/10810/32540/1/ADDI_Article%20Ch%26%20A.pdf"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 132,
+      "url": "https://addi.ehu.eus/bitstream/handle/10810/34610/TESIS_VELEZ_GARDOQUI_ALEXANDER.pdf?sequence=1&isAllowed=y",
+      "primary_country_code": "S4-A-SPAIN",
+      "source_groups": [
+        "S4-A-SPAIN"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SPAIN",
+          "country": "Spain (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "original_link": "https://addi.ehu.eus/bitstream/handle/10810/34610/TESIS_VELEZ_GARDOQUI_ALEXANDER.pdf?sequence=1&isAllowed=y"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "index": 133,
+      "url": "https://digitum.um.es/xmlui/bitstream/10201/46942/1/TESIS-Carlos%20Garc%C3%ADa%20Moreno.pdf",
+      "primary_country_code": "S4-A-SPAIN",
+      "source_groups": [
+        "S4-A-SPAIN"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SPAIN",
+          "country": "Spain (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "original_link": "https://digitum.um.es/xmlui/bitstream/10201/46942/1/TESIS-Carlos%20Garc%C3%ADa%20Moreno.pdf"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "index": 134,
+      "url": "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y",
+      "primary_country_code": "S4-A-SPAIN",
+      "source_groups": [
+        "S4-A-SPAIN"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SPAIN",
+          "country": "Spain (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "original_link": "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "index": 135,
+      "url": "https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf",
+      "primary_country_code": "S4-A-SPAIN",
+      "source_groups": [
+        "S4-A-SPAIN"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SPAIN",
+          "country": "Spain (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "original_link": "https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "index": 138,
+      "url": "https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
+      "primary_country_code": "S4-A-SPAIN",
+      "source_groups": [
+        "S4-A-SPAIN"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SPAIN",
+          "country": "Spain (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "original_link": "https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "index": 139,
+      "url": "https://www.aeipro.com/files/selected_proceedings/2010/sp10_0233_0241.3018.pdf",
+      "primary_country_code": "S4-A-SPAIN",
+      "source_groups": [
+        "S4-A-SPAIN"
+      ],
+      "source_references": [
+        {
+          "country_code": "S4-A-SPAIN",
+          "country": "Spain (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "original_link": "https://www.aeipro.com/files/selected_proceedings/2010/sp10_0233_0241.3018.pdf"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "completed_utc": "2026-11-30T00:36:07.007976+00:00",
+  "remaining": 190
+}

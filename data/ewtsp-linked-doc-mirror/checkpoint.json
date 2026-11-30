@@ -21,7 +21,7 @@
     ".zip"
   ],
   "created_utc": "2026-11-30T00:02:45.926038+00:00",
-  "cursor": 130,
+  "cursor": 140,
   "documents": [
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
@@ -9088,7 +9088,17 @@
       "source_groups": [
         "S4-A-SPAIN"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/4.interreg-sudoe.eu/contenido-dinamico/libreria-ficheros/6677BB7E-997C-4300-68A1-CF2542F1A3A7.pdf",
+      "requested_url": "https://4.interreg-sudoe.eu/contenido-dinamico/libreria-ficheros/6677BB7E-997C-4300-68A1-CF2542F1A3A7.pdf",
+      "final_url": "https://4.interreg-sudoe.eu/contenido-dinamico/libreria-ficheros/6677BB7E-997C-4300-68A1-CF2542F1A3A7.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 17 Sep 2014 09:27:25 GMT",
+      "etag": null,
+      "byte_count": 1035062,
+      "sha256": "2e80f59c57ceb4ba61f1cf3b469a8f6d487cbc8c954d7a0161eda06505c350c6",
+      "attempts": 1
     },
     {
       "url": "https://addi.ehu.es/bitstream/10810/32540/1/ADDI_Article%20Ch%26%20A.pdf",
@@ -9109,7 +9119,14 @@
       "source_groups": [
         "S4-A-SPAIN"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://addi.ehu.eus/bitstream/handle/10810/34610/TESIS_VELEZ_GARDOQUI_ALEXANDER.pdf?sequence=1&isAllowed=y",
@@ -9130,7 +9147,14 @@
       "source_groups": [
         "S4-A-SPAIN"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://digitum.um.es/xmlui/bitstream/10201/46942/1/TESIS-Carlos%20Garc%C3%ADa%20Moreno.pdf",
@@ -9151,7 +9175,14 @@
       "source_groups": [
         "S4-A-SPAIN"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
     },
     {
       "url": "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y",
@@ -9172,7 +9203,13 @@
       "source_groups": [
         "S4-A-SPAIN"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
+      }
     },
     {
       "url": "https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf",
@@ -9193,7 +9230,14 @@
       "source_groups": [
         "S4-A-SPAIN"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
     },
     {
       "url": "https://riunet.upv.es/bitstream/handle/10251/7202/tesisUPV3154.pdf",
@@ -9214,7 +9258,17 @@
       "source_groups": [
         "S4-A-SPAIN"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/riunet.upv.es/bitstream/handle/10251/7202/tesisUPV3154.pdf",
+      "requested_url": "https://riunet.upv.es/bitstream/handle/10251/7202/tesisUPV3154.pdf",
+      "final_url": "https://riunet.upv.es/server/api/core/bitstreams/a9300a29-61f3-4853-9557-2fbff72eb412/content",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "last_modified": "Fri, 19 Feb 2010 08:08:55 GMT",
+      "etag": "\"654f1412b5dcf9ea21ff7431d7840037\"",
+      "byte_count": 4298927,
+      "sha256": "27ef60ec6a635fb86523c371945144446c4d327be6396d4f3a9b49935803c4ce",
+      "attempts": 1
     },
     {
       "url": "https://riunet.upv.es/bitstream/handle/10251/96142/IJC2017_Book_of_Proceedings.pdf?sequence=4",
@@ -9235,7 +9289,17 @@
       "source_groups": [
         "S4-A-SPAIN"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/riunet.upv.es/bitstream/handle/10251/96142/IJC2017_Book_of_Proceedings.pdf",
+      "requested_url": "https://riunet.upv.es/bitstream/handle/10251/96142/IJC2017_Book_of_Proceedings.pdf?sequence=4",
+      "final_url": "https://riunet.upv.es/server/api/core/bitstreams/1e9c1bd5-3133-4dca-8bb5-a1160078a39f/content",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "last_modified": "Fri, 24 Jan 2020 11:18:22 GMT",
+      "etag": "\"b1495d489ca62202adf178d1ad124fa5\"",
+      "byte_count": 6250685,
+      "sha256": "e7d29d632aeecb1513dc79d2914dbd960cf86ca8e2bb00ff22588e8915d6ed3e",
+      "attempts": 1
     },
     {
       "url": "https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
@@ -9256,7 +9320,14 @@
       "source_groups": [
         "S4-A-SPAIN"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
     },
     {
       "url": "https://www.aeipro.com/files/selected_proceedings/2010/sp10_0233_0241.3018.pdf",
@@ -9277,7 +9348,14 @@
       "source_groups": [
         "S4-A-SPAIN"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-L-Spanish-180922.doc",
@@ -13558,12 +13636,12 @@
       "status": "pending"
     }
   ],
-  "updated_utc": "2026-11-30T00:30:43.459054+00:00",
+  "updated_utc": "2026-11-30T00:36:07.007955+00:00",
   "last_batch": {
-    "batch_id": "20261130T003013134643Z",
+    "batch_id": "20261130T003047235586Z",
     "processed": 10,
-    "archived": 4,
-    "failed": 6,
-    "remaining": 200
+    "archived": 3,
+    "failed": 7,
+    "remaining": 190
   }
 }
