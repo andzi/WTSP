@@ -15573,6 +15573,13 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
       }
     },
     {
@@ -15601,6 +15608,13 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
       }
     },
     {
@@ -15626,6 +15640,12 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1147)>"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1147)>"
       }
@@ -15726,6 +15746,12 @@
         "attempts": 3,
         "error_type": "URLError",
         "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno -2] Name or service not known>"
       }
     },
     {
@@ -15754,6 +15780,13 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
       }
     },
     {
@@ -15779,6 +15812,13 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
@@ -15902,6 +15942,12 @@
         "attempts": 3,
         "error_type": "TimeoutError",
         "error": "timed out"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
       }
     },
     {
@@ -15927,6 +15973,12 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
       }
@@ -15957,6 +16009,13 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
       }
     },
     {
@@ -15982,6 +16041,13 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
@@ -16260,7 +16326,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T07:11:51.800813+00:00",
+  "updated_utc": "2026-11-30T07:13:50.008664+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
