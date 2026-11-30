@@ -6459,6 +6459,12 @@
         "attempts": 3,
         "error_type": "URLError",
         "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno -2] Name or service not known>"
       }
     },
     {
@@ -6518,6 +6524,13 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
       }
     },
     {
@@ -6543,6 +6556,12 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [Errno 111] Connection refused>"
       }
@@ -6622,6 +6641,13 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
       }
     },
     {
@@ -6647,6 +6673,13 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
@@ -6780,6 +6813,13 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
       }
     },
     {
@@ -6805,6 +6845,13 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
@@ -6864,6 +6911,12 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
       }
@@ -6956,6 +7009,13 @@
         "final_url": "https://innovation.cc/document/2012-17-1-4-powering-collaborative-policy-innovation-can-innovation-labs-help/",
         "content_type": "text/html; charset=UTF-8",
         "attempts": 1
+      },
+      "retry_failure": {
+        "status": "unexpected_html_response",
+        "http_status": 200,
+        "content_type": "text/html; charset=UTF-8",
+        "final_url": "https://innovation.cc/document/2012-17-1-4-powering-collaborative-policy-innovation-can-innovation-labs-help/",
+        "attempts": 1
       }
     },
     {
@@ -7012,6 +7072,13 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
@@ -15250,7 +15317,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T06:35:28.465682+00:00",
+  "updated_utc": "2026-11-30T06:35:49.663913+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
