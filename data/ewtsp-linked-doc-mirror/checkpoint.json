@@ -9458,6 +9458,35 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://research.utwente.nl/files/5363133/full_immersion.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://www.research.utwente.nl/files/5363133/full_immersion.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://research.utwente.nl/files/5363133/full_immersion.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "http://www.research.utwente.nl/files/5363133/full_immersion.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -9554,6 +9583,41 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error timed out>"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 441: status code 441"
+          },
+          {
+            "url": "https://iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 441: status code 441"
+          },
+          {
+            "url": "http://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 441: status code 441"
+          },
+          {
+            "url": "http://iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 441: status code 441"
+          },
+          {
+            "url": "https://web.archive.org/web/20190919090144id_/https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
+            "method": "wayback:20190919090144",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          }
+        ]
       }
     },
     {
@@ -9620,6 +9684,43 @@
         "content_type": "text/html;charset=UTF-8",
         "final_url": "https://kivi.nl/",
         "attempts": 1
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html;charset=UTF-8",
+            "final_url": "https://kivi.nl/",
+            "byte_count": 88248
+          },
+          {
+            "url": "https://kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html;charset=UTF-8",
+            "final_url": "https://kivi.nl/",
+            "byte_count": 88248
+          },
+          {
+            "url": "http://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html;charset=UTF-8",
+            "final_url": "https://kivi.nl/",
+            "byte_count": 88248
+          },
+          {
+            "url": "http://kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
+            "method": "same_path_variant",
+            "http_status": 200,
+            "content_type": "text/html;charset=UTF-8",
+            "final_url": "https://kivi.nl/",
+            "byte_count": 88248
+          }
+        ]
       }
     },
     {
@@ -9654,6 +9755,35 @@
         "attempts": 2,
         "error_type": "RemoteDisconnected",
         "error": "Remote end closed connection without response"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://www.wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf",
+            "method": "same_path_variant",
+            "error_type": "RemoteDisconnected",
+            "error": "Remote end closed connection without response"
+          },
+          {
+            "url": "https://wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf",
+            "method": "same_path_variant",
+            "error_type": "RemoteDisconnected",
+            "error": "Remote end closed connection without response"
+          },
+          {
+            "url": "http://www.wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf",
+            "method": "same_path_variant",
+            "error_type": "RemoteDisconnected",
+            "error": "Remote end closed connection without response"
+          },
+          {
+            "url": "http://wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf",
+            "method": "same_path_variant",
+            "error_type": "RemoteDisconnected",
+            "error": "Remote end closed connection without response"
+          }
+        ]
       }
     },
     {
@@ -9780,6 +9910,59 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://www.repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://www.repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf",
+            "method": "query_removed",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "http://www.repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf",
+            "method": "query_removed",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf",
+            "method": "query_removed",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          },
+          {
+            "url": "https://www.repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf",
+            "method": "query_removed",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -17576,7 +17759,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T16:39:30.883125+00:00",
+  "updated_utc": "2026-11-30T16:42:43.965064+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
