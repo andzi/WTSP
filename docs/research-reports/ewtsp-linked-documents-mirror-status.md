@@ -1,14 +1,15 @@
 # eWTSP linked non-HTML document mirror — status
 
-**Scope:** PDF, DOC/DOCX, XLS/XLSX, PPT/PPTX, RTF, ODT/ODS/ODP, TXT and ZIP links found in the country HTML mirror. This operation does not crawl listed third-party websites.
+**Scope:** Recognized non-HTML document links found in the 83-page eWTSP HTML mirror; no third-party website crawling.
 
 - HTML files scanned: 83
 - Document-link occurrences: 1837
 - Globally unique document URLs: 330
 - Archived: 158
-- Failed: 172
-- Pending: 0
-- Last updated (UTC): 2026-11-30T02:07:25.869147+00:00
+- Still unsuccessful: 172
+- Pending first-pass downloads: 0
+- Second-pass retry queue: 172; processed: 10; remaining: 162
+- Last updated (UTC): 2026-11-30T06:35:28.469503+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
@@ -74,10 +75,10 @@
 ## Capture records
 
 - [Discovered URL inventory](../../data/ewtsp-linked-doc-mirror/discovered-documents.json)
-- [Durable checkpoint](../../data/ewtsp-linked-doc-mirror/checkpoint.json)
-- [Append-only capture events](../../data/ewtsp-linked-doc-mirror/capture-events.jsonl)
+- [First-pass checkpoint](../../data/ewtsp-linked-doc-mirror/checkpoint.json)
+- [First-pass capture events](../../data/ewtsp-linked-doc-mirror/capture-events.jsonl)
+- [Second-pass retry checkpoint](../../data/ewtsp-linked-doc-mirror/retry-checkpoint.json)
+- [Second-pass retry events](../../data/ewtsp-linked-doc-mirror/retry-events.jsonl)
 - [Archived files](../../eWTSP-files/)
 
-Each successful record retains the requested and final URLs, HTTP status, content type, validators, byte count, SHA-256, destination path, and every source HTML reference. Duplicate URLs are downloaded once globally and retain all source references.
-
-A zero pending count is not completion if any failures remain. All failures must be resolved or explicitly classified.
+Retry requests used a browser-style User-Agent and document-oriented Accept headers. TLS certificate verification remained enabled. HTTP errors, timeouts, DNS errors, and HTML landing pages are not treated as archived documents.
