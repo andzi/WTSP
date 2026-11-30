@@ -8,8 +8,8 @@
 - Archived: 158
 - Still unsuccessful: 172
 - Pending first-pass downloads: 0
-- Second-pass retry queue: 172; processed: 100; remaining: 72
-- Last updated (UTC): 2026-11-30T06:53:57.130234+00:00
+- Second-pass retry queue: 172; processed: 110; remaining: 62
+- Last updated (UTC): 2026-11-30T06:54:18.430018+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
