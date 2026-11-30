@@ -1,0 +1,962 @@
+{
+  "batch_id": "20261130T000245927686Z",
+  "started_utc": "2026-11-30T00:02:45.927805+00:00",
+  "cursor_start": 0,
+  "cursor_end": 10,
+  "files": [
+    {
+      "index": 0,
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
+      "primary_country_code": "AT",
+      "source_groups": [
+        "AT",
+        "CN",
+        "CZ",
+        "JP",
+        "MY",
+        "RUL",
+        "UK"
+      ],
+      "source_references": [
+        {
+          "country_code": "AT",
+          "country": "Austria",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Austria-230723.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Austria-230723.html",
+          "original_link": "../../eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf"
+        },
+        {
+          "country_code": "CN",
+          "country": "China P.R.",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+          "original_link": "../../eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf"
+        },
+        {
+          "country_code": "CZ",
+          "country": "Czech Republic",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-CzechRepublic-230726.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-CzechRepublic-230726.html",
+          "original_link": "../../eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf"
+        },
+        {
+          "country_code": "JP",
+          "country": "Japan",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Index-JP.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Index-JP.html",
+          "original_link": "../../eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf"
+        },
+        {
+          "country_code": "MY",
+          "country": "Malaysia",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY.html",
+          "original_link": "../../eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf"
+        },
+        {
+          "country_code": "MY",
+          "country": "Malaysia",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/SiteIntro-MY-01-MyTRIZ.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/SiteIntro-MY-01-MyTRIZ.html",
+          "original_link": "../../eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf"
+        },
+        {
+          "country_code": "MY",
+          "country": "Malaysia",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Sites-MY.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Sites-MY.html",
+          "original_link": "../../eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf"
+        },
+        {
+          "country_code": "RUL",
+          "country": "Russia Region",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+          "original_link": "../../eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf"
+        },
+        {
+          "country_code": "UK",
+          "country": "United Kingdom",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html",
+          "original_link": "../../eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 30 Sep 2022 09:59:26 GMT",
+      "etag": "\"d0a19-5e9e20c8cfb80\"",
+      "byte_count": 854553,
+      "sha256": "dcac4caffaebc4ec4732c5a57b3a79cc3a1ea69603c8a5d704f233eb043c562b",
+      "attempts": 1,
+      "path": "eWTSP-files/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf"
+    },
+    {
+      "index": 1,
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf",
+      "primary_country_code": "AT",
+      "source_groups": [
+        "AT",
+        "CN",
+        "CZ",
+        "DE",
+        "FI",
+        "GR",
+        "HU",
+        "IE",
+        "JP",
+        "KR",
+        "MENA",
+        "MY",
+        "RUL",
+        "S4-A-AUSTRIA",
+        "S4-A-BELGIUM",
+        "S4-A-CZECHREPUBLIC",
+        "S4-A-DENMARK",
+        "S4-A-FINLAND",
+        "S4-A-FRANCE",
+        "S4-A-GERMANY",
+        "S4-A-GREECE",
+        "S4-A-HUNGARY",
+        "S4-A-IRELAND",
+        "S4-A-ITALY",
+        "S4-A-NETHERLANDS",
+        "S4-A-NORWAY",
+        "S4-A-POLAND",
+        "S4-A-PORTUGAL",
+        "S4-A-ROMANIA",
+        "S4-A-SPAIN",
+        "S4-A-SWEDEN",
+        "S4-A-SWITZERLAND",
+        "S4-A-UK",
+        "S4-C-IRAN",
+        "S4-C-ISRAEL",
+        "S4-C-TURKEY",
+        "S4-D-BANGLADESH",
+        "S4-D-HONGKONG",
+        "S4-D-INDIA",
+        "S4-D-INDONESIA",
+        "S4-D-KOREA",
+        "S4-D-PAKISTAN",
+        "S4-D-PHILIPPINES",
+        "S4-D-SINGAPORE",
+        "S4-D-SRILANKA",
+        "S4-D-TAIWAN",
+        "S4-D-THAILAND",
+        "S4-D-VIETNAM",
+        "S4-E-AUSTRALIA",
+        "S4-E-NEWZEELAND",
+        "S4-F-CANADA",
+        "S4-G-ARGENTINA",
+        "S4-G-BOLIVIA",
+        "S4-G-BRAZIL",
+        "S4-G-CHILE",
+        "S4-G-COLOMBIA",
+        "S4-G-COSTARICA",
+        "S4-G-MEXICO",
+        "S4-G-NICARAGUA",
+        "S4-G-PERU",
+        "S4-G-URUGUAY",
+        "S4-H-EGYPT",
+        "S4-H-KENYA",
+        "S4-H-MOROCCO",
+        "S4-H-SOUTHAFRICA",
+        "S4-L-ARABICLANGUAGE",
+        "S4-L-PORTUGUESELANGUAGE",
+        "S4-L-SPANISHLANGUAGE",
+        "TW",
+        "UK"
+      ],
+      "source_references": [
+        {
+          "country_code": "AT",
+          "country": "Austria",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Austria-230723.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Austria-230723.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "CN",
+          "country": "China P.R.",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "CN",
+          "country": "China P.R.",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Sites-CN.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Sites-CN.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "CZ",
+          "country": "Czech Republic",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-CzechRepublic-230726.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-CzechRepublic-230726.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "DE",
+          "country": "Germany",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/Sites-DE.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/Sites-DE.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "DE",
+          "country": "Germany",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "FI",
+          "country": "Finland",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Finland-230729.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Finland-230729.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "GR",
+          "country": "Greece",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Greece-230731.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Greece-230731.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "HU",
+          "country": "Hungary",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Hungary-230801.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Hungary-230801.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "IE",
+          "country": "Ireland",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Ireland-230928.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Ireland-230928.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "JP",
+          "country": "Japan",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Index-JP.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Index-JP.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "JP",
+          "country": "Japan",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/SiteIntro-JP-10-MOST-KazuyaYamaguchi.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/SiteIntro-JP-10-MOST-KazuyaYamaguchi.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "JP",
+          "country": "Japan",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Sites-JP.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Sites-JP.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "JP",
+          "country": "Japan",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/eWTSP-World-D-jp-Japan.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/eWTSP-World-D-jp-Japan.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "KR",
+          "country": "South Korea",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "MENA",
+          "country": "MENA Arabic Region",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-C-MidEast/eWTSP-Outputs-C-MENA-230829.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-C-MidEast/eWTSP-Outputs-C-MENA-230829.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "MY",
+          "country": "Malaysia",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "MY",
+          "country": "Malaysia",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/SiteIntro-MY-01-MyTRIZ.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/SiteIntro-MY-01-MyTRIZ.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "MY",
+          "country": "Malaysia",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Sites-MY.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Sites-MY.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "RUL",
+          "country": "Russia Region",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "RUL",
+          "country": "Russia Region",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-AUSTRIA",
+          "country": "Austria (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Austria-210727.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Austria-210727.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-BELGIUM",
+          "country": "Belgium (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Belgium-210608.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Belgium-210608.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-CZECHREPUBLIC",
+          "country": "Czech Republic (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-CzechRepublic-210730.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-CzechRepublic-210730.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-DENMARK",
+          "country": "Denmark (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Denmark-210802.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Denmark-210802.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-FINLAND",
+          "country": "Finland (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Finland-210602.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Finland-210602.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-FRANCE",
+          "country": "France (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-France-210515.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-France-210515.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-GERMANY",
+          "country": "Germany (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Germany-210512.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Germany-210512.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-GREECE",
+          "country": "Greece (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Greece-210908.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Greece-210908.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-HUNGARY",
+          "country": "Hungary (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Hungary-210911.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Hungary-210911.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-IRELAND",
+          "country": "Ireland (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Ireland-210907.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Ireland-210907.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-ITALY",
+          "country": "Italy (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Italy-210507.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Italy-210507.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-NETHERLANDS",
+          "country": "Netherlands (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Netherlands-210601.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Netherlands-210601.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-NORWAY",
+          "country": "Norway (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Norway-210805.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Norway-210805.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-POLAND",
+          "country": "Poland (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Poland-210516.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Poland-210516.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-PORTUGAL",
+          "country": "Portugal (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Portugal-210906.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Portugal-210906.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-ROMANIA",
+          "country": "Romania (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Romania-210912.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Romania-210912.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-SPAIN",
+          "country": "Spain (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-SWEDEN",
+          "country": "Sweden (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Sweden-210609.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Sweden-210609.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-SWITZERLAND",
+          "country": "Switzerland (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Switzerland-210728.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Switzerland-210728.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-A-UK",
+          "country": "United Kingdom (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-UK-210506.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-UK-210506.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-C-IRAN",
+          "country": "Iran (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-C-Iran-210626.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-C-Iran-210626.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-C-ISRAEL",
+          "country": "Israel (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-C-Israel-210823.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-C-Israel-210823.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-C-TURKEY",
+          "country": "Turkey (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-C-Turkey-210723.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-C-Turkey-210723.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-D-BANGLADESH",
+          "country": "Bangladesh (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Bangladesh-210918.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Bangladesh-210918.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-D-HONGKONG",
+          "country": "Hong Kong (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-HongKong-211003.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-HongKong-211003.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-D-INDIA",
+          "country": "India (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-India-210826.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-India-210826.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-D-INDONESIA",
+          "country": "Indonesia (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Indonesia-211005.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Indonesia-211005.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-D-KOREA",
+          "country": "Korea (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-D-PAKISTAN",
+          "country": "Pakistan (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Pakistan-210917.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Pakistan-210917.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-D-PHILIPPINES",
+          "country": "Philippines (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Philippines-210924.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Philippines-210924.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-D-SINGAPORE",
+          "country": "Singapore (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Singapore-210921.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Singapore-210921.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-D-SRILANKA",
+          "country": "Sri Lanka (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-SriLanka-210918.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-SriLanka-210918.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-D-TAIWAN",
+          "country": "Taiwan (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Taiwan-210612-221218.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Taiwan-210612-221218.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-D-THAILAND",
+          "country": "Thailand (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Thailand-210614.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Thailand-210614.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-D-VIETNAM",
+          "country": "Vietnam (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Vietnam-210919.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Vietnam-210919.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-E-AUSTRALIA",
+          "country": "Australia (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-E-Australia-210523.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-E-Australia-210523.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-E-NEWZEELAND",
+          "country": "New Zealand (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-E-NewZeeland-210913.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-E-NewZeeland-210913.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-F-CANADA",
+          "country": "Canada (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-F-Canada-210610.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-F-Canada-210610.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-G-ARGENTINA",
+          "country": "Argentina (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Argentina-211031.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Argentina-211031.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-G-BOLIVIA",
+          "country": "Bolivia (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Bolivia-211103.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Bolivia-211103.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-G-BRAZIL",
+          "country": "Brazil (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-G-CHILE",
+          "country": "Chile (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Chile-211103.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Chile-211103.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-G-COLOMBIA",
+          "country": "Colombia (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Colombia-211107.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Colombia-211107.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-G-COSTARICA",
+          "country": "Costa Rica (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-CostaRica-211108.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-CostaRica-211108.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-G-MEXICO",
+          "country": "Mexico (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Mexico-210829.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Mexico-210829.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-G-NICARAGUA",
+          "country": "Nicaragua (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Nicaragua-211109.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Nicaragua-211109.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-G-PERU",
+          "country": "Peru (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Peru-211102.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Peru-211102.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-G-URUGUAY",
+          "country": "Uruguay (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Uruguay-211105.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Uruguay-211105.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-H-EGYPT",
+          "country": "Egypt (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Egypt-211112.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Egypt-211112.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-H-KENYA",
+          "country": "Kenya (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Kenya-211114.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Kenya-211114.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-H-MOROCCO",
+          "country": "Morocco (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Morocco-211111.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Morocco-211111.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-H-SOUTHAFRICA",
+          "country": "South Africa (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-SouthAfrica-211114.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-SouthAfrica-211114.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-L-ARABICLANGUAGE",
+          "country": "Arabic Language (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-ArabicLanguage-210708.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-ArabicLanguage-210708.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-L-PORTUGUESELANGUAGE",
+          "country": "Portuguese Language (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "S4-L-SPANISHLANGUAGE",
+          "country": "Spanish Language (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-SpanishLanguage-210709.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-SpanishLanguage-210709.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "TW",
+          "country": "Taiwan",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-tw-Taiwan-230716.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-tw-Taiwan-230716.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "UK",
+          "country": "United Kingdom",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "UK",
+          "country": "United Kingdom",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Sites-UK.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Sites-UK.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        },
+        {
+          "country_code": "UK",
+          "country": "United Kingdom",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/eWTSP-Output-A-uk-UK-220301.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/eWTSP-Output-A-uk-UK-220301.html",
+          "original_link": "../../../epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Sun, 20 Oct 2019 16:12:26 GMT",
+      "etag": "\"3d169-59559d5412e80\"",
+      "byte_count": 250217,
+      "sha256": "9e130eb30f572236753da9c2da444a7f1a3379a602f065438bc9f868560b7478",
+      "attempts": 1,
+      "path": "eWTSP-files/external/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/epapers/e2019Papers/eNaka-WTSP2-ETRIATFC2019/eTFC2019-WTSP2-Talk-Summary-2P-191004.pdf"
+    },
+    {
+      "index": 2,
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/SiteIntro-DE-03-ModernTRIZAcademy.pdf",
+      "primary_country_code": "DE",
+      "source_groups": [
+        "DE"
+      ],
+      "source_references": [
+        {
+          "country_code": "DE",
+          "country": "Germany",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/Sites-DE.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/Sites-DE.html",
+          "original_link": "SiteIntro-DE-03-ModernTRIZAcademy.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/SiteIntro-DE-03-ModernTRIZAcademy.pdf",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/SiteIntro-DE-03-ModernTRIZAcademy.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Tue, 27 Dec 2022 16:51:23 GMT",
+      "etag": "\"3670a7-5f0d20fd578c0\"",
+      "byte_count": 3567783,
+      "sha256": "3657606220e81e03d0aae9c7a0c4384a341c4188389b70f7d524c7f1d8fbe77d",
+      "attempts": 1,
+      "path": "eWTSP-files/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/SiteIntro-DE-03-ModernTRIZAcademy.pdf"
+    },
+    {
+      "index": 3,
+      "url": "http://www7b.biglobe.ne.jp/~most/kaihatu20130421.pdf",
+      "primary_country_code": "JP",
+      "source_groups": [
+        "JP"
+      ],
+      "source_references": [
+        {
+          "country_code": "JP",
+          "country": "Japan",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/SiteIntro-JP-10-MOST-KazuyaYamaguchi.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/SiteIntro-JP-10-MOST-KazuyaYamaguchi.html",
+          "original_link": "http://www7b.biglobe.ne.jp/~most/kaihatu20130421.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "http://www7b.biglobe.ne.jp/~most/kaihatu20130421.pdf",
+      "final_url": "http://www7b.biglobe.ne.jp/~most/kaihatu20130421.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Sun, 22 Sep 2024 10:22:59 GMT",
+      "etag": null,
+      "byte_count": 1474796,
+      "sha256": "bcbfe526a1b546a18d48dcdfa3925b9830dba79e2e361362d15140133ade47fb",
+      "attempts": 1,
+      "path": "eWTSP-files/external/www7b.biglobe.ne.jp/most/kaihatu20130421.pdf"
+    },
+    {
+      "index": 4,
+      "url": "http://www7b.biglobe.ne.jp/~most/kannbugyouseki20150208.pdf",
+      "primary_country_code": "JP",
+      "source_groups": [
+        "JP"
+      ],
+      "source_references": [
+        {
+          "country_code": "JP",
+          "country": "Japan",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/SiteIntro-JP-10-MOST-KazuyaYamaguchi.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/SiteIntro-JP-10-MOST-KazuyaYamaguchi.html",
+          "original_link": "http://www7b.biglobe.ne.jp/~most/kannbugyouseki20150208.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "http://www7b.biglobe.ne.jp/~most/kannbugyouseki20150208.pdf",
+      "final_url": "http://www7b.biglobe.ne.jp/~most/kannbugyouseki20150208.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Sun, 22 Sep 2024 10:23:08 GMT",
+      "etag": null,
+      "byte_count": 3014609,
+      "sha256": "6631ca17732daddf9b1e6216bef98ce16286d7f7222ccf4ea42afab64c7200b1",
+      "attempts": 1,
+      "path": "eWTSP-files/external/www7b.biglobe.ne.jp/most/kannbugyouseki20150208.pdf"
+    },
+    {
+      "index": 7,
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/elinksref/eJapanTRIZ-CB/e2ndTRIZSymp06/eKeynotes06/eLindeSlides060726.pdf",
+      "primary_country_code": "JP",
+      "source_groups": [
+        "JP"
+      ],
+      "source_references": [
+        {
+          "country_code": "JP",
+          "country": "Japan",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/SiteIntro-JP-01-THPJ.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/SiteIntro-JP-01-THPJ.html",
+          "original_link": "../../../elinksref/eJapanTRIZ-CB/e2ndTRIZSymp06/eKeynotes06/eLindeSlides060726.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/elinksref/eJapanTRIZ-CB/e2ndTRIZSymp06/eKeynotes06/eLindeSlides060726.pdf",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/elinksref/eJapanTRIZ-CB/e2ndTRIZSymp06/eKeynotes06/eLindeSlides060726.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 05 Oct 2006 14:52:26 GMT",
+      "etag": "\"a58ce6-41f1180ffde80\"",
+      "byte_count": 10849510,
+      "sha256": "a4111a29ff8644007f4cd3083af516afab42c504371c3bdff5ebc2980c84ff98",
+      "attempts": 1,
+      "path": "eWTSP-files/external/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/elinksref/eJapanTRIZ-CB/e2ndTRIZSymp06/eKeynotes06/eLindeSlides060726.pdf"
+    },
+    {
+      "index": 8,
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/elinksref/eJapanTRIZ-CB/e3rdTRIZSymp07/eKeynotes07/I02eSDewulfNew070821.pdf",
+      "primary_country_code": "JP",
+      "source_groups": [
+        "JP"
+      ],
+      "source_references": [
+        {
+          "country_code": "JP",
+          "country": "Japan",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/SiteIntro-JP-01-THPJ.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/SiteIntro-JP-01-THPJ.html",
+          "original_link": "../../../elinksref/eJapanTRIZ-CB/e3rdTRIZSymp07/eKeynotes07/I02eSDewulfNew070821.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/elinksref/eJapanTRIZ-CB/e3rdTRIZSymp07/eKeynotes07/I02eSDewulfNew070821.pdf",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/elinksref/eJapanTRIZ-CB/e3rdTRIZSymp07/eKeynotes07/I02eSDewulfNew070821.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 08 Oct 2007 07:12:27 GMT",
+      "etag": "\"22a891-43bf5f9928cc0\"",
+      "byte_count": 2271377,
+      "sha256": "756019b9ac6821f20a61785ea5ecb8345a8236c1c1e038eb6ab8303a8d531166",
+      "attempts": 1,
+      "path": "eWTSP-files/external/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/elinksref/eJapanTRIZ-CB/e3rdTRIZSymp07/eKeynotes07/I02eSDewulfNew070821.pdf"
+    },
+    {
+      "index": 9,
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jlinksref/JapanTRIZ-CB/2ndTRIZSymp06/Keynotes06/jLindeSlides060821.pdf",
+      "primary_country_code": "JP",
+      "source_groups": [
+        "JP"
+      ],
+      "source_references": [
+        {
+          "country_code": "JP",
+          "country": "Japan",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/SiteIntro-JP-01-THPJ.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/SiteIntro-JP-01-THPJ.html",
+          "original_link": "../../../../jlinksref/JapanTRIZ-CB/2ndTRIZSymp06/Keynotes06/jLindeSlides060821.pdf"
+        }
+      ],
+      "status": "archived",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jlinksref/JapanTRIZ-CB/2ndTRIZSymp06/Keynotes06/jLindeSlides060821.pdf",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jlinksref/JapanTRIZ-CB/2ndTRIZSymp06/Keynotes06/jLindeSlides060821.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 05 Oct 2006 14:48:14 GMT",
+      "etag": "\"a9e2fb-41f1171faa780\"",
+      "byte_count": 11133691,
+      "sha256": "b2280aa94b95a1384f251690a769acaa8e8d3c5ca65a91ca5dae90ce0348ecef",
+      "attempts": 1,
+      "path": "eWTSP-files/external/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jlinksref/JapanTRIZ-CB/2ndTRIZSymp06/Keynotes06/jLindeSlides060821.pdf"
+    }
+  ],
+  "failures": [
+    {
+      "index": 5,
+      "url": "https://www.melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase1.pdf",
+      "primary_country_code": "JP",
+      "source_groups": [
+        "JP"
+      ],
+      "source_references": [
+        {
+          "country_code": "JP",
+          "country": "Japan",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/eWTSP-World-D-jp-Japan.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/eWTSP-World-D-jp-Japan.html",
+          "original_link": "https://www.melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase1.pdf"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.melb.co.jp'. (_ssl.c:1147)>"
+    },
+    {
+      "index": 6,
+      "url": "https://www.melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase2.pdf",
+      "primary_country_code": "JP",
+      "source_groups": [
+        "JP"
+      ],
+      "source_references": [
+        {
+          "country_code": "JP",
+          "country": "Japan",
+          "source_page_path": "eWTSP-html/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/eWTSP-World-D-jp-Japan.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/eWTSP-World-D-jp-Japan.html",
+          "original_link": "https://www.melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase2.pdf"
+        }
+      ],
+      "status": "failed",
+      "attempts": 3,
+      "error_type": "URLError",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.melb.co.jp'. (_ssl.c:1147)>"
+    }
+  ],
+  "completed_utc": "2026-11-30T00:03:24.715055+00:00",
+  "remaining": 320
+}
