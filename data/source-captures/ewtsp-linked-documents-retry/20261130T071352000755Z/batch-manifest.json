@@ -1,0 +1,29 @@
+{
+  "batch_id": "20261130T071352000755Z",
+  "started_utc": "2026-11-30T07:13:52.000782+00:00",
+  "queue_cursor_start": 170,
+  "queue_cursor_end": 172,
+  "results": [
+    {
+      "index": 323,
+      "url": "https://www.ahu.edu.jo/AHUJournal/Admin_Site/Articles/Images/49760049-0571-4830-be02-5b893b92609e.pdf",
+      "retry_utc": "2026-11-30T07:14:01.015186+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "URLError",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
+    },
+    {
+      "index": 326,
+      "url": "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
+      "retry_utc": "2026-11-30T07:14:03.333323+00:00",
+      "status": "failed",
+      "attempts": 2,
+      "error_type": "HTTPError",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "completed_utc": "2026-11-30T07:14:03.333492+00:00",
+  "remaining": 0
+}

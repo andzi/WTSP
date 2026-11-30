@@ -16140,6 +16140,12 @@
         "attempts": 3,
         "error_type": "URLError",
         "error": "<urlopen error [Errno 111] Connection refused>"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "URLError",
+        "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
       }
     },
     {
@@ -16227,6 +16233,13 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
@@ -16326,7 +16339,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T07:13:50.008664+00:00",
+  "updated_utc": "2026-11-30T07:14:03.334513+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
