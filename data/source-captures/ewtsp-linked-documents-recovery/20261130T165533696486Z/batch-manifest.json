@@ -1,0 +1,266 @@
+{
+  "batch_id": "20261130T165533696486Z",
+  "started_utc": "2026-11-30T16:55:33.696522+00:00",
+  "cursor_start": 55,
+  "cursor_end": 60,
+  "results": [
+    {
+      "index": 123,
+      "original_url": "http://di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-A-SPAIN",
+          "country": "Spain (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "original_link": "http://di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:56:20.293256+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "http://di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
+        },
+        {
+          "url": "http://www.di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1147)>"
+        },
+        {
+          "url": "https://www.di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        }
+      ]
+    },
+    {
+      "index": 126,
+      "original_url": "http://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-A-SPAIN",
+          "country": "Spain (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "original_link": "http://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:57:07.042633+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "http://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://oa.upm.es/.within.website/?redir=https%3A%2F%2Foa.upm.es%2F14973%2F1%2FJUAN_DAVID_CANO_MORENO.pdf",
+          "byte_count": 7110
+        },
+        {
+          "url": "http://www.oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://oa.upm.es/.within.website/?redir=https%3A%2F%2Foa.upm.es%2F14973%2F1%2FJUAN_DAVID_CANO_MORENO.pdf",
+          "byte_count": 7110
+        },
+        {
+          "url": "https://www.oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        }
+      ]
+    },
+    {
+      "index": 127,
+      "original_url": "http://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-A-SPAIN",
+          "country": "Spain (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "original_link": "http://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:57:27.773580+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "http://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
+          "byte_count": 6593
+        },
+        {
+          "url": "http://www.openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
+          "byte_count": 6593
+        },
+        {
+          "url": "https://www.openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        }
+      ]
+    },
+    {
+      "index": 128,
+      "original_url": "http://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-A-SPAIN",
+          "country": "Spain (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "original_link": "http://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf"
+        },
+        {
+          "country_code": "S4-L-SPANISHLANGUAGE",
+          "country": "Spanish Language (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-SpanishLanguage-210709.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-SpanishLanguage-210709.html",
+          "original_link": "http://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:58:13.675220+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "http://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
+          "byte_count": 7503
+        },
+        {
+          "url": "http://www.repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
+          "byte_count": 7504
+        },
+        {
+          "url": "https://www.repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        }
+      ]
+    },
+    {
+      "index": 129,
+      "original_url": "http://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1",
+      "source_references": [
+        {
+          "country_code": "S4-A-SPAIN",
+          "country": "Spain (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html",
+          "original_link": "http://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:59:00.154311+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "http://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1",
+          "byte_count": 7504
+        },
+        {
+          "url": "http://www.repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1",
+          "byte_count": 7504
+        },
+        {
+          "url": "https://www.repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "http://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf",
+          "method": "query_removed",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf",
+          "byte_count": 7504
+        },
+        {
+          "url": "http://www.repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf",
+          "method": "query_removed",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf",
+          "method": "query_removed",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf",
+          "byte_count": 7504
+        },
+        {
+          "url": "https://www.repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf",
+          "method": "query_removed",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        }
+      ]
+    }
+  ],
+  "completed_utc": "2026-11-30T16:59:00.154461+00:00",
+  "remaining": 111
+}

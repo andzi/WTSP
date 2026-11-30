@@ -9,7 +9,7 @@
 - Still unsuccessful: 151
 - Pending first-pass downloads: 0
 - Second-pass retry queue: 172; processed: 172; remaining: 0
-- Last updated (UTC): 2026-11-30T16:55:29.345625+00:00
+- Last updated (UTC): 2026-11-30T16:59:00.159516+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
@@ -84,7 +84,7 @@
 Retry requests used a browser-style User-Agent and document-oriented Accept headers. TLS certificate verification remained enabled. HTTP errors, timeouts, DNS errors, and HTML landing pages are not treated as archived documents.
 ## Third-pass recovery (original URL variants and Internet Archive)
 
-- Recovery queue: 171; processed: 55; remaining: 116
+- Recovery queue: 171; processed: 60; remaining: 111
 - Archived after recovery: 179; unresolved: 151
 - Candidate captures are accepted only when the downloaded bytes match the source extension's document signature. TLS verification remains enabled. Original source URLs and all attempted candidates are retained in the checkpoint and event log.
 - [Recovery checkpoint](../../data/ewtsp-linked-doc-mirror/recovery-checkpoint.json)
