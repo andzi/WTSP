@@ -21,7 +21,7 @@
     ".zip"
   ],
   "created_utc": "2026-11-30T00:02:45.926038+00:00",
-  "cursor": 190,
+  "cursor": 200,
   "documents": [
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
@@ -10935,7 +10935,14 @@
       "source_groups": [
         "S4-D-INDIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "http://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
@@ -10956,7 +10963,13 @@
       "source_groups": [
         "S4-D-INDIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'nopr.niscair.res.in'. (_ssl.c:1147)>"
+      }
     },
     {
       "url": "http://sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf",
@@ -10977,7 +10990,14 @@
       "source_groups": [
         "S4-D-INDIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "http://www.cce.iisc.ernet.in/ihb-ad-2020.pdf",
@@ -10998,7 +11018,13 @@
       "source_groups": [
         "S4-D-INDIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno -2] Name or service not known>"
+      }
     },
     {
       "url": "http://www.ijirset.com/upload/july/65_CONCEPTS,.pdf",
@@ -11019,7 +11045,17 @@
       "source_groups": [
         "S4-D-INDIA"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.ijirset.com/upload/july/65_CONCEPTS-.pdf",
+      "requested_url": "http://www.ijirset.com/upload/july/65_CONCEPTS,.pdf",
+      "final_url": "http://www.ijirset.com/upload/july/65_CONCEPTS,.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 30 Nov 2020 17:07:50 GMT",
+      "etag": "\"5fc526e6-5f06c\"",
+      "byte_count": 389228,
+      "sha256": "d9d874d36169adbf09a9ab95e70dfed677d24886da063aa593e7ca18f51b499a",
+      "attempts": 1
     },
     {
       "url": "http://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015",
@@ -11040,7 +11076,14 @@
       "source_groups": [
         "S4-D-INDIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "http://www.nits.ac.in/departments/mech/syllabus/Course_MTech_CAD_CAM_and_Automation.pdf",
@@ -11061,7 +11104,14 @@
       "source_groups": [
         "S4-D-INDIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://cpdm.iisc.ac.in/cpdm/ideaslab/paper_scans/UID_38.pdf",
@@ -11082,7 +11132,14 @@
       "source_groups": [
         "S4-D-INDIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "unexpected_html_response",
+        "http_status": 200,
+        "final_url": "https://dm.iisc.ac.in/dm/",
+        "content_type": "text/html; charset=UTF-8",
+        "attempts": 1
+      }
     },
     {
       "url": "https://cumminscollege.org/wp-content/uploads/2019/03/How-to-Develop-a-New-Product-that-Will-Be-a-Market-Winner-Dr-Simon.pdf",
@@ -11103,7 +11160,17 @@
       "source_groups": [
         "S4-D-INDIA"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/cumminscollege.org/wp-content/uploads/2019/03/How-to-Develop-a-New-Product-that-Will-Be-a-Market-Winner-Dr-Simon.pdf",
+      "requested_url": "https://cumminscollege.org/wp-content/uploads/2019/03/How-to-Develop-a-New-Product-that-Will-Be-a-Market-Winner-Dr-Simon.pdf",
+      "final_url": "https://cumminscollege.org/wp-content/uploads/2019/03/How-to-Develop-a-New-Product-that-Will-Be-a-Market-Winner-Dr-Simon.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 14 Jun 2024 09:01:05 GMT",
+      "etag": null,
+      "byte_count": 638378,
+      "sha256": "c1eb4b61fef5adee0127c04d50b602554ee7597cd0f562ad60c010d984c54b12",
+      "attempts": 1
     },
     {
       "url": "https://gateway.edu.in/gsb/pdf/MOI.pdf",
@@ -11124,7 +11191,14 @@
       "source_groups": [
         "S4-D-INDIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "unexpected_html_response",
+        "http_status": 200,
+        "final_url": "https://gateway.edu.in/",
+        "content_type": "text/html; charset=UTF-8",
+        "attempts": 1
+      }
     },
     {
       "url": "https://nptel.ac.in/content/storage2/courses/107108010/mod01/lec01.pdf",
@@ -14055,12 +14129,12 @@
       "status": "pending"
     }
   ],
-  "updated_utc": "2026-11-30T01:01:44.132411+00:00",
+  "updated_utc": "2026-11-30T01:02:20.213961+00:00",
   "last_batch": {
-    "batch_id": "20261130T010107503115Z",
+    "batch_id": "20261130T010147157797Z",
     "processed": 10,
-    "archived": 6,
-    "failed": 4,
-    "remaining": 140
+    "archived": 2,
+    "failed": 8,
+    "remaining": 130
   }
 }
