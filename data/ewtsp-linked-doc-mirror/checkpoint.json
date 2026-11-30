@@ -8570,6 +8570,12 @@
         "attempts": 3,
         "error_type": "URLError",
         "error": "<urlopen error timed out>"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
       }
     },
     {
@@ -8595,6 +8601,13 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
@@ -8626,6 +8639,13 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: "
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: "
       }
     },
     {
@@ -8651,6 +8671,13 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
@@ -8682,6 +8709,13 @@
         "final_url": "https://www.mba.uni.lodz.pl/",
         "content_type": "text/html; charset=utf-8",
         "attempts": 1
+      },
+      "retry_failure": {
+        "status": "unexpected_html_response",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "final_url": "https://www.mba.uni.lodz.pl/",
+        "attempts": 1
       }
     },
     {
@@ -8707,6 +8741,13 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
@@ -8738,6 +8779,13 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
       }
     },
     {
@@ -8766,6 +8814,13 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "retry_failure": {
+        "status": "unexpected_html_response",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "final_url": "https://bibliotecadigital.unipb.pt/bitstream/10198/12827/1/PO11.pdf",
+        "attempts": 1
       }
     },
     {
@@ -8809,6 +8864,13 @@
       "failure": {
         "status": "failed",
         "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 302,
+        "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+      },
+      "retry_failure": {
+        "status": "failed",
+        "attempts": 2,
         "error_type": "HTTPError",
         "http_status": 302,
         "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
@@ -8871,6 +8933,13 @@
         "error_type": "HTTPError",
         "http_status": 403,
         "error": "HTTP Error 403: Forbidden"
+      },
+      "retry_failure": {
+        "status": "unexpected_html_response",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "final_url": "https://repositorio.ipl.pt/bitstream/10400.21/11172/1/Design_AAbreu.pdf",
+        "attempts": 1
       }
     },
     {
@@ -15449,7 +15518,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T06:42:31.204114+00:00",
+  "updated_utc": "2026-11-30T06:44:18.199074+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
