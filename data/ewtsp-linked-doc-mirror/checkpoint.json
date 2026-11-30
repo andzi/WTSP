@@ -21,7 +21,7 @@
     ".zip"
   ],
   "created_utc": "2026-11-30T00:02:45.926038+00:00",
-  "cursor": 100,
+  "cursor": 110,
   "documents": [
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
@@ -8180,7 +8180,17 @@
       "source_groups": [
         "S4-A-NORWAY"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-no-Norway-180927.doc",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-no-Norway-180927.doc",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-A-no-Norway-180927.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "last_modified": "Fri, 28 Sep 2018 09:11:04 GMT",
+      "etag": "\"50c00-576ead5be5a00\"",
+      "byte_count": 330752,
+      "sha256": "f78d6ffd7877c0514025ae387eb4a82a7e93ce49ee163e8b99c158ba4b87f691",
+      "attempts": 1
     },
     {
       "url": "http://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.baztech-2d77869d-c08b-4bd8-a744-cf36afd6080a/c/Karendal_theory_org_zarz_1-2018.pdf",
@@ -8201,7 +8211,17 @@
       "source_groups": [
         "S4-A-POLAND"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.baztech-2d77869d-c08b-4bd8-a744-cf36afd6080a/c/Karendal_theory_org_zarz_1-2018.pdf",
+      "requested_url": "http://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.baztech-2d77869d-c08b-4bd8-a744-cf36afd6080a/c/Karendal_theory_org_zarz_1-2018.pdf",
+      "final_url": "https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.baztech-2d77869d-c08b-4bd8-a744-cf36afd6080a/c/Karendal_theory_org_zarz_1-2018.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=",
+      "last_modified": "Tue, 28 May 2019 08:13:33 GMT",
+      "etag": null,
+      "byte_count": 1100621,
+      "sha256": "d2eff656e83acb4f61943cbaafe4d60e8f800cff0318bca5d5f306a9fed0722e",
+      "attempts": 1
     },
     {
       "url": "http://jamme.acmsse.h2.pl/papers_vol31_2/31243.pdf",
@@ -8222,7 +8242,17 @@
       "source_groups": [
         "S4-A-POLAND"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/jamme.acmsse.h2.pl/papers_vol31_2/31243.pdf",
+      "requested_url": "http://jamme.acmsse.h2.pl/papers_vol31_2/31243.pdf",
+      "final_url": "http://jamme.acmsse.h2.pl/papers_vol31_2/31243.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 19 Sep 2013 13:45:45 GMT",
+      "etag": "\"121856-523b0009-5e25d8b707f1841e;;;\"",
+      "byte_count": 1185878,
+      "sha256": "1dc376439921ab58f059b51dab13602abd25ff3f334f406380a984400ee3df01",
+      "attempts": 1
     },
     {
       "url": "http://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
@@ -8243,7 +8273,13 @@
       "source_groups": [
         "S4-A-POLAND"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error [Errno -2] Name or service not known>"
+      }
     },
     {
       "url": "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
@@ -8264,7 +8300,13 @@
       "source_groups": [
         "S4-A-POLAND"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
+      }
     },
     {
       "url": "http://www.inzynieriakreatywnosci.put.poznan.pl/prace/TMC_Matrix_13.pdf",
@@ -8285,7 +8327,14 @@
       "source_groups": [
         "S4-A-POLAND"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
@@ -8306,7 +8355,14 @@
       "source_groups": [
         "S4-A-POLAND"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: "
+      }
     },
     {
       "url": "https://europark.arp.pl/aktualnosci/innowacje-za-pomoca-triz-wprowadzenie/program_triz_5.06_v2-3.pdf",
@@ -8327,7 +8383,14 @@
       "source_groups": [
         "S4-A-POLAND"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
@@ -8348,7 +8411,14 @@
       "source_groups": [
         "S4-A-POLAND"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "unexpected_html_response",
+        "http_status": 200,
+        "final_url": "https://www.mba.uni.lodz.pl/",
+        "content_type": "text/html; charset=utf-8",
+        "attempts": 1
+      }
     },
     {
       "url": "https://pnt.opole.pl/images/Ogloszenia/konkurs/TRIZ/triz-art-1.pdf",
@@ -8369,7 +8439,14 @@
       "source_groups": [
         "S4-A-POLAND"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "http://icqis.esce.ipvc.pt/book/proceed2019.pdf",
@@ -13325,12 +13402,12 @@
       "status": "pending"
     }
   ],
-  "updated_utc": "2026-11-30T00:24:48.092214+00:00",
+  "updated_utc": "2026-11-30T00:29:49.189400+00:00",
   "last_batch": {
-    "batch_id": "20261130T002435083619Z",
+    "batch_id": "20261130T002451215328Z",
     "processed": 10,
-    "archived": 5,
-    "failed": 5,
-    "remaining": 230
+    "archived": 3,
+    "failed": 7,
+    "remaining": 220
   }
 }
