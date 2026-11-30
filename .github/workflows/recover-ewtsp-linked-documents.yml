@@ -1,0 +1,75 @@
+name: Recover unresolved WTSP linked documents
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: Failed source URLs per checkpoint (1–10)
+        required: false
+        default: "5"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/recover_ewtsp_linked_documents.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ewtsp-linked-document-recovery
+  cancel-in-progress: false
+
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Recover documents from original URLs and verified Wayback captures
+        env:
+          EWTSP_RECOVERY_BATCH_SIZE: ${{ inputs.batch_size || '5' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -c "from pathlib import Path; p=Path('scripts/recover_ewtsp_linked_documents.py'); compile(p.read_text(encoding='utf-8'), str(p), 'exec')"
+          batch=0
+          while true; do
+            batch=$((batch + 1))
+            set +e
+            python scripts/recover_ewtsp_linked_documents.py
+            code=$?
+            set -e
+            git add eWTSP-files/ data/ewtsp-linked-doc-mirror/ data/source-captures/ewtsp-linked-documents-recovery/ docs/research-reports/ewtsp-linked-documents-mirror-status.md
+            if ! git diff --cached --quiet; then
+              git commit -m "Recover WTSP linked documents batch ${batch}"
+            fi
+            pushed=0
+            for attempt in 1 2 3; do
+              git pull --rebase origin main
+              if git push origin HEAD:main; then pushed=1; break; fi
+              sleep $((attempt * 10))
+            done
+            if [[ "$pushed" -ne 1 ]]; then echo "Recovery checkpoint push failed"; exit 1; fi
+            if [[ "$code" -eq 10 ]]; then continue
+            elif [[ "$code" -eq 0 ]]; then echo "Recovery queue exhausted"; break
+            else exit "$code"; fi
+          done
+      - name: Upload recovery evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ewtsp-linked-document-recovery-${{ github.run_id }}
+          path: |
+            eWTSP-files/
+            data/ewtsp-linked-doc-mirror/
+            data/source-captures/ewtsp-linked-documents-recovery/
+          if-no-files-found: warn
+          retention-days: 30
