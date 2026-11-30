@@ -21,7 +21,7 @@
     ".zip"
   ],
   "created_utc": "2026-11-30T00:02:45.926038+00:00",
-  "cursor": 250,
+  "cursor": 260,
   "documents": [
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eTFC2022-Nakagawa-WTSP5-220914.pdf",
@@ -12656,7 +12656,17 @@
       "source_groups": [
         "S4-D-TAIWAN"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-tw-Taiwan-EnglRusJap-180925.doc",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-tw-Taiwan-EnglRusJap-180925.doc",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-D-tw-Taiwan-EnglRusJap-180925.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "last_modified": "Tue, 25 Sep 2018 13:16:12 GMT",
+      "etag": "\"57400-576b1e8e27f00\"",
+      "byte_count": 357376,
+      "sha256": "d8572a5f00cbf3eb32b59b84c0debc9617c3f4622db1db790109219497e5c198",
+      "attempts": 1
     },
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-F-ca-Canada-180926.doc",
@@ -12686,7 +12696,17 @@
         "S4-D-TAIWAN",
         "S4-F-CANADA"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-F-ca-Canada-180926.doc",
+      "requested_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-F-ca-Canada-180926.doc",
+      "final_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch/PreSearch-Yahoo-F-ca-Canada-180926.doc",
+      "http_status": 200,
+      "content_type": "application/msword",
+      "last_modified": "Fri, 28 Sep 2018 09:11:15 GMT",
+      "etag": "\"5e800-576ead66632c0\"",
+      "byte_count": 387072,
+      "sha256": "8d6244b729c7ed17abc142086f62dcc639920400e2234e8d03580303f2168649",
+      "attempts": 1
     },
     {
       "url": "http://www.hu.ac.th/conference/conference2019/proceedings2019/FullText/01%20-%20%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%20-%20%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B8%B2%E0%B8%A2/G9-He/1-025He-NO%20(%E0%B8%AA%E0%B8%A1%E0%B8%84%E0%B9%80%E0%B8%93%20%20%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%87)%20726-735.pdf",
@@ -12707,7 +12727,13 @@
       "source_groups": [
         "S4-D-THAILAND"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
+      }
     },
     {
       "url": "https://www.en.kku.ac.th/web/wp-content/uploads/204%20%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%B4%E0%B8%94%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AA%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%B0triz.pdf",
@@ -12728,7 +12754,17 @@
       "source_groups": [
         "S4-D-THAILAND"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.en.kku.ac.th/web/wp-content/uploads/204-triz.pdf",
+      "requested_url": "https://www.en.kku.ac.th/web/wp-content/uploads/204%20%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%B4%E0%B8%94%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AA%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%B0triz.pdf",
+      "final_url": "https://www.en.kku.ac.th/web/wp-content/uploads/204%20%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%B4%E0%B8%94%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AA%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%B0triz.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 10 Aug 2016 03:12:30 GMT",
+      "etag": "\"57aa9b9e-196217\"",
+      "byte_count": 1663511,
+      "sha256": "893be78a283b78c820c66a0d307f458cfc0f0a40dd9f598b70f913f402ea49c7",
+      "attempts": 1
     },
     {
       "url": "https://www.stou.ac.th/Schools/sst/main/KM/KM%20Post/56/EcoECD.pdf",
@@ -12749,7 +12785,17 @@
       "source_groups": [
         "S4-D-THAILAND"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/www.stou.ac.th/Schools/sst/main/KM/KM-Post/56/EcoECD.pdf",
+      "requested_url": "https://www.stou.ac.th/Schools/sst/main/KM/KM%20Post/56/EcoECD.pdf",
+      "final_url": "https://www.stou.ac.th/Schools/sst/main/KM/KM%20Post/56/EcoECD.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 23 Oct 2024 04:26:58 GMT",
+      "etag": "\"106ed5cc325db1:0\"",
+      "byte_count": 1805622,
+      "sha256": "394c80da86148cd1e7c4df834a74b27d4ed5c30dedd22669b2c3aa6b8b384878",
+      "attempts": 1
     },
     {
       "url": "https://www2.mtec.or.th/th/e-magazine/admin/upload/284_57.pdf",
@@ -12770,7 +12816,13 @@
       "source_groups": [
         "S4-D-THAILAND"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "URLError",
+        "error": "<urlopen error timed out>"
+      }
     },
     {
       "url": "https://hvtc.edu.vn/Portals/0/files/635840409280854565innovative-service-design-workbook.pdf",
@@ -12791,7 +12843,17 @@
       "source_groups": [
         "S4-D-VIETNAM"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/hvtc.edu.vn/Portals/0/files/635840409280854565innovative-service-design-workbook.pdf",
+      "requested_url": "https://hvtc.edu.vn/Portals/0/files/635840409280854565innovative-service-design-workbook.pdf",
+      "final_url": "https://hvtc.edu.vn/Portals/0/files/635840409280854565innovative-service-design-workbook.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 17 Apr 2026 10:24:26 GMT",
+      "etag": "\"a56c285e54cedc1:0\"",
+      "byte_count": 4579400,
+      "sha256": "8059fe44d69aca8f26b9b23964ef5e75dd24f5961071beabb6138a1ab988ad15",
+      "attempts": 1
     },
     {
       "url": "https://rosetta.vn/triz/wp-content/uploads/sites/8/2019/01/Genrich_Altshuller_Father_of_TRIZ.pdf",
@@ -12812,7 +12874,17 @@
       "source_groups": [
         "S4-D-VIETNAM"
       ],
-      "status": "pending"
+      "status": "archived",
+      "path": "eWTSP-files/external/rosetta.vn/triz/wp-content/uploads/sites/8/2019/01/Genrich_Altshuller_Father_of_TRIZ.pdf",
+      "requested_url": "https://rosetta.vn/triz/wp-content/uploads/sites/8/2019/01/Genrich_Altshuller_Father_of_TRIZ.pdf",
+      "final_url": "https://rosetta.vn/triz/wp-content/uploads/sites/8/2019/01/Genrich_Altshuller_Father_of_TRIZ.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Tue, 29 Jan 2019 18:46:39 GMT",
+      "etag": "",
+      "byte_count": 132952,
+      "sha256": "3941f2dd35714d7d517b973d5749d6377c9f4434eb60f97e32f79b06c17aac2d",
+      "attempts": 1
     },
     {
       "url": "https://50years.acs.org.au/content/dam/acs/50-years/journals/jrpit/JRPIT46.4.287.pdf",
@@ -12833,7 +12905,14 @@
       "source_groups": [
         "S4-E-AUSTRALIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "HTTPError",
+        "http_status": 404,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "url": "https://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
@@ -12854,7 +12933,13 @@
       "source_groups": [
         "S4-E-AUSTRALIA"
       ],
-      "status": "pending"
+      "status": "failed",
+      "failure": {
+        "status": "failed",
+        "attempts": 3,
+        "error_type": "TimeoutError",
+        "error": "The read operation timed out"
+      }
     },
     {
       "url": "https://www.arma.org.au/wp-content/uploads/2017/03/innovative-design-guidebook-for-game-changers.pdf",
@@ -14516,12 +14601,12 @@
       "status": "pending"
     }
   ],
-  "updated_utc": "2026-11-30T01:23:21.110981+00:00",
+  "updated_utc": "2026-11-30T01:37:50.399141+00:00",
   "last_batch": {
-    "batch_id": "20261130T011341718810Z",
+    "batch_id": "20261130T012323819414Z",
     "processed": 10,
-    "archived": 4,
-    "failed": 6,
-    "remaining": 80
+    "archived": 6,
+    "failed": 4,
+    "remaining": 70
   }
 }
