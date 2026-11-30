@@ -1,0 +1,256 @@
+{
+  "batch_id": "20261130T162012487220Z",
+  "started_utc": "2026-11-30T16:20:12.487253+00:00",
+  "cursor_start": 15,
+  "cursor_end": 20,
+  "results": [
+    {
+      "index": 50,
+      "original_url": "http://lipas.uwasa.fi/~tepa/Soderlin.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-A-FINLAND",
+          "country": "Finland (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Finland-210602.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Finland-210602.html",
+          "original_link": "http://lipas.uwasa.fi/~tepa/Soderlin.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:20:58.860225+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "http://lipas.uwasa.fi/~tepa/Soderlin.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "http://www.lipas.uwasa.fi/~tepa/Soderlin.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://lipas.uwasa.fi/~tepa/Soderlin.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
+        },
+        {
+          "url": "https://www.lipas.uwasa.fi/~tepa/Soderlin.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "original_url": "https://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1",
+      "source_references": [
+        {
+          "country_code": "S4-A-FINLAND",
+          "country": "Finland (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Finland-210602.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Finland-210602.html",
+          "original_link": "https://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:21:38.131065+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "https://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "http://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "http://www.mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "https://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf",
+          "method": "query_removed",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf",
+          "method": "query_removed",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "url": "http://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf",
+          "method": "query_removed",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "http://www.mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf",
+          "method": "query_removed",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -2] Name or service not known>"
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "original_url": "http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-A-FRANCE",
+          "country": "France (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-France-210515.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-France-210515.html",
+          "original_link": "http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:21:49.992064+00:00",
+      "status": "archived",
+      "path": "eWTSP-files/recovered/rb.ec-lille.fr/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
+      "capture_url": "https://web.archive.org/web/20060618150713id_/http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
+      "method": "wayback:20060618150713",
+      "byte_count": 261445,
+      "sha256": "6399e260f6db98a31bc9b6c712e2babfa1211e0985e9a36f8d3cef9c63187400",
+      "attempts": [
+        {
+          "url": "http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+        },
+        {
+          "url": "http://www.rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+        },
+        {
+          "url": "https://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+        },
+        {
+          "url": "https://www.rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
+          "method": "same_path_variant",
+          "error_type": "URLError",
+          "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+        },
+        {
+          "url": "https://web.archive.org/web/20060618150713id_/http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
+          "method": "wayback:20060618150713",
+          "http_status": 200,
+          "content_type": "application/pdf",
+          "final_url": "https://web.archive.org/web/20060618150713id_/http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
+          "byte_count": 261445
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "original_url": "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-A-FRANCE",
+          "country": "France (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-France-210515.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-France-210515.html",
+          "original_link": "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:22:37.062592+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "final_url": "https://innovation.cc/document/2012-17-1-4-powering-collaborative-policy-innovation-can-innovation-labs-help/",
+          "byte_count": 105677
+        },
+        {
+          "url": "https://www.innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
+          "method": "same_path_variant",
+          "http_status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "final_url": "https://innovation.cc/document/2012-17-1-4-powering-collaborative-policy-innovation-can-innovation-labs-help/",
+          "byte_count": 105677
+        },
+        {
+          "url": "http://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "http://www.innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "original_url": "http://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf",
+      "source_references": [
+        {
+          "country_code": "S4-A-GERMANY",
+          "country": "Germany (4th-round survey)",
+          "source_page_path": "eWTSP-html/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Germany-210512.html",
+          "source_page_url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Germany-210512.html",
+          "original_link": "http://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf"
+        }
+      ],
+      "recovery_utc": "2026-11-30T16:23:43.786213+00:00",
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "http://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "http://www.i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf",
+          "method": "same_path_variant",
+          "error_type": "HTTPError",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    }
+  ],
+  "completed_utc": "2026-11-30T16:23:43.786405+00:00",
+  "remaining": 151
+}
