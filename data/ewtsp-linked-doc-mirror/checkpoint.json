@@ -9984,7 +9984,7 @@
       "source_groups": [
         "S4-A-POLAND"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -9996,6 +9996,49 @@
         "attempts": 2,
         "error_type": "URLError",
         "error": "<urlopen error timed out>"
+      },
+      "path": "eWTSP-files/recovered/www.empas.pb.edu.pl/Chybowska_et_al.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/www.empas.pb.edu.pl/Chybowska_et_al.pdf",
+        "capture_url": "https://web.archive.org/web/20220617145214id_/http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
+        "method": "wayback:20220617145214",
+        "byte_count": 928761,
+        "sha256": "7ea4f119763d7232f150125e93a34bdf7e0ea9039e2c24b0de727865e68d4026",
+        "attempts": [
+          {
+            "url": "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "http://empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          },
+          {
+            "url": "https://web.archive.org/web/20220617145214id_/http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
+            "method": "wayback:20220617145214",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20220617145214id_/http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
+            "byte_count": 928761
+          }
+        ]
       }
     },
     {
@@ -10017,7 +10060,7 @@
       "source_groups": [
         "S4-A-POLAND"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -10031,6 +10074,49 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "path": "eWTSP-files/recovered/www.inzynieriakreatywnosci.put.poznan.pl/TMC_Matrix_13.pdf",
+      "recovery_result": {
+        "status": "archived",
+        "path": "eWTSP-files/recovered/www.inzynieriakreatywnosci.put.poznan.pl/TMC_Matrix_13.pdf",
+        "capture_url": "https://web.archive.org/web/20170221232832id_/http://www.inzynieriakreatywnosci.put.poznan.pl/prace/TMC_Matrix_13.pdf",
+        "method": "wayback:20170221232832",
+        "byte_count": 651071,
+        "sha256": "1f28518f46b8ef3442d656795cf48aea01d6672ffcbde3ac82b6400dc0f0dc9a",
+        "attempts": [
+          {
+            "url": "http://www.inzynieriakreatywnosci.put.poznan.pl/prace/TMC_Matrix_13.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://inzynieriakreatywnosci.put.poznan.pl/prace/TMC_Matrix_13.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://www.inzynieriakreatywnosci.put.poznan.pl/prace/TMC_Matrix_13.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.inzynieriakreatywnosci.put.poznan.pl'. (_ssl.c:1147)>"
+          },
+          {
+            "url": "https://inzynieriakreatywnosci.put.poznan.pl/prace/TMC_Matrix_13.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'inzynieriakreatywnosci.put.poznan.pl'. (_ssl.c:1147)>"
+          },
+          {
+            "url": "https://web.archive.org/web/20170221232832id_/http://www.inzynieriakreatywnosci.put.poznan.pl/prace/TMC_Matrix_13.pdf",
+            "method": "wayback:20170221232832",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20170221232832id_/http://www.inzynieriakreatywnosci.put.poznan.pl/prace/TMC_Matrix_13.pdf",
+            "byte_count": 651071
+          }
+        ]
       }
     },
     {
@@ -10066,6 +10152,41 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: "
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: "
+          },
+          {
+            "url": "http://ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: "
+          },
+          {
+            "url": "https://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: "
+          },
+          {
+            "url": "https://ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: "
+          },
+          {
+            "url": "https://web.archive.org/web/20170702191241id_/http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
+            "method": "wayback:20170702191241",
+            "error_type": "URLError",
+            "error": "<urlopen error timed out>"
+          }
+        ]
       }
     },
     {
@@ -10101,6 +10222,35 @@
         "error_type": "HTTPError",
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://europark.arp.pl/aktualnosci/innowacje-za-pomoca-triz-wprowadzenie/program_triz_5.06_v2-3.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "https://www.europark.arp.pl/aktualnosci/innowacje-za-pomoca-triz-wprowadzenie/program_triz_5.06_v2-3.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.europark.arp.pl'. (_ssl.c:1147)>"
+          },
+          {
+            "url": "http://europark.arp.pl/aktualnosci/innowacje-za-pomoca-triz-wprowadzenie/program_triz_5.06_v2-3.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://www.europark.arp.pl/aktualnosci/innowacje-za-pomoca-triz-wprowadzenie/program_triz_5.06_v2-3.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          }
+        ]
       }
     },
     {
@@ -10136,6 +10286,35 @@
         "content_type": "text/html; charset=utf-8",
         "final_url": "https://www.mba.uni.lodz.pl/",
         "attempts": 1
+      },
+      "recovery_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1147)>"
+          },
+          {
+            "url": "https://www.pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          },
+          {
+            "url": "http://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
+            "method": "same_path_variant",
+            "error_type": "URLError",
+            "error": "<urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1147)>"
+          },
+          {
+            "url": "http://www.pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
+            "method": "same_path_variant",
+            "error_type": "HTTPError",
+            "error": "HTTP Error 404: Not Found"
+          }
+        ]
       }
     },
     {
@@ -17759,7 +17938,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T16:42:43.965064+00:00",
+  "updated_utc": "2026-11-30T16:49:07.968559+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
