@@ -1912,7 +1912,7 @@
       "source_groups": [
         "S4-A-AUSTRIA"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -1984,6 +1984,20 @@
             "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
+      },
+      "path": "eWTSP-files/recovered/pure.unileoben.ac.at/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
+      "alternative_source_capture": {
+        "candidate_url": "https://pure.unileoben.ac.at/ws/portalfiles/portal/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
+        "identity": "TRIZ to improve material efficiency and energy efficiency of industrial production processes",
+        "identity_evidence": "Montanuniversität Leoben repository serves the matching record/file identifier 576158 and title; the indexed PDF names Jürgen Jantschgi and Johannes Fresner.",
+        "evidence_urls": [
+          "https://pure.unileoben.ac.at/ws/portalfiles/portal/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf"
+        ],
+        "byte_count": 85832,
+        "sha256": "a93d62da20133738ded31ab930dc8a20c69e3a5c87696589d80909941c6c0568",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "final_url": "https://pure.unileoben.ac.at/ws/portalfiles/portal/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf"
       }
     },
     {
@@ -10027,7 +10041,7 @@
       "source_groups": [
         "S4-A-NETHERLANDS"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -10099,6 +10113,21 @@
             "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
+      },
+      "path": "eWTSP-files/recovered/ris.utwente.nl/full_immersion.pdf",
+      "alternative_source_capture": {
+        "candidate_url": "https://ris.utwente.nl/ws/portalfiles/portal/5363133/full_immersion.pdf",
+        "identity": "Full Immersion TRIZ in Education",
+        "identity_evidence": "University of Twente research record identifies the exact title, authors Wessel W. Wits, Thomas H.J. Vaneker and Valeri Souchkov, and publication in Proceedings of the TRIZ Conference (2010).",
+        "evidence_urls": [
+          "https://research.utwente.nl/en/publications/full-immersion-triz-in-education/",
+          "https://ris.utwente.nl/ws/portalfiles/portal/5363133/full_immersion.pdf"
+        ],
+        "byte_count": 867652,
+        "sha256": "dd28f3cb888ec873a083e3a8aa241cc0623c80e6c58e968e773c521211f613f4",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "final_url": "https://ris.utwente.nl/ws/portalfiles/portal/5363133/full_immersion.pdf"
       }
     },
     {
@@ -10311,7 +10340,7 @@
       "source_groups": [
         "S4-A-NETHERLANDS"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "unexpected_html_response",
         "http_status": 200,
@@ -10391,6 +10420,21 @@
             "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
+      },
+      "path": "eWTSP-files/recovered/kivi.nl/Patent%20Inspiration%20New%20Insights%2C%20Inspiration%20and%20Ideas.pdf",
+      "alternative_source_capture": {
+        "candidate_url": "https://kivi.nl/_Resources/Persistent/e/8/0/1/e80192120ad3ebd01f5933c9c2bf9f36bad92232/Patent%20Inspiration%20New%20Insights%2C%20Inspiration%20and%20Ideas.pdf",
+        "identity": "Patent Inspiration: New Insights, Inspiration and Ideas",
+        "identity_evidence": "KIVI-hosted PDF title page gives the exact title, authors Gijs Bakker and Joris Craandijk, and date 25-8-2015; KIVI event page lists this document among its attachments.",
+        "evidence_urls": [
+          "https://kivi.nl/en/communities/departments/business-administration/activities/triz-70-million-patents-for-inspiration",
+          "https://kivi.nl/_Resources/Persistent/e/8/0/1/e80192120ad3ebd01f5933c9c2bf9f36bad92232/Patent%20Inspiration%20New%20Insights%2C%20Inspiration%20and%20Ideas.pdf"
+        ],
+        "byte_count": 3419911,
+        "sha256": "3b077f67c5a30c83ec72951386cec5e79275685c2f906bddc5cf011e3770648d",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "final_url": "https://kivi.nl/_Resources/Persistent/e/8/0/1/e80192120ad3ebd01f5933c9c2bf9f36bad92232/Patent%20Inspiration%20New%20Insights%2C%20Inspiration%20and%20Ideas.pdf"
       }
     },
     {
@@ -25985,7 +26029,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-11-30T18:57:11.421813+00:00",
+  "updated_utc": "2026-12-01T16:40:49.260906+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,

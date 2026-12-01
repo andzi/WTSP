@@ -5,11 +5,11 @@
 - HTML files scanned: 83
 - Document-link occurrences: 1837
 - Globally unique document URLs: 330
-- Archived: 219
-- Still unsuccessful: 111
+- Archived: 222
+- Still unsuccessful: 108
 - Pending first-pass downloads: 0
 - Second-pass retry queue: 172; processed: 172; remaining: 0
-- Last updated (UTC): 2026-12-01T16:37:59.725769+00:00
+- Last updated (UTC): 2026-12-01T16:40:49.265968+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
@@ -97,3 +97,12 @@ Retry requests used a browser-style User-Agent and document-oriented Accept head
 - CDX queries do not restrict MIME type. Queries cover the original URL plus HTTP/HTTPS and www/non-www variants, retain only captures with the same URL path, and sample up to 12 captures across the available timeline per variant. Downloads are accepted only after extension-specific signature checks; TLS verification remains enabled.
 - [Fourth-pass checkpoint](../../data/ewtsp-linked-doc-mirror/wayback-v2-checkpoint.json)
 - [Fourth-pass events](../../data/ewtsp-linked-doc-mirror/wayback-v2-events.jsonl)
+
+
+## Verified alternative-source captures
+
+- Candidate sources tested: 3
+- Total archived: 222; unresolved: 108
+- Only source alternatives with matching document identity and valid file signatures are accepted; original source URLs remain canonical provenance.
+- [Candidate manifest](../../data/ewtsp-linked-doc-mirror/verified-alternative-sources.json)
+- [Alternative-source events](../../data/ewtsp-linked-doc-mirror/alternative-source-events.jsonl)
