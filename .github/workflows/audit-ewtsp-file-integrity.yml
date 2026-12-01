@@ -1,0 +1,42 @@
+name: Audit mirrored eWTSP document integrity
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/audit_ewtsp_file_integrity.py"
+      - ".github/workflows/audit-ewtsp-file-integrity.yml"
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install format parsers
+        run: python -m pip install pypdf olefile
+      - name: Audit every mirrored document
+        run: python scripts/audit_ewtsp_file_integrity.py
+      - name: Commit audit report
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ewtsp-linked-doc-mirror/file-integrity-audit.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Audit integrity of mirrored eWTSP documents"
+            git push origin HEAD:main
+          fi
+      - name: Upload audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ewtsp-file-integrity-audit
+          path: data/ewtsp-linked-doc-mirror/file-integrity-audit.json
+          if-no-files-found: warn
