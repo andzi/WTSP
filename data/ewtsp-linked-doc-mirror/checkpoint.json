@@ -20600,6 +20600,34 @@
             "error": "<urlopen error [Errno -2] Name or service not known>"
           }
         ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://web.archive.org/web/20201128232817id_/https://idc.sutd.edu.sg/wp-content/uploads/sites/10/2015/08/2015-The-Potential-of-Design-by-Analogy-Methods-to-Support-Product-Service-and-Product-Service-Systems-Idea-Generation.pdf",
+            "method": "wayback_cdx",
+            "timestamp": "20201128232817",
+            "archive_original": "https://idc.sutd.edu.sg/wp-content/uploads/sites/10/2015/08/2015-The-Potential-of-Design-by-Analogy-Methods-to-Support-Product-Service-and-Product-Service-Systems-Idea-Generation.pdf",
+            "mime": "application/octet-stream",
+            "digest": "KEBSC5WXXWAHLRALN5YFZH72B6IA7JBQ",
+            "queried_url": "https://idc.sutd.edu.sg/wp-content/uploads/sites/10/2015/08/2015-The-Potential-of-Design-by-Analogy-Methods-to-Support-Product-Service-and-Product-Service-Systems-Idea-Generation.pdf",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://idc.sutd.edu.sg/wp-content/uploads/sites/10/2015/08/2015-The-Potential-of-Design-by-Analogy-Methods-to-Support-Product-Service-and-Product-Service-Systems-Idea-Generation.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.idc.sutd.edu.sg/wp-content/uploads/sites/10/2015/08/2015-The-Potential-of-Design-by-Analogy-Methods-to-Support-Product-Service-and-Product-Service-Systems-Idea-Generation.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          }
+        ]
       }
     },
     {
@@ -20662,6 +20690,35 @@
             "method": "same_path_variant",
             "error_type": "HTTPError",
             "error": "HTTP Error 404: Not Found"
+          }
+        ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.ijicc.net/images/vol10iss6/10621_Sossa_2019_E_R.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://ijicc.net/images/vol10iss6/10621_Sossa_2019_E_R.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.ijicc.net/images/vol10iss6/10621_Sossa_2019_E_R.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://ijicc.net/images/vol10iss6/10621_Sossa_2019_E_R.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
       }
@@ -20860,6 +20917,35 @@
             "method": "wayback:20231002015129",
             "error_type": "HTTPError",
             "error": "HTTP Error 429: Too Many Requests"
+          }
+        ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://web.i-sim.org/conference/icsi2016/2016_ICSI_Proceedings.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.web.i-sim.org/conference/icsi2016/2016_ICSI_Proceedings.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://web.i-sim.org/conference/icsi2016/2016_ICSI_Proceedings.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.web.i-sim.org/conference/icsi2016/2016_ICSI_Proceedings.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
       }
@@ -21279,6 +21365,35 @@
             "error": "<urlopen error timed out>"
           }
         ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://50years.acs.org.au/content/dam/acs/50-years/journals/jrpit/JRPIT46.4.287.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.50years.acs.org.au/content/dam/acs/50-years/journals/jrpit/JRPIT46.4.287.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://50years.acs.org.au/content/dam/acs/50-years/journals/jrpit/JRPIT46.4.287.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.50years.acs.org.au/content/dam/acs/50-years/journals/jrpit/JRPIT46.4.287.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          }
+        ]
       }
     },
     {
@@ -21339,6 +21454,35 @@
             "method": "same_path_variant",
             "error_type": "URLError",
             "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
       }
