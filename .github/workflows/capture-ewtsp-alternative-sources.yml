@@ -1,0 +1,38 @@
+name: Capture verified alternative WTSP document sources
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/capture_ewtsp_alternative_sources.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ewtsp-alternative-source-capture
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Capture evidence-verified alternatives
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -c "from pathlib import Path; p=Path('scripts/capture_ewtsp_alternative_sources.py'); compile(p.read_text(), str(p), 'exec')"
+          python scripts/capture_ewtsp_alternative_sources.py
+          git add eWTSP-files/ data/ewtsp-linked-doc-mirror/ docs/research-reports/ewtsp-linked-documents-mirror-status.md
+          if ! git diff --cached --quiet; then git commit -m "Capture verified alternative WTSP document sources"; fi
+          git pull --rebase origin main
+          git push origin HEAD:main
