@@ -17113,7 +17113,7 @@
       "source_groups": [
         "S4-D-INDIA"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -17209,6 +17209,22 @@
             "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
+      },
+      "path": "eWTSP-files/recovered/www.iosrjournals.org/M01328392..pdf",
+      "archive_v3_capture": {
+        "method": "arquivo_pt",
+        "byte_count": 987136,
+        "sha256": "8b74eeb99f7ac6b3069b5ea4982b56b619a21ddb9386e56ecc3751e9a0d8b16a",
+        "archive": "Arquivo.pt",
+        "timestamp": "20200206010424",
+        "archive_original": "http://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015",
+        "mime": null,
+        "capture_url": "https://arquivo.pt/wayback/20200206010424id_/http://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015",
+        "download": {
+          "http_status": 200,
+          "content_type": "application/pdf",
+          "final_url": "https://arquivo.pt/wayback/20200206010424id_/http://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015"
+        }
       }
     },
     {
@@ -26048,7 +26064,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-12-01T19:22:14.906940+00:00",
+  "updated_utc": "2026-12-01T19:22:36.682828+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
