@@ -6,7 +6,7 @@ on:
       batch_size:
         description: Unresolved source URLs per checkpoint (1–10)
         required: false
-        default: "5"
+        default: "1"
   push:
     branches: [main]
     paths:
@@ -18,7 +18,7 @@ permissions:
 
 concurrency:
   group: ewtsp-independent-archive-recovery
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   recover:
