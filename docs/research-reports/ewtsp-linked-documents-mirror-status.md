@@ -9,7 +9,7 @@
 - Still unsuccessful: 111
 - Pending first-pass downloads: 0
 - Second-pass retry queue: 172; processed: 172; remaining: 0
-- Last updated (UTC): 2026-12-01T16:37:14.326552+00:00
+- Last updated (UTC): 2026-12-01T16:37:17.491303+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
@@ -92,7 +92,7 @@ Retry requests used a browser-style User-Agent and document-oriented Accept head
 
 ## Fourth-pass Wayback recovery (all document MIME types)
 
-- Queue: 112; processed: 50; remaining: 62
+- Queue: 112; processed: 55; remaining: 57
 - Total archived: 219; unresolved: 111
 - CDX queries do not restrict MIME type. Queries cover the original URL plus HTTP/HTTPS and www/non-www variants, retain only captures with the same URL path, and sample up to 12 captures across the available timeline per variant. Downloads are accepted only after extension-specific signature checks; TLS verification remains enabled.
 - [Fourth-pass checkpoint](../../data/ewtsp-linked-doc-mirror/wayback-v2-checkpoint.json)
