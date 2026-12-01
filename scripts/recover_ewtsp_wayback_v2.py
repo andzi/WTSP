@@ -192,3 +192,5 @@ def main():
     sys.exit(10 if end<len(rec["queue"]) else 0)
 
 if __name__=="__main__": main()
+
+# Fourth-pass recovery implementation; see workflow recover-ewtsp-wayback-v2.yml.
