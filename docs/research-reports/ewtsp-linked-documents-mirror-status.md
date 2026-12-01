@@ -9,7 +9,7 @@
 - Still unsuccessful: 108
 - Pending first-pass downloads: 0
 - Second-pass retry queue: 172; processed: 172; remaining: 0
-- Last updated (UTC): 2026-12-01T16:40:49.265968+00:00
+- Last updated (UTC): 2026-12-01T17:15:00.066838+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
@@ -112,3 +112,11 @@ Retry requests used a browser-style User-Agent and document-oriented Accept head
 - The broad, no-MIME-filter Wayback pass processed 112 source URLs, but its event log records 417 CDX connection-refused errors across 422 recorded attempts. Only one additional file was recovered. Therefore, the pass did **not** establish that the remaining URLs have no archived copies.
 - [Fourth-pass event log](../../data/ewtsp-linked-doc-mirror/wayback-v2-events.jsonl)
 - [GitHub Actions run and logs](https://github.com/andzi/WTSP/actions/runs/46693084621)
+
+## Fifth-pass independent archive search
+
+- Queue: 108; processed: 5; remaining: 103
+- Total archived: 222; unresolved: 108
+- Sources: Arquivo.pt CDX and Common Crawl URL indexes, without a PDF-only MIME filter. Exact source path/query matching and file-signature validation are required. Empty indexes and connection errors are separately logged.
+- [Checkpoint](../../data/ewtsp-linked-doc-mirror/archive-v3-checkpoint.json)
+- [Events](../../data/ewtsp-linked-doc-mirror/archive-v3-events.jsonl)
