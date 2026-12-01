@@ -21549,6 +21549,34 @@
             "error": "HTTP Error 404: Not Found"
           }
         ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://web.archive.org/web/20240626060643id_/https://www.arma.org.au/wp-content/uploads/2017/03/innovative-design-guidebook-for-game-changers.pdf",
+            "method": "wayback_cdx",
+            "timestamp": "20240626060643",
+            "archive_original": "https://www.arma.org.au/wp-content/uploads/2017/03/innovative-design-guidebook-for-game-changers.pdf",
+            "mime": "application/pdf",
+            "digest": "WCEJLFX6YUVGDTF5JDYCI4IT6RLUDTVS",
+            "queried_url": "https://www.arma.org.au/wp-content/uploads/2017/03/innovative-design-guidebook-for-game-changers.pdf",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://arma.org.au/wp-content/uploads/2017/03/innovative-design-guidebook-for-game-changers.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://arma.org.au/wp-content/uploads/2017/03/innovative-design-guidebook-for-game-changers.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          }
+        ]
       }
     },
     {
@@ -22438,6 +22466,35 @@
             "error": "<urlopen error timed out>"
           }
         ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          }
+        ]
       }
     },
     {
@@ -22509,6 +22566,40 @@
             "method": "same_path_variant",
             "error_type": "HTTPError",
             "error": "HTTP Error 404: Not Found"
+          }
+        ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://web.archive.org/web/20230203075513id_/https://core.ac.uk/download/pdf/157629615.pdf",
+            "method": "wayback_cdx",
+            "timestamp": "20230203075513",
+            "archive_original": "https://core.ac.uk/download/pdf/157629615.pdf",
+            "mime": "application/pdf",
+            "digest": "HJZVNA5GMEXKXMMWHWWLMRNSJHF3CIFO",
+            "queried_url": "https://www.core.ac.uk/download/pdf/157629615.pdf",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://core.ac.uk/download/pdf/157629615.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://core.ac.uk/download/pdf/157629615.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.core.ac.uk/download/pdf/157629615.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
       }
@@ -22644,6 +22735,35 @@
             "method": "query_removed",
             "error_type": "URLError",
             "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
       }
@@ -23042,6 +23162,35 @@
             "method": "query_removed",
             "error_type": "URLError",
             "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798.pdf?sequence=1",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798.pdf?sequence=1",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798.pdf?sequence=1",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798.pdf?sequence=1",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
       }
