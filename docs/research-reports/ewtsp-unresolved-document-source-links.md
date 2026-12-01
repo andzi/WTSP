@@ -1,6 +1,6 @@
-# eWTSP — 112 unresolved non-HTML document source links
+# eWTSP — 108 unresolved non-HTML document source links
 
-Status snapshot: 2026-11-30 recovery run. These are the original source URLs whose document files were not recovered by the three automated passes. “Unresolved” does not mean permanently unavailable; each requires individual source/author/archive investigation.
+Status snapshot: 2026-12-01, after the fourth-pass Wayback attempt and verified alternative-source captures. These are the 108 original source URLs still not recovered. “Unresolved” does not mean permanently unavailable; each requires individual source/author/archive investigation.
 
 Source record: [third-pass recovery event log](../data/ewtsp-linked-doc-mirror/recovery-events.jsonl).
 
@@ -13,7 +13,6 @@ Source record: [third-pass recovery event log](../data/ewtsp-linked-doc-mirror/r
 | 5 | Austria (4th-round survey) | [https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf](https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf) |
 | 6 | Austria (4th-round survey) | [https://publik.tuwien.ac.at/files/PubDat_219534.pdf](https://publik.tuwien.ac.at/files/PubDat_219534.pdf) |
 | 7 | Austria (4th-round survey) | [https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf](https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf) |
-| 8 | Austria (4th-round survey) | [https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf](https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf) |
 | 9 | Belgium (4th-round survey) | [http://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf](http://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf) |
 | 10 | Belgium (4th-round survey) | [https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf](https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf) |
 | 11 | Denmark (4th-round survey) | [https://findresearcher.sdu.dk:8443/ws/files/118932532/1_s2.0_S2212827116001955_main.pdf](https://findresearcher.sdu.dk:8443/ws/files/118932532/1_s2.0_S2212827116001955_main.pdf) |
@@ -30,9 +29,7 @@ Source record: [third-pass recovery event log](../data/ewtsp-linked-doc-mirror/r
 | 22 | Netherlands (4th-round survey) | [https://downloads.hindawi.com/journals/specialissues/523905.pdf](https://downloads.hindawi.com/journals/specialissues/523905.pdf) |
 | 23 | Netherlands (4th-round survey) | [https://fhi.nl/app/uploads/sites/64/2018/11/Using-TRIZ-for-Systematic-Reliability-Engineering-Erik-Veninga-V2i.pdf](https://fhi.nl/app/uploads/sites/64/2018/11/Using-TRIZ-for-Systematic-Reliability-Engineering-Erik-Veninga-V2i.pdf) |
 | 24 | Netherlands (4th-round survey) | [https://research.tue.nl/files/93355511/633595.pdf](https://research.tue.nl/files/93355511/633595.pdf) |
-| 25 | Netherlands (4th-round survey) | [https://research.utwente.nl/files/5363133/full_immersion.pdf](https://research.utwente.nl/files/5363133/full_immersion.pdf) |
 | 26 | Netherlands (4th-round survey) | [https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf](https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf) |
-| 27 | Netherlands (4th-round survey) | [https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf](https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf) |
 | 28 | Netherlands (4th-round survey) | [https://www.wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf](https://www.wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf) |
 | 29 | Poland (4th-round survey) | [http://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1](http://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1) |
 | 30 | Poland (4th-round survey) | [http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf](http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf) |
@@ -123,4 +120,15 @@ Source record: [third-pass recovery event log](../data/ewtsp-linked-doc-mirror/r
 
 - Links are the original URLs found in the WTSP country/language HTML pages, not guessed replacements.
 - Rows may represent a URL referenced by more than one country/source page; see the event log for full `source_references` and attempted URL variants.
-- These 112 URLs are the unresolved subset of 330 globally unique document URLs; 218 were archived.
+- These 108 URLs are the unresolved subset of 330 globally unique document URLs; 222 were archived. Four original URLs have since been recovered: one from a Wayback capture and three from verified alternative institutional/organization repositories. Their original URLs and captured files are listed below.
+
+## Recovered since the initial 112-link register
+
+| Original WTSP source URL | Verified captured file |
+|---|---|
+| [TRIZ 40 Prinzipien](http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf) | [Archived PDF](../../eWTSP-files/recovered/www.triz.at/TRIZ%2040%20Prinzipien.pdf) |
+| [TRIZ material and energy efficiency](https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf) | [Archived PDF](../../eWTSP-files/recovered/pure.unileoben.ac.at/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf) |
+| [Full Immersion TRIZ in Education](https://research.utwente.nl/files/5363133/full_immersion.pdf) | [Archived PDF](../../eWTSP-files/recovered/ris.utwente.nl/full_immersion.pdf) |
+| [Patent Inspiration: New Insights, Inspiration and Ideas](https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf) | [Archived PDF](../../eWTSP-files/recovered/kivi.nl/Patent%20Inspiration%20New%20Insights%2C%20Inspiration%20and%20Ideas.pdf) |
+
+The three alternative-host captures are supported by [the candidate manifest](../../data/ewtsp-linked-doc-mirror/verified-alternative-sources.json) and [capture event log](../../data/ewtsp-linked-doc-mirror/alternative-source-events.jsonl).
