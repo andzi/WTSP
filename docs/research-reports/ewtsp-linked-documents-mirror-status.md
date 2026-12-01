@@ -5,11 +5,11 @@
 - HTML files scanned: 83
 - Document-link occurrences: 1837
 - Globally unique document URLs: 330
-- Archived: 222
-- Still unsuccessful: 108
+- Archived: 223
+- Still unsuccessful: 107
 - Pending first-pass downloads: 0
 - Second-pass retry queue: 172; processed: 172; remaining: 0
-- Last updated (UTC): 2026-12-01T17:15:00.066838+00:00
+- Last updated (UTC): 2026-12-01T17:42:38.212343+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
@@ -115,8 +115,8 @@ Retry requests used a browser-style User-Agent and document-oriented Accept head
 
 ## Fifth-pass independent archive search
 
-- Queue: 108; processed: 5; remaining: 103
-- Total archived: 222; unresolved: 108
+- Queue: 108; processed: 10; remaining: 98
+- Total archived: 223; unresolved: 107
 - Sources: Arquivo.pt CDX and Common Crawl URL indexes, without a PDF-only MIME filter. Exact source path/query matching and file-signature validation are required. Empty indexes and connection errors are separately logged.
 - [Checkpoint](../../data/ewtsp-linked-doc-mirror/archive-v3-checkpoint.json)
 - [Events](../../data/ewtsp-linked-doc-mirror/archive-v3-events.jsonl)

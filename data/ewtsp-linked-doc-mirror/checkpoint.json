@@ -7036,7 +7036,7 @@
       "source_groups": [
         "S4-A-BELGIUM"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -7108,6 +7108,25 @@
             "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
+      },
+      "path": "eWTSP-files/recovered/www.provincieantwerpen.be/Workshop%20Interprofessioneel%20samenwerken.pdf",
+      "archive_v3_capture": {
+        "method": "common_crawl",
+        "byte_count": 1048580,
+        "sha256": "b1445d7f1138bd9764196f30d0efe86eca876b0c673c5fbfffed7051bb5657da",
+        "archive": "Common Crawl",
+        "index": "CC-MAIN-2021-49",
+        "timestamp": "20211208071441",
+        "archive_original": "https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
+        "mime": "application/pdf",
+        "warc_filename": "crawl-data/CC-MAIN-2021-49/segments/1637964363445.41/warc/CC-MAIN-20211208053135-20211208083135-00253.warc.gz",
+        "warc_offset": 975821739,
+        "warc_length": 721812,
+        "warc_fetch": {
+          "http_status": 206,
+          "content_type": "application/octet-stream",
+          "final_url": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2021-49/segments/1637964363445.41/warc/CC-MAIN-20211208053135-20211208083135-00253.warc.gz"
+        }
       }
     },
     {
@@ -26029,7 +26048,7 @@
       "attempts": 1
     }
   ],
-  "updated_utc": "2026-12-01T17:15:00.059664+00:00",
+  "updated_utc": "2026-12-01T17:42:38.207951+00:00",
   "last_batch": {
     "batch_id": "20261130T020658604312Z",
     "processed": 10,
