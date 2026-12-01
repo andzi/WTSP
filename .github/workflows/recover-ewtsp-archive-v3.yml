@@ -11,6 +11,7 @@ on:
     branches: [main]
     paths:
       - "scripts/recover_ewtsp_archive_v3.py"
+      - ".github/workflows/recover-ewtsp-archive-v3.yml"
 
 permissions:
   contents: write
@@ -33,7 +34,7 @@ jobs:
           python-version: "3.x"
       - name: Search independent archive indexes
         env:
-          EWTSP_RECOVERY_BATCH_SIZE: \${{ inputs.batch_size || '5' }}
+          EWTSP_RECOVERY_BATCH_SIZE: ${{ inputs.batch_size || '5' }}
         shell: bash
         run: |
           set -euo pipefail
@@ -65,7 +66,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: ewtsp-archive-v3-\${{ github.run_id }}
+          name: ewtsp-archive-v3-${{ github.run_id }}
           path: |
             eWTSP-files/
             data/ewtsp-linked-doc-mirror/
