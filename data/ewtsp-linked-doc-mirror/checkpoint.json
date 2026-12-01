@@ -10230,6 +10230,35 @@
             "error": "<urlopen error timed out>"
           }
         ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          }
+        ]
       }
     },
     {
@@ -10333,6 +10362,35 @@
             "byte_count": 88248
           }
         ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          }
+        ]
       }
     },
     {
@@ -10394,6 +10452,35 @@
             "method": "same_path_variant",
             "error_type": "RemoteDisconnected",
             "error": "Remote end closed connection without response"
+          }
+        ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
       }
@@ -10573,6 +10660,35 @@
             "method": "query_removed",
             "error_type": "URLError",
             "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
       }
@@ -10797,6 +10913,35 @@
             "method": "wayback:20170702191241",
             "error_type": "URLError",
             "error": "<urlopen error timed out>"
+          }
+        ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
       }
