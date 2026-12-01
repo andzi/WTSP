@@ -1,0 +1,38 @@
+{
+  "created_utc": "2026-12-01",
+  "purpose": "Exact-document alternative-host candidates found during fourth-pass manual source discovery. Each candidate is tied to a source URL and requires byte-signature validation before capture.",
+  "candidates": [
+    {
+      "original_url": "https://research.utwente.nl/files/5363133/full_immersion.pdf",
+      "candidate_url": "https://ris.utwente.nl/ws/portalfiles/portal/5363133/full_immersion.pdf",
+      "extension": ".pdf",
+      "document_identity": "Full Immersion TRIZ in Education",
+      "identity_evidence": "University of Twente research record identifies the exact title, authors Wessel W. Wits, Thomas H.J. Vaneker and Valeri Souchkov, and publication in Proceedings of the TRIZ Conference (2010).",
+      "evidence_urls": [
+        "https://research.utwente.nl/en/publications/full-immersion-triz-in-education/",
+        "https://ris.utwente.nl/ws/portalfiles/portal/5363133/full_immersion.pdf"
+      ]
+    },
+    {
+      "original_url": "https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
+      "candidate_url": "https://pure.unileoben.ac.at/ws/portalfiles/portal/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
+      "extension": ".pdf",
+      "document_identity": "TRIZ to improve material efficiency and energy efficiency of industrial production processes",
+      "identity_evidence": "Montanuniversität Leoben repository serves the matching record/file identifier 576158 and title; the indexed PDF names Jürgen Jantschgi and Johannes Fresner.",
+      "evidence_urls": [
+        "https://pure.unileoben.ac.at/ws/portalfiles/portal/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf"
+      ]
+    },
+    {
+      "original_url": "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
+      "candidate_url": "https://kivi.nl/_Resources/Persistent/e/8/0/1/e80192120ad3ebd01f5933c9c2bf9f36bad92232/Patent%20Inspiration%20New%20Insights%2C%20Inspiration%20and%20Ideas.pdf",
+      "extension": ".pdf",
+      "document_identity": "Patent Inspiration: New Insights, Inspiration and Ideas",
+      "identity_evidence": "KIVI-hosted PDF title page gives the exact title, authors Gijs Bakker and Joris Craandijk, and date 25-8-2015; KIVI event page lists this document among its attachments.",
+      "evidence_urls": [
+        "https://kivi.nl/en/communities/departments/business-administration/activities/triz-70-million-patents-for-inspiration",
+        "https://kivi.nl/_Resources/Persistent/e/8/0/1/e80192120ad3ebd01f5933c9c2bf9f36bad92232/Patent%20Inspiration%20New%20Insights%2C%20Inspiration%20and%20Ideas.pdf"
+      ]
+    }
+  ]
+}
