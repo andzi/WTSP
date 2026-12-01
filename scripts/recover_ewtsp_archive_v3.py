@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Fifth-pass recovery from independent web archives: Common Crawl + Arquivo.pt."""
 import gzip, hashlib, json, os, re, sys, time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import quote, urlsplit, urlunsplit
@@ -10,7 +11,7 @@ STATE=Path("data/ewtsp-linked-doc-mirror/checkpoint.json")
 PASS=Path("data/ewtsp-linked-doc-mirror/archive-v3-checkpoint.json")
 EVENTS=Path("data/ewtsp-linked-doc-mirror/archive-v3-events.jsonl")
 REPORT=Path("docs/research-reports/ewtsp-linked-documents-mirror-status.md")
-BATCH=max(1,min(int(os.getenv("EWTSP_RECOVERY_BATCH_SIZE","5")),10))
+BATCH=max(1,min(int(os.getenv("EWTSP_RECOVERY_BATCH_SIZE","1")),10))
 MAX_BYTES=100*1024*1024
 UA="WTSP-archive-recovery/3.0 (https://github.com/andzi/WTSP)"
 
@@ -19,7 +20,7 @@ def sha(b): return hashlib.sha256(b).hexdigest()
 def req(url,headers=None,limit=MAX_BYTES):
     h={"User-Agent":UA,"Accept":"*/*","Accept-Encoding":"identity","Connection":"close"}
     if headers: h.update(headers)
-    with urlopen(Request(url,headers=h),timeout=60) as r:
+    with urlopen(Request(url,headers=h),timeout=18) as r:
         b=r.read(limit+1)
         if len(b)>limit: raise ValueError("response exceeds size limit")
         return b,{"http_status":r.status,"content_type":r.headers.get("Content-Type",""),"final_url":r.geturl()}
@@ -95,22 +96,46 @@ def store(row,data,info,method):
     row.update({"status":"archived","path":dest.as_posix(),"archive_v3_capture":{"method":method,"byte_count":len(data),"sha256":sha(data),**info}})
     return dest
 def recover(row,indexes):
-    url=row["url"]; ext=row.get("extension",Path(urlsplit(url).path).suffix.lower()); checked=[]; errors=[]
-    for u in variants(url):
-        try:
-            b,info=arquivo_get(u,ext); checked.append(info)
-            if b and valid(b,ext):
-                dest=store(row,b,info,"arquivo_pt"); return {"status":"archived","path":dest.as_posix(),"method":"arquivo_pt","checks":checked,"errors":errors}
-        except Exception as e: errors.append({"archive":"Arquivo.pt","url":u,"error_type":type(e).__name__,"error":str(e)[:400]})
-    for u in variants(url):
-        for idx in indexes:
-            try:
-                b,info=cc_get(u,idx); checked.append(info)
-                if b and valid(b,ext):
-                    dest=store(row,b,info,"common_crawl"); return {"status":"archived","path":dest.as_posix(),"method":"common_crawl","checks":checked,"errors":errors}
-            except Exception as e: errors.append({"archive":"Common Crawl","url":u,"index":idx,"error_type":type(e).__name__,"error":str(e)[:400]})
-            time.sleep(1)
+    """Bounded parallel archive lookup; recent indexes first, older indexes as fallback."""
+    url=row["url"]; ext=row.get("extension",Path(urlsplit(url).path).suffix.lower())
+    candidates=list(variants(url)); checked=[]; errors=[]
+    def attempt(kind,u,idx=None):
+        if kind=="arquivo": return arquivo_get(u,ext)
+        return cc_get(u,idx)
+    def run_phase(tasks):
+        with ThreadPoolExecutor(max_workers=10) as pool:
+            future_map={pool.submit(attempt,*task):task for task in tasks}
+            for future in as_completed(future_map):
+                task=future_map[future]
+                try:
+                    b,info=future.result()
+                    checked.append(info)
+                    if b and valid(b,ext):
+                        for pending in future_map:
+                            if pending is not future: pending.cancel()
+                        return b,info
+                except Exception as e:
+                    errors.append({"archive":"Arquivo.pt" if task[0]=="arquivo" else "Common Crawl",
+                                   "url":task[1],"index":task[2] if len(task)>2 else None,
+                                   "error_type":type(e).__name__,"error":str(e)[:300]})
+        return None,None
+    # Fast first pass: Arquivo.pt plus four newest Common Crawl indexes.
+    recent=indexes[:4]
+    tasks=[("arquivo",u) for u in candidates]
+    tasks += [("cc",u,idx) for u in candidates for idx in recent]
+    b,info=run_phase(tasks)
+    if b:
+        method="arquivo_pt" if info.get("archive")=="Arquivo.pt" else "common_crawl"
+        dest=store(row,b,info,method)
+        return {"status":"archived","path":dest.as_posix(),"method":method,"checks":checked,"errors":errors}
+    # Older captures: original exact URL only, avoiding redundant host/scheme permutations.
+    tasks=[("cc",url,idx) for idx in indexes[4:]]
+    b,info=run_phase(tasks)
+    if b:
+        dest=store(row,b,info,"common_crawl")
+        return {"status":"archived","path":dest.as_posix(),"method":"common_crawl","checks":checked,"errors":errors}
     return {"status":"unresolved","checks":checked,"errors":errors}
+
 def save(path,obj):
     path.parent.mkdir(parents=True,exist_ok=True); tmp=path.with_suffix(path.suffix+".tmp")
     tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+"\n",encoding="utf-8"); tmp.replace(path)
