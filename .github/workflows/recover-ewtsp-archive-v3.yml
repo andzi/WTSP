@@ -49,7 +49,7 @@ jobs:
             code=$?
             set -e
             git add eWTSP-files/ data/ewtsp-linked-doc-mirror/ docs/research-reports/ewtsp-linked-documents-mirror-status.md
-            if ! git diff --cached --quiet; then git commit -m "Fifth-pass independent archive recovery batch \${batch}"; fi
+            if ! git diff --cached --quiet; then git commit -m "Independent archive recovery batch ${batch}"; fi
             pushed=0
             for attempt in 1 2 3; do
               git pull --rebase origin main
@@ -58,7 +58,7 @@ jobs:
             done
             if [[ "$pushed" -ne 1 ]]; then echo "Checkpoint push failed"; exit 1; fi
             if [[ "$code" -eq 10 ]]; then continue
-            elif [[ "$code" -eq 0 ]]; then echo "Fifth-pass queue exhausted"; break
+            elif [[ "$code" -eq 0 ]]; then echo "Independent archive recovery queue exhausted"; break
             else exit "$code"
             fi
           done
