@@ -138,3 +138,5 @@ def main():
     print(json.dumps({"processed":end-start,"archived":archived,"unresolved":unresolved,"remaining":len(rec["queue"])-end}),flush=True)
     sys.exit(10 if end<len(rec["queue"]) else 0)
 if __name__=="__main__": main()
+
+# Trigger the independent-archive recovery workflow after workflow registration.
