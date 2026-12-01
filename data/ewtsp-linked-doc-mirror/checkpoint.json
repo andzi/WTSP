@@ -13746,6 +13746,35 @@
             "byte_count": 134671
           }
         ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          }
+        ]
       }
     },
     {
@@ -13954,6 +13983,35 @@
             "error": "<urlopen error timed out>"
           }
         ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          }
+        ]
       }
     },
     {
@@ -14020,6 +14078,35 @@
             "method": "same_path_variant",
             "error_type": "URLError",
             "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
       }
@@ -14115,6 +14202,35 @@
             "method": "same_path_variant",
             "error_type": "HTTPError",
             "error": "HTTP Error 404: Not Found"
+          }
+        ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
       }
@@ -14323,6 +14439,35 @@
             "method": "wayback:20170808042552",
             "error_type": "URLError",
             "error": "<urlopen error timed out>"
+          }
+        ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
       }
