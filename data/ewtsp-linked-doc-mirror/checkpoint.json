@@ -12207,6 +12207,35 @@
             "error": "<urlopen error [Errno -2] Name or service not known>"
           }
         ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          }
+        ]
       }
     },
     {
@@ -12337,6 +12366,35 @@
             "error": "<urlopen error [Errno -2] Name or service not known>"
           }
         ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          }
+        ]
       }
     },
     {
@@ -12403,6 +12461,35 @@
             "method": "same_path_variant",
             "error_type": "URLError",
             "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
       }
@@ -12480,6 +12567,35 @@
             "method": "same_path_variant",
             "error_type": "URLError",
             "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
       }
@@ -12576,6 +12692,35 @@
             "method": "query_removed",
             "error_type": "URLError",
             "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
       }
