@@ -21,10 +21,10 @@ def sha(b): return hashlib.sha256(b).hexdigest()
 def valid(b,ext):
     if not b or b.lstrip()[:100].lower().startswith((b"<!doctype html",b"<html",b"<?xml")): return False
     if ext==".pdf": return b.startswith(b"%PDF-")
-    if ext in (".docx",".xlsx",".pptx",".odt",".ods",".odp",".zip"): return b.startswith(b"PK\\x03\\x04")
-    if ext==".doc": return b.startswith(b"\\xd0\\xcf\\x11\\xe0\\xa1\\xb1\\x1a\\xe1")
-    if ext in (".xls",".ppt"): return b.startswith((b"\\xd0\\xcf\\x11\\xe0",b"PK\\x03\\x04"))
-    if ext==".rtf": return b.lstrip().startswith(b"{\\\\rtf")
+    if ext in (".docx",".xlsx",".pptx",".odt",".ods",".odp",".zip"): return b.startswith(b"PK\x03\x04")
+    if ext==".doc": return b.startswith(b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1")
+    if ext in (".xls",".ppt"): return b.startswith((b"\xd0\xcf\x11\xe0",b"PK\x03\x04"))
+    if ext==".rtf": return b.lstrip().startswith(b"{\\\rtf")
     return False
 
 def download(url):
@@ -66,22 +66,22 @@ def main():
             except Exception as e:
                 ev={"index":idx,"original_url":c["original_url"],"candidate_url":c["candidate_url"],
                     "status":"candidate_failed","error_type":type(e).__name__,"error":str(e)[:500],"utc":now()}
-        with EVENTS.open("a",encoding="utf-8") as f: f.write(json.dumps(ev,ensure_ascii=False)+"\\n")
+        with EVENTS.open("a",encoding="utf-8") as f: f.write(json.dumps(ev,ensure_ascii=False)+"\n")
         print(json.dumps(ev,ensure_ascii=False),flush=True)
     state["updated_utc"]=now()
-    tmp=STATE.with_suffix(".json.tmp"); tmp.write_text(json.dumps(state,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8"); tmp.replace(STATE)
+    tmp=STATE.with_suffix(".json.tmp"); tmp.write_text(json.dumps(state,ensure_ascii=False,indent=2)+"\n",encoding="utf-8"); tmp.replace(STATE)
     archived=sum(d.get("status")=="archived" for d in docs); failed=len(docs)-archived
     report=Path("docs/research-reports/ewtsp-linked-documents-mirror-status.md")
     text=report.read_text(encoding="utf-8")
     text=re.sub(r"(?m)^- Archived: .*?$",f"- Archived: {archived}",text)
     text=re.sub(r"(?m)^- Still unsuccessful: .*?$",f"- Still unsuccessful: {failed}",text)
-    text=re.sub(r"(?m)^- Last updated \\(UTC\\): .*?$",f"- Last updated (UTC): {now()}",text)
-    text += ("\\n\\n## Verified alternative-source captures\\n\\n"
-      f"- Candidate sources tested: {len(manifest['candidates'])}\\n"
-      f"- Total archived: {archived}; unresolved: {failed}\\n"
-      "- Only source alternatives with matching document identity and valid file signatures are accepted; original source URLs remain canonical provenance.\\n"
-      "- [Candidate manifest](../../data/ewtsp-linked-doc-mirror/verified-alternative-sources.json)\\n"
-      "- [Alternative-source events](../../data/ewtsp-linked-doc-mirror/alternative-source-events.jsonl)\\n")
+    text=re.sub(r"(?m)^- Last updated \(UTC\): .*?$",f"- Last updated (UTC): {now()}",text)
+    text += ("\n\n## Verified alternative-source captures\n\n"
+      f"- Candidate sources tested: {len(manifest['candidates'])}\n"
+      f"- Total archived: {archived}; unresolved: {failed}\n"
+      "- Only source alternatives with matching document identity and valid file signatures are accepted; original source URLs remain canonical provenance.\n"
+      "- [Candidate manifest](../../data/ewtsp-linked-doc-mirror/verified-alternative-sources.json)\n"
+      "- [Alternative-source events](../../data/ewtsp-linked-doc-mirror/alternative-source-events.jsonl)\n")
     report.write_text(text,encoding="utf-8")
     print(json.dumps({"archived":archived,"unresolved":failed}),flush=True)
 
