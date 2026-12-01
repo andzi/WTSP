@@ -34,7 +34,7 @@ jobs:
           python-version: "3.x"
       - name: Search independent archive indexes
         env:
-          EWTSP_RECOVERY_BATCH_SIZE: ${{ inputs.batch_size || '5' }}
+          EWTSP_RECOVERY_BATCH_SIZE: ${{ inputs.batch_size || '1' }}
         shell: bash
         run: |
           set -euo pipefail
