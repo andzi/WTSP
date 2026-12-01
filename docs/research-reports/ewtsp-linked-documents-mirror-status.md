@@ -19,7 +19,7 @@
 | South Korea | 1 | 1 | 0 | 0 |
 | Malaysia | 2 | 1 | 1 | 0 |
 | Russia Region | 5 | 5 | 0 | 0 |
-| Austria (4th-round survey) | 20 | 14 | 6 | 0 |
+| Austria (4th-round survey) | 20 | 16 | 4 | 0 |
 | Belgium (4th-round survey) | 4 | 1 | 3 | 0 |
 | Czech Republic (4th-round survey) | 2 | 1 | 1 | 0 |
 | Denmark (4th-round survey) | 5 | 3 | 2 | 0 |
@@ -30,7 +30,7 @@
 | Hungary (4th-round survey) | 5 | 3 | 2 | 0 |
 | Ireland (4th-round survey) | 5 | 5 | 0 | 0 |
 | Italy (4th-round survey) | 5 | 1 | 4 | 0 |
-| Netherlands (4th-round survey) | 16 | 7 | 9 | 0 |
+| Netherlands (4th-round survey) | 16 | 9 | 7 | 0 |
 | Norway (4th-round survey) | 1 | 1 | 0 | 0 |
 | Poland (4th-round survey) | 9 | 2 | 7 | 0 |
 | Portugal (4th-round survey) | 11 | 3 | 8 | 0 |
@@ -103,6 +103,12 @@ Retry requests used a browser-style User-Agent and document-oriented Accept head
 
 - Candidate sources tested: 3
 - Total archived: 222; unresolved: 108
-- Only source alternatives with matching document identity and valid file signatures are accepted; original source URLs remain canonical provenance.
+- Recovered 3 exact documents from alternative official/repository hosts; all downloads returned HTTP 200 and passed PDF signature validation. Original WTSP URLs remain canonical provenance.
 - [Candidate manifest](../../data/ewtsp-linked-doc-mirror/verified-alternative-sources.json)
 - [Alternative-source events](../../data/ewtsp-linked-doc-mirror/alternative-source-events.jsonl)
+
+## Fourth-pass Wayback connectivity qualification
+
+- The broad, no-MIME-filter Wayback pass processed 112 source URLs, but its event log records 417 CDX connection-refused errors across 422 recorded attempts. Only one additional file was recovered. Therefore, the pass did **not** establish that the remaining URLs have no archived copies.
+- [Fourth-pass event log](../../data/ewtsp-linked-doc-mirror/wayback-v2-events.jsonl)
+- [GitHub Actions run and logs](https://github.com/andzi/WTSP/actions/runs/46693084621)
