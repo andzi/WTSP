@@ -997,6 +997,10 @@
             "error": "<urlopen error [Errno -5] No address associated with hostname>"
           }
         ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": []
       }
     },
     {
@@ -1059,6 +1063,10 @@
             "error": "<urlopen error [Errno -5] No address associated with hostname>"
           }
         ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": []
       }
     },
     {
@@ -1322,6 +1330,10 @@
             "error": "<urlopen error [Errno -5] No address associated with hostname>"
           }
         ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": []
       }
     },
     {
@@ -1564,7 +1576,7 @@
       "source_groups": [
         "S4-A-AUSTRIA"
       ],
-      "status": "failed",
+      "status": "archived",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -1580,34 +1592,32 @@
         "error": "HTTP Error 404: Not Found"
       },
       "recovery_result": {
-        "status": "unresolved",
+        "status": "archived",
+        "path": "eWTSP-files/recovered/www.triz.at/TRIZ%2040%20Prinzipien.pdf",
+        "capture_url": "https://web.archive.org/web/20160810005440id_/http://triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
+        "method": "wayback_cdx_all_mimetypes",
+        "archive_original": "http://triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
+        "timestamp": "20160810005440",
+        "mime": "application/pdf",
+        "byte_count": 67654,
+        "sha256": "d76bca4b5e47e36d8c5d318d9501a2419c486dfae0b66f11946541ab37aa70f1",
         "attempts": [
           {
-            "url": "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
-            "method": "same_path_variant",
-            "error_type": "HTTPError",
-            "error": "HTTP Error 404: Not Found"
-          },
-          {
-            "url": "http://triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
-            "method": "same_path_variant",
-            "error_type": "HTTPError",
-            "error": "HTTP Error 404: Not Found"
-          },
-          {
-            "url": "https://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
-            "method": "same_path_variant",
-            "error_type": "HTTPError",
-            "error": "HTTP Error 404: Not Found"
-          },
-          {
-            "url": "https://triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
-            "method": "same_path_variant",
-            "error_type": "HTTPError",
-            "error": "HTTP Error 404: Not Found"
+            "url": "https://web.archive.org/web/20160810005440id_/http://triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
+            "method": "wayback_cdx",
+            "timestamp": "20160810005440",
+            "archive_original": "http://triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
+            "mime": "application/pdf",
+            "digest": "E5P7VQN4WNDE3GBPNIAW33NVE6762H67",
+            "queried_url": "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://web.archive.org/web/20160810005440id_/http://triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
+            "byte_count": 67654
           }
         ]
-      }
+      },
+      "path": "eWTSP-files/recovered/www.triz.at/TRIZ%2040%20Prinzipien.pdf"
     },
     {
       "url": "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
@@ -1667,6 +1677,28 @@
             "method": "same_path_variant",
             "error_type": "URLError",
             "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "url": "https://web.archive.org/web/20230206190443id_/https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
+            "method": "wayback_cdx",
+            "timestamp": "20230206190443",
+            "archive_original": "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
+            "mime": "application/pdf",
+            "digest": "XZVEYQFNVBNE2RVGCNFEI2DNNWMODZMD",
+            "queried_url": "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
+            "error_type": "URLError",
+            "error": "<urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
       }

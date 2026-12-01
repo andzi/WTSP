@@ -5,11 +5,11 @@
 - HTML files scanned: 83
 - Document-link occurrences: 1837
 - Globally unique document URLs: 330
-- Archived: 218
-- Still unsuccessful: 112
+- Archived: 219
+- Still unsuccessful: 111
 - Pending first-pass downloads: 0
 - Second-pass retry queue: 172; processed: 172; remaining: 0
-- Last updated (UTC): 2026-11-30T18:57:11.427257+00:00
+- Last updated (UTC): 2026-12-01T16:36:46.455046+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
@@ -89,3 +89,11 @@ Retry requests used a browser-style User-Agent and document-oriented Accept head
 - Candidate captures are accepted only when the downloaded bytes match the source extension's document signature. TLS verification remains enabled. Original source URLs and all attempted candidates are retained in the checkpoint and event log.
 - [Recovery checkpoint](../../data/ewtsp-linked-doc-mirror/recovery-checkpoint.json)
 - [Recovery events](../../data/ewtsp-linked-doc-mirror/recovery-events.jsonl)
+
+## Fourth-pass Wayback recovery (all document MIME types)
+
+- Queue: 112; processed: 5; remaining: 107
+- Total archived: 219; unresolved: 111
+- CDX queries do not restrict MIME type. Queries cover the original URL plus HTTP/HTTPS and www/non-www variants, retain only captures with the same URL path, and sample up to 12 captures across the available timeline per variant. Downloads are accepted only after extension-specific signature checks; TLS verification remains enabled.
+- [Fourth-pass checkpoint](../../data/ewtsp-linked-doc-mirror/wayback-v2-checkpoint.json)
+- [Fourth-pass events](../../data/ewtsp-linked-doc-mirror/wayback-v2-events.jsonl)
