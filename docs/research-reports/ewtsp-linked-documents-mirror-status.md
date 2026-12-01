@@ -9,7 +9,7 @@
 - Still unsuccessful: 106
 - Pending first-pass downloads: 0
 - Second-pass retry queue: 172; processed: 172; remaining: 0
-- Last updated (UTC): 2026-12-01T19:34:52.197270+00:00
+- Last updated (UTC): 2026-12-01T19:35:48.509126+00:00
 
 | Source country / group | Unique document URLs | Archived | Failed | Pending |
 |---|---:|---:|---:|---:|
@@ -115,7 +115,7 @@ Retry requests used a browser-style User-Agent and document-oriented Accept head
 
 ## Fifth-pass independent archive search
 
-- Queue: 108; processed: 73; remaining: 35
+- Queue: 108; processed: 74; remaining: 34
 - Total archived: 224; unresolved: 106
 - Sources: Arquivo.pt CDX and Common Crawl URL indexes, without a PDF-only MIME filter. Exact source path/query matching and file-signature validation are required. Empty indexes and connection errors are separately logged.
 - [Checkpoint](../../data/ewtsp-linked-doc-mirror/archive-v3-checkpoint.json)
