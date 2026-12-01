@@ -1769,6 +1769,35 @@
             "error": "<urlopen error timed out>"
           }
         ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://publik.tuwien.ac.at/files/PubDat_219534.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.publik.tuwien.ac.at/files/PubDat_219534.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://publik.tuwien.ac.at/files/PubDat_219534.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.publik.tuwien.ac.at/files/PubDat_219534.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          }
+        ]
       }
     },
     {
@@ -1833,6 +1862,35 @@
             "error": "<urlopen error [Errno -2] Name or service not known>"
           }
         ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          }
+        ]
       }
     },
     {
@@ -1895,6 +1953,35 @@
             "method": "same_path_variant",
             "error_type": "URLError",
             "error": "<urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
       }
@@ -6854,6 +6941,35 @@
             "error": "<urlopen error [Errno -2] Name or service not known>"
           }
         ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          }
+        ]
       }
     },
     {
@@ -6947,6 +7063,35 @@
             "method": "same_path_variant",
             "error_type": "HTTPError",
             "error": "HTTP Error 403: Forbidden"
+          }
+        ]
+      },
+      "wayback_v2_result": {
+        "status": "unresolved",
+        "attempts": [
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "https://provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
+          },
+          {
+            "method": "wayback_cdx",
+            "status": "cdx_error",
+            "queried_url": "http://provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
+            "cdx_error": "URLError: <urlopen error [Errno 111] Connection refused>"
           }
         ]
       }
