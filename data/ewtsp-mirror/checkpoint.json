@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "http://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
-    "https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
-    "https://dtk.tankonyvtar.hu/xmlui/bitstream/handle/123456789/7577/G3_02_fejlesztes_modszertani_ismeretek.pdf?sequence=1&isAllowed=y",
-    "http://publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
-    "https://www.srac.ro/calitatea/en/arhiva/2021/QAS_Vol.22_No.180_Feb.2021.pdf",
-    "https://www.hqsc.govt.nz/assets/Primary-Care/PR/TRIZ-RNZCGP2019.pdf",
-    "https://www.ithub.edu.pk/technologyManagement/Chapter1-TechnologyManagement.pdf",
-    "http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
-    "https://dr.ntu.edu.sg/bitstream/10356/136715/2/user_requirementdriven_approach_incorporating_triz_and_qfd_for_designing_a_smart_vessel_alarm_system_to_reduce_alarm_fatigue.pdf",
-    "https://www.ijicc.net/images/vol10iss6/10621_Sossa_2019_E_R.pdf",
     "https://idc.sutd.edu.sg/wp-content/uploads/sites/10/2015/08/2015-The-Potential-of-Design-by-Analogy-Methods-to-Support-Product-Service-and-Product-Service-Systems-Idea-Generation.pdf",
     "http://203.250.217.22/article/JAKO202009252092270.pdf",
     "https://www.nast.ph/images/pdf%20files/Publications/NAST%20Transactions/NAST%202007%20Transactions%20Volume%2029%20Issue%20No.%202/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf",
@@ -1353,6 +1343,7 @@
   ],
   "done": [
     "http://acikerisim.uludag.edu.tr/bitstream/11452/1522/1/497209.pdf",
+    "http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
     "http://aissmscoe.com/wp-content/uploads/2017/04/SHW-new-Faculty-Profiles-for-college-Website-1.pdf",
     "http://amexcomp.mx/files/Castro-Rodriguez-LibroIHC-ISBN.pdf",
     "http://biotriz.be/data/documents/BioTRIZ_Biomimetic-Design.pdf",
@@ -1392,12 +1383,14 @@
     "http://lipas.uwasa.fi/~tepa/Soderlin.pdf",
     "http://maestriaindustrial.itcelaya.edu.mx/wp-content/uploads/2017/05/asignaturas.pdf",
     "http://max-meijer.com/wp-content/uploads/2017/01/CV-Max-Meijer-.pdf",
+    "http://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
     "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
     "http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
     "http://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
     "http://oktatas.ch.bme.hu/oktatas/konyvek/fizkem/Biomimetikus/irodalom/Biomimetics%20-%20its%20practice%20and%20theory.pdf",
     "http://openaccess.ogu.edu.tr:8080/xmlui/bitstream/handle/11684/481/10065344.pdf?sequence=1&isAllowed=y",
     "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf",
+    "http://publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
     "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
     "http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
     "http://real.mtak.hu/93337/1/Deutsch_Hoffer_konyv.pdf",
@@ -1474,7 +1467,9 @@
     "https://digitum.um.es/xmlui/bitstream/10201/46942/1/TESIS-Carlos%20Garc%C3%ADa%20Moreno.pdf",
     "https://download.atlantis-press.com/article/10767.pdf",
     "https://downloads.hindawi.com/journals/specialissues/523905.pdf",
+    "https://dr.ntu.edu.sg/bitstream/10356/136715/2/user_requirementdriven_approach_incorporating_triz_and_qfd_for_designing_a_smart_vessel_alarm_system_to_reduce_alarm_fatigue.pdf",
     "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y",
+    "https://dtk.tankonyvtar.hu/xmlui/bitstream/handle/123456789/7577/G3_02_fejlesztes_modszertani_ismeretek.pdf?sequence=1&isAllowed=y",
     "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y",
     "https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf",
     "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
@@ -1518,6 +1513,7 @@
     "https://riunet.upv.es/bitstream/handle/10251/7202/tesisUPV3154.pdf",
     "https://riunet.upv.es/bitstream/handle/10251/96142/IJC2017_Book_of_Proceedings.pdf?sequence=4",
     "https://run.unl.pt/bitstream/10362/20003/1/Dutra_2016.pdf",
+    "https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
     "https://socius.rc.iseg.ulisboa.pt/cv_membros/Antonio%20Joao%20Pina%20da%20Costa%20Feliciano%20Abreu_marco2014_cv_pt.pdf",
     "https://tfc20.eu/wp-content/uploads/TFC2020_PAPERS/pro_papers_TFC2020.zip",
     "https://theses.lib.polyu.edu.hk/bitstream/200/9681/1/991022168758603411.pdf",
@@ -1546,16 +1542,19 @@
     "https://www.fie.undef.edu.ar/ceptm/wp-content/uploads/2021/08/manualTrizLicRequena.pdf",
     "https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
     "https://www.hkpc.org/images/stories/reports/AR0304.pdf",
+    "https://www.hqsc.govt.nz/assets/Primary-Care/PR/TRIZ-RNZCGP2019.pdf",
     "https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf",
     "https://www.iati.co.il/files/files/ITTN-Brochure-program-2020%20(002).pdf",
     "https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
     "https://www.ijee.ie/articles/Vol22-1/IJEE1618.pdf",
     "https://www.ijee.ie/articles/Vol22-3/17_ijee1773.pdf",
+    "https://www.ijicc.net/images/vol10iss6/10621_Sossa_2019_E_R.pdf",
     "https://www.imi.nu/userfiles/imi.nu/files/Towards%20a%20science%20of%20ideas%20august%202018.pdf",
     "https://www.imtex.in/pdf/2021/imtex_connect_2021_retrospect.pdf",
     "https://www.incite.at/upload/pdf/cvs/Dell_Michael_CV.pdf",
     "https://www.inf.ufpr.br/andrey/publicacoes/trizartigo.pdf",
     "https://www.isel.pt/media/uploads/tinymce/SIGQ_2016_Relatorio_Internacionalizacao_aprovado_CG_04_12_2017.pdf",
+    "https://www.ithub.edu.pk/technologyManagement/Chapter1-TechnologyManagement.pdf",
     "https://www.jocpr.com/articles/cutting-tools-evaluation-model-based-on-triz-and-ahpfce.pdf",
     "https://www.koreascience.or.kr/article/JAKO201428764978393.pdf",
     "https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
@@ -2483,6 +2482,7 @@
     "https://www.sdu.dk/-/media/files/om_sdu/institutter/mci/uddannelse/forskningsbaseret+efteruddannelse+2014/trizlevel1certification.pdf",
     "https://www.seecore.org/d/20071106p.pdf",
     "https://www.seeport.at/wp-content/uploads/2019/08/Sergei-Ikovenko_Design-for-Patentability_P%C3%B6rtschach_2019-09.pdf",
+    "https://www.srac.ro/calitatea/en/arhiva/2021/QAS_Vol.22_No.180_Feb.2021.pdf",
     "https://www.stou.ac.th/Schools/sst/main/KM/KM%20Post/56/EcoECD.pdf",
     "https://www.tdx.cat/bitstream/handle/10803/10384/chulvi.pdf?sequence=1&isAllowed=y",
     "https://www.thersa.org/globalassets/triz-rsa.pptx.pdf",
@@ -15234,15 +15234,55 @@
     {
       "url": "https://bibliotecadigital.ipb.pt/bitstream/10198/12827/1/PO11.pdf",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "http://mbatqm.unipi.gr/wp-content/uploads/2020/02/2017.Quality-Days.ASQ-Publication-on-TRIZ-and-Social-Media.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://ruomo.lib.uom.gr/bitstream/7000/54/3/Service%20Design%20SIJ%20-%20R1%202016%2009%2005%20RT%202019.pdf",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "https://dtk.tankonyvtar.hu/xmlui/bitstream/handle/123456789/7577/G3_02_fejlesztes_modszertani_ismeretek.pdf?sequence=1&isAllowed=y",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "http://publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.srac.ro/calitatea/en/arhiva/2021/QAS_Vol.22_No.180_Feb.2021.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.hqsc.govt.nz/assets/Primary-Care/PR/TRIZ-RNZCGP2019.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ithub.edu.pk/technologyManagement/Chapter1-TechnologyManagement.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://dr.ntu.edu.sg/bitstream/10356/136715/2/user_requirementdriven_approach_incorporating_triz_and_qfd_for_designing_a_smart_vessel_alarm_system_to_reduce_alarm_fatigue.pdf",
+      "error": "HTTPError: HTTP Error 405: Not Allowed"
+    },
+    {
+      "url": "https://www.ijicc.net/images/vol10iss6/10621_Sossa_2019_E_R.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-12-02T23:19:02.814996+00:00",
+  "updated_utc": "2026-12-02T23:20:45.762892+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 103,
+    "remaining": 93,
     "captures": 1023,
-    "failures": 116
+    "failures": 126
   },
   "failure_retry_passes": 1,
   "verification": {
