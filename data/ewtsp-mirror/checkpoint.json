@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://cpdm.iisc.ac.in/cpdm/ideaslab/paper_scans/UID_38.pdf",
-    "https://gateway.edu.in/gsb/pdf/MOI.pdf",
-    "http://acacia.org.mx/busqueda/pdf/10_17_matriz_de_contradicciones.pdf",
-    "http://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
-    "http://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
-    "https://publicacoes.riqual.org/ficheiros/TROIA_VII/TROIA_VII.pdf",
-    "https://www.leanbusinessireland.ie/includes/documents/2013%20LEAN%20EDUCATE%2001%20July%20For%20Web.pdf",
-    "https://afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf",
-    "https://www.atiner.gr/presentations/MGT2017-0023.pdf",
-    "https://lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf",
     "https://www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf",
     "https://rosetta.vn/triz/wp-content/uploads/sites/8/2019/01/Genrich_Altshuller_Father_of_TRIZ.pdf",
     "https://www.ipowner.org/wp-content/uploads/2019/12/TRIZ-Level-1-Practitioner-Workshop-18-19-February-2020.pdf",
@@ -1281,6 +1271,7 @@
   "done": [
     "http://203.250.217.22/article/JAKO202009252092270.pdf",
     "http://acacia.org.mx/busqueda/pdf/01-081_Edgardo_C__rdova_L__pez.pdf",
+    "http://acacia.org.mx/busqueda/pdf/10_17_matriz_de_contradicciones.pdf",
     "http://acikerisim.uludag.edu.tr/bitstream/11452/1522/1/497209.pdf",
     "http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
     "http://aissmscoe.com/wp-content/uploads/2017/04/SHW-new-Faculty-Profiles-for-college-Website-1.pdf",
@@ -1334,8 +1325,10 @@
     "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
     "http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf",
     "http://nopr.niscair.res.in/bitstream/123456789/16389/1/JIPR%2018(2)%20158-167.pdf",
+    "http://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
     "http://oktatas.ch.bme.hu/oktatas/konyvek/fizkem/Biomimetikus/irodalom/Biomimetics%20-%20its%20practice%20and%20theory.pdf",
     "http://openaccess.ogu.edu.tr:8080/xmlui/bitstream/handle/11684/481/10065344.pdf?sequence=1&isAllowed=y",
+    "http://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
     "http://orton.catie.ac.cr/repdoc/A5203e/A5203e.pdf",
     "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf",
     "http://publikaciotar.repozitorium.uni-bge.hu/944/1/8_L_Cikk_Feher.pdf",
@@ -1416,6 +1409,7 @@
     "https://50years.acs.org.au/content/dam/acs/50-years/journals/jrpit/JRPIT46.4.287.pdf",
     "https://addi.ehu.es/bitstream/10810/32540/1/ADDI_Article%20Ch%26%20A.pdf",
     "https://addi.ehu.eus/bitstream/handle/10810/34610/TESIS_VELEZ_GARDOQUI_ALEXANDER.pdf?sequence=1&isAllowed=y",
+    "https://afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf",
     "https://bibliotecadigital.ipb.pt/bitstream/10198/12827/1/PO11.pdf",
     "https://bibliotecadigital.univalle.edu.co/bitstream/handle/10893/5499/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf?sequence=1&isAllowed=y",
     "https://bu.edu.eg/portal/uploads/Education/Methodology/2204/publications/Al-Azab%20Mohammad%20Al-Azab%20Zahran_dr%20(4).docx",
@@ -1428,6 +1422,7 @@
     "https://core.ac.uk/download/pdf/157629615.pdf",
     "https://core.ac.uk/download/pdf/55624909.pdf",
     "https://core.ac.uk/download/pdf/82496832.pdf",
+    "https://cpdm.iisc.ac.in/cpdm/ideaslab/paper_scans/UID_38.pdf",
     "https://cumminscollege.org/wp-content/uploads/2019/03/How-to-Develop-a-New-Product-that-Will-Be-a-Market-Winner-Dr-Simon.pdf",
     "https://digitum.um.es/xmlui/bitstream/10201/46942/1/TESIS-Carlos%20Garc%C3%ADa%20Moreno.pdf",
     "https://download.atlantis-press.com/article/10767.pdf",
@@ -1449,6 +1444,7 @@
     "https://fhi.nl/app/uploads/sites/64/2018/11/Using-TRIZ-for-Systematic-Reliability-Engineering-Erik-Veninga-V2i.pdf",
     "https://findresearcher.sdu.dk:8443/ws/files/118932532/1_s2.0_S2212827116001955_main.pdf",
     "https://flore.unifi.it/retrieve/handle/2158/436257/15520/4.pdf",
+    "https://gateway.edu.in/gsb/pdf/MOI.pdf",
     "https://gianlluisribechini.com/docs/A3SIR.pdf",
     "https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
     "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
@@ -1459,6 +1455,7 @@
     "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
     "https://innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf",
     "https://kenanaonline.com/files/0021/21678/%D8%AD%D9%84%20%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%A8%D8%AF%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%AA%D8%B1%D9%8A%D8%B2.doc",
+    "https://lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf",
     "https://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
     "https://matriz.org/wp-content/uploads/2020/10/MATRIZ-Online-Forum-2020-Report-VS.pdf",
     "https://media.neliti.com/media/publications/188585-ID-penerapan-metode-5s-dan-perancangan-fasi.pdf",
@@ -1473,6 +1470,7 @@
     "https://polen.itu.edu.tr/bitstream/11527/3174/1/3946.pdf",
     "https://prism.ucalgary.ca/bitstream/handle/1880/107674/Maris%20Stoletove%20-%20Inventive%20Problem%20Solving%20OERs%20-%20from%20Students%20to%20Students.pdf?sequence=1&isAllowed=y",
     "https://projekter.aau.dk/projekter/files/37174013/Mike%20master%20Thesis%20Project%20final%20edition.pdf",
+    "https://publicacoes.riqual.org/ficheiros/TROIA_VII/TROIA_VII.pdf",
     "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC122016/jrc122016_c4lll_annex_ii.pdf",
     "https://publications.tno.nl/publication/34616147/nZhUls/heemels-2007-boderc.pdf",
     "https://publik.tuwien.ac.at/files/PubDat_219534.pdf",
@@ -1514,6 +1512,7 @@
     "https://www.ai.org.mx/sites/default/files/04.el-papel-de-la-ingenieria-en-la-innovacion-y-en-la-ciencia-y-la-tecnologia.pdf",
     "https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
     "https://www.arma.org.au/wp-content/uploads/2017/03/innovative-design-guidebook-for-game-changers.pdf",
+    "https://www.atiner.gr/presentations/MGT2017-0023.pdf",
     "https://www.atlantis-press.com/article/25854154.pdf",
     "https://www.bioin.or.kr/InnoDS/data/upload/policy_rep/1271828055946.pdf",
     "https://www.coep.org.in/sites/default/files/txt,%20pdf,%20docx,%20odt,%20doc,%20wps,%20ppt,%20pptx,%20rar,%20tar,%20jpeg,%20gif,%20xlr,%20xlsx,%20zip/2Day_TRIZ_Brochure_15_16Dec2017_Final_draft.pdf",
@@ -1542,6 +1541,7 @@
     "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
     "https://www.koreascience.or.kr/article/JAKO201428764978393.pdf",
     "https://www.ktu.edu.in/data/projects/ACECOLLEGE/Implementing%20the%20Theory%20of%20Problem%20Solving%20Methodology%20in%20Developing%20Innovative%20Products.pdf?=uWTI23gGiCWBGCam8u8IwC7sszxmNMDJ3FOYIvXCI16L4Kt4e5PmZLbRsqJkLZpXaOv9Dh03nuDC7l8TvIMPJ7KRCKlZHnUu6MZ5j6zF9TkG98deWV%2BU%2B9dcIA4Jhh6zeEDEHHCtx6NXQUtHvFh7zKwnuSI5OHWPZEmDgAQN2gc%3D",
+    "https://www.leanbusinessireland.ie/includes/documents/2013%20LEAN%20EDUCATE%2001%20July%20For%20Web.pdf",
     "https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
     "https://www.melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase1.pdf",
     "https://www.melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase2.pdf",
@@ -15486,15 +15486,55 @@
     {
       "url": "https://www.ktu.edu.in/data/projects/ACECOLLEGE/Implementing%20the%20Theory%20of%20Problem%20Solving%20Methodology%20in%20Developing%20Innovative%20Products.pdf?=uWTI23gGiCWBGCam8u8IwC7sszxmNMDJ3FOYIvXCI16L4Kt4e5PmZLbRsqJkLZpXaOv9Dh03nuDC7l8TvIMPJ7KRCKlZHnUu6MZ5j6zF9TkG98deWV%2BU%2B9dcIA4Jhh6zeEDEHHCtx6NXQUtHvFh7zKwnuSI5OHWPZEmDgAQN2gc%3D",
       "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf"
+    },
+    {
+      "url": "https://cpdm.iisc.ac.in/cpdm/ideaslab/paper_scans/UID_38.pdf",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf"
+    },
+    {
+      "url": "https://gateway.edu.in/gsb/pdf/MOI.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "http://acacia.org.mx/busqueda/pdf/10_17_matriz_de_contradicciones.pdf",
+      "error": "TimeoutError: timed out"
+    },
+    {
+      "url": "http://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf"
+    },
+    {
+      "url": "http://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
+      "error": "ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf"
+    },
+    {
+      "url": "https://publicacoes.riqual.org/ficheiros/TROIA_VII/TROIA_VII.pdf",
+      "error": "ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf"
+    },
+    {
+      "url": "https://www.leanbusinessireland.ie/includes/documents/2013%20LEAN%20EDUCATE%2001%20July%20For%20Web.pdf",
+      "error": "URLError: <urlopen error _ssl.c:1129: The handshake operation timed out>"
+    },
+    {
+      "url": "https://afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf",
+      "error": "ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf"
+    },
+    {
+      "url": "https://www.atiner.gr/presentations/MGT2017-0023.pdf",
+      "error": "ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf"
+    },
+    {
+      "url": "https://lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf",
+      "error": "ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-12-02T22:58:12.299007+00:00",
+  "updated_utc": "2026-12-02T23:00:02.577755+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 30,
+    "remaining": 20,
     "captures": 1018,
-    "failures": 194
+    "failures": 204
   },
   "failure_retry_passes": 0,
   "verification": {
