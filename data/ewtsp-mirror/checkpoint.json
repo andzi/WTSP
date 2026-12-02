@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/TRIZHP-Logo-4e-JPG.jpg",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eTFC2022-Nakagawa-WTSP5-220914.pdf",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTFC2022-Nakagawa-WTSP5-220914.pdf",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-CzechRepublic-Rev-230726_Engl.GIF",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023-Index_Eng16_0000.GIF",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023D_Item2.GIF",
-    "https://gianlluisribechini.com/docs/A3SIR.pdf",
-    "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
-    "https://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
-    "https://www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf",
     "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
     "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
     "http://www.feu.edu.tw/adms/aao/aao95/jfeu/26/2604/260411.pdf",
@@ -1463,12 +1453,14 @@
     "https://fhi.nl/app/uploads/sites/64/2018/11/Using-TRIZ-for-Systematic-Reliability-Engineering-Erik-Veninga-V2i.pdf",
     "https://findresearcher.sdu.dk:8443/ws/files/118932532/1_s2.0_S2212827116001955_main.pdf",
     "https://flore.unifi.it/retrieve/handle/2158/436257/15520/4.pdf",
+    "https://gianlluisribechini.com/docs/A3SIR.pdf",
     "https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
     "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
     "https://hvtc.edu.vn/Portals/0/files/635840409280854565innovative-service-design-workbook.pdf",
     "https://idc.sutd.edu.sg/wp-content/uploads/sites/10/2015/08/2015-The-Potential-of-Design-by-Analogy-Methods-to-Support-Product-Service-and-Product-Service-Systems-Idea-Generation.pdf",
     "https://iem.csu.edu.tw/wSite/public/Attachment/f1532930073669.pdf",
     "https://industri.fatek.unpatti.ac.id/wp-content/uploads/2019/03/202-Product-Design-and-Development-Karl-T.-Ulrich-Steven-D.-Eppinger-Edisi-6-2015.pdf",
+    "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
     "https://innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf",
     "https://kenanaonline.com/files/0021/21678/%D8%AD%D9%84%20%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%A8%D8%AF%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%AA%D8%B1%D9%8A%D8%B2.doc",
     "https://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
@@ -1479,6 +1471,7 @@
     "https://nptel.ac.in/content/storage2/courses/107108010/mod01/lec01.pdf",
     "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
     "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+    "https://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
     "https://pdfs.semanticscholar.org/b826/758092ae24fd2edff3cfd56077280d8c8af5.pdf",
     "https://pnt.opole.pl/images/Ogloszenia/konkurs/TRIZ/triz-art-1.pdf",
     "https://polen.itu.edu.tr/bitstream/11527/3174/1/3946.pdf",
@@ -1532,6 +1525,7 @@
     "https://www.esc-engineering.com/documentazione/Applicazione%20metodo%20TRIZ%20alla%20progettazione%20-%20esempio.pdf",
     "https://www.fcca.umich.mx/doctorado/Descarga/Tesis/T6.pdf",
     "https://www.fie.undef.edu.ar/ceptm/wp-content/uploads/2021/08/manualTrizLicRequena.pdf",
+    "https://www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf",
     "https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
     "https://www.hkpc.org/images/stories/reports/AR0304.pdf",
     "https://www.hqsc.govt.nz/assets/Primary-Care/PR/TRIZ-RNZCGP2019.pdf",
@@ -1627,6 +1621,7 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/New.GIF",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/Rev.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/Russian.GIF",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/TRIZHP-Logo-4e-JPG.jpg",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/TRIZLogo3e.GIF",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/TRIZLogo4e.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/TRIZlogo2.GIF",
@@ -1866,6 +1861,7 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021-index.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTFC2021-Nakagawa-1626-2813-2-PB.pdf",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTFC2022-Nakagawa-WTSP5-220914.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSymp2021-Nakagawa-WTSP4-210801.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide1-Title.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSympo2021-WTSP4/eJTS-Slide10-TwoPillars.gif",
@@ -2031,16 +2027,19 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eJapanTRIZSympo-2023/eJapanTRIZSympo23-Fig2-Outline.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eJapanTRIZSympo-2023/eJapanTRIZSympo23-Fig23-Concluding.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eJapanTRIZSympo-2023/eTRIZSymp2023-Nakagawa-WTSP6-230804.pdf",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eTFC2022-Nakagawa-WTSP5-220914.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-CallContributions-230131.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-CallContributions-OGUHP-230202.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-ETRIA-TFC2022-WTSP5-220930.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-ETRIA-TFC2023-WTSP6-230914.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023-Index.html",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023-Index_Eng16_0000.GIF",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023A.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023B.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023B.htmll",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023C.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023D.html",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023D_Item2.GIF",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023E.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023F.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-JapanTRIZSympo2023-WTSP6-230916.html",
@@ -2184,6 +2183,7 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Austria-210727.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Belgium-210608.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-CzechRepublic-210730.html",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-CzechRepublic-Rev-230726_Engl.GIF",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Denmark-210802.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Finland-210602.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-France-210515.html",
@@ -15434,15 +15434,55 @@
     {
       "url": "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-BasicInformation/MembershipApplicationForm.doc",
       "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .doc"
+    },
+    {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/TRIZHP-Logo-4e-JPG.jpg",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .jpg"
+    },
+    {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eTFC2022-Nakagawa-WTSP5-220914.pdf",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf"
+    },
+    {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTFC2022-Nakagawa-WTSP5-220914.pdf",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf"
+    },
+    {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-CzechRepublic-Rev-230726_Engl.GIF",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .gif"
+    },
+    {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023-Index_Eng16_0000.GIF",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .gif"
+    },
+    {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023D_Item2.GIF",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .gif"
+    },
+    {
+      "url": "https://gianlluisribechini.com/docs/A3SIR.pdf",
+      "error": "ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf"
+    },
+    {
+      "url": "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
+      "error": "ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf"
+    },
+    {
+      "url": "https://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf"
+    },
+    {
+      "url": "https://www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf",
+      "error": "ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-12-02T23:26:02.627317+00:00",
+  "updated_utc": "2026-12-02T23:26:17.997063+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 53,
+    "remaining": 43,
     "captures": 1023,
-    "failures": 166
+    "failures": 176
   },
   "failure_retry_passes": 1,
   "verification": {
