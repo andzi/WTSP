@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "http://www.hu.ac.th/conference/conference2019/proceedings2019/FullText/01%20-%20%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%20-%20%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B8%B2%E0%B8%A2/G9-He/1-025He-NO%20(%E0%B8%AA%E0%B8%A1%E0%B8%84%E0%B9%80%E0%B8%93%20%20%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%87)%20726-735.pdf",
-    "http://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
-    "http://biotriz.be/data/documents/BioTRIZ_Biomimetic-Design.pdf",
-    "https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
-    "https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
-    "http://www.bosd.ir/book-summary/TRIZ.pdf",
-    "http://journals.miau.ac.ir/article_2771_1be931d1d43a83f98cd921b71d1246a7.pdf",
-    "https://www.ahu.edu.jo/AHUJournal/Admin_Site/Articles/Images/49760049-0571-4830-be02-5b893b92609e.pdf",
-    "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
-    "http://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
     "https://core.ac.uk/download/pdf/157629615.pdf",
     "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
     "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
@@ -1420,6 +1410,8 @@
   "done": [
     "http://acikerisim.uludag.edu.tr/bitstream/11452/1522/1/497209.pdf",
     "http://aissmscoe.com/wp-content/uploads/2017/04/SHW-new-Faculty-Profiles-for-college-Website-1.pdf",
+    "http://biotriz.be/data/documents/BioTRIZ_Biomimetic-Design.pdf",
+    "http://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
     "http://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.baztech-2d77869d-c08b-4bd8-a744-cf36afd6080a/c/Karendal_theory_org_zarz_1-2018.pdf",
     "http://chap.sch.ir/sites/default/files/lbooks/96-97/148/167-186-C210654.pdf",
     "http://contents.kocw.or.kr/document/wcu/2012/JunNam/LeeBongKee_04/02_6_TRIZ.pdf",
@@ -1445,6 +1437,7 @@
     "http://jamme.acmsse.h2.pl/papers_vol31_2/31243.pdf",
     "http://jksqm.jatsxml.org/upload/pdf/jksqm-46-2-259.pdf",
     "http://journal.dyu.edu.tw/dyujo/document/setjournal/s07-3-23-34.pdf",
+    "http://journals.miau.ac.ir/article_2771_1be931d1d43a83f98cd921b71d1246a7.pdf",
     "http://lipas.uwasa.fi/~tepa/Soderlin.pdf",
     "http://maestriaindustrial.itcelaya.edu.mx/wp-content/uploads/2017/05/asignaturas.pdf",
     "http://max-meijer.com/wp-content/uploads/2017/01/CV-Max-Meijer-.pdf",
@@ -1454,6 +1447,7 @@
     "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
     "http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
     "http://real.mtak.hu/93337/1/Deutsch_Hoffer_konyv.pdf",
+    "http://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
     "http://repository.scientific-journals.eu/bitstream/handle/123456789/2496/01-zn-am-55-127-souchkov.pdf?sequence=1",
     "http://repository.ubaya.ac.id/4315/13/Aplikasi%20Metode%20TRIZ%20dalam%20Upaya%20Perbaikan%20Kualitas%20Layanan_2013.pdf",
     "http://scholar.unand.ac.id/49015/32/04.%20Daftar%20Pustaka.pdf",
@@ -1465,11 +1459,14 @@
     "http://trafik.gov.tr/kurumlar/trafik.gov.tr/06-Yayinlar/Sempozyum/KTGS/2015_Bildiriler1.pdf",
     "http://www.abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf",
     "http://www.ask-force.org/web/Delft-Hygroscop/Vincent-Systematic-Technology-2002.pdf",
+    "http://www.bosd.ir/book-summary/TRIZ.pdf",
+    "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
     "http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf",
     "http://www.emprenur.edu.uy/sites/default/files/publicaciones/small_plan_de_negocios_para_emprendedores_cc_by-sa_3.0.pdf",
     "http://www.eng.uwaterloo.ca/~jzelek/teaching/syde361/TRIZ40.pdf",
     "http://www.hkqaa.org/cmsimg/Training/TRIZ_v2.pdf",
     "http://www.hksq.org/01-Nov-2013-HKSQ-Talk-on-TRIZ.pdf",
+    "http://www.hu.ac.th/conference/conference2019/proceedings2019/FullText/01%20-%20%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%20-%20%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B8%B2%E0%B8%A2/G9-He/1-025He-NO%20(%E0%B8%AA%E0%B8%A1%E0%B8%84%E0%B9%80%E0%B8%93%20%20%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%87)%20726-735.pdf",
     "http://www.ifip.org/WG54/OTSMNetworkOfProblemsForRepresentingAndAnalyzingProblem.pdf",
     "http://www.ijirset.com/upload/july/65_CONCEPTS,.pdf",
     "http://www.ijitee.org/wp-content/uploads/papers/v9i7/G5701059720.pdf",
@@ -1545,6 +1542,7 @@
     "https://web.i-sim.org/conference/icsi2016/2016_ICSI_Proceedings.pdf",
     "https://www.aedb.br/seget/arquivos/artigos14/2720384.pdf",
     "https://www.agileforinnovation.com/wp-content/uploads/2015/03/Systematic-Innovation-@-Agile-for-Innovation_2015.pdf",
+    "https://www.ahu.edu.jo/AHUJournal/Admin_Site/Articles/Images/49760049-0571-4830-be02-5b893b92609e.pdf",
     "https://www.arma.org.au/wp-content/uploads/2017/03/innovative-design-guidebook-for-game-changers.pdf",
     "https://www.atlantis-press.com/article/25854154.pdf",
     "https://www.bioin.or.kr/InnoDS/data/upload/policy_rep/1271828055946.pdf",
@@ -1561,6 +1559,7 @@
     "https://www.inf.ufpr.br/andrey/publicacoes/trizartigo.pdf",
     "https://www.jocpr.com/articles/cutting-tools-evaluation-model-based-on-triz-and-ahpfce.pdf",
     "https://www.koreascience.or.kr/article/JAKO201428764978393.pdf",
+    "https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
     "https://www.ogu.ac.jp/assets/css/add_style.css",
     "https://www.ogu.ac.jp/assets/css/style.css",
     "https://www.ogu.ac.jp/assets/img/common/apple-touch-icon.png",
@@ -2478,6 +2477,7 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jpapers/2019Papers/Naka-WTSP2-TRIZSymp2019/Fig26-TRIZSpirits.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jpapers/2019Papers/Naka-WTSP2-TRIZSymp2019/Naka-WTSP2-TRIZSymp2019-190905.pdf",
     "https://www.polimi.it/fileadmin/_migrated/content_uploads/CV_KUCHARAVY_Dzmitry_07.pdf",
+    "https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
     "https://www.redalyc.org/pdf/810/81049426012.pdf",
     "https://www.redalyc.org/pdf/816/81629469012.pdf",
     "https://www.sdu.dk/-/media/files/om_sdu/institutter/mci/uddannelse/forskningsbaseret+efteruddannelse+2014/trizlevel1certification.pdf",
@@ -14970,15 +14970,55 @@
     {
       "url": "https://www2.mtec.or.th/th/e-magazine/admin/upload/284_57.pdf",
       "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "http://www.hu.ac.th/conference/conference2019/proceedings2019/FullText/01%20-%20%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%20-%20%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B8%B2%E0%B8%A2/G9-He/1-025He-NO%20(%E0%B8%AA%E0%B8%A1%E0%B8%84%E0%B9%80%E0%B8%93%20%20%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%87)%20726-735.pdf",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "http://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "http://biotriz.be/data/documents/BioTRIZ_Biomimetic-Design.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "url": "http://www.bosd.ir/book-summary/TRIZ.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://journals.miau.ac.ir/article_2771_1be931d1d43a83f98cd921b71d1246a7.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.ahu.edu.jo/AHUJournal/Admin_Site/Articles/Images/49760049-0571-4830-be02-5b893b92609e.pdf",
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>"
+    },
+    {
+      "url": "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-12-02T23:41:19.070449+00:00",
+  "updated_utc": "2026-12-02T23:43:09.494926+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 169,
+    "remaining": 159,
     "captures": 1023,
-    "failures": 50
+    "failures": 60
   },
   "failure_retry_passes": 2,
   "verification": {
