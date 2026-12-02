@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "http://dl.ifip.org/db/conf/ifip5-4/cai2008/RegazzoniN08.pdf",
-    "http://max-meijer.com/wp-content/uploads/2017/01/CV-Max-Meijer-.pdf",
-    "https://research.tue.nl/files/93355511/633595.pdf",
-    "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC122016/jrc122016_c4lll_annex_ii.pdf",
-    "https://www.wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf",
-    "https://downloads.hindawi.com/journals/specialissues/523905.pdf",
-    "https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
-    "https://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1",
-    "http://lipas.uwasa.fi/~tepa/Soderlin.pdf",
-    "http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf",
     "http://jksqm.jatsxml.org/upload/pdf/jksqm-46-2-259.pdf",
     "http://ijergs.org/files/documents/INNOVATION32.pdf",
     "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
@@ -1448,12 +1438,14 @@
     "http://chap.sch.ir/sites/default/files/lbooks/96-97/148/167-186-C210654.pdf",
     "http://contents.kocw.or.kr/document/wcu/2012/JunNam/LeeBongKee_04/02_6_TRIZ.pdf",
     "http://digital.csic.es/bitstream/10261/10212/1/AC111_1_Lozano%20Suaza.pdf?origin=publication_detail",
+    "http://dl.ifip.org/db/conf/ifip5-4/cai2008/RegazzoniN08.pdf",
     "http://dl.lib.uom.lk/bitstream/handle/123/16638/TH4391-2.pdf?sequence=2&isAllowed=y",
     "http://dsp.tecnalia.com/bitstream/handle/11556/1006/jmse-08-00823.pdf?sequence=1&isAllowed=y",
     "http://elearning.kocw.net/document/wcu/2012/JunNam/LeeBongKee_04/02_5_TRIZ.pdf",
     "http://eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene%20Dathe_final%20print.pdf",
     "http://erepository.uoeld.ac.ke/bitstream/handle/123456789/991/Bosire%20Thomas.pdf?sequence=1&isAllowed=y",
     "http://fcm.esn.ac.lk/images/downloads/Faculty-Prospectus-2018.pdf",
+    "http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf",
     "http://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf",
     "http://iaidres.org.mx/assets/gestion_de_desarrollo_empresarial_capitulo_4.pdf",
     "http://ijiset.com/vol2/v2s1/IJISET_V2_I1_75.pdf",
@@ -1461,7 +1453,9 @@
     "http://irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
     "http://isdl.cau.ac.kr/education.data/creative.design/Lecture8.pdf",
     "http://jamme.acmsse.h2.pl/papers_vol31_2/31243.pdf",
+    "http://lipas.uwasa.fi/~tepa/Soderlin.pdf",
     "http://maestriaindustrial.itcelaya.edu.mx/wp-content/uploads/2017/05/asignaturas.pdf",
+    "http://max-meijer.com/wp-content/uploads/2017/01/CV-Max-Meijer-.pdf",
     "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
     "http://oktatas.ch.bme.hu/oktatas/konyvek/fizkem/Biomimetikus/irodalom/Biomimetics%20-%20its%20practice%20and%20theory.pdf",
     "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf",
@@ -1516,6 +1510,7 @@
     "https://core.ac.uk/download/pdf/82496832.pdf",
     "https://cumminscollege.org/wp-content/uploads/2019/03/How-to-Develop-a-New-Product-that-Will-Be-a-Market-Winner-Dr-Simon.pdf",
     "https://download.atlantis-press.com/article/10767.pdf",
+    "https://downloads.hindawi.com/journals/specialissues/523905.pdf",
     "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y",
     "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
     "https://europark.arp.pl/aktualnosci/innowacje-za-pomoca-triz-wprowadzenie/program_triz_5.06_v2-3.pdf",
@@ -1526,17 +1521,20 @@
     "https://kenanaonline.com/files/0021/21678/%D8%AD%D9%84%20%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%A8%D8%AF%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%AA%D8%B1%D9%8A%D8%B2.doc",
     "https://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
     "https://matriz.org/wp-content/uploads/2020/10/MATRIZ-Online-Forum-2020-Report-VS.pdf",
+    "https://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1",
     "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
     "https://pdfs.semanticscholar.org/b826/758092ae24fd2edff3cfd56077280d8c8af5.pdf",
     "https://pnt.opole.pl/images/Ogloszenia/konkurs/TRIZ/triz-art-1.pdf",
     "https://polen.itu.edu.tr/bitstream/11527/3174/1/3946.pdf",
     "https://prism.ucalgary.ca/bitstream/handle/1880/107674/Maris%20Stoletove%20-%20Inventive%20Problem%20Solving%20OERs%20-%20from%20Students%20to%20Students.pdf?sequence=1&isAllowed=y",
     "https://projekter.aau.dk/projekter/files/37174013/Mike%20master%20Thesis%20Project%20final%20edition.pdf",
+    "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC122016/jrc122016_c4lll_annex_ii.pdf",
     "https://publications.tno.nl/publication/34616147/nZhUls/heemels-2007-boderc.pdf",
     "https://repositorio.iscte-iul.pt/bitstream/10071/19758/1/PhD_Hugo_Mesquita_Fernandes.pdf",
     "https://repositorio.unesp.br/bitstream/handle/11449/139271/000865344.pdf?sequence=1&isAllowed=y",
     "https://repository.uin-suska.ac.id/53567/9/fix.pdf",
     "https://repub.eur.nl/pub/78752/Proefschrift-Reitsma-final-version.pdf",
+    "https://research.tue.nl/files/93355511/633595.pdf",
     "https://research.utwente.nl/files/5363133/full_immersion.pdf",
     "https://ri.ufs.br/bitstream/riufs/7682/2/MelhoriasQFDServicoPublicoTRIZ.pdf",
     "https://riunet.upv.es/bitstream/handle/10251/7202/tesisUPV3154.pdf",
@@ -1559,6 +1557,7 @@
     "https://www.fie.undef.edu.ar/ceptm/wp-content/uploads/2021/08/manualTrizLicRequena.pdf",
     "https://www.hkpc.org/images/stories/reports/AR0304.pdf",
     "https://www.iaarc.org/publications/fulltext/Development_and_Application_of_a_Systematic_Innovation_Procedure_for_Construction_Technology.pdf",
+    "https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
     "https://www.ijee.ie/articles/Vol22-1/IJEE1618.pdf",
     "https://www.ijee.ie/articles/Vol22-3/17_ijee1773.pdf",
     "https://www.imi.nu/userfiles/imi.nu/files/Towards%20a%20science%20of%20ideas%20august%202018.pdf",
@@ -2490,7 +2489,8 @@
     "https://www.thersa.org/globalassets/triz-rsa.pptx.pdf",
     "https://www.uaeh.edu.mx/investigacion/icbi/LI_SisIntDist/Virgilio_Lopez/Revista_Unam.pdf",
     "https://www.uv.mx/apps/afbgcursos/Antologia%20PC%202017/Documentos/Morales,%20M.%20(2016)%20TRIZ%20%20Resumen.pdf",
-    "https://www.venturecenter.co.in/pdfs/NCLISeminarSeries-6.pdf"
+    "https://www.venturecenter.co.in/pdfs/NCLISeminarSeries-6.pdf",
+    "https://www.wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf"
   ],
   "records": {
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html": {
@@ -14720,6 +14720,18 @@
       "last_modified": "Thu, 26 Sep 2024 08:00:51 GMT",
       "etag": "\"114875c-623012321924a\"",
       "kind": "asset"
+    },
+    "http://dl.ifip.org/db/conf/ifip5-4/cai2008/RegazzoniN08.pdf": {
+      "url": "http://dl.ifip.org/db/conf/ifip5-4/cai2008/RegazzoniN08.pdf",
+      "final_url": "https://dl.ifip.org/db/conf/ifip5-4/cai2008/RegazzoniN08.pdf",
+      "path": "eWTSP/_linked-assets/dl.ifip.org/db/conf/ifip5-4/cai2008/RegazzoniN08.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 20798524,
+      "sha256": "3e4018dbd72b52eceeeca8205655b6c177fdbee7a16a94df22033ac30a2c4e52",
+      "last_modified": "Thu, 28 Jul 2022 13:09:14 GMT",
+      "etag": "\"13d5c3c-5e4dd3d7c1280\"",
+      "kind": "asset"
     }
   },
   "failures": [
@@ -14842,15 +14854,51 @@
     {
       "url": "https://research.utwente.nl/files/5363133/full_immersion.pdf",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "http://max-meijer.com/wp-content/uploads/2017/01/CV-Max-Meijer-.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://research.tue.nl/files/93355511/633595.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC122016/jrc122016_c4lll_annex_ii.pdf",
+      "error": "HTTPError: HTTP Error 404: "
+    },
+    {
+      "url": "https://www.wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://downloads.hindawi.com/journals/specialissues/523905.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf",
+      "error": "HTTPError: HTTP Error 441: status code 441"
+    },
+    {
+      "url": "https://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://lipas.uwasa.fi/~tepa/Soderlin.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf",
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-12-02T23:05:32.165207+00:00",
+  "updated_utc": "2026-12-02T23:05:47.294264+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 193,
-    "captures": 1019,
-    "failures": 30
+    "remaining": 183,
+    "captures": 1020,
+    "failures": 39
   },
   "failure_retry_passes": 1,
   "verification": {
