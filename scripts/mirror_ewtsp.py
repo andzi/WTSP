@@ -8,12 +8,18 @@ from pathlib import Path
 from urllib.parse import urljoin,urlsplit,urlunsplit,unquote,quote
 from urllib.request import Request,urlopen
 import xml.etree.ElementTree as ET
+from wtsp_validate_V_1 import classify_bytes_V_1  # V_1
 ROOT="https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/"
 SITEMAP="https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/sitemap.xml"
 OUT=Path("eWTSP"); STATE=Path("data/ewtsp-mirror/checkpoint.json")
 REPORT=Path("docs/research-reports/ewtsp-mirror-verification-2026-11-29.md")
 BATCH=max(1,min(int(os.getenv("EWTSP_BATCH_SIZE","30")),100)); MAX=100*1024*1024
 EXT={".pdf",".doc",".docx",".ppt",".pptx",".xls",".xlsx",".zip",".7z",".rar",".jpg",".jpeg",".png",".gif",".svg",".webp",".bmp",".tif",".tiff",".ico",".mp4",".mov",".mp3",".wav",".avi",".m4v",".css",".js"}
+def own_V_1(u):
+ """V_1 scope: only Toru Nakagawa's material (osaka-gu hosts under /php/nakagawa/). Third-party links are out of scope."""
+ p=urlsplit(u); return p.netloc.lower() in {"www.osaka-gu.ac.jp","osaka-gu.ac.jp","www.ogjc.osaka-gu.ac.jp","ogjc.osaka-gu.ac.jp"} and p.path.startswith("/php/nakagawa/")
+INCLUDE_EXTERNAL_V_1=os.getenv("WTSP_INCLUDE_EXTERNAL")=="1"  # V_1: opt-in only, separate from project scope
+FALLBACK_SHA256_V_1={"2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e"}  # V_1: server answers HTTP 200 with this page for non-existent URLs
 SKIP=("mailto:","javascript:","data:","tel:","#")
 class Links(HTMLParser):
  def __init__(self): super().__init__(); self.items=[]
@@ -62,7 +68,7 @@ def save(s):
  STATE.parent.mkdir(parents=True,exist_ok=True); t=STATE.with_suffix(".tmp")
  t.write_text(json.dumps(s,ensure_ascii=False,indent=2)+"\n",encoding="utf-8");t.replace(STATE)
 def rewrite(path,source,mapping):
- try: text=path.read_text(encoding="utf-8")
+ try: text=path.read_bytes().decode("latin-1")  # V_1: lossless for any encoding; URLs are ASCII
  except Exception:return 0
  n=0; pat=re.compile(r'(?is)(\b(?:href|src|data|poster)\s*=\s*)(["\'])(.*?)\2')
  def sub(m):
@@ -77,7 +83,7 @@ def rewrite(path,source,mapping):
   if q.fragment:rel+="#"+q.fragment
   n+=1;return m.group(1)+m.group(2)+quote(rel,safe="/%:@!$&'()*+,;=-._~?#")+m.group(2)
  updated=pat.sub(sub,text)
- if updated!=text:path.write_text(updated,encoding="utf-8")
+ if updated!=text:path.write_bytes(updated.encode("latin-1"))  # V_1
  return n
 def main():
  site_urls=sitemap(); anchors=[ROOT+"index.html",ROOT+"eWTSP-index.html",ROOT+"eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html"]; seeds=sorted(set(site_urls+anchors)); s=json.loads(STATE.read_text()) if STATE.exists() else {"root":ROOT,"queue":seeds,"queued":seeds,"done":[],"records":{},"failures":[]}
@@ -101,7 +107,11 @@ def main():
   if u in done:continue
   processed+=1;done.add(u)
   try:
-   b,m=get(u);f=norm(m["final"]) or u;dest=local(u,m["type"]);dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+   b,m=get(u);f=norm(m["final"]) or u;dest=local(u,m["type"])
+   vs,vr=classify_bytes_V_1(b,dest.suffix)  # V_1: never store HTML-for-PDF, captcha, soft-404
+   if vs!="ok":raise ValueError("invalid_capture_V_1 "+vs+": "+vr)
+   if hashlib.sha256(b).hexdigest() in FALLBACK_SHA256_V_1:raise ValueError("invalid_capture_V_1 soft_fallback: server returned generic page for missing URL")
+   dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
    rec={"url":u,"final_url":f,"path":dest.as_posix(),"http_status":m["status"],"content_type":m["type"],"bytes":len(b),"sha256":hashlib.sha256(b).hexdigest(),"last_modified":m["last_modified"],"etag":m["etag"],"kind":"asset" if asset(u,m["type"]) else "page"}
    s["records"][u]=rec
    if rec["kind"]=="page" and ("html" in m["type"].lower() or b.lstrip()[:20].lower().startswith((b"<html",b"<!doctype html"))):
@@ -109,7 +119,7 @@ def main():
     for v in p.items:
      if not v or v.startswith(SKIP):continue
      x=norm(urljoin(f,v))
-     if x and x not in queued and x not in done and (branch(x) or asset(x)):
+     if x and x not in queued and x not in done and (branch(x) or (asset(x) and (own_V_1(x) or INCLUDE_EXTERNAL_V_1))):
       q.append(x);queued.add(x)
    print("CAPTURE",u,dest.as_posix(),len(b),flush=True)
   except Exception as e:
@@ -128,9 +138,9 @@ def main():
  for u,r in s["records"].items():
   p=Path(r["path"])
   if not p.exists():integrity.append((u,"missing"));continue
-  if p.stat().st_size!=r["bytes"]:integrity.append((u,"size mismatch"))
+  if p.stat().st_size not in (r["bytes"],r.get("bytes_published_V_1")):integrity.append((u,"size mismatch"))  # V_1: rewritten pages legitimately differ from raw bytes
   if r["kind"]=="page":
-   rewritten+=rewrite(p,u,mapping)
+   rewritten+=rewrite(p,u,mapping); r["bytes_published_V_1"]=p.stat().st_size
    parser=Links()
    try:parser.feed(p.read_text(encoding="utf-8",errors="replace"))
    except Exception:continue

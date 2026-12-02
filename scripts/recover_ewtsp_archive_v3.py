@@ -56,6 +56,7 @@ def warc_payload(raw):
     except Exception: pass
     parts=raw.split(b"\r\n\r\n",2)
     if len(parts)<3 or b"WARC/1." not in parts[0][:100]: raise ValueError("invalid WARC response")
+    if b"warc-truncated" in parts[0].lower(): raise ValueError("WARC record truncated by crawler (V_1: never store partial documents)")
     if not parts[1].startswith(b"HTTP/") or not re.search(br"HTTP/\d(?:\.\d)?\s+200\b",parts[1][:100]):
         raise ValueError("archived HTTP response is not 200")
     return parts[2]

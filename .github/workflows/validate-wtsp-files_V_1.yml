@@ -1,0 +1,41 @@
+name: Validate WTSP captured files (V_1)
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ["eWTSP/**", "eWTSP-files/**", "eWTSP-html/**", "data/source-captures/**", "scripts/**"]
+  push:
+    branches: [main]
+    paths: ["eWTSP/**", "eWTSP-files/**", "eWTSP-html/**", "data/source-captures/**", "scripts/wtsp_validate_V_1.py"]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bytes must match claimed type (V_1)
+        run: |
+          python scripts/wtsp_validate_V_1.py report --out validation-report_V_1.json
+          python - <<'PY'
+          import json, sys
+          r = json.load(open("validation-report_V_1.json"))
+          bad = [x for x in r["invalid"] if x["status"] != "lfs_pointer"]
+          print("files", r["files"], "counts", r["counts"])
+          for x in bad[:50]:
+              print("INVALID", x["status"], x["path"], x["reason"])
+          sys.exit(1 if bad else 0)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: validation-report-V_1
+          path: validation-report_V_1.json

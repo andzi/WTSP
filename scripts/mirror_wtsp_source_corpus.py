@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Resumable, bounded WTSP source mirror.
+"""Resumable, bounded WTSP source mirror (V_1 hardened: byte validation, honest reuse status, size policy).
 
 Each invocation processes one small batch and writes a durable checkpoint,
 batch manifest and batch inventory. The workflow commits/pushes that batch
@@ -19,6 +19,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import quote, unquote, urljoin, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
+from wtsp_validate_V_1 import classify_bytes_V_1  # V_1: bytes must match claimed type
+
 REGISTRY = Path("data/source-artifacts.jsonl")
 ASSET_REGISTRY = Path("data/linked-assets.jsonl")
 SOURCE_REGISTER = Path("sources/source-register.md")
@@ -34,7 +36,28 @@ BATCH_SIZE = max(1, min(int(os.getenv("WTSP_BATCH_SIZE", "25")), 100))
 TIMEOUT = int(os.getenv("WTSP_TIMEOUT_SECONDS", "60"))
 DEFAULT_MAX_BYTES = 1024 * 1024 * 1024 if os.getenv("WTSP_USE_LFS") == "1" else 100 * 1024 * 1024
 MAX_BYTES = int(os.getenv("WTSP_MAX_RESPONSE_BYTES", str(DEFAULT_MAX_BYTES)))
+LFS_EXT_V_1 = {".mp4", ".mov", ".mp3", ".wav", ".avi", ".m4v"}  # V_1: only these are LFS-tracked
+NON_LFS_MAX_BYTES_V_1 = 95 * 1024 * 1024  # V_1: stay under GitHub's 100 MB hard push limit
+MANIFEST_V_1 = Path("data/canonical-manifest_V_1.jsonl")
 MAX_RETRIES = 3
+
+
+def max_bytes_for_V_1(url):
+    """V_1: large limit only for LFS-tracked media, 95 MiB for everything else."""
+    ext = Path(unquote(urlsplit(url).path)).suffix.lower()
+    return MAX_BYTES if ext in LFS_EXT_V_1 else min(MAX_BYTES, NON_LFS_MAX_BYTES_V_1)
+
+
+def alias_map_V_1():
+    """V_1: old raw-capture path -> canonical path after dedupe."""
+    out = {}
+    if MANIFEST_V_1.exists():
+        for line in MANIFEST_V_1.read_text(encoding="utf-8").splitlines():
+            row = json.loads(line)
+            for alias in row["removed_aliases"]:
+                out[alias] = row["canonical"]
+    return out
+
 STAMP = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
 BATCH_ID = STAMP
 
@@ -67,6 +90,15 @@ def normalize(url):
         return urlunsplit((p.scheme.lower(), p.netloc.lower(), path, query, ""))
     except Exception:
         return None
+
+INCLUDE_EXTERNAL_V_1 = os.getenv("WTSP_INCLUDE_EXTERNAL") == "1"  # V_1: third-party links are out of project scope
+
+
+def in_scope_V_1(url):
+    """V_1: only Toru Nakagawa's material unless WTSP_INCLUDE_EXTERNAL=1."""
+    p = urlsplit(url)
+    return INCLUDE_EXTERNAL_V_1 or (p.hostname in {"www.osaka-gu.ac.jp", "osaka-gu.ac.jp", "www.ogjc.osaka-gu.ac.jp", "ogjc.osaka-gu.ac.jp"} and p.path.startswith("/php/nakagawa/"))
+
 
 def is_wtsp_page(url):
     p = urlsplit(url)
@@ -105,6 +137,7 @@ def load_jsonl(path):
             try:
                 rows.append(json.loads(line))
             except Exception:
+                print("WARN V_1: skipped unparsable JSONL line in", path, flush=True)  # V_1: never drop silently
                 continue
     return rows
 
@@ -128,12 +161,13 @@ def seed_urls():
     for url, row in known.items():
         if url and row.get("format") in {"html", "web_article"}:
             seeds.add(url)
-    return sorted({normalize(x) for x in seeds if normalize(x)}), known
+    return sorted({normalize(x) for x in seeds if normalize(x) and in_scope_V_1(normalize(x))}), known  # V_1: scope filter
 
 def fetch(url):
     last_error = None
     parts = urlsplit(url)
     request_url = url
+    limit = max_bytes_for_V_1(url)  # V_1
     if parts.hostname in {"www.ogjc.osaka-gu.ac.jp", "ogjc.osaka-gu.ac.jp"}:
         request_url = urlunsplit((parts.scheme, "www.osaka-gu.ac.jp", parts.path, parts.query, ""))
     for attempt in range(1, MAX_RETRIES + 1):
@@ -141,12 +175,12 @@ def fetch(url):
             request = Request(request_url, headers={"User-Agent": USER_AGENT})
             with urlopen(request, timeout=TIMEOUT) as response:
                 length = response.headers.get("Content-Length")
-                if length and int(length) > MAX_BYTES:
+                if length and int(length) > limit:
                     return None, {
                         "requested_url": url, "request_url": request_url, "final_url": response.geturl(),
                         "http_status": response.status, "content_type": response.headers.get("Content-Type", ""),
                         "status": "response_too_large", "declared_bytes": int(length),
-                        "max_bytes": MAX_BYTES, "attempts": attempt
+                        "max_bytes": limit, "attempts": attempt
                     }
                 chunks = []
                 total = 0
@@ -155,12 +189,12 @@ def fetch(url):
                     if not chunk:
                         break
                     total += len(chunk)
-                    if total > MAX_BYTES:
+                    if total > limit:
                         return None, {
                             "requested_url": url, "final_url": response.geturl(),
                             "http_status": response.status, "content_type": response.headers.get("Content-Type", ""),
                             "status": "response_too_large", "byte_count_observed": total,
-                            "max_bytes": MAX_BYTES, "attempts": attempt
+                            "max_bytes": limit, "attempts": attempt
                         }
                     chunks.append(chunk)
                 body = b"".join(chunks)
@@ -234,6 +268,7 @@ def main():
         if seed not in queued and seed not in visited:
             queue.append(seed)
             queued.add(seed)
+    aliases = alias_map_V_1()  # V_1
     batch_pages, batch_assets, batch_failures, batch_events = [], [], [], []
     processed = 0
     batch_root = BATCH_DIR / BATCH_ID
@@ -251,13 +286,14 @@ def main():
 
         existing = known.get(url) or known.get(url.replace("www.ogjc.osaka-gu.ac.jp", "www.osaka-gu.ac.jp"))
         archive = existing.get("raw_archive", {}).get("path") if existing else None
+        archive = archive if (archive and Path(archive).is_file()) else (aliases.get(archive) if archive else None)  # V_1: resolve deduped path
         if archive and Path(archive).is_file():
             body = Path(archive).read_bytes()
             ctype = existing.get("raw_archive", {}).get("content_type", "")
             info = {
-                "requested_url": url, "final_url": url, "http_status": 200,
+                "requested_url": url, "final_url": None, "http_status": None,  # V_1: nothing was fetched, do not claim HTTP 200
                 "content_type": ctype, "byte_count": len(body),
-                "sha256": hashlib.sha256(body).hexdigest(), "status": "archived_reused",
+                "sha256": hashlib.sha256(body).hexdigest(), "status": "reused_not_refetched",
                 "reused_archive_path": archive
             }
         else:
@@ -277,6 +313,15 @@ def main():
         ctype = info.get("content_type", "")
         is_file = is_asset(final, ctype)
         if not info.get("reused_archive_path"):
+            vstatus, vreason = classify_bytes_V_1(body, Path(unquote(urlsplit(final).path)).suffix)  # V_1
+            if vstatus not in ("ok",):
+                info.update({"status": "invalid_capture_" + vstatus, "valid_source_capture": False, "validation_reason_V_1": vreason, "batch_id": BATCH_ID})
+                info.pop("sha256", None)
+                batch_failures.append(info)
+                batch_events.append(info)
+                unresolved[url] = info
+                print("INVALID_V_1", vstatus, url, vreason, flush=True)
+                continue
             host = re.sub(r"[^A-Za-z0-9.-]+", "-", urlsplit(final).hostname or "host")
             relative = Path("resources") / host / (hashlib.sha256(final.encode()).hexdigest()[:12] + "-" + safe_name(final, ctype))
             target = batch_root / relative
@@ -317,7 +362,7 @@ def main():
                     nxt = normalize(urljoin(final, href))
                     if not nxt or nxt in queued or nxt in visited:
                         continue
-                    if is_wtsp_page(nxt) or is_asset(nxt):
+                    if is_wtsp_page(nxt) or (is_asset(nxt) and in_scope_V_1(nxt)):
                         queue.append(nxt)
                         queued.add(nxt)
             except Exception as exc:

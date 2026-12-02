@@ -94,3 +94,4 @@ All new research must record its own verification date and distinguish current o
 
 
 - **TN3D source-pair audit:** [re-access, count reconciliation and outstanding Index/Sites discrepancies](docs/research-reports/tn3d-source-pair-reaccess-and-count-audit-2026-11-29.md).
+- **Mirror cleanup V_1 (2026-12-02):** [validation, quarantine, dedupe and remaining work](docs/research-reports/mirror-cleanup-V_1-2026-12-02.md).
