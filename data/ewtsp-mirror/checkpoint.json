@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://core.ac.uk/download/pdf/157629615.pdf",
-    "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
-    "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
-    "http://openaccess.ogu.edu.tr:8080/xmlui/bitstream/handle/11684/481/10065344.pdf?sequence=1&isAllowed=y",
-    "http://earsiv.cankaya.edu.tr:8080/xmlui/bitstream/handle/20.500.12416/4741/%C3%87elebi%20Yaz%C4%B1c%C4%B1o%C4%9Flu%2C%20N.%20Mine.pdf?sequence=1&isAllowed=y",
-    "http://iats17.firat.edu.tr/images/Proceedings2/Chapter-8.pdf",
-    "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
-    "https://www.roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
-    "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
-    "https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
     "https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf",
     "https://publik.tuwien.ac.at/files/PubDat_219534.pdf",
     "https://www.incite.at/upload/pdf/cvs/Dell_Michael_CV.pdf",
@@ -1419,6 +1409,7 @@
     "http://dl.ifip.org/db/conf/ifip5-4/cai2008/RegazzoniN08.pdf",
     "http://dl.lib.uom.lk/bitstream/handle/123/16638/TH4391-2.pdf?sequence=2&isAllowed=y",
     "http://dsp.tecnalia.com/bitstream/handle/11556/1006/jmse-08-00823.pdf?sequence=1&isAllowed=y",
+    "http://earsiv.cankaya.edu.tr:8080/xmlui/bitstream/handle/20.500.12416/4741/%C3%87elebi%20Yaz%C4%B1c%C4%B1o%C4%9Flu%2C%20N.%20Mine.pdf?sequence=1&isAllowed=y",
     "http://elearning.kocw.net/document/wcu/2012/JunNam/LeeBongKee_04/02_5_TRIZ.pdf",
     "http://eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene%20Dathe_final%20print.pdf",
     "http://erepository.uoeld.ac.ke/bitstream/handle/123456789/991/Bosire%20Thomas.pdf?sequence=1&isAllowed=y",
@@ -1427,6 +1418,7 @@
     "http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf",
     "http://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf",
     "http://iaidres.org.mx/assets/gestion_de_desarrollo_empresarial_capitulo_4.pdf",
+    "http://iats17.firat.edu.tr/images/Proceedings2/Chapter-8.pdf",
     "http://ijergs.org/files/documents/INNOVATION32.pdf",
     "http://ijiset.com/vol2/v2s1/IJISET_V2_I1_75.pdf",
     "http://img.shinhan.com/cib/ko/data/FSB_0606_10.pdf",
@@ -1443,6 +1435,7 @@
     "http://max-meijer.com/wp-content/uploads/2017/01/CV-Max-Meijer-.pdf",
     "http://mint-leipzig.de/2016-07-01/TRIZCONPaper-20160121.pdf",
     "http://oktatas.ch.bme.hu/oktatas/konyvek/fizkem/Biomimetikus/irodalom/Biomimetics%20-%20its%20practice%20and%20theory.pdf",
+    "http://openaccess.ogu.edu.tr:8080/xmlui/bitstream/handle/11684/481/10065344.pdf?sequence=1&isAllowed=y",
     "http://oxygen.korea.ac.kr/index.files/policy/policyref/alletc/TRIZ.pdf",
     "http://pubs.wi-kassel.de/wp-content/uploads/2016/12/JML_592.pdf",
     "http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf",
@@ -1483,6 +1476,7 @@
     "http://www.scielo.org.mx/pdf/iit/v11n2/v11n2a10.pdf",
     "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
     "http://www.singep.org.br/4singep/resultado/684.pdf",
+    "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
     "http://www.utepsa.edu/v2/docs/CONVENIOS%20INTERNACIONALES.pdf",
     "http://www.uv.mx/personal/ermeneses/files/2019/02/Clase10-TRIZ_parte1.pdf",
     "http://www.uv.mx/personal/ermeneses/files/2019/02/TRIZ-contradicciones.pdf",
@@ -1497,6 +1491,7 @@
     "https://cm-consulting.ch/pdf/InsightARIZ100106.pdf",
     "https://cnll.fr/media/2019_CNLL-Syntec-Systematic-Open-Source-Study.pdf",
     "https://conf.kln.ac.lk/scse/images/Site/Resources/SCSE2019_Proceedings.pdf",
+    "https://core.ac.uk/download/pdf/157629615.pdf",
     "https://core.ac.uk/download/pdf/55624909.pdf",
     "https://core.ac.uk/download/pdf/82496832.pdf",
     "https://cumminscollege.org/wp-content/uploads/2019/03/How-to-Develop-a-New-Product-that-Will-Be-a-Market-Winner-Dr-Simon.pdf",
@@ -1504,6 +1499,7 @@
     "https://downloads.hindawi.com/journals/specialissues/523905.pdf",
     "https://dspace.lib.cranfield.ac.uk/bitstream/handle/1826/3728/TRIZ_Evolution_Trends_in_Biological_and_Technological_Design_Strategies-2009.pdf?sequence=3&isAllowed=y",
     "https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y",
+    "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
     "https://etheses.whiterose.ac.uk/18511/1/KHAIRUL%20MANAMI%20KAMARUDIN-PhD%20Thesis.pdf",
     "https://europark.arp.pl/aktualnosci/innowacje-za-pomoca-triz-wprowadzenie/program_triz_5.06_v2-3.pdf",
     "https://fhi.nl/app/uploads/sites/64/2018/11/Using-TRIZ-for-Systematic-Reliability-Engineering-Erik-Veninga-V2i.pdf",
@@ -1515,6 +1511,7 @@
     "https://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
     "https://matriz.org/wp-content/uploads/2020/10/MATRIZ-Online-Forum-2020-Report-VS.pdf",
     "https://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1",
+    "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
     "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
     "https://pdfs.semanticscholar.org/b826/758092ae24fd2edff3cfd56077280d8c8af5.pdf",
     "https://pnt.opole.pl/images/Ogloszenia/konkurs/TRIZ/triz-art-1.pdf",
@@ -1523,7 +1520,9 @@
     "https://projekter.aau.dk/projekter/files/37174013/Mike%20master%20Thesis%20Project%20final%20edition.pdf",
     "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC122016/jrc122016_c4lll_annex_ii.pdf",
     "https://publications.tno.nl/publication/34616147/nZhUls/heemels-2007-boderc.pdf",
+    "https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
     "https://repositorio.iscte-iul.pt/bitstream/10071/19758/1/PhD_Hugo_Mesquita_Fernandes.pdf",
+    "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
     "https://repositorio.unesp.br/bitstream/handle/11449/139271/000865344.pdf?sequence=1&isAllowed=y",
     "https://repository.uin-suska.ac.id/53567/9/fix.pdf",
     "https://repub.eur.nl/pub/78752/Proefschrift-Reitsma-final-version.pdf",
@@ -2480,6 +2479,7 @@
     "https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
     "https://www.redalyc.org/pdf/810/81049426012.pdf",
     "https://www.redalyc.org/pdf/816/81629469012.pdf",
+    "https://www.roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
     "https://www.sdu.dk/-/media/files/om_sdu/institutter/mci/uddannelse/forskningsbaseret+efteruddannelse+2014/trizlevel1certification.pdf",
     "https://www.seecore.org/d/20071106p.pdf",
     "https://www.seeport.at/wp-content/uploads/2019/08/Sergei-Ikovenko_Design-for-Patentability_P%C3%B6rtschach_2019-09.pdf",
@@ -15010,15 +15010,55 @@
     {
       "url": "http://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf",
       "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://core.ac.uk/download/pdf/157629615.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf",
+      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)>"
+    },
+    {
+      "url": "http://openaccess.ogu.edu.tr:8080/xmlui/bitstream/handle/11684/481/10065344.pdf?sequence=1&isAllowed=y",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "http://earsiv.cankaya.edu.tr:8080/xmlui/bitstream/handle/20.500.12416/4741/%C3%87elebi%20Yaz%C4%B1c%C4%B1o%C4%9Flu%2C%20N.%20Mine.pdf?sequence=1&isAllowed=y",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "http://iats17.firat.edu.tr/images/Proceedings2/Chapter-8.pdf",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf",
+      "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
+      "url": "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-12-02T23:43:09.494926+00:00",
+  "updated_utc": "2026-12-02T23:47:27.908355+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 159,
+    "remaining": 149,
     "captures": 1023,
-    "failures": 60
+    "failures": 70
   },
   "failure_retry_passes": 2,
   "verification": {
