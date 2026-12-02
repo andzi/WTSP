@@ -1,0 +1,66 @@
+{
+ "version": "V_1",
+ "files": 2354,
+ "counts": {
+  "ok": 2346,
+  "lfs_pointer": 8
+ },
+ "invalid": [
+  {
+   "path": "data/source-captures/full-mirror-batches/20261129T141921689007Z/resources/www.mba.uni.lodz.pl/8d0244ca6f25-Film_na_WWW-MBA-WZ-U-.mp4",
+   "bytes": 133,
+   "sha256": "fbd9d7c78fb7e93df0c8cfd5d9ae5bd8ead30300e529eb93a8f55ac4dab706c1",
+   "status": "lfs_pointer",
+   "reason": "Git LFS pointer, real content not present in checkout"
+  },
+  {
+   "path": "eWTSP/_linked-assets/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B6-News2022/Video-JTS-220829B-Comp.mp4",
+   "bytes": 133,
+   "sha256": "e8343e0956be089022815240329172201ba0d20cd6b3f3915dbf568088690ea3",
+   "status": "lfs_pointer",
+   "reason": "Git LFS pointer, real content not present in checkout"
+  },
+  {
+   "path": "eWTSP/eSIReview/eSIReview-InitialStage-2208/SI-Review-Proposal-220921-WV-Comp.mp4",
+   "bytes": 133,
+   "sha256": "f3dfe278e298eca56fcfff2e0b35ebfef701aac4969074e24b92f8964814d5c0",
+   "status": "lfs_pointer",
+   "reason": "Git LFS pointer, real content not present in checkout"
+  },
+  {
+   "path": "eWTSP/eWTSP-B5-News2021/eWTSP-Appeal2021-ETRIATFC-210924-Vide.mp4",
+   "bytes": 130,
+   "sha256": "de2fa02ef52ae50c5b550865b396dc5decc57604c56e337bce8b0c4d20d21c60",
+   "status": "lfs_pointer",
+   "reason": "Git LFS pointer, real content not present in checkout"
+  },
+  {
+   "path": "eWTSP/eWTSP-B5-News2021/eWTSP-Appeal2021-ETRIATFC-210924-Video.mp4",
+   "bytes": 133,
+   "sha256": "8d976fb8a49c0b84869b14af141a41f1211f5dd2c3345ec016d28600c4655395",
+   "status": "lfs_pointer",
+   "reason": "Git LFS pointer, real content not present in checkout"
+  },
+  {
+   "path": "eWTSP/eWTSP-B6-News2022/Video-TFC2022-WTSP5-220915-Comp.mp4",
+   "bytes": 133,
+   "sha256": "708083f8e5c702ed926da81145e5cb2d6dcc1920dfea3b4869968dcf9e0798e6",
+   "status": "lfs_pointer",
+   "reason": "Git LFS pointer, real content not present in checkout"
+  },
+  {
+   "path": "eWTSP/eWTSP-B6-News2022/Video-TFC2022-WTSP5-220915.mp4",
+   "bytes": 130,
+   "sha256": "de2fa02ef52ae50c5b550865b396dc5decc57604c56e337bce8b0c4d20d21c60",
+   "status": "lfs_pointer",
+   "reason": "Git LFS pointer, real content not present in checkout"
+  },
+  {
+   "path": "eWTSP/eWTSP-B7-News2023/ETRIA-TFC2023-Figures/eTFC2023-WTSPReport6-Videdo-230820.mp4",
+   "bytes": 133,
+   "sha256": "2bcb94b888c4b4f32794b293ce10e0c9d23b845365d63a621a62eb2d99b641df",
+   "status": "lfs_pointer",
+   "reason": "Git LFS pointer, real content not present in checkout"
+  }
+ ]
+}

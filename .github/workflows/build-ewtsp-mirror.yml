@@ -17,7 +17,7 @@ permissions:
   contents: write
 concurrency:
   group: ewtsp-path-faithful-mirror
-  cancel-in-progress: true
+  cancel-in-progress: false  # V_1: never cancel a running mirror (was true; shared group with build-ewtsp-html-country)
 jobs:
   mirror:
     runs-on: ubuntu-latest
@@ -44,7 +44,7 @@ jobs:
             python scripts/mirror_ewtsp.py
             code=$?
             set -e
-            git add -A
+            git add eWTSP/ data/ewtsp-mirror/ docs/research-reports/ewtsp-mirror-verification-2026-11-29.md  # V_1: explicit paths, was git add -A
             if ! git diff --cached --quiet; then git commit -m "Build path-faithful eWTSP mirror checkpoint"; fi
             pushed=0
             for attempt in 1 2 3; do

@@ -7036,7 +7036,7 @@
       "source_groups": [
         "S4-A-BELGIUM"
       ],
-      "status": "archived",
+      "status": "failed",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -7109,24 +7109,10 @@
           }
         ]
       },
-      "path": "eWTSP-files/recovered/www.provincieantwerpen.be/Workshop%20Interprofessioneel%20samenwerken.pdf",
-      "archive_v3_capture": {
-        "method": "common_crawl",
-        "byte_count": 1048580,
-        "sha256": "b1445d7f1138bd9764196f30d0efe86eca876b0c673c5fbfffed7051bb5657da",
-        "archive": "Common Crawl",
-        "index": "CC-MAIN-2021-49",
-        "timestamp": "20211208071441",
-        "archive_original": "https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
-        "mime": "application/pdf",
-        "warc_filename": "crawl-data/CC-MAIN-2021-49/segments/1637964363445.41/warc/CC-MAIN-20211208053135-20211208083135-00253.warc.gz",
-        "warc_offset": 975821739,
-        "warc_length": 721812,
-        "warc_fetch": {
-          "http_status": 206,
-          "content_type": "application/octet-stream",
-          "final_url": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2021-49/segments/1637964363445.41/warc/CC-MAIN-20211208053135-20211208083135-00253.warc.gz"
-        }
+      "quarantined_V_1": {
+        "status": "truncated",
+        "reason": "PDF lacks %%EOF in last 4 KiB (Common Crawl cuts records at 1 MiB)",
+        "quarantined_to": "data/quarantine_V_1/truncated/eWTSP-files/recovered/www.provincieantwerpen.be/Workshop%20Interprofessioneel%20samenwerken.pdf"
       }
     },
     {
@@ -7148,7 +7134,7 @@
       "source_groups": [
         "S4-A-CZECHREPUBLIC"
       ],
-      "status": "archived",
+      "status": "failed",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -7161,7 +7147,6 @@
         "error_type": "URLError",
         "error": "<urlopen error [Errno 111] Connection refused>"
       },
-      "path": "eWTSP-files/recovered/www.odbornecasopisy.cz/5-jirman-pro-web.pdf",
       "recovery_result": {
         "status": "archived",
         "path": "eWTSP-files/recovered/www.odbornecasopisy.cz/5-jirman-pro-web.pdf",
@@ -7203,6 +7188,11 @@
             "byte_count": 1048576
           }
         ]
+      },
+      "quarantined_V_1": {
+        "status": "truncated",
+        "reason": "PDF lacks %%EOF in last 4 KiB (Common Crawl cuts records at 1 MiB)",
+        "quarantined_to": "data/quarantine_V_1/truncated/eWTSP-files/recovered/www.odbornecasopisy.cz/5-jirman-pro-web.pdf"
       }
     },
     {
@@ -15523,7 +15513,7 @@
       "source_groups": [
         "S4-C-TURKEY"
       ],
-      "status": "archived",
+      "status": "failed",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -15536,7 +15526,6 @@
         "error_type": "URLError",
         "error": "<urlopen error timed out>"
       },
-      "path": "eWTSP-files/recovered/iats17.firat.edu.tr/Chapter-8.pdf",
       "recovery_result": {
         "status": "archived",
         "path": "eWTSP-files/recovered/iats17.firat.edu.tr/Chapter-8.pdf",
@@ -15578,6 +15567,11 @@
             "byte_count": 1048576
           }
         ]
+      },
+      "quarantined_V_1": {
+        "status": "truncated",
+        "reason": "PDF lacks %%EOF in last 4 KiB (Common Crawl cuts records at 1 MiB)",
+        "quarantined_to": "data/quarantine_V_1/truncated/eWTSP-files/recovered/iats17.firat.edu.tr/Chapter-8.pdf"
       }
     },
     {
@@ -16515,7 +16509,7 @@
       "source_groups": [
         "S4-D-HONGKONG"
       ],
-      "status": "archived",
+      "status": "failed",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -16530,7 +16524,6 @@
         "http_status": 500,
         "error": "HTTP Error 500: Internal Server Error"
       },
-      "path": "eWTSP-files/recovered/hkie.org.hk/59ad212d65713.pdf",
       "recovery_result": {
         "status": "archived",
         "path": "eWTSP-files/recovered/hkie.org.hk/59ad212d65713.pdf",
@@ -16578,6 +16571,11 @@
             "byte_count": 1048576
           }
         ]
+      },
+      "quarantined_V_1": {
+        "status": "truncated",
+        "reason": "PDF lacks %%EOF in last 4 KiB (Common Crawl cuts records at 1 MiB)",
+        "quarantined_to": "data/quarantine_V_1/truncated/eWTSP-files/recovered/hkie.org.hk/59ad212d65713.pdf"
       }
     },
     {
@@ -18939,7 +18937,7 @@
       "source_groups": [
         "S4-D-INDONESIA"
       ],
-      "status": "archived",
+      "status": "failed",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -18952,7 +18950,6 @@
         "error_type": "URLError",
         "error": "<urlopen error [Errno -2] Name or service not known>"
       },
-      "path": "eWTSP-files/recovered/e-library.toyota.co.id/Lean-Six-Sigma-Approaches-in-Manufacturing-Services-and-Production.pdf",
       "recovery_result": {
         "status": "archived",
         "path": "eWTSP-files/recovered/e-library.toyota.co.id/Lean-Six-Sigma-Approaches-in-Manufacturing-Services-and-Production.pdf",
@@ -18994,6 +18991,11 @@
             "byte_count": 1048576
           }
         ]
+      },
+      "quarantined_V_1": {
+        "status": "truncated",
+        "reason": "PDF lacks %%EOF in last 4 KiB (Common Crawl cuts records at 1 MiB)",
+        "quarantined_to": "data/quarantine_V_1/truncated/eWTSP-files/recovered/e-library.toyota.co.id/Lean-Six-Sigma-Approaches-in-Manufacturing-Services-and-Production.pdf"
       }
     },
     {
@@ -20482,7 +20484,7 @@
       "source_groups": [
         "S4-D-PHILIPPINES"
       ],
-      "status": "archived",
+      "status": "failed",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -20497,7 +20499,6 @@
         "http_status": 404,
         "error": "HTTP Error 404: Not Found"
       },
-      "path": "eWTSP-files/recovered/www.nast.ph/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf",
       "recovery_result": {
         "status": "archived",
         "path": "eWTSP-files/recovered/www.nast.ph/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf",
@@ -20539,6 +20540,11 @@
             "byte_count": 1048576
           }
         ]
+      },
+      "quarantined_V_1": {
+        "status": "truncated",
+        "reason": "PDF lacks %%EOF in last 4 KiB (Common Crawl cuts records at 1 MiB)",
+        "quarantined_to": "data/quarantine_V_1/truncated/eWTSP-files/recovered/www.nast.ph/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf"
       }
     },
     {
@@ -21257,7 +21263,7 @@
       "source_groups": [
         "S4-D-THAILAND"
       ],
-      "status": "archived",
+      "status": "failed",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -21270,7 +21276,6 @@
         "error_type": "URLError",
         "error": "<urlopen error timed out>"
       },
-      "path": "eWTSP-files/recovered/www2.mtec.or.th/284_57.pdf",
       "recovery_result": {
         "status": "archived",
         "path": "eWTSP-files/recovered/www2.mtec.or.th/284_57.pdf",
@@ -21312,6 +21317,11 @@
             "byte_count": 1048576
           }
         ]
+      },
+      "quarantined_V_1": {
+        "status": "truncated",
+        "reason": "PDF lacks %%EOF in last 4 KiB (Common Crawl cuts records at 1 MiB)",
+        "quarantined_to": "data/quarantine_V_1/truncated/eWTSP-files/recovered/www2.mtec.or.th/284_57.pdf"
       }
     },
     {
@@ -23066,7 +23076,7 @@
       "source_groups": [
         "S4-G-COLOMBIA"
       ],
-      "status": "archived",
+      "status": "failed",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -23081,7 +23091,6 @@
         "http_status": 404,
         "error": "HTTP Error 404: Not found"
       },
-      "path": "eWTSP-files/recovered/bibliotecadigital.univalle.edu.co/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf",
       "recovery_result": {
         "status": "archived",
         "path": "eWTSP-files/recovered/bibliotecadigital.univalle.edu.co/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf",
@@ -23147,6 +23156,11 @@
             "byte_count": 1048576
           }
         ]
+      },
+      "quarantined_V_1": {
+        "status": "truncated",
+        "reason": "PDF lacks %%EOF in last 4 KiB (Common Crawl cuts records at 1 MiB)",
+        "quarantined_to": "data/quarantine_V_1/truncated/eWTSP-files/recovered/bibliotecadigital.univalle.edu.co/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf"
       }
     },
     {
@@ -23990,7 +24004,7 @@
       "source_groups": [
         "S4-G-MEXICO"
       ],
-      "status": "archived",
+      "status": "failed",
       "failure": {
         "status": "failed",
         "attempts": 3,
@@ -24005,7 +24019,6 @@
         "http_status": 502,
         "error": "HTTP Error 502: Bad Gateway"
       },
-      "path": "eWTSP-files/recovered/repositorio.udlap.mx/Manuscript.pdf",
       "recovery_result": {
         "status": "archived",
         "path": "eWTSP-files/recovered/repositorio.udlap.mx/Manuscript.pdf",
@@ -24071,6 +24084,11 @@
             "byte_count": 1048576
           }
         ]
+      },
+      "quarantined_V_1": {
+        "status": "truncated",
+        "reason": "PDF lacks %%EOF in last 4 KiB (Common Crawl cuts records at 1 MiB)",
+        "quarantined_to": "data/quarantine_V_1/truncated/eWTSP-files/recovered/repositorio.udlap.mx/Manuscript.pdf"
       }
     },
     {

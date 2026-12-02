@@ -1,0 +1,682 @@
+[
+ {
+  "path": "data/source-captures/full-mirror-batches/20261129T125223089554Z/resources/www.iced19.org/889a66a635fc-Book-of-Abstracts-Tuesday-Spreads-.pdf",
+  "bytes": 985,
+  "sha256": "7f0fb43e2c579511a4cd30eb7a589689b3d05ddd6514f5adb89965fcbc16b9c1",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/data/source-captures/full-mirror-batches/20261129T125223089554Z/resources/www.iced19.org/889a66a635fc-Book-of-Abstracts-Tuesday-Spreads-.pdf"
+ },
+ {
+  "path": "data/source-captures/full-mirror-batches/20261129T125635344242Z/resources/www.posri.re.kr/0e1e60b3c6f2-63_3628_file_pdf_Report10-89.pdf",
+  "bytes": 1055,
+  "sha256": "ccbd7bc69f7d42b5905bc61dd5571df8473e72d05f085751023f6315e0e206a3",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/data/source-captures/full-mirror-batches/20261129T125635344242Z/resources/www.posri.re.kr/0e1e60b3c6f2-63_3628_file_pdf_Report10-89.pdf"
+ },
+ {
+  "path": "data/source-captures/full-mirror-batches/20261129T130649226559Z/resources/www.utfpr.edu.br/d2217b1e992d-pmn18-triz-e-inovacao-sistematica.pdf",
+  "bytes": 203897,
+  "sha256": "4d5b4049464c09485b65ddba74411ae6b2cdee9de99c002716a56b2508e365e1",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/data/source-captures/full-mirror-batches/20261129T130649226559Z/resources/www.utfpr.edu.br/d2217b1e992d-pmn18-triz-e-inovacao-sistematica.pdf"
+ },
+ {
+  "path": "data/source-captures/full-mirror-batches/20261129T131410569076Z/resources/cds.cern.ch/38eca48cc62b-vol55-issue8-p023-e.pdf",
+  "bytes": 7558,
+  "sha256": "3eb60cbf4ae85443a1afb89366dd59345b09613787ecda38518a5c47fa44b649",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/data/source-captures/full-mirror-batches/20261129T131410569076Z/resources/cds.cern.ch/38eca48cc62b-vol55-issue8-p023-e.pdf"
+ },
+ {
+  "path": "data/source-captures/full-mirror-batches/20261129T132802772108Z/resources/www.ktu.edu.in/3815e1e1f130-Implementing-the-Theory-of-Problem-Solving-Methodology-in-Developing-Innovative-Products.pdf",
+  "bytes": 2093,
+  "sha256": "bba6e1db650786e9e8ca600b137ca74366294e5fd510cc5f8ace6ad6cf7bb51a",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/data/source-captures/full-mirror-batches/20261129T132802772108Z/resources/www.ktu.edu.in/3815e1e1f130-Implementing-the-Theory-of-Problem-Solving-Methodology-in-Developing-Innovative-Products.pdf"
+ },
+ {
+  "path": "data/source-captures/full-mirror-batches/20261129T133517925659Z/resources/openaccess.uoc.edu/c4a8379bdd61-Direcci-n-de-la-innovaci-n-Executive-_M-dulo-2_Gesti-n-operativa-de-la-innovaci-n.pdf",
+  "bytes": 340870,
+  "sha256": "e7c09b96e2a5b75e9121722146dbbeec2f22be99325bfe052073455aca3ac446",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/data/source-captures/full-mirror-batches/20261129T133517925659Z/resources/openaccess.uoc.edu/c4a8379bdd61-Direcci-n-de-la-innovaci-n-Executive-_M-dulo-2_Gesti-n-operativa-de-la-innovaci-n.pdf"
+ },
+ {
+  "path": "data/source-captures/full-mirror-batches/20261129T141620615200Z/resources/open.fau.de/a1171c2cd3dd-favicon.ico",
+  "bytes": 377929,
+  "sha256": "42f4bedb922221d8428739aa61d05bd61776dafb2032e2d17ab4ae11d685fdbe",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .ico",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/data/source-captures/full-mirror-batches/20261129T141620615200Z/resources/open.fau.de/a1171c2cd3dd-favicon.ico"
+ },
+ {
+  "path": "data/source-captures/full-mirror-batches/20261129T154236224172Z/resources/repository.telkomuniversity.ac.id/65a412e4a5e4-favicon.ico",
+  "bytes": 95,
+  "sha256": "cdb58c40ab18542da29582c23344e2eddd82d92bca697e0c8b5b927a1be8e921",
+  "status": "bad_signature",
+  "reason": "not a recognised image signature",
+  "quarantined_to": "data/quarantine_V_1/bad_signature/data/source-captures/full-mirror-batches/20261129T154236224172Z/resources/repository.telkomuniversity.ac.id/65a412e4a5e4-favicon.ico"
+ },
+ {
+  "path": "data/source-captures/linked-assets/20261129T040828Z/assets/08/08a6bc852b13a8b6-eTFC2022-Nakagawa-WTSP5-220914.pdf",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/data/source-captures/linked-assets/20261129T040828Z/assets/08/08a6bc852b13a8b6-eTFC2022-Nakagawa-WTSP5-220914.pdf"
+ },
+ {
+  "path": "data/source-captures/linked-assets/20261129T040828Z/assets/1b/1b686032aacea398-Index-MY_Engl.GIF",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .gif",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/data/source-captures/linked-assets/20261129T040828Z/assets/1b/1b686032aacea398-Index-MY_Engl.GIF"
+ },
+ {
+  "path": "data/source-captures/linked-assets/20261129T040828Z/assets/9f/9f1a555269fe6e9f-Sites-TN2F_clip_image001_0000.gif",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .gif",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/data/source-captures/linked-assets/20261129T040828Z/assets/9f/9f1a555269fe6e9f-Sites-TN2F_clip_image001_0000.gif"
+ },
+ {
+  "path": "data/source-captures/linked-assets/20261129T040828Z/assets/a8/a89b2a538bc1786f-eTFC2022-Nakagawa-WTSP5-220914.pdf",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/data/source-captures/linked-assets/20261129T040828Z/assets/a8/a89b2a538bc1786f-eTFC2022-Nakagawa-WTSP5-220914.pdf"
+ },
+ {
+  "path": "data/source-captures/linked-assets/20261129T040828Z/assets/be/be06981194d30902-eLitvin-PromotingTRIZ-GenTRIZ-210414_clip_image001.gif",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .gif",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/data/source-captures/linked-assets/20261129T040828Z/assets/be/be06981194d30902-eLitvin-PromotingTRIZ-GenTRIZ-210414_clip_image001.gif"
+ },
+ {
+  "path": "data/source-captures/linked-assets/20261129T040828Z/assets/e3/e33ee9523a9220c7-World-TRIZTop-A0P-Catalog-PDF.pdf",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/data/source-captures/linked-assets/20261129T040828Z/assets/e3/e33ee9523a9220c7-World-TRIZTop-A0P-Catalog-PDF.pdf"
+ },
+ {
+  "path": "eWTSP-files/recovered/bibliotecadigital.univalle.edu.co/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf",
+  "bytes": 1048576,
+  "sha256": "5ee7e6c13dc426cf5019b956a6e689ca5a648366f154836fb9cbc23e73379648",
+  "status": "truncated",
+  "reason": "PDF lacks %%EOF in last 4 KiB (Common Crawl cuts records at 1 MiB)",
+  "quarantined_to": "data/quarantine_V_1/truncated/eWTSP-files/recovered/bibliotecadigital.univalle.edu.co/11-%20Uso%20de%20la%20Teoria%20de%20Soluci%C3%B3n%20de%20Problemas%20Inventivos%20%28TRIZ%29%20en%20el%20analisis%20de%20productos%20de%20apoyo%20a%20la%20movilidad%20para%20detectar%20oportunidades%20de%20innovacion.pdf"
+ },
+ {
+  "path": "eWTSP-files/recovered/e-library.toyota.co.id/Lean-Six-Sigma-Approaches-in-Manufacturing-Services-and-Production.pdf",
+  "bytes": 1048576,
+  "sha256": "af8c8315d16de4354a4cf823d58d65e0ce8436475c17ef6905f03b280a98af74",
+  "status": "truncated",
+  "reason": "PDF lacks %%EOF in last 4 KiB (Common Crawl cuts records at 1 MiB)",
+  "quarantined_to": "data/quarantine_V_1/truncated/eWTSP-files/recovered/e-library.toyota.co.id/Lean-Six-Sigma-Approaches-in-Manufacturing-Services-and-Production.pdf"
+ },
+ {
+  "path": "eWTSP-files/recovered/hkie.org.hk/59ad212d65713.pdf",
+  "bytes": 1048576,
+  "sha256": "f1968895f3712bf5e4533640169fdfe8b1963fbf561e622df6d105f9c0f57edf",
+  "status": "truncated",
+  "reason": "PDF lacks %%EOF in last 4 KiB (Common Crawl cuts records at 1 MiB)",
+  "quarantined_to": "data/quarantine_V_1/truncated/eWTSP-files/recovered/hkie.org.hk/59ad212d65713.pdf"
+ },
+ {
+  "path": "eWTSP-files/recovered/iats17.firat.edu.tr/Chapter-8.pdf",
+  "bytes": 1048576,
+  "sha256": "9d3369a8ada1d03c8071a08dff6d8a14a6fd2b82416f1e5e68403ac55ba97a7c",
+  "status": "truncated",
+  "reason": "PDF lacks %%EOF in last 4 KiB (Common Crawl cuts records at 1 MiB)",
+  "quarantined_to": "data/quarantine_V_1/truncated/eWTSP-files/recovered/iats17.firat.edu.tr/Chapter-8.pdf"
+ },
+ {
+  "path": "eWTSP-files/recovered/repositorio.udlap.mx/Manuscript.pdf",
+  "bytes": 1048576,
+  "sha256": "07fd34924d2d348d9c4aa34d8f15a35313af26e8cadd5580c4f1adb8dbed2fa0",
+  "status": "truncated",
+  "reason": "PDF lacks %%EOF in last 4 KiB (Common Crawl cuts records at 1 MiB)",
+  "quarantined_to": "data/quarantine_V_1/truncated/eWTSP-files/recovered/repositorio.udlap.mx/Manuscript.pdf"
+ },
+ {
+  "path": "eWTSP-files/recovered/www.nast.ph/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf",
+  "bytes": 1048576,
+  "sha256": "c3d8ddad3ea7abfff3f6d056f9a61f2c8392d15167dcd273c1bdb19fbed3a2b2",
+  "status": "truncated",
+  "reason": "PDF lacks %%EOF in last 4 KiB (Common Crawl cuts records at 1 MiB)",
+  "quarantined_to": "data/quarantine_V_1/truncated/eWTSP-files/recovered/www.nast.ph/NAST%202007%20Transaction%20%20Vol.%2029%20Issue%20No.%202%20(FULL).pdf"
+ },
+ {
+  "path": "eWTSP-files/recovered/www.odbornecasopisy.cz/5-jirman-pro-web.pdf",
+  "bytes": 1048576,
+  "sha256": "eeef3538b45e24106fb2384a7703f33dade31c5ed943f77108075f23d65fdce9",
+  "status": "truncated",
+  "reason": "PDF lacks %%EOF in last 4 KiB (Common Crawl cuts records at 1 MiB)",
+  "quarantined_to": "data/quarantine_V_1/truncated/eWTSP-files/recovered/www.odbornecasopisy.cz/5-jirman-pro-web.pdf"
+ },
+ {
+  "path": "eWTSP-files/recovered/www.provincieantwerpen.be/Workshop%20Interprofessioneel%20samenwerken.pdf",
+  "bytes": 1048580,
+  "sha256": "b1445d7f1138bd9764196f30d0efe86eca876b0c673c5fbfffed7051bb5657da",
+  "status": "truncated",
+  "reason": "PDF lacks %%EOF in last 4 KiB (Common Crawl cuts records at 1 MiB)",
+  "quarantined_to": "data/quarantine_V_1/truncated/eWTSP-files/recovered/www.provincieantwerpen.be/Workshop%20Interprofessioneel%20samenwerken.pdf"
+ },
+ {
+  "path": "eWTSP-files/recovered/www2.mtec.or.th/284_57.pdf",
+  "bytes": 1048576,
+  "sha256": "0e0f934c5f7b44ac4ab201727729f8f85100d5b0bddb9b556913affad993eada",
+  "status": "truncated",
+  "reason": "PDF lacks %%EOF in last 4 KiB (Common Crawl cuts records at 1 MiB)",
+  "quarantined_to": "data/quarantine_V_1/truncated/eWTSP-files/recovered/www2.mtec.or.th/284_57.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/acacia.org.mx/busqueda/pdf/01-081_Edgardo_C__rdova_L__pez.pdf",
+  "bytes": 12162,
+  "sha256": "dc4cee2bcf3cd4675969f5e7221d4dfdb052c36b7e330a78223a6ee8eda92bc7",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/acacia.org.mx/busqueda/pdf/01-081_Edgardo_C__rdova_L__pez.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/acacia.org.mx/busqueda/pdf/10_17_matriz_de_contradicciones.pdf",
+  "bytes": 12066,
+  "sha256": "ccc5e283d884ad6ca37200cd95407891f8062fe84cb7ae96dfb0ac62b6902d4b",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/acacia.org.mx/busqueda/pdf/10_17_matriz_de_contradicciones.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf",
+  "bytes": 12233,
+  "sha256": "f5b241e34c2970f6c177aa74912b67096ff49bd76448ebdae3f12e275bc8c6b0",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
+  "bytes": 2325,
+  "sha256": "6dda267b08b57a508618a194a3339ce3da3d2daefc5112415578abe5dd48dae1",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/cpdm.iisc.ac.in/cpdm/ideaslab/paper_scans/UID_38.pdf",
+  "bytes": 553950,
+  "sha256": "9cb6122981f4c71ce64221c2b8d56df60012bf497c8355d5c1cefa299798e753",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/cpdm.iisc.ac.in/cpdm/ideaslab/paper_scans/UID_38.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/gateway.edu.in/gsb/pdf/MOI.pdf",
+  "bytes": 249633,
+  "sha256": "423f1cd6c04c6309f3daa709d04474561c4ca2c3600c74457e6b97f47c305bee",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/gateway.edu.in/gsb/pdf/MOI.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/gianlluisribechini.com/docs/A3SIR.pdf",
+  "bytes": 12095,
+  "sha256": "52fa1a35017d6a3719a23bf70a05990983d314f5b5f652ea08011c5799841baa",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/gianlluisribechini.com/docs/A3SIR.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/ijiset.com/vol2/v2s1/IJISET_V2_I1_75.pdf",
+  "bytes": 12177,
+  "sha256": "f4e6eebe3ee31ef061e8e2f573d588ca42963123ee66d4142f7a9e871cd151b3",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/ijiset.com/vol2/v2s1/IJISET_V2_I1_75.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
+  "bytes": 12141,
+  "sha256": "4cf96e0fec127180a609efbc15931384b823b8a912e13af320b663fa83f54e1f",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf",
+  "bytes": 12208,
+  "sha256": "9907195afdb4ed8755100ed5346075f1a8a7e94161ae52e70222c87af96851a5",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf",
+  "bytes": 7054,
+  "sha256": "9bf450a6a7783e51a447b431aedc212c9432a354b70fa30ea7ae712b8931646b",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Dirección de la innovación (Executive)_Módulo 2_Gestión operativa de la innovación.pdf",
+  "bytes": 340870,
+  "sha256": "e7c09b96e2a5b75e9121722146dbbeec2f22be99325bfe052073455aca3ac446",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Dirección de la innovación (Executive)_Módulo 2_Gestión operativa de la innovación.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
+  "bytes": 284176,
+  "sha256": "777439fe3e691c627d0f85bbd500edaf824680cba6db9f706974144bb72d976a",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/publicacoes.riqual.org/ficheiros/TROIA_VII/TROIA_VII.pdf",
+  "bytes": 12231,
+  "sha256": "72c459e78947c268ba52a69e86f4c99568e64811777889418013007532cf5960",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/publicacoes.riqual.org/ficheiros/TROIA_VII/TROIA_VII.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/remotevoicetechnologies.com/publications/Publications_2011_to_2018/25_AER_2018_Criteria_for_HE_Jakovljevic.pdf",
+  "bytes": 12260,
+  "sha256": "014ed99ad8294a52eeae6abe5659f04c7458a839e031f90072fbd89d52e6df2c",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/remotevoicetechnologies.com/publications/Publications_2011_to_2018/25_AER_2018_Criteria_for_HE_Jakovljevic.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798__q_0f3ae8ccd1.pdf",
+  "bytes": 19137,
+  "sha256": "c424b8d78c02d389cb99827e26071be0d19a2073fbcbfa26fbc5de6ea9ff1996",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798__q_0f3ae8ccd1.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/repository.telkomuniversity.ac.id/pustaka/files/147837/dp/perancangan-desain-alat-bantu-jongkok-pada-toilet-duduk-menggunakan-metode-integrasi-design-around-dan-theory-of-inventive-problem-solving-triz-.pdf",
+  "bytes": 35905,
+  "sha256": "f202fb397f5a579606d9e91850132c7872adad5c238aeefcc977de14a7f9bdeb",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/repository.telkomuniversity.ac.id/pustaka/files/147837/dp/perancangan-desain-alat-bantu-jongkok-pada-toilet-duduk-menggunakan-metode-integrasi-design-around-dan-theory-of-inventive-problem-solving-triz-.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih Sudharma Tjandra_Perancangan prototipe versi beta-p__q_7a79c1490e.pdf",
+  "bytes": 342498,
+  "sha256": "afb700ddbbd8e6a2369ac81de5881d2dfd851c3d338f30d2affe969fd966c6b2",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih Sudharma Tjandra_Perancangan prototipe versi beta-p__q_7a79c1490e.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/rosetta.vn/triz/wp-content/uploads/sites/8/2019/01/Genrich_Altshuller_Father_of_TRIZ.pdf",
+  "bytes": 12693,
+  "sha256": "6274f885009c6d061c1974345fb14f73d65322113b7c5ad0aecdf2537576f214",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/rosetta.vn/triz/wp-content/uploads/sites/8/2019/01/Genrich_Altshuller_Father_of_TRIZ.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/turkiyepatenthareketi.org/wp-content/dosyalar/patentle-kazan-ktabi.pdf",
+  "bytes": 12649,
+  "sha256": "2987f8e1721ac0e80ff04d7e7700ddf1f72e24b915f7f82c4d2b183c2b3102c4",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/turkiyepatenthareketi.org/wp-content/dosyalar/patentle-kazan-ktabi.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
+  "bytes": 23976,
+  "sha256": "9bea00a7caebe796e0ccaef03c053c1cb28cf339e79a64b18634ce8c0ade3502",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.alicavusoglu.av.tr/wp-content/uploads/2015/04/patentlekazan.pdf",
+  "bytes": 12169,
+  "sha256": "5b063247f1a4168d5fa82dab84b344980563747a7c2a221278b6b501c4b9ffe1",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/www.alicavusoglu.av.tr/wp-content/uploads/2015/04/patentlekazan.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog Item Nyheter 2019 11.pdf",
+  "bytes": 134671,
+  "sha256": "a1964c9cec06cc3070951bf5f5b40953e859cb5fc3d4c6b437adae2db96918d9",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog Item Nyheter 2019 11.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.atiner.gr/presentations/MGT2017-0023.pdf",
+  "bytes": 12171,
+  "sha256": "6729b1c073dd759e3f88598d2d90996948a2ef267e4d32e69e3e63ff21ff47f3",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/www.atiner.gr/presentations/MGT2017-0023.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.feu.edu.tw/adms/aao/aao95/jfeu/26/2604/260411.pdf",
+  "bytes": 51238,
+  "sha256": "4b6515328bd38aa2f04a12e99eb0de1b7d83b9ba904844ee85d86d6e77ff3b67",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/www.feu.edu.tw/adms/aao/aao95/jfeu/26/2604/260411.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.fst-usmba.ac.ma/framework/uploads/2019/04/Avis-de-soutenance-NABDI.pdf",
+  "bytes": 12194,
+  "sha256": "ccd56723c4955fa67151faa5e6a4a94824c54a37378d159c11a34349172cb3cb",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/www.fst-usmba.ac.ma/framework/uploads/2019/04/Avis-de-soutenance-NABDI.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf",
+  "bytes": 12205,
+  "sha256": "006aa644bdea11f307897d74b5b6407f0a7466fc65b9a3e29a24fccad4a741f3",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.greenenergybd.com/Dipal Chandra Barua April 2017 final.pdf",
+  "bytes": 12194,
+  "sha256": "7d76be3fe00430149e972935982483a08b0ab2ac16cf28321be5b9e2570627d9",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/www.greenenergybd.com/Dipal Chandra Barua April 2017 final.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.hit.ac.il/web/upload/triz.doc",
+  "bytes": 12123,
+  "sha256": "1c162e4b7675e475329ad87033978427d5550aa6aaa979c84b5b5238ad941a03",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .doc",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/www.hit.ac.il/web/upload/triz.doc"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.hkpc.org/images/stories/reports/AR0304.pdf",
+  "bytes": 212,
+  "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/www.hkpc.org/images/stories/reports/AR0304.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.ipowner.org/wp-content/uploads/2019/12/TRIZ-Level-1-Practitioner-Workshop-18-19-February-2020.pdf",
+  "bytes": 12489,
+  "sha256": "8f2c026b7e2cfff8daadc65ee9bedc5152f40844523d6a9807296177d69a6449",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/www.ipowner.org/wp-content/uploads/2019/12/TRIZ-Level-1-Practitioner-Workshop-18-19-February-2020.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.isassymposium.org/isas2019_winter/ENS_proceedings_isaswinter2019.pdf",
+  "bytes": 12217,
+  "sha256": "d614c87d1e936f7254ff9f50a890dd2529a8c1a84950297ea10b3db6c5ee54e4",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/www.isassymposium.org/isas2019_winter/ENS_proceedings_isaswinter2019.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.kivi.nl/uploads/media/57873c6049a76/Patent Inspiration New Insights, Inspiration and Ideas.pdf",
+  "bytes": 88351,
+  "sha256": "df9f13d9e34b52305eb0dba28a9f716e82e9da4785034017b52e5849730f64cb",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/www.kivi.nl/uploads/media/57873c6049a76/Patent Inspiration New Insights, Inspiration and Ideas.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.ktu.edu.in/data/projects/ACECOLLEGE/Implementing the Theory of Problem Solving Methodology in Developing Innovative Products__q_3f69e47f26.pdf",
+  "bytes": 2093,
+  "sha256": "bba6e1db650786e9e8ca600b137ca74366294e5fd510cc5f8ace6ad6cf7bb51a",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/www.ktu.edu.in/data/projects/ACECOLLEGE/Implementing the Theory of Problem Solving Methodology in Developing Innovative Products__q_3f69e47f26.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.leanbusinessireland.ie/includes/documents/2013 LEAN EDUCATE 01 July For Web.pdf",
+  "bytes": 12206,
+  "sha256": "e6d4debb7b8846ad190abb40d5ee287b26b95f311eaf28ee3ac305edf80270f7",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/www.leanbusinessireland.ie/includes/documents/2013 LEAN EDUCATE 01 July For Web.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/Originals/Announcements/Up2017/eHPUp2017/HP-WTSP-2Q.png",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .png",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/Originals/Announcements/Up2017/eHPUp2017/HP-WTSP-2Q.png"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/TRIZHP-Logo-4e-JPG.jpg",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .jpg",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/TRIZHP-Logo-4e-JPG.jpg"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inRussian-TN-NS-TN190612-A.docx",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .docx",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inRussian-TN-NS-TN190612-A.docx"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/elinksref/e2020News/CFPP-11th ICSI-20200213R.doc",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .doc",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/elinksref/e2020News/CFPP-11th ICSI-20200213R.doc"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/epapers/e2021Papers/eLitvin-PromotingTRIZ-GenTRIZ/eLitvin-PromotingTRIZ-GenTRIZ-210414_clip_image001.gif",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .gif",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/epapers/e2021Papers/eLitvin-PromotingTRIZ-GenTRIZ/eLitvin-PromotingTRIZ-GenTRIZ-210414_clip_image001.gif"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+  "bytes": 1055,
+  "sha256": "ccbd7bc69f7d42b5905bc61dd5571df8473e72d05f085751023f6315e0e206a3",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.set-science.com/manage/uploads/ISASWINTER-2019(ENS)_0084/SETSCI_ISASWINTER-2019(ENS)_0084_0018.pdf",
+  "bytes": 12235,
+  "sha256": "3e420ee5893c90d96055f9e4b36970c6cee5d5db54c72562f128c0adf75824ab",
+  "status": "captcha_or_block",
+  "reason": "bot-challenge page served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/captcha_or_block/eWTSP/_linked-assets/www.set-science.com/manage/uploads/ISASWINTER-2019(ENS)_0084/SETSCI_ISASWINTER-2019(ENS)_0084_0018.pdf"
+ },
+ {
+  "path": "eWTSP/_linked-assets/www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+  "bytes": 203897,
+  "sha256": "978b0c6200a85d7ce6d0ab9573e33da2b46b4d940f9b7f5767744ac8eab75b43",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/_linked-assets/www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf"
+ },
+ {
+  "path": "eWTSP/eWTSP-B5-News2021/eTFC2022-Nakagawa-WTSP5-220914.pdf",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/eWTSP-B5-News2021/eTFC2022-Nakagawa-WTSP5-220914.pdf"
+ },
+ {
+  "path": "eWTSP/eWTSP-B7-News2023/eTFC2022-Nakagawa-WTSP5-220914.pdf",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/eWTSP-B7-News2023/eTFC2022-Nakagawa-WTSP5-220914.pdf"
+ },
+ {
+  "path": "eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023-Index_Eng16_0000.GIF",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .gif",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023-Index_Eng16_0000.GIF"
+ },
+ {
+  "path": "eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023D_Item2.GIF",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .gif",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023D_Item2.GIF"
+ },
+ {
+  "path": "eWTSP/eWTSP-BasicInformation/MembershipApplicationForm.doc",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .doc",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/eWTSP-BasicInformation/MembershipApplicationForm.doc"
+ },
+ {
+  "path": "eWTSP/eWTSP-BasicInformation/Template-ListOfSites-171203.xls",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .xls",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/eWTSP-BasicInformation/Template-ListOfSites-171203.xls"
+ },
+ {
+  "path": "eWTSP/eWTSP-BasicInformation/Template-SiteDescription-171202.xls",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .xls",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/eWTSP-BasicInformation/Template-SiteDescription-171202.xls"
+ },
+ {
+  "path": "eWTSP/eWTSP-DatabaseSystem/eTFC2022-Nakagawa-WTSP5-220914.pdf",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/eWTSP-DatabaseSystem/eTFC2022-Nakagawa-WTSP5-220914.pdf"
+ },
+ {
+  "path": "eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan_clip_image001_0023.gif",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .gif",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan_clip_image001_0023.gif"
+ },
+ {
+  "path": "eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-CzechRepublic-Rev-230726_Engl.GIF",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .gif",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-CzechRepublic-Rev-230726_Engl.GIF"
+ },
+ {
+  "path": "eWTSP/eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-C1-AroundTRIZTop-Index_Engl.GIF",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .gif",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-C1-AroundTRIZTop-Index_Engl.GIF"
+ },
+ {
+  "path": "eWTSP/eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-C1-AroundTRIZTop-Index_Engl_0000.GIF",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .gif",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-C1-AroundTRIZTop-Index_Engl_0000.GIF"
+ },
+ {
+  "path": "eWTSP/eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-C1-AroundTRIZTop-Index_Engl_0001.GIF",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .gif",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/eWTSP-WorldCatalog/eWTSP-World Catalog-World/World-C1-AroundTRIZTop-Index_Engl_0001.GIF"
+ },
+ {
+  "path": "eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY_Engl.GIF",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .gif",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY_Engl.GIF"
+ },
+ {
+  "path": "eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/World-TRIZTop-A0P-Catalog-PDF.pdf",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .pdf",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/World-TRIZTop-A0P-Catalog-PDF.pdf"
+ },
+ {
+  "path": "eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Sites-TN2F_clip_image001_0000.gif",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .gif",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Sites-TN2F_clip_image001_0000.gif"
+ },
+ {
+  "path": "eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E_clip_image002.png",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "html_masquerade",
+  "reason": "HTML served instead of .png",
+  "quarantined_to": "data/quarantine_V_1/html_masquerade/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E_clip_image002.png"
+ },
+ {
+  "path": "eWTSP/eWTSP-A3-Platform.html-OldA",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "soft_fallback",
+  "reason": "server returned HTTP 200 with the generic catalog page for a non-existent URL",
+  "quarantined_to": "data/quarantine_V_1/soft_fallback/eWTSP/eWTSP-A3-Platform.html-OldA"
+ },
+ {
+  "path": "eWTSP/�",
+  "bytes": 88271,
+  "sha256": "2adba29baf9c71986eb380d565682f74a9ef6aaa1eeb496161c8ce031ba7196e",
+  "status": "soft_fallback",
+  "reason": "server returned HTTP 200 with the generic catalog page for a non-existent URL",
+  "quarantined_to": "data/quarantine_V_1/soft_fallback/eWTSP/fffd_fallback.html"
+ }
+]

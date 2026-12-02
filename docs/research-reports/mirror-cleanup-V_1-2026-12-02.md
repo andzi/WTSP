@@ -1,0 +1,25 @@
+# Mirror cleanup V_1 — 2026-12-02
+
+Audit-driven cleanup using only content already in the repository (the source site was not reachable from the cleanup environment).
+
+## What changed
+- `scripts/wtsp_validate_V_1.py` — bytes must match claimed type (magic bytes, HTML-for-PDF, bot-challenge, soft-404, LFS pointer, 1 MiB Common Crawl truncation). Used as a gate by `mirror_ewtsp.py` and `mirror_wtsp_source_corpus.py`.
+- 83 invalid files + 2 server-fallback pages moved to `data/quarantine_V_1/<status>/…` (evidence kept, no longer counted as archived). List: `data/quarantine_V_1/moved_V_1.json`.
+- `scripts/wtsp_reconcile_V_1.py` — quarantined URLs removed from `records`/`done` and re-queued (62 mirror URLs, 9 linked documents); the next workflow run refetches them. Fallback pages are not retried.
+- `scripts/wtsp_dedupe_V_1.py` — 836 raw duplicates under `data/source-captures/` (~709 MB) removed; mapping in `data/canonical-manifest_V_1.jsonl`. The corpus mirror resolves old paths through it.
+- `recover_ewtsp_archive_v3.py` — rejects WARC records flagged `WARC-Truncated`.
+- `mirror_ewtsp.py` — validation before write; link rewriting is byte-lossless (32 non-UTF-8 pages were silently skipped); integrity check accepts rewritten size (`bytes_published_V_1`).
+- `mirror_wtsp_source_corpus.py` — reused files reported as `reused_not_refetched` with no fake HTTP 200; 95 MiB cap for non-LFS files; unparsable JSONL lines are reported.
+- Workflows: `build-ewtsp-mirror` no longer cancels itself and no longer uses `git add -A`; new `validate-wtsp-files_V_1`.
+
+## Still to do (needs network access to the source)
+1. Run `build-ewtsp-mirror` to refetch the re-queued URLs.
+2. 106 linked documents still failed (SSL mismatch, >100 MiB videos, blocks); videos need LFS/Releases.
+3. 13 LFS-pointer videos need `git lfs pull` or refetch.
+4. Merge the ~30 copy-pasted workflows and the five `extract_tn3*_source_pair.py` clones into parameterised ones.
+
+## Scope (V_1, per owner instruction 2026-12-03)
+- Mirror scope = Toru Nakagawa's own material only (osaka-gu.ac.jp / ogjc.osaka-gu.ac.jp under `/php/nakagawa/`).
+- Third-party links may be saved but are a separate, opt-in activity (`WTSP_INCLUDE_EXTERNAL=1`) and not part of mirror completeness.
+- Already present third-party content (297 files under `eWTSP/_linked-assets/<other-host>/`, `eWTSP-files/external/`, `eWTSP-files/recovered/`) is kept as-is and is out of scope for completeness criteria.
+- Non-UTF-8 pages (31 Shift_JIS, 1 ISO-8859-1) are the author's original encoding; bytes are preserved.
