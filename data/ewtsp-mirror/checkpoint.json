@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
-    "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
-    "http://www.feu.edu.tw/adms/aao/aao95/jfeu/26/2604/260411.pdf",
-    "https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
-    "http://acacia.org.mx/busqueda/pdf/01-081_Edgardo_C__rdova_L__pez.pdf",
-    "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
-    "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
-    "http://www.set-science.com/manage/uploads/ISASWINTER-2019(ENS)_0084/SETSCI_ISASWINTER-2019(ENS)_0084_0018.pdf",
-    "https://turkiyepatenthareketi.org/wp-content/dosyalar/patentle-kazan-ktabi.pdf",
-    "http://www.isassymposium.org/isas2019_winter/ENS_proceedings_isaswinter2019.pdf",
     "http://www.alicavusoglu.av.tr/wp-content/uploads/2015/04/patentlekazan.pdf",
     "https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf",
     "http://www.hit.ac.il/web/upload/triz.doc",
@@ -1293,6 +1283,7 @@
   ],
   "done": [
     "http://203.250.217.22/article/JAKO202009252092270.pdf",
+    "http://acacia.org.mx/busqueda/pdf/01-081_Edgardo_C__rdova_L__pez.pdf",
     "http://acikerisim.uludag.edu.tr/bitstream/11452/1522/1/497209.pdf",
     "http://aibasylhet.edu.bd/files/AIBA%20Journal-2020.pdf",
     "http://aissmscoe.com/wp-content/uploads/2017/04/SHW-new-Faculty-Profiles-for-college-Website-1.pdf",
@@ -1374,6 +1365,7 @@
     "http://tigger.itc.mx/biblioteca/views/doc/Adquisicion2012.pdf",
     "http://trafik.gov.tr/kurumlar/trafik.gov.tr/06-Yayinlar/Sempozyum/KTGS/2015_Bildiriler1.pdf",
     "http://www.abepro.org.br/biblioteca/enegep2011_tn_sto_143_903_17997.pdf",
+    "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
     "http://www.ask-force.org/web/Delft-Hygroscop/Vincent-Systematic-Technology-2002.pdf",
     "http://www.bosd.ir/book-summary/TRIZ.pdf",
     "http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf",
@@ -1383,6 +1375,7 @@
     "http://www.emprenur.edu.uy/sites/default/files/publicaciones/small_plan_de_negocios_para_emprendedores_cc_by-sa_3.0.pdf",
     "http://www.eng.uwaterloo.ca/~jzelek/teaching/syde361/TRIZ40.pdf",
     "http://www.fcb.uanl.mx/nw/images/cv_english/Ricardo_Alberto_Gomez_Flores.pdf",
+    "http://www.feu.edu.tw/adms/aao/aao95/jfeu/26/2604/260411.pdf",
     "http://www.hkqaa.org/cmsimg/Training/TRIZ_v2.pdf",
     "http://www.hksq.org/01-Nov-2013-HKSQ-Talk-on-TRIZ.pdf",
     "http://www.hu.ac.th/conference/conference2019/proceedings2019/FullText/01%20-%20%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%20-%20%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B8%B2%E0%B8%A2/G9-He/1-025He-NO%20(%E0%B8%AA%E0%B8%A1%E0%B8%84%E0%B9%80%E0%B8%93%20%20%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%87)%20726-735.pdf",
@@ -1395,6 +1388,7 @@
     "http://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015",
     "http://www.irbnet.de/daten/iconda/CIB15607.pdf",
     "http://www.irdg.ie/wp-content/uploads/2014/11/Final-IRDG-Workshop-Materials-Darrell-Mann.pdf",
+    "http://www.isassymposium.org/isas2019_winter/ENS_proceedings_isaswinter2019.pdf",
     "http://www.itmatamoros.edu.mx/wp-content/uploads/PDF/Posgrado/MEMORIA_COLOQUIO_2011.pdf",
     "http://www.laccei.org/LACCEI2005-Cartagena/Presentations/Tutorial_LeonRovira.pdf",
     "http://www.nits.ac.in/departments/mech/syllabus/Course_MTech_CAD_CAM_and_Automation.pdf",
@@ -1406,11 +1400,13 @@
     "http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
     "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
     "http://www.scielo.org.mx/pdf/iit/v11n2/v11n2a10.pdf",
+    "http://www.set-science.com/manage/uploads/ISASWINTER-2019(ENS)_0084/SETSCI_ISASWINTER-2019(ENS)_0084_0018.pdf",
     "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
     "http://www.singep.org.br/4singep/resultado/684.pdf",
     "http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf",
     "http://www.untag-smd.ac.id/files/Perpustakaan_Digital_2/PUBLIC%20POLICY%20Public%20administration%20and%20public%20policy%20102%20Strategic%20Management%20for%20Public%20and%20Non.pdf",
     "http://www.utepsa.edu/v2/docs/CONVENIOS%20INTERNACIONALES.pdf",
+    "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
     "http://www.uv.mx/personal/ermeneses/files/2019/02/Clase10-TRIZ_parte1.pdf",
     "http://www.uv.mx/personal/ermeneses/files/2019/02/TRIZ-contradicciones.pdf",
     "http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf",
@@ -1505,6 +1501,7 @@
     "https://trepo.tuni.fi/bitstream/handle/123456789/21341/Ryoppy.pdf?sequence=3",
     "https://triz-akademie.de/wp-content/uploads/2018/07/TRIZ-Future-2015_Gronauer-Naehler-TRIZ-as-an-amplifier-for-corporate-creativity-and-corporate-innovation-ability.pdf",
     "https://tspace.library.utoronto.ca/bitstream/1807/25586/16/Fung_Keith_KK_201011_MASc_thesis.pdf",
+    "https://turkiyepatenthareketi.org/wp-content/dosyalar/patentle-kazan-ktabi.pdf",
     "https://ubibliorum.ubi.pt/bitstream/10400.6/3973/1/Tese_Doutoramento_Ana_Dias.pdf",
     "https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf",
     "https://w3.braude.ac.il/wp-content/uploads/2020/02/5-Global-Entrepreneurship_Inventive-Thinking.pdf",
@@ -1515,6 +1512,7 @@
     "https://www.agileforinnovation.com/wp-content/uploads/2015/03/Systematic-Innovation-@-Agile-for-Innovation_2015.pdf",
     "https://www.ahu.edu.jo/AHUJournal/Admin_Site/Articles/Images/49760049-0571-4830-be02-5b893b92609e.pdf",
     "https://www.ai.org.mx/sites/default/files/04.el-papel-de-la-ingenieria-en-la-innovacion-y-en-la-ciencia-y-la-tecnologia.pdf",
+    "https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
     "https://www.arma.org.au/wp-content/uploads/2017/03/innovative-design-guidebook-for-game-changers.pdf",
     "https://www.atlantis-press.com/article/25854154.pdf",
     "https://www.bioin.or.kr/InnoDS/data/upload/policy_rep/1271828055946.pdf",
@@ -1542,6 +1540,7 @@
     "https://www.isel.pt/media/uploads/tinymce/SIGQ_2016_Relatorio_Internacionalizacao_aprovado_CG_04_12_2017.pdf",
     "https://www.ithub.edu.pk/technologyManagement/Chapter1-TechnologyManagement.pdf",
     "https://www.jocpr.com/articles/cutting-tools-evaluation-model-based-on-triz-and-ahpfce.pdf",
+    "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
     "https://www.koreascience.or.kr/article/JAKO201428764978393.pdf",
     "https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
     "https://www.melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase1.pdf",
@@ -2474,6 +2473,7 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jpapers/2019Papers/Naka-WTSP2-TRIZSymp2019/Fig26-TRIZSpirits.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jpapers/2019Papers/Naka-WTSP2-TRIZSymp2019/Naka-WTSP2-TRIZSymp2019-190905.pdf",
     "https://www.polimi.it/fileadmin/_migrated/content_uploads/CV_KUCHARAVY_Dzmitry_07.pdf",
+    "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
     "https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
     "https://www.redalyc.org/pdf/810/81049426012.pdf",
     "https://www.redalyc.org/pdf/816/81629469012.pdf",
@@ -15474,15 +15474,55 @@
     {
       "url": "https://www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf",
       "error": "ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf"
+    },
+    {
+      "url": "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf"
+    },
+    {
+      "url": "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf"
+    },
+    {
+      "url": "http://www.feu.edu.tw/adms/aao/aao95/jfeu/26/2604/260411.pdf",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf"
+    },
+    {
+      "url": "https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf"
+    },
+    {
+      "url": "http://acacia.org.mx/busqueda/pdf/01-081_Edgardo_C__rdova_L__pez.pdf",
+      "error": "TimeoutError: timed out"
+    },
+    {
+      "url": "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf"
+    },
+    {
+      "url": "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf"
+    },
+    {
+      "url": "http://www.set-science.com/manage/uploads/ISASWINTER-2019(ENS)_0084/SETSCI_ISASWINTER-2019(ENS)_0084_0018.pdf",
+      "error": "TimeoutError: timed out"
+    },
+    {
+      "url": "https://turkiyepatenthareketi.org/wp-content/dosyalar/patentle-kazan-ktabi.pdf",
+      "error": "ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf"
+    },
+    {
+      "url": "http://www.isassymposium.org/isas2019_winter/ENS_proceedings_isaswinter2019.pdf",
+      "error": "TimeoutError: timed out"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-12-02T23:26:17.997063+00:00",
+  "updated_utc": "2026-12-02T23:28:53.665564+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 43,
+    "remaining": 33,
     "captures": 1023,
-    "failures": 176
+    "failures": 186
   },
   "failure_retry_passes": 1,
   "verification": {
