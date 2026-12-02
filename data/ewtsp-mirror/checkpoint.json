@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "http://ijergs.org/files/documents/INNOVATION32.pdf",
-    "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
-    "http://gebrc.nccu.edu.tw/proceedings/APDSI/2004/pdf/119.pdf",
-    "http://ir.lib.kuas.edu.tw/bitstream/987654321/11247/2/Enhancing+Repair+Service+Quality+of+Mobile+Phones.pdf",
-    "https://iem.csu.edu.tw/wSite/public/Attachment/f1532930073669.pdf",
-    "http://ir.lib.ctu.edu.tw/bitstream/310909700/6318/3/paper1.pdf",
-    "http://sites.cjcu.edu.tw/wSiteFile/File/C0200/1611041456023%E5%AA%92%E9%AB%94%E7%B3%BB%E9%99%B3%E7%82%AB%E5%8A%A9%E5%8A%A9%E7%90%86%E6%95%99%E6%8E%88.pptx",
-    "https://web.i-sim.org/conference/icsi2016/2016_ICSI_Proceedings.pdf",
-    "http://journal.dyu.edu.tw/dyujo/document/setjournal/s07-3-23-34.pdf",
-    "https://www2.mtec.or.th/th/e-magazine/admin/upload/284_57.pdf",
     "http://www.hu.ac.th/conference/conference2019/proceedings2019/FullText/01%20-%20%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%20-%20%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B8%B2%E0%B8%A2/G9-He/1-025He-NO%20(%E0%B8%AA%E0%B8%A1%E0%B8%84%E0%B9%80%E0%B8%93%20%20%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%87)%20726-735.pdf",
     "http://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf",
     "http://biotriz.be/data/documents/BioTRIZ_Biomimetic-Design.pdf",
@@ -1441,15 +1431,20 @@
     "http://eprints.glos.ac.uk/4884/1/DBA-Thesis_Rene%20Dathe_final%20print.pdf",
     "http://erepository.uoeld.ac.ke/bitstream/handle/123456789/991/Bosire%20Thomas.pdf?sequence=1&isAllowed=y",
     "http://fcm.esn.ac.lk/images/downloads/Faculty-Prospectus-2018.pdf",
+    "http://gebrc.nccu.edu.tw/proceedings/APDSI/2004/pdf/119.pdf",
     "http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf",
     "http://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf",
     "http://iaidres.org.mx/assets/gestion_de_desarrollo_empresarial_capitulo_4.pdf",
+    "http://ijergs.org/files/documents/INNOVATION32.pdf",
     "http://ijiset.com/vol2/v2s1/IJISET_V2_I1_75.pdf",
     "http://img.shinhan.com/cib/ko/data/FSB_0606_10.pdf",
+    "http://ir.lib.ctu.edu.tw/bitstream/310909700/6318/3/paper1.pdf",
+    "http://ir.lib.kuas.edu.tw/bitstream/987654321/11247/2/Enhancing+Repair+Service+Quality+of+Mobile+Phones.pdf",
     "http://irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf",
     "http://isdl.cau.ac.kr/education.data/creative.design/Lecture8.pdf",
     "http://jamme.acmsse.h2.pl/papers_vol31_2/31243.pdf",
     "http://jksqm.jatsxml.org/upload/pdf/jksqm-46-2-259.pdf",
+    "http://journal.dyu.edu.tw/dyujo/document/setjournal/s07-3-23-34.pdf",
     "http://lipas.uwasa.fi/~tepa/Soderlin.pdf",
     "http://maestriaindustrial.itcelaya.edu.mx/wp-content/uploads/2017/05/asignaturas.pdf",
     "http://max-meijer.com/wp-content/uploads/2017/01/CV-Max-Meijer-.pdf",
@@ -1463,6 +1458,7 @@
     "http://repository.ubaya.ac.id/4315/13/Aplikasi%20Metode%20TRIZ%20dalam%20Upaya%20Perbaikan%20Kualitas%20Layanan_2013.pdf",
     "http://scholar.unand.ac.id/49015/32/04.%20Daftar%20Pustaka.pdf",
     "http://search.shamaa.org/PDF/Articles/EGJfeau/JfeauVol32No4P2Y2016/jfeau_2016-v32-n4-p2_463-539.pdf",
+    "http://sites.cjcu.edu.tw/wSiteFile/File/C0200/1611041456023%E5%AA%92%E9%AB%94%E7%B3%BB%E9%99%B3%E7%82%AB%E5%8A%A9%E5%8A%A9%E7%90%86%E6%95%99%E6%8E%88.pptx",
     "http://somim.org.mx/memorias/memorias2009/pdfs/A1/A1_19.pdf",
     "http://sti2dprevert.free.fr/Tsti/DD/Innovation/20_DR_Innovation_c.pdf",
     "http://temp.uefiscdi.ro/EDIGIREGION/(Focus)%20Eunika%20Mercier-Laurent-The%20Innovation%20Biosphere_%20Planet%20and%20Brains%20in%20the%20Digital%20Era-Wiley-ISTE%20(2015).pdf",
@@ -1488,6 +1484,7 @@
     "http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf",
     "http://www.scielo.org.co/pdf/pepsi/v11n2/v11n2a05.pdf",
     "http://www.scielo.org.mx/pdf/iit/v11n2/v11n2a10.pdf",
+    "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
     "http://www.singep.org.br/4singep/resultado/684.pdf",
     "http://www.utepsa.edu/v2/docs/CONVENIOS%20INTERNACIONALES.pdf",
     "http://www.uv.mx/personal/ermeneses/files/2019/02/Clase10-TRIZ_parte1.pdf",
@@ -1515,6 +1512,7 @@
     "https://fhi.nl/app/uploads/sites/64/2018/11/Using-TRIZ-for-Systematic-Reliability-Engineering-Erik-Veninga-V2i.pdf",
     "https://flore.unifi.it/retrieve/handle/2158/436257/15520/4.pdf",
     "https://hvtc.edu.vn/Portals/0/files/635840409280854565innovative-service-design-workbook.pdf",
+    "https://iem.csu.edu.tw/wSite/public/Attachment/f1532930073669.pdf",
     "https://innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf",
     "https://kenanaonline.com/files/0021/21678/%D8%AD%D9%84%20%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%A8%D8%AF%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%AA%D8%B1%D9%8A%D8%B2.doc",
     "https://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
@@ -1544,6 +1542,7 @@
     "https://tspace.library.utoronto.ca/bitstream/1807/25586/16/Fung_Keith_KK_201011_MASc_thesis.pdf",
     "https://w3.braude.ac.il/wp-content/uploads/2020/02/5-Global-Entrepreneurship_Inventive-Thinking.pdf",
     "https://w4ra.org/wp-content/uploads/2020/03/WebSci20-ACM-DigDivDigHum-20_Proceedings-final-07July2020.pdf",
+    "https://web.i-sim.org/conference/icsi2016/2016_ICSI_Proceedings.pdf",
     "https://www.aedb.br/seget/arquivos/artigos14/2720384.pdf",
     "https://www.agileforinnovation.com/wp-content/uploads/2015/03/Systematic-Innovation-@-Agile-for-Innovation_2015.pdf",
     "https://www.arma.org.au/wp-content/uploads/2017/03/innovative-design-guidebook-for-game-changers.pdf",
@@ -2490,7 +2489,8 @@
     "https://www.uaeh.edu.mx/investigacion/icbi/LI_SisIntDist/Virgilio_Lopez/Revista_Unam.pdf",
     "https://www.uv.mx/apps/afbgcursos/Antologia%20PC%202017/Documentos/Morales,%20M.%20(2016)%20TRIZ%20%20Resumen.pdf",
     "https://www.venturecenter.co.in/pdfs/NCLISeminarSeries-6.pdf",
-    "https://www.wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf"
+    "https://www.wrforum.org/wp-content/uploads/2019/05/WRF_2019_book_FINAL.pdf",
+    "https://www2.mtec.or.th/th/e-magazine/admin/upload/284_57.pdf"
   ],
   "records": {
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html": {
@@ -14930,15 +14930,55 @@
     {
       "url": "http://jksqm.jatsxml.org/upload/pdf/jksqm-46-2-259.pdf",
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "http://ijergs.org/files/documents/INNOVATION32.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "http://gebrc.nccu.edu.tw/proceedings/APDSI/2004/pdf/119.pdf",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "http://ir.lib.kuas.edu.tw/bitstream/987654321/11247/2/Enhancing+Repair+Service+Quality+of+Mobile+Phones.pdf",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "https://iem.csu.edu.tw/wSite/public/Attachment/f1532930073669.pdf",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "http://ir.lib.ctu.edu.tw/bitstream/310909700/6318/3/paper1.pdf",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "http://sites.cjcu.edu.tw/wSiteFile/File/C0200/1611041456023%E5%AA%92%E9%AB%94%E7%B3%BB%E9%99%B3%E7%82%AB%E5%8A%A9%E5%8A%A9%E7%90%86%E6%95%99%E6%8E%88.pptx",
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://web.i-sim.org/conference/icsi2016/2016_ICSI_Proceedings.pdf",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "http://journal.dyu.edu.tw/dyujo/document/setjournal/s07-3-23-34.pdf",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.mtec.or.th/th/e-magazine/admin/upload/284_57.pdf",
+      "error": "URLError: <urlopen error timed out>"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-12-02T23:37:19.163382+00:00",
+  "updated_utc": "2026-12-02T23:41:19.070449+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 179,
+    "remaining": 169,
     "captures": 1023,
-    "failures": 40
+    "failures": 50
   },
   "failure_retry_passes": 2,
   "verification": {
