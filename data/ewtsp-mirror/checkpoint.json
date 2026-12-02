@@ -1,16 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
   "queue": [
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023-Index_Eng16_0000.GIF",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023D_Item2.GIF",
-    "https://gianlluisribechini.com/docs/A3SIR.pdf",
-    "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
-    "https://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
-    "https://www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf",
-    "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
-    "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
-    "http://www.feu.edu.tw/adms/aao/aao95/jfeu/26/2604/260411.pdf",
-    "https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
     "http://acacia.org.mx/busqueda/pdf/01-081_Edgardo_C__rdova_L__pez.pdf",
     "http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf",
     "http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf",
@@ -1389,6 +1379,7 @@
     "http://www.emprenur.edu.uy/sites/default/files/publicaciones/small_plan_de_negocios_para_emprendedores_cc_by-sa_3.0.pdf",
     "http://www.eng.uwaterloo.ca/~jzelek/teaching/syde361/TRIZ40.pdf",
     "http://www.fcb.uanl.mx/nw/images/cv_english/Ricardo_Alberto_Gomez_Flores.pdf",
+    "http://www.feu.edu.tw/adms/aao/aao95/jfeu/26/2604/260411.pdf",
     "http://www.hkqaa.org/cmsimg/Training/TRIZ_v2.pdf",
     "http://www.hksq.org/01-Nov-2013-HKSQ-Talk-on-TRIZ.pdf",
     "http://www.hu.ac.th/conference/conference2019/proceedings2019/FullText/01%20-%20%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%20-%20%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B8%B2%E0%B8%A2/G9-He/1-025He-NO%20(%E0%B8%AA%E0%B8%A1%E0%B8%84%E0%B9%80%E0%B8%93%20%20%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%87)%20726-735.pdf",
@@ -1459,12 +1450,14 @@
     "https://fhi.nl/app/uploads/sites/64/2018/11/Using-TRIZ-for-Systematic-Reliability-Engineering-Erik-Veninga-V2i.pdf",
     "https://findresearcher.sdu.dk:8443/ws/files/118932532/1_s2.0_S2212827116001955_main.pdf",
     "https://flore.unifi.it/retrieve/handle/2158/436257/15520/4.pdf",
+    "https://gianlluisribechini.com/docs/A3SIR.pdf",
     "https://hkie.org.hk/en/membership/club_detail/3/upload/club/3/self/59ad212d65713.pdf",
     "https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf",
     "https://hvtc.edu.vn/Portals/0/files/635840409280854565innovative-service-design-workbook.pdf",
     "https://idc.sutd.edu.sg/wp-content/uploads/sites/10/2015/08/2015-The-Potential-of-Design-by-Analogy-Methods-to-Support-Product-Service-and-Product-Service-Systems-Idea-Generation.pdf",
     "https://iem.csu.edu.tw/wSite/public/Attachment/f1532930073669.pdf",
     "https://industri.fatek.unpatti.ac.id/wp-content/uploads/2019/03/202-Product-Design-and-Development-Karl-T.-Ulrich-Steven-D.-Eppinger-Edisi-6-2015.pdf",
+    "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
     "https://innovationmanagement.se/wp-content/uploads/2012/12/Systematic_Innovation_Using_TRIZ2.pdf",
     "https://kenanaonline.com/files/0021/21678/%D8%AD%D9%84%20%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%A8%D8%AF%D8%A7%D8%B9%D9%8A%D8%A9%20%D8%AA%D8%B1%D9%8A%D8%B2.doc",
     "https://ltr.edu.au/resources/FS16-0271_FinalReport_Edisons_Belski_2019.pdf",
@@ -1475,6 +1468,7 @@
     "https://nptel.ac.in/content/storage2/courses/107108010/mod01/lec01.pdf",
     "https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y",
     "https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf",
+    "https://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
     "https://pdfs.semanticscholar.org/b826/758092ae24fd2edff3cfd56077280d8c8af5.pdf",
     "https://pnt.opole.pl/images/Ogloszenia/konkurs/TRIZ/triz-art-1.pdf",
     "https://polen.itu.edu.tr/bitstream/11527/3174/1/3946.pdf",
@@ -1518,6 +1512,7 @@
     "https://www.agileforinnovation.com/wp-content/uploads/2015/03/Systematic-Innovation-@-Agile-for-Innovation_2015.pdf",
     "https://www.ahu.edu.jo/AHUJournal/Admin_Site/Articles/Images/49760049-0571-4830-be02-5b893b92609e.pdf",
     "https://www.ai.org.mx/sites/default/files/04.el-papel-de-la-ingenieria-en-la-innovacion-y-en-la-ciencia-y-la-tecnologia.pdf",
+    "https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
     "https://www.arma.org.au/wp-content/uploads/2017/03/innovative-design-guidebook-for-game-changers.pdf",
     "https://www.atlantis-press.com/article/25854154.pdf",
     "https://www.bioin.or.kr/InnoDS/data/upload/policy_rep/1271828055946.pdf",
@@ -1528,6 +1523,7 @@
     "https://www.esc-engineering.com/documentazione/Applicazione%20metodo%20TRIZ%20alla%20progettazione%20-%20esempio.pdf",
     "https://www.fcca.umich.mx/doctorado/Descarga/Tesis/T6.pdf",
     "https://www.fie.undef.edu.ar/ceptm/wp-content/uploads/2021/08/manualTrizLicRequena.pdf",
+    "https://www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf",
     "https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf",
     "https://www.hkpc.org/images/stories/reports/AR0304.pdf",
     "https://www.hqsc.govt.nz/assets/Primary-Care/PR/TRIZ-RNZCGP2019.pdf",
@@ -1544,6 +1540,7 @@
     "https://www.isel.pt/media/uploads/tinymce/SIGQ_2016_Relatorio_Internacionalizacao_aprovado_CG_04_12_2017.pdf",
     "https://www.ithub.edu.pk/technologyManagement/Chapter1-TechnologyManagement.pdf",
     "https://www.jocpr.com/articles/cutting-tools-evaluation-model-based-on-triz-and-ahpfce.pdf",
+    "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
     "https://www.koreascience.or.kr/article/JAKO201428764978393.pdf",
     "https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf",
     "https://www.melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase1.pdf",
@@ -2035,11 +2032,13 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-ETRIA-TFC2022-WTSP5-220930.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-ETRIA-TFC2023-WTSP6-230914.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023-Index.html",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023-Index_Eng16_0000.GIF",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023A.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023B.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023B.htmll",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023C.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023D.html",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023D_Item2.GIF",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023E.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023F.html",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-JapanTRIZSympo2023-WTSP6-230916.html",
@@ -2474,6 +2473,7 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jpapers/2019Papers/Naka-WTSP2-TRIZSymp2019/Fig26-TRIZSpirits.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/jpapers/2019Papers/Naka-WTSP2-TRIZSymp2019/Naka-WTSP2-TRIZSymp2019-190905.pdf",
     "https://www.polimi.it/fileadmin/_migrated/content_uploads/CV_KUCHARAVY_Dzmitry_07.pdf",
+    "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
     "https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf",
     "https://www.redalyc.org/pdf/810/81049426012.pdf",
     "https://www.redalyc.org/pdf/816/81629469012.pdf",
@@ -15450,15 +15450,55 @@
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-CzechRepublic-Rev-230726_Engl.GIF",
       "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .gif"
+    },
+    {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023-Index_Eng16_0000.GIF",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .gif"
+    },
+    {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023D_Item2.GIF",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .gif"
+    },
+    {
+      "url": "https://gianlluisribechini.com/docs/A3SIR.pdf",
+      "error": "ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf"
+    },
+    {
+      "url": "https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf",
+      "error": "ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf"
+    },
+    {
+      "url": "https://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf"
+    },
+    {
+      "url": "https://www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf",
+      "error": "ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf"
+    },
+    {
+      "url": "https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf"
+    },
+    {
+      "url": "https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf"
+    },
+    {
+      "url": "http://www.feu.edu.tw/adms/aao/aao95/jfeu/26/2604/260411.pdf",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf"
+    },
+    {
+      "url": "https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf",
+      "error": "ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf"
     }
   ],
   "sitemap_urls": [],
-  "updated_utc": "2026-12-02T23:57:43.900048+00:00",
+  "updated_utc": "2026-12-02T23:58:06.935892+00:00",
   "last_batch": {
     "processed": 10,
-    "remaining": 49,
+    "remaining": 39,
     "captures": 1023,
-    "failures": 170
+    "failures": 180
   },
   "failure_retry_passes": 2,
   "verification": {
