@@ -11,6 +11,8 @@ import xml.etree.ElementTree as ET
 from wtsp_validate_V_1 import classify_bytes_V_1  # V_1
 ROOT="https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/"
 SITEMAP="https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/sitemap.xml"
+ROOT2_V_4="https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/"  # V_4: sibling project tree linked from eWTSP pages
+OUT2_V_4=Path("WTSP"); EXTRA_SEEDS_V_4=[ROOT2_V_4+"Japan-TRIZSites/WTSP-jp-JapanTRIZSites.html"]  # V_4: only a link seen in captured pages, no guessed entry points
 OUT=Path("eWTSP"); STATE=Path("data/ewtsp-mirror/checkpoint.json")
 REPORT=Path("docs/research-reports/ewtsp-mirror-verification-2026-11-29.md")
 BATCH=max(1,min(int(os.getenv("EWTSP_BATCH_SIZE","30")),100)); MAX=100*1024*1024
@@ -19,6 +21,10 @@ def nk_V_1(u):
  """V_1: http/https and www-insensitive key (records mix schemes; strict compare produced 309 false 'unresolved' links)."""
  p=urlsplit(u or ""); h=p.netloc.lower()
  return (h[4:] if h.startswith("www.") else h)+p.path+("?"+p.query if p.query else "")
+MALFORMED_V_4=re.compile(r"/(https?[:;]?|:)/|%20https?:|/%20www\.|/www\.[^/]+/",re.I)
+def malformed_link_V_4(u):
+ """V_4: author wrote a third-party address as a relative link (e.g. href="www.x.com"), so it resolves under eWTSP/."""
+ return bool(MALFORMED_V_4.search(urlsplit(u).path))
 def lfs_size_V_3(p):
  """V_3: real size recorded inside a Git LFS pointer (CI checks out pointers, not content)."""
  b=p.read_bytes()[:300]
@@ -38,8 +44,40 @@ def route_failure_V_1(s,row):
  """V_1: out-of-scope failures never block or get retried; source-side HTML-for-file is reported separately."""
  u=row["url"]
  if not (own_V_1(u) or branch(u) or INCLUDE_EXTERNAL_V_1):s.setdefault("external_failures_V_1",[]).append(row)
+ elif row["error"].startswith("ValueError: response >100MiB"):s.setdefault("large_pending_V_4",[]).append({"url":u,"error":row["error"]})  # V_4
  elif "html_masquerade" in row["error"] or "soft_404" in row["error"]:s.setdefault("source_unavailable_V_1",[]).append(row)
  else:s["failures"].append(row)
+LARGE_MAX_V_4=int(os.getenv("WTSP_LARGE_MAX_BYTES",str(2*1024**3))); LARGE_PER_BATCH_V_4=int(os.getenv("WTSP_LARGE_PER_BATCH","2"))
+def hash_large_V_4(u,limit=None):
+ """V_4: stream-hash a file too big for git. Nothing is stored; the record keeps url, bytes, sha256 and server validators."""
+ limit=LARGE_MAX_V_4 if limit is None else limit
+ h=hashlib.sha256(); n=0
+ with urlopen(Request(u,headers={"User-Agent":"WTSP-eWTSP-Mirror/1.0"}),timeout=60) as r:
+  head=r.read(4096); n=len(head); h.update(head)
+  ext=Path(unquote(urlsplit(u).path)).suffix.lower()
+  if ext in (".mp4",".mov",".m4v"):
+   vs,vr=classify_bytes_V_1(head,ext)
+   if vs!="ok":raise ValueError("invalid_capture_V_1 "+vs+": "+vr)
+  while True:
+   c=r.read(1<<20)
+   if not c:break
+   n+=len(c); h.update(c)
+   if n>limit:raise ValueError("larger than WTSP_LARGE_MAX_BYTES")
+  cl=r.headers.get("Content-Length")
+  if cl and int(cl)!=n:raise ValueError("short read: got "+str(n)+" of "+cl)
+  return {"url":u,"bytes":n,"sha256":h.hexdigest(),"content_type":r.headers.get("Content-Type",""),"last_modified":r.headers.get("Last-Modified"),"etag":r.headers.get("ETag"),"verified_utc":datetime.now(timezone.utc).isoformat(),"storage":"external, not in git (over 100 MiB)"}
+def process_large_V_4(s,per_batch=None):
+ """V_4: hash up to per_batch pending large files; failures stay pending (max 3 attempts, then blocking failures)."""
+ todo=s.get("large_pending_V_4",[]); keep=[]; done=0
+ for row in todo:
+  if done>=(LARGE_PER_BATCH_V_4 if per_batch is None else per_batch):keep.append(row);continue
+  done+=1
+  try:
+   s.setdefault("large_external_V_4",{})[row["url"]]=hash_large_V_4(row["url"]); print("LARGE_HASHED",row["url"],flush=True)
+  except Exception as e:
+   row["attempts"]=row.get("attempts",0)+1; row["error"]="LargeFile: "+str(e)
+   (keep if row["attempts"]<3 else s["failures"]).append(row); print("LARGE_FAIL",row["url"],str(e),flush=True)
+ s["large_pending_V_4"]=keep
 def own_V_1(u):
  """V_1 scope: only Toru Nakagawa's material (osaka-gu hosts under /php/nakagawa/). Third-party links are out of scope."""
  p=urlsplit(u); return p.netloc.lower() in {"www.osaka-gu.ac.jp","osaka-gu.ac.jp","www.ogjc.osaka-gu.ac.jp","ogjc.osaka-gu.ac.jp"} and p.path.startswith("/php/nakagawa/")
@@ -60,21 +98,22 @@ def norm(u):
  query=quote(raw_query,safe="=&?/:@!$'()*+,;%-._~")
  return urlunsplit((p.scheme.lower(),p.netloc.lower(),path,query,""))
 def branch(u):
- p=urlsplit(u); return p.netloc.lower() in {"www.osaka-gu.ac.jp","osaka-gu.ac.jp"} and p.path.startswith(urlsplit(ROOT).path)
+ p=urlsplit(u); return p.netloc.lower() in {"www.osaka-gu.ac.jp","osaka-gu.ac.jp"} and (p.path.startswith(urlsplit(ROOT).path) or p.path.startswith(urlsplit(ROOT2_V_4).path))  # V_4
 def asset(u,ct=""):
  return Path(unquote(urlsplit(u).path)).suffix.lower() in EXT or any(x in ct.lower() for x in ("application/pdf","officedocument","msword","image/","audio/","video/","application/zip"))
 def local(u,ct=""):
  p=urlsplit(u); path=unquote(p.path)
  if branch(u):
-  rel=path[len(urlsplit(ROOT).path):] or "index.html"
+  base,rootpath=(OUT2_V_4,urlsplit(ROOT2_V_4).path) if path.startswith(urlsplit(ROOT2_V_4).path) else (OUT,urlsplit(ROOT).path)  # V_4
+  rel=path[len(rootpath):] or "index.html"
   if rel.endswith("/"):rel+="index.html"
-  out=OUT/rel
+  out=base/rel
  else:
   rel=path.lstrip("/") or "index"
   if not Path(rel).suffix:rel+=".html" if "html" in ct.lower() else ".bin"
   out=OUT/"_linked-assets"/p.netloc.lower()/rel
  if p.query:out=out.with_name(out.stem+"__q_"+hashlib.sha256(p.query.encode()).hexdigest()[:10]+out.suffix)
- if OUT.resolve() not in out.resolve().parents:raise ValueError("unsafe path")
+ if not any(b.resolve() in out.resolve().parents for b in (OUT,OUT2_V_4)):raise ValueError("unsafe path")  # V_4
  return out
 def get(u):
  req=Request(u,headers={"User-Agent":"WTSP-eWTSP-Mirror/1.0"})
@@ -111,7 +150,7 @@ def rewrite(path,source,mapping):
  if updated!=text:path.write_bytes(updated.encode("latin-1"))  # V_1
  return n
 def main():
- site_urls=sitemap(); anchors=[ROOT+"index.html",ROOT+"eWTSP-index.html",ROOT+"eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html"]; seeds=sorted(set(site_urls+anchors)); s=json.loads(STATE.read_text()) if STATE.exists() else {"root":ROOT,"queue":seeds,"queued":seeds,"done":[],"records":{},"failures":[]}
+ site_urls=sitemap(); anchors=[ROOT+"index.html",ROOT+"eWTSP-index.html",ROOT+"eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html"]; seeds=sorted(set(site_urls+anchors+EXTRA_SEEDS_V_4)); s=json.loads(STATE.read_text()) if STATE.exists() else {"root":ROOT,"queue":seeds,"queued":seeds,"done":[],"records":{},"failures":[]}
  if s["root"]!=ROOT:raise RuntimeError("scope mismatch")
  old_failures=s.get("failures",[]); normalized_failures=[]; changed_urls=False
  for row in old_failures:
@@ -152,6 +191,7 @@ def main():
   except Exception as e:
    route_failure_V_1(s,{"url":u,"error":type(e).__name__+": "+str(e)})
    print("FAIL",u,str(e),flush=True)
+ process_large_V_4(s)  # V_4
  passes=s.get("failure_retry_passes",0)
  if not q and s["failures"] and passes<2:
   retry=[norm(x["url"]) or x["url"] for x in s["failures"] if x.get("url")]
@@ -160,7 +200,8 @@ def main():
   s["failures"]=[];s["failure_retry_passes"]=passes+1
  s["queue"]=list(q);s["queued"]=sorted(queued);s["done"]=sorted(done);s["sitemap_urls"]=site_urls;s["updated_utc"]=datetime.now(timezone.utc).isoformat()
  s["last_batch"]={"processed":processed,"remaining":len(q),"captures":len(s["records"]),"failures":len(s["failures"])};save(s)
- if q:print("BATCH_CONTINUE",s["last_batch"],flush=True);sys.exit(10)
+ if q or s.get("large_pending_V_4"):print("BATCH_CONTINUE",s["last_batch"],flush=True);sys.exit(10)
+ large_nk={nk_V_1(u) for u in s.get("large_external_V_4",{})}  # V_4
  mapping={nk_V_1(u):Path(r["path"]) for u,r in s["records"].items()}; rewritten=0;missing=set();integrity=[]
  for u,r in s["records"].items():
   p=Path(r["path"])
@@ -174,13 +215,16 @@ def main():
    for v in parser.items:
     if v and not v.startswith(SKIP) and "_linked-assets/" not in v:
      x=norm(urljoin(u,v))
-     if branch(x) and nk_V_1(x) not in mapping:missing.add((u,x))
- sm_missing=sorted(set(site_urls)-set(s["records"])); anchor_missing=sorted(set(anchors)-set(s["records"]))
- complete=not s["failures"] and not sm_missing and not anchor_missing and not missing and not integrity
+     if branch(x) and nk_V_1(x) not in mapping and nk_V_1(x) not in large_nk:missing.add((u,x))  # V_4: hashed large files count as resolved
+ expl={nk_V_1(x["url"]) for x in s.get("source_unavailable_V_1",[])}  # V_4
+ author_side=sorted((a,b) for a,b in missing if nk_V_1(b) in expl or malformed_link_V_4(b)); blocking_missing={x for x in missing}-set(author_side)
+ have={nk_V_1(u) for u in s["records"]}|set(nk_V_1(u) for u in s.get("large_external_V_4",{}))
+ sm_missing=sorted(u for u in set(site_urls) if nk_V_1(u) not in have and nk_V_1(u) not in expl); anchor_missing=sorted(u for u in set(anchors) if nk_V_1(u) not in have)
+ complete=not s["failures"] and not s.get("large_pending_V_4") and not sm_missing and not anchor_missing and not blocking_missing and not integrity  # V_4
  lines=["# eWTSP mirror — build and verification","",f"Generated UTC: {s['updated_utc']}",f"Source root: {ROOT}",f"Sitemap: {SITEMAP}","Repository root: eWTSP/ (source eTRIZ parent omitted).","Scope: sitemap-listed eWTSP pages plus recursively linked eWTSP pages and linked document/media/style/script assets. Third-party catalog-listed websites excluded.","Original URL path hierarchy and filenames retained. Local eWTSP/resource links rewritten to relative paths; external navigation remains external.","Existing timestamped source captures remain unchanged.","","## Verification","", "| Check | Result |","|---|---:|",f"| Sitemap eWTSP URLs | {len(site_urls)} |",f"| Actual WTSP entry points seeded | {len(anchors)} |",f"| Entry points not captured | {len(anchor_missing)} |",f"| Captured resources | {len(s['records'])} |",f"| Sitemap URLs missing | {len(sm_missing)} |",f"| Unresolved internal links | {len(missing)} |",f"| Capture failures | {len(s['failures'])} |",f"| Missing/size mismatch | {len(integrity)} |",f"| Local links rewritten | {rewritten} |",f"| Complete | {'YES' if complete else 'NO'} |",""]
- for title,rows in [("Sitemap omissions",sm_missing),("Entry-point omissions",anchor_missing),("Unresolved internal links",[f"{a} -> {b}" for a,b in sorted(missing)]),("Capture failures (in scope, blocking)",[f"{x['url']} — {x['error']}" for x in s["failures"]]),("Source serves HTML instead of the file (author-side, not blocking)",[f"{x['url']} — {x['error']}" for x in s.get("source_unavailable_V_1",[])]),("Out-of-scope failures (third-party, not blocking) — count only",[str(len(s.get("external_failures_V_1",[])))]),("Integrity errors",[f"{a} — {b}" for a,b in integrity])]:
+ for title,rows in [("Sitemap omissions",sm_missing),("Entry-point omissions",anchor_missing),("Unresolved internal links (blocking)",[f"{a} -> {b}" for a,b in sorted(blocking_missing)]),("Links to pages missing at the source / malformed author links (not blocking)",[str(len(author_side))+" links; targets listed under source-unavailable"]),("Large files kept at the source (sha256 recorded, not blocking)",[f"{v['url']} — {v['bytes']} B — sha256 {v['sha256']}" for v in s.get("large_external_V_4",{}).values()]),("Capture failures (in scope, blocking)",[f"{x['url']} — {x['error']}" for x in s["failures"]]),("Source serves HTML instead of the file (author-side, not blocking)",[f"{x['url']} — {x['error']}" for x in s.get("source_unavailable_V_1",[])]),("Out-of-scope failures (third-party, not blocking) — count only",[str(len(s.get("external_failures_V_1",[])))]),("Integrity errors",[f"{a} — {b}" for a,b in integrity])]:
   lines+=["## "+title,""]+["- "+str(x) for x in rows or ["None"]]+[""]
- s["verification"]={"sitemap_count":len(site_urls),"entry_points":anchors,"entry_points_missing":anchor_missing,"sitemap_missing":sm_missing,"unresolved_internal_links":[list(x) for x in sorted(missing)],"integrity_errors":[list(x) for x in integrity],"rewritten_links":rewritten,"complete":complete}
+ s["verification"]={"sitemap_count":len(site_urls),"entry_points":anchors,"entry_points_missing":anchor_missing,"sitemap_missing":sm_missing,"unresolved_internal_links":[list(x) for x in sorted(blocking_missing)],"author_side_links_V_4":len(author_side),"integrity_errors":[list(x) for x in integrity],"rewritten_links":rewritten,"complete":complete}
  save(s);REPORT.parent.mkdir(parents=True,exist_ok=True);REPORT.write_text("\n".join(lines),encoding="utf-8")
  print("FINAL_RESULT",json.dumps(s["verification"]),flush=True);sys.exit(0 if complete else 1)
 if __name__=="__main__":main()
