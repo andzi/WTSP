@@ -15,6 +15,17 @@ OUT=Path("eWTSP"); STATE=Path("data/ewtsp-mirror/checkpoint.json")
 REPORT=Path("docs/research-reports/ewtsp-mirror-verification-2026-11-29.md")
 BATCH=max(1,min(int(os.getenv("EWTSP_BATCH_SIZE","30")),100)); MAX=100*1024*1024
 EXT={".pdf",".doc",".docx",".ppt",".pptx",".xls",".xlsx",".zip",".7z",".rar",".jpg",".jpeg",".png",".gif",".svg",".webp",".bmp",".tif",".tiff",".ico",".mp4",".mov",".mp3",".wav",".avi",".m4v",".css",".js"}
+def nk_V_1(u):
+ """V_1: http/https and www-insensitive key (records mix schemes; strict compare produced 309 false 'unresolved' links)."""
+ p=urlsplit(u or ""); h=p.netloc.lower()
+ return (h[4:] if h.startswith("www.") else h)+p.path+("?"+p.query if p.query else "")
+def in_scope_V_1(u):return own_V_1(u) or INCLUDE_EXTERNAL_V_1
+def route_failure_V_1(s,row):
+ """V_1: out-of-scope failures never block or get retried; source-side HTML-for-file is reported separately."""
+ u=row["url"]
+ if not (own_V_1(u) or branch(u) or INCLUDE_EXTERNAL_V_1):s.setdefault("external_failures_V_1",[]).append(row)
+ elif "html_masquerade" in row["error"] or "soft_404" in row["error"]:s.setdefault("source_unavailable_V_1",[]).append(row)
+ else:s["failures"].append(row)
 def own_V_1(u):
  """V_1 scope: only Toru Nakagawa's material (osaka-gu hosts under /php/nakagawa/). Third-party links are out of scope."""
  p=urlsplit(u); return p.netloc.lower() in {"www.osaka-gu.ac.jp","osaka-gu.ac.jp","www.ogjc.osaka-gu.ac.jp","ogjc.osaka-gu.ac.jp"} and p.path.startswith("/php/nakagawa/")
@@ -75,7 +86,7 @@ def rewrite(path,source,mapping):
   nonlocal n
   v=m.group(3).strip()
   if not v or v.lower().startswith(SKIP):return m.group(0)
-  u=norm(urljoin(source,v)); target=mapping.get(u)
+  u=norm(urljoin(source,v)); target=mapping.get(nk_V_1(u))  # V_1
   if not target:return m.group(0)
   rel=os.path.relpath(target.as_posix(),path.parent.as_posix()).replace(os.sep,"/")
   q=urlsplit(v)
@@ -94,7 +105,8 @@ def main():
   if new!=old:changed_urls=True
   if new:row["url"]=new
   normalized_failures.append(row)
- s["failures"]=normalized_failures
+ s["failures"]=[]
+ for row in normalized_failures:route_failure_V_1(s,row)  # V_1: one-time migration of old failures into scope buckets
  s["queue"]=[norm(x) or x for x in s.get("queue",[])]
  s["queued"]=sorted(set(norm(x) or x for x in s.get("queued",[])))
  s["done"]=sorted(set(norm(x) or x for x in s.get("done",[])))
@@ -109,7 +121,7 @@ def main():
   try:
    b,m=get(u);f=norm(m["final"]) or u;dest=local(u,m["type"])
    vs,vr=classify_bytes_V_1(b,dest.suffix)  # V_1: never store HTML-for-PDF, captcha, soft-404
-   if vs!="ok":raise ValueError("invalid_capture_V_1 "+vs+": "+vr)
+   if vs!="ok":raise ValueError("invalid_capture_V_1 "+vs+": "+vr+" sha256="+hashlib.sha256(b).hexdigest()[:16]+" bytes="+str(len(b)))
    if hashlib.sha256(b).hexdigest() in FALLBACK_SHA256_V_1:raise ValueError("invalid_capture_V_1 soft_fallback: server returned generic page for missing URL")
    dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
    rec={"url":u,"final_url":f,"path":dest.as_posix(),"http_status":m["status"],"content_type":m["type"],"bytes":len(b),"sha256":hashlib.sha256(b).hexdigest(),"last_modified":m["last_modified"],"etag":m["etag"],"kind":"asset" if asset(u,m["type"]) else "page"}
@@ -123,7 +135,7 @@ def main():
       q.append(x);queued.add(x)
    print("CAPTURE",u,dest.as_posix(),len(b),flush=True)
   except Exception as e:
-   s["failures"].append({"url":u,"error":type(e).__name__+": "+str(e)})
+   route_failure_V_1(s,{"url":u,"error":type(e).__name__+": "+str(e)})
    print("FAIL",u,str(e),flush=True)
  passes=s.get("failure_retry_passes",0)
  if not q and s["failures"] and passes<2:
@@ -134,7 +146,7 @@ def main():
  s["queue"]=list(q);s["queued"]=sorted(queued);s["done"]=sorted(done);s["sitemap_urls"]=site_urls;s["updated_utc"]=datetime.now(timezone.utc).isoformat()
  s["last_batch"]={"processed":processed,"remaining":len(q),"captures":len(s["records"]),"failures":len(s["failures"])};save(s)
  if q:print("BATCH_CONTINUE",s["last_batch"],flush=True);sys.exit(10)
- mapping={u:Path(r["path"]) for u,r in s["records"].items()}; rewritten=0;missing=set();integrity=[]
+ mapping={nk_V_1(u):Path(r["path"]) for u,r in s["records"].items()}; rewritten=0;missing=set();integrity=[]
  for u,r in s["records"].items():
   p=Path(r["path"])
   if not p.exists():integrity.append((u,"missing"));continue
@@ -147,11 +159,11 @@ def main():
    for v in parser.items:
     if v and not v.startswith(SKIP) and "_linked-assets/" not in v:
      x=norm(urljoin(u,v))
-     if branch(x) and x not in mapping:missing.add((u,x))
+     if branch(x) and nk_V_1(x) not in mapping:missing.add((u,x))
  sm_missing=sorted(set(site_urls)-set(s["records"])); anchor_missing=sorted(set(anchors)-set(s["records"]))
  complete=not s["failures"] and not sm_missing and not anchor_missing and not missing and not integrity
  lines=["# eWTSP mirror — build and verification","",f"Generated UTC: {s['updated_utc']}",f"Source root: {ROOT}",f"Sitemap: {SITEMAP}","Repository root: eWTSP/ (source eTRIZ parent omitted).","Scope: sitemap-listed eWTSP pages plus recursively linked eWTSP pages and linked document/media/style/script assets. Third-party catalog-listed websites excluded.","Original URL path hierarchy and filenames retained. Local eWTSP/resource links rewritten to relative paths; external navigation remains external.","Existing timestamped source captures remain unchanged.","","## Verification","", "| Check | Result |","|---|---:|",f"| Sitemap eWTSP URLs | {len(site_urls)} |",f"| Actual WTSP entry points seeded | {len(anchors)} |",f"| Entry points not captured | {len(anchor_missing)} |",f"| Captured resources | {len(s['records'])} |",f"| Sitemap URLs missing | {len(sm_missing)} |",f"| Unresolved internal links | {len(missing)} |",f"| Capture failures | {len(s['failures'])} |",f"| Missing/size mismatch | {len(integrity)} |",f"| Local links rewritten | {rewritten} |",f"| Complete | {'YES' if complete else 'NO'} |",""]
- for title,rows in [("Sitemap omissions",sm_missing),("Entry-point omissions",anchor_missing),("Unresolved internal links",[f"{a} -> {b}" for a,b in sorted(missing)]),("Capture failures",[f"{x['url']} — {x['error']}" for x in s["failures"]]),("Integrity errors",[f"{a} — {b}" for a,b in integrity])]:
+ for title,rows in [("Sitemap omissions",sm_missing),("Entry-point omissions",anchor_missing),("Unresolved internal links",[f"{a} -> {b}" for a,b in sorted(missing)]),("Capture failures (in scope, blocking)",[f"{x['url']} — {x['error']}" for x in s["failures"]]),("Source serves HTML instead of the file (author-side, not blocking)",[f"{x['url']} — {x['error']}" for x in s.get("source_unavailable_V_1",[])]),("Out-of-scope failures (third-party, not blocking) — count only",[str(len(s.get("external_failures_V_1",[])))]),("Integrity errors",[f"{a} — {b}" for a,b in integrity])]:
   lines+=["## "+title,""]+["- "+str(x) for x in rows or ["None"]]+[""]
  s["verification"]={"sitemap_count":len(site_urls),"entry_points":anchors,"entry_points_missing":anchor_missing,"sitemap_missing":sm_missing,"unresolved_internal_links":[list(x) for x in sorted(missing)],"integrity_errors":[list(x) for x in integrity],"rewritten_links":rewritten,"complete":complete}
  save(s);REPORT.parent.mkdir(parents=True,exist_ok=True);REPORT.write_text("\n".join(lines),encoding="utf-8")
