@@ -35,3 +35,10 @@ Audit-driven cleanup using only content already in the repository (the source si
 - Second crawl root `/php/nakagawa/TRIZ/WTSP/` → `WTSP/` (20 links into it were found on captured eWTSP pages; 19 files already captured, 1 page `Japan-TRIZSites/WTSP-jp-JapanTRIZSites.html` not crawled). Seeded only from that observed link, no guessed entry points.
 - Verifier splits unresolved links: blocking vs author-side (target missing at the source, or malformed relative link such as `href="www.x.com"`). `Complete` no longer depends on the latter.
 - Files over 100 MiB are stream-hashed (sha256, bytes, ETag, Last-Modified) and left at the source; recorded in `large_external_V_4` and listed in the verification report. They stay external links in mirrored pages. Limit `WTSP_LARGE_MAX_BYTES` (default 2 GiB), 2 files per batch, 3 attempts.
+
+## V_5 (2026-12-03)
+Result of the V_4 run: 1134 captures (192 under `/TRIZ/WTSP/`), 6 large videos hashed (154–822 MB), 0 blocking failures. Remaining items and fixes:
+- Pages captured before the second root existed were never rescanned, so links from them into `/TRIZ/WTSP/` (2 pages) were never queued. `rescan_links_V_5` re-reads captured pages each run and queues unseen in-scope links (65 found: 2 pages + 63 assets referenced as `../eWTSP/…` from `/TRIZ/WTSP/` pages, i.e. `/TRIZ/eWTSP/…`; whether they exist is decided by the next run, soft-404s go to `source_unavailable_V_1`).
+- URL key treats `dir/` and `dir/index.html` as one resource (`eSIReview/`).
+- Earlier quarantined soft-404 URLs (e.g. `eWTSP-A3-Platform.html-OldA`) are registered as source-side misses.
+- 8 "size mismatch" were legacy link-rewritten pages without a `bytes_published_V_1` stamp; they are stamped instead of failing.
