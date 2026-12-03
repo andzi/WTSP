@@ -19,6 +19,20 @@ def nk_V_1(u):
  """V_1: http/https and www-insensitive key (records mix schemes; strict compare produced 309 false 'unresolved' links)."""
  p=urlsplit(u or ""); h=p.netloc.lower()
  return (h[4:] if h.startswith("www.") else h)+p.path+("?"+p.query if p.query else "")
+def lfs_size_V_3(p):
+ """V_3: real size recorded inside a Git LFS pointer (CI checks out pointers, not content)."""
+ b=p.read_bytes()[:300]
+ m=re.search(rb"\nsize (\d+)",b) if b.startswith(b"version https://git-lfs") else None
+ return int(m.group(1)) if m else None
+def drop_fallback_records_V_3(s):
+ """V_3: records whose bytes are the generic fallback page (saved as .mp4 etc. before validation existed) are not captures."""
+ n=0
+ for u,r in list(s["records"].items()):
+  if r.get("sha256") in FALLBACK_SHA256_V_1:
+   Path(r["path"]).unlink(missing_ok=True); del s["records"][u]; n+=1
+   s["done"]=[x for x in s.get("done",[]) if x!=u]
+   s.setdefault("source_unavailable_V_1",[]).append({"url":u,"error":"invalid_capture_V_1 soft_fallback: server returned generic page for missing URL (V_3 cleanup)"})
+ return n
 def in_scope_V_1(u):return own_V_1(u) or INCLUDE_EXTERNAL_V_1
 def route_failure_V_1(s,row):
  """V_1: out-of-scope failures never block or get retried; source-side HTML-for-file is reported separately."""
@@ -105,6 +119,7 @@ def main():
   if new!=old:changed_urls=True
   if new:row["url"]=new
   normalized_failures.append(row)
+ drop_fallback_records_V_3(s)  # V_3
  s["failures"]=[]
  for row in normalized_failures:route_failure_V_1(s,row)  # V_1: one-time migration of old failures into scope buckets
  s["queue"]=[norm(x) or x for x in s.get("queue",[])]
@@ -150,7 +165,7 @@ def main():
  for u,r in s["records"].items():
   p=Path(r["path"])
   if not p.exists():integrity.append((u,"missing"));continue
-  if p.stat().st_size not in (r["bytes"],r.get("bytes_published_V_1")):integrity.append((u,"size mismatch"))  # V_1: rewritten pages legitimately differ from raw bytes
+  if (lfs_size_V_3(p) or p.stat().st_size) not in (r["bytes"],r.get("bytes_published_V_1")):integrity.append((u,"size mismatch"))  # V_1: rewritten pages legitimately differ from raw bytes
   if r["kind"]=="page":
    rewritten+=rewrite(p,u,mapping); r["bytes_published_V_1"]=p.stat().st_size
    parser=Links()
