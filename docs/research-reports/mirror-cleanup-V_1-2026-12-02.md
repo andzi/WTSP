@@ -23,3 +23,10 @@ Audit-driven cleanup using only content already in the repository (the source si
 - Third-party links may be saved but are a separate, opt-in activity (`WTSP_INCLUDE_EXTERNAL=1`) and not part of mirror completeness.
 - Already present third-party content (297 files under `eWTSP/_linked-assets/<other-host>/`, `eWTSP-files/external/`, `eWTSP-files/recovered/`) is kept as-is and is out of scope for completeness criteria.
 - Non-UTF-8 pages (31 Shift_JIS, 1 ISO-8859-1) are the author's original encoding; bytes are preserved.
+
+## V_3 follow-up (2026-12-03)
+- `osaka-gu.ac.jp` answers non-existent URLs with HTTP 200 and its "ページが見つかりません | 大阪学院大学 - OGU" page (88 271 B). 80 mirror records were that page saved under the missing URL's name (incl. 14 × `World-A-TRIZSites-Catalogs.html`, 2 × `.mp4`, a `.css`). They are not captures: files removed, records moved to `source_unavailable_V_1`.
+- Validator now detects the soft-404 title (UTF-8 and Shift_JIS) at any size. Previously only ASCII titles under 30 KB were caught.
+- Integrity check reads the real size from Git LFS pointers (CI checks out pointers, which caused false "size mismatch" for 5 real videos).
+- HTML pages that were link-rewritten earlier still contain relative links to the 80 removed files; those links were already broken at the source.
+- Open question: video URLs under `/php/nakagawa/TRIZ/WTSP/…` (not `…/eTRIZ/eWTSP/…`) suggest the project also lives under `/TRIZ/WTSP/`; that root is not seeded yet.

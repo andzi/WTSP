@@ -41,7 +41,8 @@ SOFT_MARKERS_V_1 = (
     b"just a moment", b"attention required", b"cf-browser-verification", b"checking your browser",
     b"oh noes", b"enable javascript and cookies", b"access denied", b"request blocked",
 )
-NOT_FOUND_TITLE_V_1 = re.compile(rb"<title[^>]*>[^<]{0,80}(404|not found|page cannot be found)", re.I)  # V_1
+_JP_NF_V_3 = "ページが見つかりません"  # V_3: osaka-gu.ac.jp soft-404 title ("page not found"), served with HTTP 200
+NOT_FOUND_TITLE_V_1 = re.compile(rb"<title[^>]*>[^<]{0,80}(404|not found|page cannot be found|" + re.escape(_JP_NF_V_3.encode("utf-8")) + rb"|" + re.escape(_JP_NF_V_3.encode("shift_jis")) + rb")", re.I)  # V_3
 
 
 def sha256_V_1(data):
@@ -66,7 +67,7 @@ def classify_bytes_V_1(data, ext):
         low = data[:65536].lower()
         if len(data) < 30000 and any(m in low for m in SOFT_MARKERS_V_1):
             return "captcha_or_block", "bot-challenge/blocked page"
-        if len(data) < 30000 and NOT_FOUND_TITLE_V_1.search(low):
+        if NOT_FOUND_TITLE_V_1.search(low[:8192]):  # V_3: no size cap, the real soft-404 page is 88 KB
             return "soft_404", "HTML page titled as not found"
         return "ok", "html"
     marks = MAGIC_V_1.get(ext)

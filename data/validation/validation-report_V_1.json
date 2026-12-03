@@ -1,9 +1,9 @@
 {
  "version": "V_1",
- "files": 2354,
+ "files": 2280,
  "counts": {
-  "ok": 2346,
-  "lfs_pointer": 8
+  "ok": 2274,
+  "lfs_pointer": 6
  },
  "invalid": [
   {
@@ -28,13 +28,6 @@
    "reason": "Git LFS pointer, real content not present in checkout"
   },
   {
-   "path": "eWTSP/eWTSP-B5-News2021/eWTSP-Appeal2021-ETRIATFC-210924-Vide.mp4",
-   "bytes": 130,
-   "sha256": "de2fa02ef52ae50c5b550865b396dc5decc57604c56e337bce8b0c4d20d21c60",
-   "status": "lfs_pointer",
-   "reason": "Git LFS pointer, real content not present in checkout"
-  },
-  {
    "path": "eWTSP/eWTSP-B5-News2021/eWTSP-Appeal2021-ETRIATFC-210924-Video.mp4",
    "bytes": 133,
    "sha256": "8d976fb8a49c0b84869b14af141a41f1211f5dd2c3345ec016d28600c4655395",
@@ -45,13 +38,6 @@
    "path": "eWTSP/eWTSP-B6-News2022/Video-TFC2022-WTSP5-220915-Comp.mp4",
    "bytes": 133,
    "sha256": "708083f8e5c702ed926da81145e5cb2d6dcc1920dfea3b4869968dcf9e0798e6",
-   "status": "lfs_pointer",
-   "reason": "Git LFS pointer, real content not present in checkout"
-  },
-  {
-   "path": "eWTSP/eWTSP-B6-News2022/Video-TFC2022-WTSP5-220915.mp4",
-   "bytes": 130,
-   "sha256": "de2fa02ef52ae50c5b550865b396dc5decc57604c56e337bce8b0c4d20d21c60",
    "status": "lfs_pointer",
    "reason": "Git LFS pointer, real content not present in checkout"
   },
