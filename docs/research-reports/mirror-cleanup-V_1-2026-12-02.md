@@ -30,3 +30,8 @@ Audit-driven cleanup using only content already in the repository (the source si
 - Integrity check reads the real size from Git LFS pointers (CI checks out pointers, which caused false "size mismatch" for 5 real videos).
 - HTML pages that were link-rewritten earlier still contain relative links to the 80 removed files; those links were already broken at the source.
 - Open question: video URLs under `/php/nakagawa/TRIZ/WTSP/…` (not `…/eTRIZ/eWTSP/…`) suggest the project also lives under `/TRIZ/WTSP/`; that root is not seeded yet.
+
+## V_4 (2026-12-03)
+- Second crawl root `/php/nakagawa/TRIZ/WTSP/` → `WTSP/` (20 links into it were found on captured eWTSP pages; 19 files already captured, 1 page `Japan-TRIZSites/WTSP-jp-JapanTRIZSites.html` not crawled). Seeded only from that observed link, no guessed entry points.
+- Verifier splits unresolved links: blocking vs author-side (target missing at the source, or malformed relative link such as `href="www.x.com"`). `Complete` no longer depends on the latter.
+- Files over 100 MiB are stream-hashed (sha256, bytes, ETag, Last-Modified) and left at the source; recorded in `large_external_V_4` and listed in the verification report. They stay external links in mirrored pages. Limit `WTSP_LARGE_MAX_BYTES` (default 2 GiB), 2 files per batch, 3 attempts.
