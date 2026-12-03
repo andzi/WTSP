@@ -1,6 +1,6 @@
 # eWTSP mirror — build and verification
 
-Generated UTC: 2026-11-29T17:11:07.294657+00:00
+Generated UTC: 2026-12-03T00:04:26.713808+00:00
 Source root: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/
 Sitemap: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/sitemap.xml
 Repository root: eWTSP/ (source eTRIZ parent omitted).
@@ -15,12 +15,12 @@ Existing timestamped source captures remain unchanged.
 | Sitemap eWTSP URLs | 0 |
 | Actual WTSP entry points seeded | 3 |
 | Entry points not captured | 0 |
-| Captured resources | 1079 |
+| Captured resources | 1023 |
 | Sitemap URLs missing | 0 |
-| Unresolved internal links | 345 |
-| Capture failures | 165 |
-| Missing/size mismatch | 5 |
-| Local links rewritten | 31542 |
+| Unresolved internal links | 384 |
+| Capture failures | 219 |
+| Missing/size mismatch | 241 |
+| Local links rewritten | 18735 |
 | Complete | NO |
 
 ## Sitemap omissions
@@ -348,33 +348,72 @@ Existing timestamped source captures remain unchanged.
 - http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html -> http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP/eWTSP-B5-News2021/eWTSP-News2021-Results-Surveys4th-211118.html
 - http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html -> http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/index.html
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eSIReview/eSIReview-InitialStage-2208/eSIReview-Initial-Proposal-Slides-2208.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eSIReview/index.html
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A3-Platform.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A3-Platform.html-OldA
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A4-Guidelines-OldA.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-BasicInformation/Template-ListOfSites-171203.xls
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A4-Guidelines-OldA.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-BasicInformation/Template-SiteDescription-171202.xls
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B2-News2018/eWTSP-News2018-Appeal-180625.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-BasicInformation/MembershipApplicationForm.doc
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020-index.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-2-TRIZCON2020/TRIZCON2020-ToruNakagawa-WTSP-201020-WV.mp4
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020-index.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/eTFC2020-Nakagawa-WTSP3-201011-WV.mp4
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020-index.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-4-ICSI2020/ICSI2020-ToruNakagawa-WTSP-Short-201019-WV.mp4
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-News2020-PleaseContribute-200605.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/index.html
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3-201030.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-2-TRIZCON2020/TRIZCON2020-ToruNakagawa-WTSP-201020-WV.mp4
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3-201030.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/eTFC2020-Nakagawa-WTSP3-201011-WV.mp4
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3-201030.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-4-ICSI2020/ICSI2020-ToruNakagawa-WTSP-Short-201019-WV.mp4
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP-Presen-ETRIA-TFC2020-WTSP3-201106.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/eTFC2020-Nakagawa-WTSP3-201011-WV.mp4
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP-Presen-ICSI2020-WTSP3-201107.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-4-ICSI2020/ICSI2020-ToruNakagawa-WTSP-Short-201019-WV.mp4
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP-Presen-TRIZCON2020-WTSP3-201101.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-2-TRIZCON2020/TRIZCON2020-ToruNakagawa-WTSP-201020-WV.mp4
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eWTSP-News2021-Surveys4th-210507.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTFC2022-Nakagawa-WTSP5-220914.pdf
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-CallContributions-230131.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eTFC2022-Nakagawa-WTSP5-220914.pdf
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023-Index.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eTFC2022-Nakagawa-WTSP5-220914.pdf
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023A.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eTFC2022-Nakagawa-WTSP5-220914.pdf
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023B.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eTFC2022-Nakagawa-WTSP5-220914.pdf
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023C.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eTFC2022-Nakagawa-WTSP5-220914.pdf
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023D.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eTFC2022-Nakagawa-WTSP5-220914.pdf
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023D.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023D_Item2.GIF
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023E.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eTFC2022-Nakagawa-WTSP5-220914.pdf
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023E.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023-Index_Eng16_0000.GIF
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023F.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eTFC2022-Nakagawa-WTSP5-220914.pdf
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-CatalogSystem-IndexSchemes.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-DatabaseSystem/eTFC2022-Nakagawa-WTSP5-220914.pdf
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-CzechRepublic-230726.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-CzechRepublic-Rev-230726_Engl.GIF
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Finland-230729.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-CzechRepublic-Rev-230726_Engl.GIF
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Greece-230731.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-CzechRepublic-Rev-230726_Engl.GIF
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Hungary-230801.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-CzechRepublic-Rev-230726_Engl.GIF
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Ireland-230928.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/www.cambridgeconsultants.com/index.html
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Ireland-230928.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-CzechRepublic-Rev-230726_Engl.GIF
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/:/www.koreatech.ac.kr/eng/index.html
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/https;/www.jejunu.ac.kr/eng/index.html
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/%20http:/www.sdm.keio.ac.jp/index.html
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan_clip_image001_0023.gif
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-World-D-jp-Japan.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/%20http:/www.sdm.keio.ac.jp/index.html
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Finland-210602.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/%20www.innovaatiopalvelu.fi/triz/index.html
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Ireland-210907.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.cambridgeconsultants.com/index.html
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Romania-210912.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.integratedconsulting.ro/index.html
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/www.auric.or.kr/index.html
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-UnfinishedManuscripts-Index.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTFC2022-Nakagawa-WTSP5-220914.pdf
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index_Engl.GIF
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index_Engl_0000.GIF
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index_Engl_0001.GIF
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1P-AroundTRIZTop-Catalog.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index_Engl.GIF
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1P-AroundTRIZTop-Catalog.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index_Engl_0000.GIF
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1P-AroundTRIZTop-Catalog.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index_Engl_0001.GIF
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C2-AroundTRIZBasic-Index.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index_Engl.GIF
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C2-AroundTRIZBasic-Index.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index_Engl_0000.GIF
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C2-AroundTRIZBasic-Index.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index_Engl_0001.GIF
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C2P-AroundTRIZBasic-Catalog.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index_Engl.GIF
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C2P-AroundTRIZBasic-Catalog.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index_Engl_0000.GIF
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C2P-AroundTRIZBasic-Catalog.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index_Engl_0001.GIF
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C2P-AroundTRIZBasic-Catalog.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/www.gsb.stanford.edu/index.html
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C3-AroundTRIZExtended-Index.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/https/www.insidetheboxinnovation.com/index.html
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Sites-JP.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/%20http:/www.sdm.keio.ac.jp/index.html
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/eWTSP-World-D-jp-Japan.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/%20http:/www.sdm.keio.ac.jp/index.html
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY_Engl.GIF
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/SiteIntro-MY-01-MyTRIZ.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/World-TRIZTop-A0P-Catalog-PDF.pdf
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Sites-TN2F.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Sites-TN2F_clip_image001_0000.gif
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Sites-TN3A2.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/https/www.insidetheboxinnovation.com/index.html
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Sites-TN3A2.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/https;/www.fastcompany.com/index.html
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/Sites-TN3B.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/www.gsb.stanford.edu/index.html
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/Sites-TN3B.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/www.semanticscholar.org/index.html
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E_clip_image002.png
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-2-TRIZCON2020/TRIZCON2020-ToruNakagawa-WTSP-201020-WV.mp4
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/eTFC2020-Nakagawa-WTSP3-201011-WV.mp4
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-4-ICSI2020/ICSI2020-ToruNakagawa-WTSP-Short-201019-WV.mp4
@@ -390,15 +429,15 @@ Existing timestamped source captures remain unchanged.
 - https://tfc20.eu/wp-content/uploads/TFC2020_PAPERS/pro_papers_TFC2020.zip — URLError: <urlopen error [Errno -2] Name or service not known>
 - https://core.ac.uk/download/pdf/82496832.pdf — HTTPError: HTTP Error 403: Forbidden
 - https://core.ac.uk/download/pdf/55624909.pdf — HTTPError: HTTP Error 403: Forbidden
-- https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf — URLError: <urlopen error [Errno 113] No route to host>
+- https://bura.brunel.ac.uk/bitstream/2438/2389/1/Investigating%20the%20use%20of%20TRIZ%20in%20Eco-%20innovation.pdf — URLError: <urlopen error timed out>
 - http://irep.ntu.ac.uk/id/eprint/5123/1/187628_5265%20Stratton%20PostPrint.pdf — HTTPError: HTTP Error 403: Forbidden
 - https://www.thersa.org/globalassets/triz-rsa.pptx.pdf — HTTPError: HTTP Error 404: Not Found
-- http://www.improve2011.it/Full_Paper/88.pdf — RemoteDisconnected: Remote end closed connection without response
+- http://www.improve2011.it/Full_Paper/88.pdf — URLError: <urlopen error timed out>
 - https://www.esc-engineering.com/documentazione/Applicazione%20metodo%20TRIZ%20alla%20progettazione%20-%20esempio.pdf — HTTPError: HTTP Error 404: Not Found
 - https://www.polimi.it/fileadmin/_migrated/content_uploads/CV_KUCHARAVY_Dzmitry_07.pdf — HTTPError: HTTP Error 404: Not Found
 - https://www.agileforinnovation.com/wp-content/uploads/2015/03/Systematic-Innovation-@-Agile-for-Innovation_2015.pdf — HTTPError: HTTP Error 403: Forbidden
-- http://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf — HTTPError: HTTP Error 404: Not Found
-- https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf — URLError: <urlopen error timed out>
+- http://i3pm.org/files/book_previews/Hands_On_Systematic_Innovation_for_Technical_Systems-book-review-gvh.pdf — HTTPError: HTTP Error 403: Forbidden
+- https://opus4.kobv.de/opus4-fau/files/6619/wahlster_balancing.pdf — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf
 - http://rb.ec-lille.fr/perso/papers/How_to_turn_an_invention_into_an_innovation__reverse-use_of_TRIZ.pdf — URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
 - http://www.ptzp.org.pl/files/konferencje/kzz/artyk_pdf_2014/T1/t1_33.pdf — HTTPError: HTTP Error 404: 
 - http://www.empas.pb.edu.pl/media/2abeb296-41a6-47e9-9eb2-a01ddaa73e53/EWWnHg/Global%20Resources/2019/2/Chybowska_et_al.pdf — URLError: <urlopen error timed out>
@@ -411,7 +450,6 @@ Existing timestamped source captures remain unchanged.
 - https://50years.acs.org.au/content/dam/acs/50-years/journals/jrpit/JRPIT46.4.287.pdf — HTTPError: HTTP Error 404: Not Found
 - https://fhi.nl/app/uploads/sites/64/2018/11/Using-TRIZ-for-Systematic-Reliability-Engineering-Erik-Veninga-V2i.pdf — HTTPError: HTTP Error 404: Not Found
 - https://research.utwente.nl/files/5363133/full_immersion.pdf — HTTPError: HTTP Error 403: Forbidden
-- http://dl.ifip.org/db/conf/ifip5-4/cai2008/RegazzoniN08.pdf — HTTPError: HTTP Error 403: Forbidden
 - http://max-meijer.com/wp-content/uploads/2017/01/CV-Max-Meijer-.pdf — URLError: <urlopen error [Errno -2] Name or service not known>
 - https://research.tue.nl/files/93355511/633595.pdf — HTTPError: HTTP Error 403: Forbidden
 - https://publications.jrc.ec.europa.eu/repository/bitstream/JRC122016/jrc122016_c4lll_annex_ii.pdf — HTTPError: HTTP Error 404: 
@@ -420,7 +458,7 @@ Existing timestamped source captures remain unchanged.
 - https://www.iced19.org/wp-content/uploads/2019/08/Book-of-Abstracts-Tuesday-Spreads-.pdf — HTTPError: HTTP Error 441: status code 441
 - https://mycourses.aalto.fi/pluginfile.php/528546/mod_folder/content/0/04__TRIZ.pdf?forcedownload=1 — HTTPError: HTTP Error 404: Not Found
 - http://lipas.uwasa.fi/~tepa/Soderlin.pdf — HTTPError: HTTP Error 404: Not Found
-- http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf — URLError: <urlopen error [Errno -2] Name or service not known>
+- http://gift.kisti.re.kr/data/MISO/files/future4_1193123749043.pdf — URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
 - http://jksqm.jatsxml.org/upload/pdf/jksqm-46-2-259.pdf — URLError: <urlopen error [Errno -2] Name or service not known>
 - http://ijergs.org/files/documents/INNOVATION32.pdf — HTTPError: HTTP Error 404: Not Found
 - http://www.simagi.polymtl.ca/congresgi/cigi2015/Articles/CIGI_2015_submission_15.pdf — URLError: <urlopen error [Errno -2] Name or service not known>
@@ -436,37 +474,33 @@ Existing timestamped source captures remain unchanged.
 - http://biotriz.be/data/documents/How-to-innovate-with-BioTRIZ.pdf — URLError: <urlopen error [Errno -2] Name or service not known>
 - http://biotriz.be/data/documents/BioTRIZ_Biomimetic-Design.pdf — URLError: <urlopen error [Errno -2] Name or service not known>
 - https://www.provincieantwerpen.be/content/dam/provant/dese/economie/zorginnovatie/Workshop%20Interprofessioneel%20samenwerken.pdf — HTTPError: HTTP Error 403: Forbidden
-- https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf — HTTPError: HTTP Error 404: 
+- https://www.ltu.se/cms_fs/1.89503!/file/Triz.pdf — URLError: <urlopen error [Errno 101] Network is unreachable>
 - http://www.bosd.ir/book-summary/TRIZ.pdf — HTTPError: HTTP Error 404: Not Found
 - http://journals.miau.ac.ir/article_2771_1be931d1d43a83f98cd921b71d1246a7.pdf — HTTPError: HTTP Error 403: Forbidden
-- https://www.ahu.edu.jo/AHUJournal/Admin_Site/Articles/Images/49760049-0571-4830-be02-5b893b92609e.pdf — URLError: <urlopen error [Errno 111] Connection refused>
-- https://www.redalyc.org/pdf/816/81629469012.pdf — HTTPError: HTTP Error 502: Proxy Error
+- https://www.ahu.edu.jo/AHUJournal/Admin_Site/Articles/Images/49760049-0571-4830-be02-5b893b92609e.pdf — URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>
 - http://www.calidadasistencial.es/images/gestion_soc/documentos/199.pdf — HTTPError: HTTP Error 404: Not Found
 - http://repositori.uji.es/xmlui/bitstream/10234/82666/1/Estudio+sobre+las+herramientas+de+TRIZ+para+determinar+su+utilidad+en+la+automatizacion+con+el+diseno+funcional.pdf — HTTPError: HTTP Error 404: Not Found
-- https://www.redalyc.org/pdf/810/81049426012.pdf — HTTPError: HTTP Error 502: Proxy Error
 - https://core.ac.uk/download/pdf/157629615.pdf — HTTPError: HTTP Error 403: Forbidden
 - https://repositorio.ufsm.br/bitstream/handle/1/8222/KUBOTA%2C%20FLAVIO%20ISSAO.pdf?sequence=1&isAllowed=y — URLError: <urlopen error timed out>
-- https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf — HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.
-The last 30x error message was:
-Moved Temporarily
+- https://estudogeral.uc.pt/bitstream/10316/92480/1/DISSERTAC%CC%A7A%CC%83O%20-%20JOA%CC%83O%20VALAMATOS%20%282020-f%29.pdf — URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)>
 - http://openaccess.ogu.edu.tr:8080/xmlui/bitstream/handle/11684/481/10065344.pdf?sequence=1&isAllowed=y — URLError: <urlopen error timed out>
 - http://earsiv.cankaya.edu.tr:8080/xmlui/bitstream/handle/20.500.12416/4741/%C3%87elebi%20Yaz%C4%B1c%C4%B1o%C4%9Flu%2C%20N.%20Mine.pdf?sequence=1&isAllowed=y — URLError: <urlopen error timed out>
 - http://iats17.firat.edu.tr/images/Proceedings2/Chapter-8.pdf — URLError: <urlopen error timed out>
 - https://openaccess.maltepe.edu.tr/xmlui/bitstream/handle/20.500.12415/3896/217655.pdf?sequence=1&isAllowed=y — HTTPError: HTTP Error 403: Forbidden
-- https://www.roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf — HTTPError: HTTP Error 404: Not Found
+- https://www.roketsan.com.tr/wp-content/uploads/2020/08/roketsan_dergi-29-7-2020.pdf — URLError: <urlopen error [Errno 111] Connection refused>
 - http://www.triz.at/documents/TRIZ%2040%20Prinzipien.pdf — HTTPError: HTTP Error 404: Not Found
 - https://pure.unileoben.ac.at/portal/files/576148/TRIZ_Technologietransfer.pdf — HTTPError: HTTP Error 403: Forbidden
 - https://pure.unileoben.ac.at/portal/files/576158/TRIZ_to_improve_material_efficiency_and_energy_efficiency_of_industrial_production_processes.pdf — HTTPError: HTTP Error 403: Forbidden
 - https://publik.tuwien.ac.at/files/PubDat_219534.pdf — URLError: <urlopen error timed out>
-- https://www.incite.at/upload/pdf/cvs/Dell_Michael_CV.pdf — HTTPError: HTTP Error 404: Not Found
+- https://www.incite.at/upload/pdf/cvs/Dell_Michael_CV.pdf — URLError: <urlopen error timed out>
 - https://homepages.fhv.at/hs/pub/IPD/TRIZ-2015.pdf — URLError: <urlopen error [Errno -2] Name or service not known>
 - https://www.hes-so.ch/data/documents/Programme-Triz-Futre-Conference-2014-4203.pdf — HTTPError: HTTP Error 404: Not Found
 - http://www.wuco.ch/wuco/Literatur/PIAPVortragD.pdf — URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
 - http://www.odbornecasopisy.cz/data-ftp-user/konference/2013/prumyslove_pravo/5-jirman-pro-web.pdf — URLError: <urlopen error [Errno 111] Connection refused>
 - https://findresearcher.sdu.dk:8443/ws/files/118932532/1_s2.0_S2212827116001955_main.pdf — HTTPError: HTTP Error 403: Forbidden
 - http://www.ijaiem.org/Volume4Issue3/IJAIEM-2015-03-24-66.pdf — HTTPError: HTTP Error 403: Forbidden
-- http://innovation.technion.ac.il/upload/_dtdfr51r6v.pdf — HTTPError: HTTP Error 404: Not Found
-- https://www.iati.co.il/files/files/ITTN-Brochure-program-2020%20(002).pdf — HTTPError: HTTP Error 404: Not Found
+- http://innovation.technion.ac.il/upload/_dtdfr51r6v.pdf — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf
+- https://www.iati.co.il/files/files/ITTN-Brochure-program-2020%20(002).pdf — ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf
 - http://www.iosrjournals.org/iosr-jce/papers/Vol13-issue2/M01328392..pdf?id=4015 — HTTPError: HTTP Error 404: Not Found
 - http://nbqp.qci.org.in/pop/workshop/1Day_TRIZ_Brochure_QCI_Delhi_7dec2017%20KG.pdf — HTTPError: HTTP Error 404: Not Found
 - https://nptel.ac.in/content/storage2/courses/107108010/mod01/lec01.pdf — HTTPError: HTTP Error 404: Not Found
@@ -477,23 +511,22 @@ Moved Temporarily
 - http://sssutms.co.in/UploadDocument/SYLLABUS/MTech/SY_MTID_I.pdf — HTTPError: HTTP Error 404: Not Found
 - http://www.nits.ac.in/departments/mech/syllabus/Course_MTech_CAD_CAM_and_Automation.pdf — HTTPError: HTTP Error 404: Not Found
 - http://www.cce.iisc.ernet.in/ihb-ad-2020.pdf — URLError: <urlopen error [Errno -2] Name or service not known>
-- http://dgpi.escatep.ipn.mx/images/pdf/Asignaturasf%20PDF/Innovacion%20empresarial/MFEB25%20Gesti%C2%A2n%20en%20PyMES%20para%20la%20innovaci%C2%A2n.pdf — URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1147)>
+- http://dgpi.escatep.ipn.mx/images/pdf/Asignaturasf%20PDF/Innovacion%20empresarial/MFEB25%20Gesti%C2%A2n%20en%20PyMES%20para%20la%20innovaci%C2%A2n.pdf — URLError: <urlopen error timed out>
 - https://repositorio.tec.mx/bitstream/handle/11285/568542/GutierrezFranco_TesisMaestria.pdf?sequence=11 — HTTPError: HTTP Error 403: Forbidden
 - https://fcav.uat.edu.mx/siaap/data/TMDE035%20Erick.pdf — HTTPError: HTTP Error 404: Not Found
 - http://www.fcb.uanl.mx/nw/images/cv_english/Ricardo_Alberto_Gomez_Flores.pdf — HTTPError: HTTP Error 404: Not Found
 - http://tigger.itc.mx/biblioteca/views/doc/Adquisicion2012.pdf — HTTPError: HTTP Error 404: Not Found
 - http://www.itmatamoros.edu.mx/wp-content/uploads/PDF/Posgrado/MEMORIA_COLOQUIO_2011.pdf — URLError: <urlopen error [Errno -2] Name or service not known>
-- http://repositorio.udlap.mx/xmlui/bitstream/handle/123456789/13316/Manuscript.pdf?sequence=1&isAllowed=y — HTTPError: HTTP Error 502: Bad Gateway
+- http://repositorio.udlap.mx/xmlui/bitstream/handle/123456789/13316/Manuscript.pdf?sequence=1&isAllowed=y — URLError: <urlopen error [Errno -2] Name or service not known>
 - https://www.fcca.umich.mx/doctorado/Descarga/Tesis/T6.pdf — URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1147)>
 - https://www.ai.org.mx/sites/default/files/04.el-papel-de-la-ingenieria-en-la-innovacion-y-en-la-ciencia-y-la-tecnologia.pdf — HTTPError: HTTP Error 404: Not Found
 - http://amexcomp.mx/files/Castro-Rodriguez-LibroIHC-ISBN.pdf — HTTPError: HTTP Error 404: Not Found
 - https://www.aeipro.com/files/selected_proceedings/2010/sp10_0233_0241.3018.pdf — HTTPError: HTTP Error 404: Not Found
 - http://repositori.uji.es/xmlui/bitstream/handle/10234/159616/salmeron...pdf?sequence=1 — HTTPError: HTTP Error 404: Not Found
 - http://di002.edv.uniovi.es/~gonzalezaloignacio/inves/ads.pdf — URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>
-- https://dugi-doc.udg.edu/bitstream/handle/10256/9433/StandardisedInnovation.pdf?sequence=1&isAllowed=y — URLError: <urlopen error timed out>
 - https://upcommons.upc.edu/bitstream/handle/2117/332833/master-thesis-final-polrifa.pdf — HTTPError: HTTP Error 403: Forbidden
-- https://addi.ehu.es/bitstream/10810/32540/1/ADDI_Article%20Ch%26%20A.pdf — HTTPError: HTTP Error 404: Not Found
-- https://addi.ehu.eus/bitstream/handle/10810/34610/TESIS_VELEZ_GARDOQUI_ALEXANDER.pdf?sequence=1&isAllowed=y — HTTPError: HTTP Error 404: Not Found
+- https://addi.ehu.es/bitstream/10810/32540/1/ADDI_Article%20Ch%26%20A.pdf — HTTPError: HTTP Error 403: Forbidden
+- https://addi.ehu.eus/bitstream/handle/10810/34610/TESIS_VELEZ_GARDOQUI_ALEXANDER.pdf?sequence=1&isAllowed=y — HTTPError: HTTP Error 403: Forbidden
 - https://electrica.uc3m.es/geste/Anteriores/GESTE2010_8.pdf — HTTPError: HTTP Error 403: Forbidden
 - https://digitum.um.es/xmlui/bitstream/10201/46942/1/TESIS-Carlos%20Garc%C3%ADa%20Moreno.pdf — HTTPError: HTTP Error 403: Forbidden
 - https://repositorio.ipl.pt/bitstream/10400.21/11172/1/Design_AAbreu.pdf — HTTPError: HTTP Error 403: Forbidden
@@ -527,7 +560,7 @@ Moved Temporarily
 - https://eprints.umm.ac.id/61839/1/pendahuluan.pdf — HTTPError: HTTP Error 404: Not Found
 - https://media.neliti.com/media/publications/188585-ID-penerapan-metode-5s-dan-perancangan-fasi.pdf — HTTPError: HTTP Error 403: Forbidden
 - https://media.neliti.com/media/publications/93821-ID-usulan-perbaikan-kualitas-pelayanan-pada.pdf — HTTPError: HTTP Error 403: Forbidden
-- http://repository.wima.ac.id/5261/7/BAB%206.pdf — URLError: <urlopen error [Errno 113] No route to host>
+- http://repository.wima.ac.id/5261/7/BAB%206.pdf — URLError: <urlopen error [Errno -2] Name or service not known>
 - http://dosen.univpancasila.ac.id/dosenfile/4295211009143381690509June2015.pdf — URLError: <urlopen error [Errno -2] Name or service not known>
 - http://www.untag-smd.ac.id/files/Perpustakaan_Digital_2/PUBLIC%20POLICY%20Public%20administration%20and%20public%20policy%20102%20Strategic%20Management%20for%20Public%20and%20Non.pdf — HTTPError: HTTP Error 403: Forbidden
 - https://e-library.toyota.co.id/e-lib/repository/Lean-Six-Sigma-Approaches-in-Manufacturing-Services-and-Production.pdf — URLError: <urlopen error [Errno -2] Name or service not known>
@@ -548,11 +581,305 @@ Moved Temporarily
 - https://www.melb.co.jp/p_contents/products/prod00130/UpFiles/gfinbase2.pdf — URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.melb.co.jp'. (_ssl.c:1147)>
 - http://eduscol.education.fr/sti/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/6528/6528-exemple-dapplication-industrielle-de-triz-ens.pdf — URLError: <urlopen error timed out>
 - http://rb.ec-lille.fr/l/Projets/TRIZ-resolution-creative-de-problemes.pdf — URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index_Engl.GIF — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .gif
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index_Engl_0000.GIF — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .gif
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index_Engl_0001.GIF — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .gif
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inRussian-TN-NS-TN190612-A.docx — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .docx
+- http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-BasicInformation/MembershipApplicationForm.doc — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .doc
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/TRIZHP-Logo-4e-JPG.jpg — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .jpg
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eTFC2022-Nakagawa-WTSP5-220914.pdf — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eTFC2022-Nakagawa-WTSP5-220914.pdf — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-CzechRepublic-Rev-230726_Engl.GIF — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .gif
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023-Index_Eng16_0000.GIF — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .gif
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023D_Item2.GIF — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .gif
+- https://gianlluisribechini.com/docs/A3SIR.pdf — ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf
+- https://innovation.cc/scholarly-style/2012_17_1_4_christian_bason_innovate-labs.pdf — ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf
+- https://pam.uni.lodz.pl/wgrane-pliki/triz_poland_pam-center.pdf — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf
+- https://www.gaudisite.nl/PositioningArchitecturalReasoningPaper.pdf — ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf
+- https://www.kivi.nl/uploads/media/57873c6049a76/Patent%20Inspiration%20New%20Insights,%20Inspiration%20and%20Ideas.pdf — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf
+- https://www.posri.re.kr/files/file_pdf/63/3628/63_3628_file_pdf_Report10-89.pdf — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf
+- http://www.feu.edu.tw/adms/aao/aao95/jfeu/26/2604/260411.pdf — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf
+- https://www.aluflex.com/Filer/PDF-Kataloger/PDF-katalog%20Item%20Nyheter%202019%2011.pdf — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf
+- http://acacia.org.mx/busqueda/pdf/01-081_Edgardo_C__rdova_L__pez.pdf — TimeoutError: timed out
+- http://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgem-ct/documentos/disciplinas-horarios-ensalamento/ementario-de-disciplinas/pmn18-triz-e-inovacao-sistematica.pdf — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf
+- http://www.advancesincleanerproduction.net/fourth/files/sessoes/6b/5/possebom_et_al_work.pdf — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf
+- http://www.set-science.com/manage/uploads/ISASWINTER-2019(ENS)_0084/SETSCI_ISASWINTER-2019(ENS)_0084_0018.pdf — TimeoutError: timed out
+- https://turkiyepatenthareketi.org/wp-content/dosyalar/patentle-kazan-ktabi.pdf — ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf
+- http://www.isassymposium.org/isas2019_winter/ENS_proceedings_isaswinter2019.pdf — TimeoutError: timed out
+- http://www.alicavusoglu.av.tr/wp-content/uploads/2015/04/patentlekazan.pdf — TimeoutError: timed out
+- https://cds.cern.ch/record/2232507/files/vol55-issue8-p023-e.pdf — ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf
+- http://www.hit.ac.il/web/upload/triz.doc — HTTPError: HTTP Error 404: Not Found
+- https://www.ktu.edu.in/data/projects/ACECOLLEGE/Implementing%20the%20Theory%20of%20Problem%20Solving%20Methodology%20in%20Developing%20Innovative%20Products.pdf?=uWTI23gGiCWBGCam8u8IwC7sszxmNMDJ3FOYIvXCI16L4Kt4e5PmZLbRsqJkLZpXaOv9Dh03nuDC7l8TvIMPJ7KRCKlZHnUu6MZ5j6zF9TkG98deWV%2BU%2B9dcIA4Jhh6zeEDEHHCtx6NXQUtHvFh7zKwnuSI5OHWPZEmDgAQN2gc%3D — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf
+- https://cpdm.iisc.ac.in/cpdm/ideaslab/paper_scans/UID_38.pdf — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf
+- https://gateway.edu.in/gsb/pdf/MOI.pdf — HTTPError: HTTP Error 403: Forbidden
+- http://acacia.org.mx/busqueda/pdf/10_17_matriz_de_contradicciones.pdf — TimeoutError: timed out
+- http://openaccess.uoc.edu/webapps/o2/bitstream/10609/78271/5/Direcci%C3%B3n%20de%20la%20innovaci%C3%B3n%20%28Executive%29_M%C3%B3dulo%202_Gesti%C3%B3n%20operativa%20de%20la%20innovaci%C3%B3n.pdf — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf
+- http://oa.upm.es/14973/1/JUAN_DAVID_CANO_MORENO.pdf — ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf
+- https://publicacoes.riqual.org/ficheiros/TROIA_VII/TROIA_VII.pdf — ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf
+- https://www.leanbusinessireland.ie/includes/documents/2013%20LEAN%20EDUCATE%2001%20July%20For%20Web.pdf — URLError: <urlopen error _ssl.c:1129: The handshake operation timed out>
+- https://afscheid.vanamerongen.org/publicaties/2006/133CE2006_BodercBookDesignTrajectory.pdf — ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf
+- https://www.atiner.gr/presentations/MGT2017-0023.pdf — ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf
+- https://lignogroup.hu/wp-content/uploads/2020/02/Bednarik-Pakaine_strukturalt_problemamegoldo_technikak_165x235_email.pdf — ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf
+- https://www.greenenergybd.com/Dipal%20Chandra%20Barua%20April%202017%20final.pdf — ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf
+- https://rosetta.vn/triz/wp-content/uploads/sites/8/2019/01/Genrich_Altshuller_Father_of_TRIZ.pdf — ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf
+- https://www.ipowner.org/wp-content/uploads/2019/12/TRIZ-Level-1-Practitioner-Workshop-18-19-February-2020.pdf — ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf
+- https://repository.telkomuniversity.ac.id/pustaka/files/147837/dp/perancangan-desain-alat-bantu-jongkok-pada-toilet-duduk-menggunakan-metode-integrasi-design-around-dan-theory-of-inventive-problem-solving-triz-.pdf — ValueError: invalid_capture_V_1 bad_signature: signature does not match .pdf
+- https://repository.unpar.ac.id/bitstream/handle/123456789/4735/lpdsc201_Sugih%20Sudharma%20Tjandra_Perancangan%20prototipe%20versi%20beta-p.pdf?sequence=1&isAllowed=y — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf
+- https://repositorio.uniandes.edu.co/bitstream/handle/1992/22141/u260798.pdf?sequence=1 — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf
+- https://www.fst-usmba.ac.ma/framework/uploads/2019/04/Avis-de-soutenance-NABDI.pdf — ValueError: invalid_capture_V_1 captcha_or_block: bot-challenge page served instead of .pdf
+- https://remotevoicetechnologies.com/publications/Publications_2011_to_2018/25_AER_2018_Criteria_for_HE_Jakovljevic.pdf — URLError: <urlopen error timed out>
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan_clip_image001_0023.gif — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .gif
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/World-TRIZTop-A0P-Catalog-PDF.pdf — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/elinksref/e2020News/CFPP-11th%20ICSI-20200213R.doc — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .doc
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E_clip_image002.png — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .png
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-DatabaseSystem/eTFC2022-Nakagawa-WTSP5-220914.pdf — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .pdf
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/Originals/Announcements/Up2017/eHPUp2017/HP-WTSP-2Q.png — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .png
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Sites-TN2F_clip_image001_0000.gif — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .gif
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY_Engl.GIF — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .gif
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/epapers/e2021Papers/eLitvin-PromotingTRIZ-GenTRIZ/eLitvin-PromotingTRIZ-GenTRIZ-210414_clip_image001.gif — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .gif
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-BasicInformation/Template-SiteDescription-171202.xls — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .xls
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-BasicInformation/Template-ListOfSites-171203.xls — ValueError: invalid_capture_V_1 html_masquerade: HTML served instead of .xls
 
 ## Integrity errors
 
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-Catalog-TopPage.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A-TRIZSites-Catalogs.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C-AroundTRIZSites-Catalogs.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1-AroundTRIZTop-Index.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-SourceDocuments.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A1-TRIZTop-Index.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A2-TRIZBasic-Index.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A1P-TRIZTop-Catalog.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A2P-TRIZBasic-Catalog.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C2-AroundTRIZBasic-Index.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1P-AroundTRIZTop-Catalog.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C2P-AroundTRIZBasic-Catalog.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C3-AroundTRIZExtended-Index.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A1-Policies.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A2-Organization.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A3-Platform.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A4-Guidelines.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A5-Accesses.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A6-Outputs.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A7-WorkingManuscripts.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A9-IntroductionCatalogs-ForUsers.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019-index.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020-index.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021-index.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022-index.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023-index.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B2-News2018/eWTSP-News2018-Appeal-180625.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index-OldA.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-tw-Taiwan-230716.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Sites-JP.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023F.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Austria-230723.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-CzechRepublic-230726.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Finland-230729.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Greece-230731.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Hungary-230801.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-A-Europe/eWTSP-Outputs-A-Ireland-230928.html — size mismatch
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/ETRIA-TFC2023-Figures/eTFC2023-WTSPReport6-Videdo-230820.mp4 — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023E.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-C-MidEast/eWTSP-Outputs-C-MENA-230829.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023D.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023C.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023B.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-CallContributions-230131.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023A.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-Forum2023-Index.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eWTSP-Forum2022C.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/Sites-DE.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/Index-DE.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-de/eWTSP-Output-A-de-Germany-221213.html — size mismatch
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/Video-TFC2022-WTSP5-220915-Comp.mp4 — size mismatch
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B6-News2022/Video-JTS-220829B-Comp.mp4 — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eSIReview/eSIReview-index.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/eWTSP-Output-A-uk-UK-220301.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Index-TN3A2.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/Sites-TN3A2.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/Index-TN3B.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/Sites-TN3B.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Index-TN3C.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/Sites-TN3C.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Index-TN3D.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/Sites-TN3D.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Index-UK.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eWTSP-Appeal2021-ETRIATFC-210924-Video.mp4 — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Poland-210516.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-E-Australia-210523.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Netherlands-210601.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Finland-210602.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Korea-210604.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-F-Canada-210610.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Taiwan-210612.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Thailand-210614.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Belgium-210608.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Sweden-210609.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-C-Iran-210626.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-ArabicLanguage-210708.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-SpanishLanguage-210709.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-L-PortugueseLanguage-210713.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-C-Turkey-210723.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Austria-210727.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Switzerland-210728.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-CzechRepublic-210730.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Denmark-210802.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Norway-210805.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-C-Israel-210823.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-India-210826.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Mexico-210829.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Spain-210905.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Portugal-210906.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Ireland-210907.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Greece-210908.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Hungary-210911.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-A-Romania-210912.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-E-NewZeeland-210913.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Pakistan-210917.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-SriLanka-210918.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Bangladesh-210918.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Vietnam-210919.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Singapore-210921.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Philippines-210924.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-HongKong-211003.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Indonesia-211005.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Argentina-211031.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Peru-211102.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Chile-211103.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Colombia-211107.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Bolivia-211103.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Uruguay-211105.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Brazil-211114.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-CostaRica-211108.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-G-Nicaragua-211109.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Morocco-211111.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Egypt-211112.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-SouthAfrica-211114.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-H-Kenya-211114.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-News2020-LarryBall-TRIZPowerTools-201205.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/eWTSP-World-D-jp-Japan.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/eWTSP-B-RussianLang-Rev-200816.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-News2020-Letters-EngHooTan-MyTRIZ-200614.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/SiteIntro-MY-01-MyTRIZ.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Sites-MY.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/eWTSP-News2020-X2TL-Fowlkes-200523.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-News2020-Letters-4Apr.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/Index-X2TL.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X2TL-Tools/Sites-X2TL.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-News2020-Letters-5May.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-News2020-Letters-AltshullerFoundation-200411.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/SiteIntro-RUL-01-AltshullerFoundation.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-News2020-Letters-3Mar.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-News2020-Letters-CarolAugustin-200311.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-News2020-Letters-2Feb.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-News2020-Letters-1Jan.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X1BZ-BusinessOriented/eWTSP-News2020-X1BZ-BusinessOriented-200312.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-ForFurther%20Revision-191019.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-A8A-World%20Catalog-World-191020/A8A-World-Catalog-TopPage-191020.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-A8A-World%20Catalog-World-191020/A8A-World-TRIZBasic-Index-191020.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-A8A-World%20Catalog-World-191020/A8A-World-AroundTRIZ-Basic-Index-191020.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Letters-11Nov-12Dec.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Letters-BillFowlkes-191102.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Letters-09Sept-10Oct.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre3E-Patent-190919.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Index-TN3E.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/Sites-TN3E.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre3D-Quality-190911.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Letters-08August.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-QA-1.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-B-Russia/eWTSP-B-RussianLang-190724.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-NewStrategy-190725.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-PracticeGuide-Jun2019-190607.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-PracticeGuide-Short-190707.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Letters-Jun2019.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Letters-07July.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-World-D-jp-Japan.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-cn-China-190621.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-my-Malaysia-190618.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Letters-Reply-190531.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Letters-May2019.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-DBSystem-Proposal-190522.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-CatalogSystem-IndexSchemes.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-PreliminarySearch-3rd-190516.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre3A-CreatThinkMehtod-190514.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre3A2-CreativeThinkMehtod-190516.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre3B-CreativeProblemSolvingMehtod-190621.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre3C-InnovationProcess-190705.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Letters-Apr2019.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Letters-Mar2019.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-PreliminarySearch-2nd-190328.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2A-English-190315.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2B-Russian-190316.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2C-German-190322.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2D-French-190324.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2E-SpanishPortugues-190325.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Pre2F-USA-English-190327.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-ChangesSince2008-190331.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-Letters-JanFeb2019..html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B2-News2018-index.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B2-News2018/eWTSP-News2018-Letters5MIC-181118.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B2-News2018/eWTSP-News2018-Letters-NovDec2018.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B2-News2018/eWTSP-News2018-PreliminarySearch-180919.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B2-News2018/eWTSP-News2018-Letter-180517.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B2-News2018/eWTSP-News2018-Trial-Japan1-180127.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B1-News2017-index.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Sites-TN2A.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Sites-RUL.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Sites-TN2F.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Sites-CN.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/Index-TN2A.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/ — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-jp/Index-JP.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/eWTSP-Output-D-cn-China-190621.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-cn/Index-CN.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/eWTSP-Output-D-my-Malaysia-190618.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-D-my/Index-MY.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/eWTSP-B-RussianLang-190724.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-B-ru/Index-RUL.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-A-uk/Sites-UK.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2A-English/eWTSP-News2019-Pre2A-English-190315.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/eWTSP-News2019-Pre2F-USA-English-190327.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/Index-TN2F.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/eWTSP-News2019-Pre3A-CreatThinkMehtod-190514.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Index-TN3A.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A-CreatThinkMethod/Sites-TN3A.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3A2-CreativeThinkingMethods/eWTSP-News2019-Pre3A2-CreativeThinkMehtod-190516.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3B-CreativeProblemSolve/eWTSP-News2019-Pre3B-CreativeProblemSolvingMehtod-190621.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3C-InnovationProcess/eWTSP-News2019-Pre3C-InnovationProcess-190705.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3D-Quality/eWTSP-News2019-Pre3D-Quality-190911.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN3E-Patent/eWTSP-News2019-Pre3E-Patent-190919.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/SiteIntro-TN2F-06-TRIZPowerTools-LarryBall.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-TN2F-USAEnglish/SiteIntro-TN2F-07-GENTRIZ-SimonLitvin.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-A8B-WorldCatalog-World-OldB-220530/A8B-World-C1P-AroundTRIZTop-Catalog-OldB-220530.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X1BZ-BusinessOriented/Sites-X1BZ.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A1-Policies-OldA.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A2-Organization-OldA.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A3-Platform-OldA.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A4-Guidelines-OldA.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A5-Accesses-OldA.html — size mismatch
+- http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/ — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A6-Outputs-OldA.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A7-WorkingManuscripts-OldA.html — size mismatch
 - http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html — size mismatch
 - http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B5-News2021/eWTSP-Appeal2021-ETRIATFC-210924-Vide.mp4 — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eSIReview/eSIReview-InitialStage-2208/eSIReview-Initial-Proposal-2208.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/Video-TFC2022-WTSP5-220915.mp4 — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A8-World%20WTSPCatalogs-OldA.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-4th/eWTSP-Outputs-Survey4th-D-Taiwan-210612-221218.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-Asia/eWTSP-Output-D-kr-Korea-240429.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eSIReview/eSIReview-InitialStage-2208/eSIReview-Initial-Discussion-2208.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eSIReview/eSIReview-InitialStage-2208/eSIReview-Initial-Proposal-Slides-2208.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eSIReview/eSIReview-InitialStage-2208/SI-Review-Proposal-220921-WV-Comp.mp4 — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B3-News2019/eWTSP-News2019-QA-2.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-News2020-QA-3.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-WorldCatalog-X1BZ-BusinessOriented/Index-X1BZ.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A6A-WorkingManuscripts.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eSIReview/ — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A6B-Preliminary-World%20WTSPCatalogs.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A8A-World%20WTSPCatalogs-191020.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A8-World%20WTSPCatalogs.html — size mismatch
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-A8A-World%20Catalog-World-191020/A8A-World-SourceDocuments-191020.html — size mismatch
