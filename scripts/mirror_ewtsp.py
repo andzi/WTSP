@@ -20,11 +20,29 @@ EXT={".pdf",".doc",".docx",".ppt",".pptx",".xls",".xlsx",".zip",".7z",".rar",".j
 def nk_V_1(u):
  """V_1: http/https and www-insensitive key (records mix schemes; strict compare produced 309 false 'unresolved' links)."""
  p=urlsplit(u or ""); h=p.netloc.lower()
- return (h[4:] if h.startswith("www.") else h)+p.path+("?"+p.query if p.query else "")
+ path=re.sub(r"/index\.html?$","/",p.path)  # V_5: "dir/" and "dir/index.html" are the same resource
+ return (h[4:] if h.startswith("www.") else h)+path+("?"+p.query if p.query else "")
 MALFORMED_V_4=re.compile(r"/(https?[:;]?|:)/|%20https?:|/%20www\.|/www\.[^/]+/",re.I)
 def malformed_link_V_4(u):
  """V_4: author wrote a third-party address as a relative link (e.g. href="www.x.com"), so it resolves under eWTSP/."""
  return bool(MALFORMED_V_4.search(urlsplit(u).path))
+def rescan_links_V_5(s):
+ """V_5: pages captured under older scope rules may link to in-scope URLs that were never queued; enqueue them once."""
+ seen={nk_V_1(u) for u in s.get("queued",[])}|{nk_V_1(u) for u in s.get("done",[])}|{nk_V_1(u) for u in s["records"]}
+ seen|={nk_V_1(x["url"]) for k in ("failures","source_unavailable_V_1","external_failures_V_1") for x in s.get(k,[])}|{nk_V_1(u) for u in s.get("large_external_V_4",{})}
+ added=0
+ for u,r in list(s["records"].items()):
+  if r.get("kind")!="page":continue
+  p=Path(r["path"])
+  if not p.exists():continue
+  try:pr=Links();pr.feed(p.read_bytes().decode("utf-8",errors="replace"))
+  except Exception:continue
+  for v in pr.items:
+   if not v or v.startswith(SKIP) or "_linked-assets/" in v:continue
+   x=norm(urljoin(u,v))
+   if x and nk_V_1(x) not in seen and (branch(x) or (asset(x) and (own_V_1(x) or INCLUDE_EXTERNAL_V_1))):
+    s["queue"].append(x);s["queued"].append(x);seen.add(nk_V_1(x));added+=1
+ return added
 def lfs_size_V_3(p):
  """V_3: real size recorded inside a Git LFS pointer (CI checks out pointers, not content)."""
  b=p.read_bytes()[:300]
@@ -159,12 +177,15 @@ def main():
   if new:row["url"]=new
   normalized_failures.append(row)
  drop_fallback_records_V_3(s)  # V_3
+ for q_ in s.get("quarantined_V_1",[]):  # V_5: earlier quarantined soft-404/fallback URLs are source-side misses, not unknowns
+  if q_.get("status") in ("soft_fallback","soft_404") and q_["url"] not in {x["url"] for x in s.get("source_unavailable_V_1",[])}:s.setdefault("source_unavailable_V_1",[]).append({"url":q_["url"],"error":"invalid_capture_V_1 "+q_["status"]+": "+q_.get("reason","")})
  s["failures"]=[]
  for row in normalized_failures:route_failure_V_1(s,row)  # V_1: one-time migration of old failures into scope buckets
  s["queue"]=[norm(x) or x for x in s.get("queue",[])]
  s["queued"]=sorted(set(norm(x) or x for x in s.get("queued",[])))
  s["done"]=sorted(set(norm(x) or x for x in s.get("done",[])))
  if changed_urls:s["failure_retry_passes"]=0
+ print("RESCAN_V_5 enqueued",rescan_links_V_5(s),flush=True)
  for u in seeds:
   if u not in s["queued"] and u not in s["done"]:s["queue"].append(u);s["queued"].append(u)
  q=deque(s["queue"]);queued=set(s["queued"]);done=set(s["done"]);processed=0
@@ -206,7 +227,7 @@ def main():
  for u,r in s["records"].items():
   p=Path(r["path"])
   if not p.exists():integrity.append((u,"missing"));continue
-  if (lfs_size_V_3(p) or p.stat().st_size) not in (r["bytes"],r.get("bytes_published_V_1")):integrity.append((u,"size mismatch"))  # V_1: rewritten pages legitimately differ from raw bytes
+  if (lfs_size_V_3(p) or p.stat().st_size) not in (r["bytes"],r.get("bytes_published_V_1")) and not (r["kind"]=="page" and r.get("bytes_published_V_1") is None):integrity.append((u,"size mismatch"))  # V_5: unstamped legacy page is stamped below, not an error  # V_1: rewritten pages legitimately differ from raw bytes
   if r["kind"]=="page":
    rewritten+=rewrite(p,u,mapping); r["bytes_published_V_1"]=p.stat().st_size
    parser=Links()
