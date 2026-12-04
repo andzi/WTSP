@@ -1,12 +1,6 @@
 {
   "root": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
-  "queue": [
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/WTSP-Banner-Q.gif",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B2-News2018/WTSP-DarrellMann-180129.gif",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B2-News2018/eWorldTRIZSites-Google50-180208.docx",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B5-News2021/eWTSP-Survey-Summary-211123.pdf",
-    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B5-News2021/eWTSP-Survey-Summary-211123-Q2.gif"
-  ],
+  "queue": [],
   "queued": [
     "http://203.250.217.22/article/JAKO202009252092270.pdf",
     "http://acacia.org.mx/busqueda/pdf/01-081_Edgardo_C__rdova_L__pez.pdf",
@@ -2907,11 +2901,14 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/epapers/e2023Papers/Narbut-2023/Altshuller-Narbut-Karelia%201982.jpg",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/TRIZSites-Logo-Q-171125.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/TRIZSites-Logo-S-171125.gif",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/WTSP-Banner-Q.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/WTSP-Banner-S.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eSIReview/eSIReview-InitialStage-2208/SI-Review-Proposal-220826.docx",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eSIReview/eSIReview-InitialStage-2208/SI-Review-Proposal-220921-WV-Comp.mp4",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B2-News2018/WTSP-DarrellMann-180129.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B2-News2018/eWTSP-News2018-Appeal-180625.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B2-News2018/eWorldTRIZSites-2008-Global-180203.docx",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B2-News2018/eWorldTRIZSites-Google50-180208.docx",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-News2020-WelcomeWTSP-PDF-200406.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-1-MOF2020/MOF2020-ToruNakagawa-WTSP-200829_Rus_Digest+.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-1-MOF2020/MOF2020-ToruNakagawa-WTSP-200901_Eng.pdf",
@@ -2923,6 +2920,8 @@
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSymp2021-Nakagawa-WTSP4-210801.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B5-News2021/eWTSP-Appeal2021-ETRIATFC-210924-Slides.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B5-News2021/eWTSP-Appeal2021-ETRIATFC-210924-Video.mp4",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B5-News2021/eWTSP-Survey-Summary-211123-Q2.gif",
+    "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B5-News2021/eWTSP-Survey-Summary-211123.pdf",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B6-News2022/DE03-MichaelOrloff.jpg",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B6-News2022/Fig-GermanyWTSPCatalog-Q.gif",
     "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B6-News2022/Intro-WTSPCatalogs-2022/Intro-Fig10-StructureWSPCatalogs.gif",
@@ -16923,10 +16922,10 @@
   },
   "failures": [],
   "sitemap_urls": [],
-  "updated_utc": "2026-12-04T21:41:03.734877+00:00",
+  "updated_utc": "2026-12-04T21:41:16.661422+00:00",
   "last_batch": {
-    "processed": 10,
-    "remaining": 5,
+    "processed": 5,
+    "remaining": 0,
     "captures": 1134,
     "failures": 0
   },
@@ -16940,81 +16939,11 @@
     ],
     "entry_points_missing": [],
     "sitemap_missing": [],
-    "unresolved_internal_links": [
-      [
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eSIReview/eSIReview-InitialStage-2208/eSIReview-Initial-Proposal-Slides-2208.html",
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eSIReview/index.html"
-      ],
-      [
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A3-Platform.html",
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A3-Platform.html-OldA"
-      ],
-      [
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A6B-Preliminary-World%20WTSPCatalogs.html",
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-WorldCatalogs/WTSP-World%20Catalogs-World/WTSP-index.html"
-      ],
-      [
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A8-World%20WTSPCatalogs-OldA.html",
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-WorldCatalogs/WTSP-World%20Catalogs-World/WTSP-index.html"
-      ],
-      [
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A8-World%20WTSPCatalogs.html",
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-WorldCatalogs/WTSP-World%20Catalogs-World/WTSP-index.html"
-      ],
-      [
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A8A-World%20WTSPCatalogs-191020.html",
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-WorldCatalogs/WTSP-World%20Catalogs-World/WTSP-index.html"
-      ],
-      [
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A9-IntroductionCatalogs-ForUsers.html",
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-WorldCatalogs/WTSP-World%20Catalogs-World/WTSP-index.html"
-      ],
-      [
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eWTSP-ETRIA-TFC2022-WTSP5-220930.html",
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B6-News2022/WTSP-TRIZSympo2022-Presentation-220926.htm"
-      ],
-      [
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-ETRIA-TFC2023-WTSP6-230914.html",
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B6-News2022/WTSP-TRIZSympo2022-Presentation-220926.htm"
-      ]
-    ],
-    "author_side_links_V_4": 373,
-    "integrity_errors": [
-      [
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
-        "size mismatch"
-      ],
-      [
-        "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/",
-        "size mismatch"
-      ],
-      [
-        "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html",
-        "size mismatch"
-      ],
-      [
-        "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan.html",
-        "size mismatch"
-      ],
-      [
-        "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-index.html",
-        "size mismatch"
-      ],
-      [
-        "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B2-News2018/WTSP-Trial-Japan1-180125.html",
-        "size mismatch"
-      ],
-      [
-        "http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/Japan-TRIZSites/WTSP-jp-JapanTRIZSites.html",
-        "size mismatch"
-      ],
-      [
-        "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/",
-        "size mismatch"
-      ]
-    ],
-    "rewritten_links": 25746,
-    "complete": false
+    "unresolved_internal_links": [],
+    "author_side_links_V_4": 381,
+    "integrity_errors": [],
+    "rewritten_links": 17561,
+    "complete": true
   },
   "quarantined_V_1": [
     {
@@ -19029,6 +18958,26 @@
     },
     {
       "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-SiteDescriptionForm-S.gif",
+      "error": "ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271"
+    },
+    {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/WTSP-Banner-Q.gif",
+      "error": "ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271"
+    },
+    {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B2-News2018/WTSP-DarrellMann-180129.gif",
+      "error": "ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271"
+    },
+    {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B2-News2018/eWorldTRIZSites-Google50-180208.docx",
+      "error": "ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271"
+    },
+    {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B5-News2021/eWTSP-Survey-Summary-211123.pdf",
+      "error": "ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271"
+    },
+    {
+      "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B5-News2021/eWTSP-Survey-Summary-211123-Q2.gif",
       "error": "ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271"
     }
   ],

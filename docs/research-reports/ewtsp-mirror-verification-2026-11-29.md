@@ -1,6 +1,6 @@
 # eWTSP mirror — build and verification
 
-Generated UTC: 2026-12-03T10:45:39.761219+00:00
+Generated UTC: 2026-12-04T21:41:16.661422+00:00
 Source root: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/
 Sitemap: https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/sitemap.xml
 Repository root: eWTSP/ (source eTRIZ parent omitted).
@@ -17,11 +17,11 @@ Existing timestamped source captures remain unchanged.
 | Entry points not captured | 0 |
 | Captured resources | 1134 |
 | Sitemap URLs missing | 0 |
-| Unresolved internal links | 382 |
+| Unresolved internal links | 381 |
 | Capture failures | 0 |
-| Missing/size mismatch | 8 |
-| Local links rewritten | 25746 |
-| Complete | NO |
+| Missing/size mismatch | 0 |
+| Local links rewritten | 17561 |
+| Complete | YES |
 
 ## Sitemap omissions
 
@@ -33,19 +33,11 @@ Existing timestamped source captures remain unchanged.
 
 ## Unresolved internal links (blocking)
 
-- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eSIReview/eSIReview-InitialStage-2208/eSIReview-Initial-Proposal-Slides-2208.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eSIReview/index.html
-- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A3-Platform.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A3-Platform.html-OldA
-- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A6B-Preliminary-World%20WTSPCatalogs.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-WorldCatalogs/WTSP-World%20Catalogs-World/WTSP-index.html
-- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A8-World%20WTSPCatalogs-OldA.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-WorldCatalogs/WTSP-World%20Catalogs-World/WTSP-index.html
-- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A8-World%20WTSPCatalogs.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-WorldCatalogs/WTSP-World%20Catalogs-World/WTSP-index.html
-- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A8A-World%20WTSPCatalogs-191020.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-WorldCatalogs/WTSP-World%20Catalogs-World/WTSP-index.html
-- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A9-IntroductionCatalogs-ForUsers.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-WorldCatalogs/WTSP-World%20Catalogs-World/WTSP-index.html
-- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B6-News2022/eWTSP-ETRIA-TFC2022-WTSP5-220930.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B6-News2022/WTSP-TRIZSympo2022-Presentation-220926.htm
-- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-B7-News2023/eWTSP-ETRIA-TFC2023-WTSP6-230914.html -> https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B6-News2022/WTSP-TRIZSympo2022-Presentation-220926.htm
+- None
 
 ## Links to pages missing at the source / malformed author links (not blocking)
 
-- 373 links; targets listed under source-unavailable
+- 381 links; targets listed under source-unavailable
 
 ## Large files kept at the source (sha256 recorded, not blocking)
 
@@ -203,6 +195,73 @@ Existing timestamped source captures remain unchanged.
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-FlatTableForm.xlsx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .xlsx sha256=2adba29baf9c7198 bytes=88271
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-FlatTableForm-190612-H.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
 - https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-FlatTableForm-190612-S.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
+- http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/%EF%BF%BD — invalid_capture_V_1 soft_fallback: server returned HTTP 200 with the generic catalog page for a non-existent URL
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-A3-Platform.html-OldA — invalid_capture_V_1 soft_fallback: server returned HTTP 200 with the generic catalog page for a non-existent URL
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-WorldCatalogs/WTSP-World%20Catalogs-World/WTSP-index.html — ValueError: invalid_capture_V_1 soft_404: HTML page titled as not found sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B6-News2022/WTSP-TRIZSympo2022-Presentation-220926.htm — ValueError: invalid_capture_V_1 soft_404: HTML page titled as not found sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/TRIZSites-Logo-Q-171125.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-DocumentStructure.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B6-News2022/Intro-WTSPCatalogs-2022/Intro-Fig10-StructureWSPCatalogs.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A1P-TRIZTop-Catalog-PDF.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-A2P-TRIZBasic-Catalog-PDF.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-SiteDescriptionForm.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C1P-AroundTRIZTop-Catalog-PDF.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-WorldCatalog/eWTSP-World%20Catalog-World/World-C2P-AroundTRIZBasic-Catalog-PDF.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-BasicInformation/MembershipApplicationForm.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B7-News2023/ETRIA-TFC2023-Figures/eTFC2023-WTSPReport6-Videdo-230820.mp4 — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .mp4 sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B7-News2023/eJapanTRIZSympo-2023/eTRIZSymp2023-Nakagawa-WTSP6-230804.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B7-News2023/Forum-2023-Figures/eWTSP-LinkedIn-Roles-230906.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B6-News2022/Video-TFC2022-WTSP5-220915-Comp.mp4 — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .mp4 sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B6-News2022/eTRIZSymp2022-Nakagawa-WTSP5-220714.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eSIReview/eSIReview-InitialStage-2208/SI-Review-Proposal-220826.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B5-News2021/eWTSP-Appeal2021-ETRIATFC-210924-Slides.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B5-News2021/eWTSP-Appeal2021-ETRIATFC-210924-Video.mp4 — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .mp4 sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B5-News2021/eTFC2021-Nakagawa-1626-2813-2-PB.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B5-News2021/eTRIZSymp2021-Nakagawa-WTSP4-210801.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-1-MOF2020/MOF2020-ToruNakagawa-WTSP-200901_Eng.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-1-MOF2020/MOF2020-ToruNakagawa-WTSP-200829_Rus_Digest+.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-2-TRIZCON2020/TRIZCON2020-ToruNakagawa-WTSP-201020-S.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/eTFC2020-Nakagawa-WTSP3-PaperPublished-L1_Pag_7-14.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-3-ETRIA-TFC2020/eTFC2020-Nakagawa-WTSP3-Talk-201008-S.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-Presentations2020-WTSP3/eWTSP3-Presen-4-ICSI2020/ICSI2020-ToruNakagawa-WTSP-Short-201012-S.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B4-News2020/eWTSP-News2020-WelcomeWTSP-PDF-200406.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3E-Patennt-190919.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3D-Quality-190911.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-DocumentStructure-S.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-Catalog-UserView.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B2-News2018/eWTSP-News2018-Appeal-180625.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B2-News2018/eWorldTRIZSites-2008-Global-180203.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-Outputs/WTSP-ListSites-Global-Stage0-180210.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3A-CreatThinkMethod-190514.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3A2-CreativeThinkMethod-190516.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3B-CreativeProblemSolvingMethod-190621.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Survey-3rd/eWTSP-Survey-3C-InnovationManagement-190704.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inEnglish-190315A.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Yahoo-World-inRussian-190307A.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/SearchTRIZ-Russia-Refined-OrloffMichael-v02-190316.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/eWTSP-Pre2-de-German-190322.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/eWTSP-Pre2-fr-French-190324.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/eWTSP-Pre2-espt-SpanishPortugues-190325.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-PreSearch-2nd/eWTSP-Pre2-us-USA-English-190327A.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-Outputs/eWTSP-Outputs-Base/eWTSP-ExaminingBaseDocuments-190331.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/TRIZSites-Logo-S-171125.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/WTSP-Banner-S.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B7-News2023/ETRIA-TFC2023-Figures/eTFC2023-WTSP6-Slides%20-S-230820.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B6-News2022/Fig-GermanyWTSPCatalog-Q.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B6-News2022/DE03-MichaelOrloff.jpg — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .jpg sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eSIReview/eSIReview-InitialStage-2208/SI-Review-Proposal-220921-WV-Comp.mp4 — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .mp4 sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-Catalog-Interactive-190608.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-Catalog-TeamTasks-190612.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-RecommendedSitesForm.xlsx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .xlsx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-RecommendedSitesForm-H.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-RecommendedSitesForm-S.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-SiteDescriptionForm-H.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-DatabaseSystem/eWTSP-SiteDescriptionForm-S.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/WTSP-Banner-Q.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B2-News2018/WTSP-DarrellMann-180129.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B2-News2018/eWorldTRIZSites-Google50-180208.docx — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .docx sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B5-News2021/eWTSP-Survey-Summary-211123.pdf — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .pdf sha256=2adba29baf9c7198 bytes=88271
+- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eWTSP/eWTSP-B5-News2021/eWTSP-Survey-Summary-211123-Q2.gif — ValueError: invalid_capture_V_1 soft_404: not-found page served instead of .gif sha256=2adba29baf9c7198 bytes=88271
 
 ## Out-of-scope failures (third-party, not blocking) — count only
 
@@ -210,11 +269,4 @@ Existing timestamped source captures remain unchanged.
 
 ## Integrity errors
 
-- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/ — size mismatch
-- http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/ — size mismatch
-- http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-index.html — size mismatch
-- http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eWTSP/eWTSP-Outputs/eWTSP-D-jp-Japan/eWTSP-D-jp-Japan.html — size mismatch
-- http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-index.html — size mismatch
-- http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/WTSP-B2-News2018/WTSP-Trial-Japan1-180125.html — size mismatch
-- http://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/Japan-TRIZSites/WTSP-jp-JapanTRIZSites.html — size mismatch
-- https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/WTSP/ — size mismatch
+- None
